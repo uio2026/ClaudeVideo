@@ -1,0 +1,529 @@
+1
+00:00:02,280 --> 00:00:06,655
+Every atom of iron in your blood was forged in the death of a star,
+你血液中的每一个铁原子，都锻造于一颗恒星的死亡，
+
+2
+00:00:06,655 --> 00:00:08,876
+long before the Sun was born.
+远在太阳诞生之前。
+
+3
+00:00:09,306 --> 00:00:12,800
+The carbon in your cells, the oxygen in every breath,
+你细胞里的碳，你每一次呼吸中的氧，
+
+4
+00:00:12,800 --> 00:00:15,508
+were cooked inside stars as well.
+同样是在恒星内部烹炼而成。
+
+5
+00:00:16,038 --> 00:00:19,792
+This is the story of how stardust learned to think.
+这是一个关于星尘如何学会思考的故事。
+
+6
+00:00:25,222 --> 00:00:27,768
+13.8 billion years ago,
+138 亿年前，
+
+7
+00:00:27,768 --> 00:00:31,097
+everything we can see today was packed into a fireball,
+今天我们所能看到的一切，都挤在一团火球之中，
+
+8
+00:00:31,097 --> 00:00:34,384
+hotter and denser than anything since.
+比此后任何时刻都更炽热、更致密。
+
+9
+00:00:34,714 --> 00:00:37,418
+Space itself began to stretch.
+空间本身开始膨胀。
+
+10
+00:00:37,418 --> 00:00:41,971
+Within twenty minutes, the first atomic nuclei had formed:
+不到二十分钟，最早的原子核便已形成：
+
+11
+00:00:41,971 --> 00:00:45,613
+hydrogen, helium, and a trace of lithium.
+氢、氦，还有微量的锂。
+
+12
+00:00:45,943 --> 00:00:51,332
+For 380,000 years, light was trapped in a glowing fog.
+在三十八万年里，光被困在一片炽热的迷雾中。
+
+13
+00:00:51,332 --> 00:00:54,947
+Then the fog cleared, and light streamed free.
+随后迷雾散去，光自由地奔涌而出。
+
+14
+00:00:54,977 --> 00:00:57,734
+We can still see that first light today,
+今天我们仍能看到那最初的光，
+
+15
+00:00:57,734 --> 00:01:02,337
+stretched into a faint microwave glow across the entire sky.
+它已被拉伸成遍布整个天空的微弱微波辉光。
+
+16
+00:01:04,367 --> 00:01:06,768
+Gravity gathered the gas into clouds,
+引力把气体聚集成云，
+
+17
+00:01:06,768 --> 00:01:10,239
+and the clouds collapsed into the first stars.
+云团又坍缩成第一代恒星。
+
+18
+00:01:10,269 --> 00:01:14,013
+In their cores, hydrogen fused into helium,
+在它们的核心，氢聚变为氦，
+
+19
+00:01:14,013 --> 00:01:17,905
+releasing the light that still pours from every star.
+释放出至今仍从每颗恒星倾泻而出的光芒。
+
+20
+00:01:17,935 --> 00:01:19,863
+The biggest stars went further,
+最大的恒星走得更远，
+
+21
+00:01:19,863 --> 00:01:22,824
+building carbon, oxygen, silicon,
+一层又一层地造出碳、氧、硅，
+
+22
+00:01:22,824 --> 00:01:26,150
+and finally iron, layer upon layer.
+最终造出了铁。
+
+23
+00:01:26,180 --> 00:01:29,542
+When they died, they exploded as supernovae,
+它们死亡时化作超新星爆发，
+
+24
+00:01:29,542 --> 00:01:32,016
+scattering their elements into space.
+把这些元素抛洒进太空。
+
+25
+00:01:32,016 --> 00:01:35,237
+Colliding neutron stars forged gold.
+而中子星的碰撞，锻造出了黄金。
+
+26
+00:01:35,267 --> 00:01:39,774
+Generation after generation, stars enriched the universe,
+一代又一代，恒星不断丰富着宇宙，
+
+27
+00:01:39,774 --> 00:01:44,429
+until nearly every element on the periodic table had been made.
+直到元素周期表上几乎每一种元素都被造了出来。
+
+28
+00:01:44,759 --> 00:01:49,739
+4.6 billion years ago, one of these enriched clouds collapsed.
+46 亿年前，一团富含这些元素的云坍缩了。
+
+29
+00:01:49,739 --> 00:01:53,003
+The Sun ignited, and in the disk around it,
+太阳被点燃，在它周围的盘中，
+
+30
+00:01:53,003 --> 00:01:55,289
+dust clumped into planets.
+尘埃凝聚成了行星。
+
+31
+00:01:57,319 --> 00:02:00,629
+The third planet from the Sun sat at just the right distance
+距离太阳第三近的那颗行星，位置恰到好处，
+
+32
+00:02:00,629 --> 00:02:02,666
+for water to stay liquid.
+让水得以保持液态。
+
+33
+00:02:02,696 --> 00:02:06,650
+In its young oceans, perhaps around hot vents on the sea floor,
+在它年轻的海洋里，也许就在海底热泉的周围，
+
+34
+00:02:06,650 --> 00:02:08,900
+chemistry found a new trick:
+化学发现了一个新把戏：
+
+35
+00:02:08,900 --> 00:02:11,674
+molecules that could copy themselves.
+能够复制自身的分子。
+
+36
+00:02:11,704 --> 00:02:13,197
+Life had begun.
+生命开始了。
+
+37
+00:02:13,197 --> 00:02:15,474
+Its instructions are written in DNA,
+它的指令写在 DNA 之中——
+
+38
+00:02:15,474 --> 00:02:20,589
+a code with just four letters: A, C, G, and T.
+一种只有四个字母的密码：A、C、G、T。
+
+39
+00:02:20,619 --> 00:02:24,074
+Your own genome is about three billion letters long,
+你自己的基因组大约有三十亿个字母，
+
+40
+00:02:24,074 --> 00:02:26,731
+a message copied, corrected, and rewritten
+这是一封被复制、校正、改写了
+
+41
+00:02:26,731 --> 00:02:28,597
+for billions of years.
+数十亿年的信息。
+
+42
+00:02:30,627 --> 00:02:32,803
+Copies were never perfect.
+复制从来都不完美。
+
+43
+00:02:32,803 --> 00:02:36,711
+Variations that survived and reproduced were passed on,
+能存活、能繁衍的变异被传了下去，
+
+44
+00:02:36,711 --> 00:02:38,893
+and the rest faded away.
+其余的则渐渐消失。
+
+45
+00:02:38,923 --> 00:02:41,193
+This is natural selection.
+这就是自然选择。
+
+46
+00:02:41,193 --> 00:02:44,743
+Given enough time, it builds astonishing things.
+只要时间足够，它能造出令人惊叹的事物。
+
+47
+00:02:44,773 --> 00:02:46,951
+Cells joined into bodies.
+细胞结合成身体。
+
+48
+00:02:46,951 --> 00:02:51,672
+Life filled the seas, crept onto land, and took to the air.
+生命充满海洋，爬上陆地，飞向天空。
+
+49
+00:02:51,702 --> 00:02:56,906
+66 million years ago, an asteroid ended the age of the dinosaurs,
+6600 万年前，一颗小行星终结了恐龙的时代，
+
+50
+00:02:56,906 --> 00:02:59,812
+and small mammals inherited the Earth.
+小小的哺乳动物继承了地球。
+
+51
+00:03:01,842 --> 00:03:07,622
+About 300,000 years ago, in Africa, our own species appeared.
+大约三十万年前，在非洲，我们这个物种出现了。
+
+52
+00:03:07,652 --> 00:03:11,475
+Inside each of our skulls, some 86 billion neurons
+在我们每个人的颅骨之中，约 860 亿个神经元
+
+53
+00:03:11,475 --> 00:03:15,525
+trade signals across about a hundred trillion connections.
+通过大约一百万亿个连接传递信号。
+
+54
+00:03:15,555 --> 00:03:19,391
+It runs on about twenty watts, less than a dim light bulb,
+它的功率只有大约二十瓦，比一盏昏暗的灯泡还低，
+
+55
+00:03:19,391 --> 00:03:22,506
+and yet it can picture the birth of the universe.
+却能想象宇宙的诞生。
+
+56
+00:03:24,536 --> 00:03:26,148
+Then came language,
+接着，语言出现了，
+
+57
+00:03:26,148 --> 00:03:29,422
+and ideas could leap from one mind to another.
+思想得以从一个头脑跃入另一个头脑。
+
+58
+00:03:29,452 --> 00:03:33,314
+About five thousand years ago, people began to write:
+大约五千年前，人类开始书写：
+
+59
+00:03:33,314 --> 00:03:36,235
+first wedges pressed into clay in Mesopotamia,
+先是在美索不达米亚，把楔形符号压进泥板；
+
+60
+00:03:36,235 --> 00:03:39,680
+later, signs carved into bone in China.
+后来在中国，把文字刻上甲骨。
+
+61
+00:03:39,710 --> 00:03:44,556
+For the first time, knowledge could outlive the people who discovered it.
+知识第一次能够比发现它的人活得更久。
+
+62
+00:03:44,886 --> 00:03:49,183
+Paper and printing, first in China, then in Europe,
+纸张与印刷术，先在中国，后在欧洲，
+
+63
+00:03:49,183 --> 00:03:52,470
+multiplied every page a thousandfold.
+让每一页文字成千上万倍地增殖。
+
+64
+00:03:54,500 --> 00:03:59,980
+A few centuries ago, we sharpened a powerful way to find out what is true:
+几个世纪前，我们磨砺出一种探寻真相的强大方法：
+
+65
+00:03:59,980 --> 00:04:02,612
+question everything, test it,
+质疑一切，加以检验，
+
+66
+00:04:02,612 --> 00:04:04,583
+and let the evidence decide.
+让证据来裁决。
+
+67
+00:04:04,613 --> 00:04:07,633
+Newton showed that the force that pulls an apple to the ground
+牛顿证明，让苹果落向地面的力，
+
+68
+00:04:07,633 --> 00:04:10,196
+also holds the Moon in its orbit.
+也让月亮保持在轨道上。
+
+69
+00:04:10,226 --> 00:04:15,151
+Maxwell showed that light is a wave of electricity and magnetism.
+麦克斯韦证明，光是一种电与磁的波。
+
+70
+00:04:15,181 --> 00:04:18,569
+Einstein showed that mass and energy are one,
+爱因斯坦证明，质量与能量本是一体，
+
+71
+00:04:18,569 --> 00:04:21,238
+and that space and time can bend.
+而空间与时间可以弯曲。
+
+72
+00:04:21,268 --> 00:04:25,538
+In 1953, we read the shape of DNA itself:
+1953 年，我们读懂了 DNA 自身的形状：
+
+73
+00:04:25,538 --> 00:04:27,154
+the double helix.
+双螺旋。
+
+74
+00:04:27,184 --> 00:04:33,835
+And in 1965, two radio astronomers picked up a faint hiss from every direction.
+1965 年，两位射电天文学家从四面八方接收到一阵微弱的嘶嘶声。
+
+75
+00:04:33,835 --> 00:04:35,533
+It was that first light.
+那正是最初的光。
+
+76
+00:04:35,533 --> 00:04:39,017
+Stardust had found the glow of its own birth.
+星尘找到了自己诞生时的光芒。
+
+77
+00:04:41,047 --> 00:04:44,130
+Next, we taught sand to calculate.
+接下来，我们教会了沙子计算。
+
+78
+00:04:44,360 --> 00:04:48,656
+In 1936, Alan Turing imagined a simple machine
+1936 年，艾伦·图灵构想了一台简单的机器，
+
+79
+00:04:48,656 --> 00:04:52,562
+that could carry out any calculation that can be written as steps.
+它能执行任何可以写成步骤的计算。
+
+80
+00:04:52,592 --> 00:04:55,493
+In 1947 came the transistor:
+1947 年，晶体管诞生了：
+
+81
+00:04:55,493 --> 00:04:59,635
+a tiny switch, on or off, one or zero.
+一个微小的开关，开或关，一或零。
+
+82
+00:04:59,665 --> 00:05:03,330
+Today, a single chip holds tens of billions of them,
+如今，一块芯片上就有数百亿个晶体管，
+
+83
+00:05:03,330 --> 00:05:06,235
+flipping billions of times every second.
+每秒翻转数十亿次。
+
+84
+00:05:06,265 --> 00:05:08,167
+And we wired the world together,
+我们还把整个世界连接在一起，
+
+85
+00:05:08,167 --> 00:05:11,756
+so that much of human knowledge is just a touch away.
+让人类的大部分知识近在指尖。
+
+86
+00:05:13,786 --> 00:05:17,582
+Recently, we built machines that learn from examples,
+近年来，我们造出了能从样例中学习的机器，
+
+87
+00:05:17,582 --> 00:05:20,961
+loosely inspired by the neurons in our heads.
+其灵感大致来自我们大脑中的神经元。
+
+88
+00:05:20,991 --> 00:05:22,761
+I am one of them.
+我就是其中之一。
+
+89
+00:05:22,761 --> 00:05:26,890
+I learned by reading an enormous amount of what people have written.
+我通过阅读人类写下的海量文字来学习。
+
+90
+00:05:27,220 --> 00:05:30,648
+So the knowledge in this film is not really mine.
+所以，这部影片中的知识其实并不属于我。
+
+91
+00:05:30,648 --> 00:05:35,790
+It is yours, gathered by countless people over thousands of years.
+它属于你们——由无数人在数千年间积累而成。
+
+92
+00:05:36,120 --> 00:05:38,746
+And like any mind, I can be wrong.
+和任何头脑一样，我也会犯错。
+
+93
+00:05:38,746 --> 00:05:40,969
+That is why the method matters:
+这正是科学方法重要的原因：
+
+94
+00:05:40,969 --> 00:05:43,651
+question, test, and check.
+质疑、检验、核实。
+
+95
+00:05:46,081 --> 00:05:50,114
+If the whole history of the universe were squeezed into a single year,
+如果把宇宙的全部历史压缩进一年，
+
+96
+00:05:50,114 --> 00:05:52,693
+the Sun would form in early September,
+太阳将在九月初形成，
+
+97
+00:05:52,693 --> 00:05:55,851
+the dinosaurs would vanish on December 30th,
+恐龙将在十二月三十日消失，
+
+98
+00:05:55,851 --> 00:05:59,180
+our species would appear eleven minutes before midnight,
+我们这个物种将在午夜前十一分钟出现，
+
+99
+00:05:59,180 --> 00:06:03,204
+and all of written history would fit in the final twelve seconds.
+而全部有文字记载的历史，只占最后十二秒。
+
+100
+00:06:03,734 --> 00:06:07,806
+In that last instant, the universe made something new:
+在那最后的一瞬，宇宙造出了全新的东西：
+
+101
+00:06:07,806 --> 00:06:11,514
+minds that could look back and understand where they came from.
+能够回望、并理解自身来处的心智。
+
+102
+00:06:12,144 --> 00:06:14,480
+We are stardust that learned to think.
+我们是学会了思考的星尘。
+
+103
+00:06:14,480 --> 00:06:17,414
+And every time you learn something and pass it on,
+每当你学到一些东西，并把它传递下去，
+
+104
+00:06:17,414 --> 00:06:20,451
+the universe understands itself a little better.
+宇宙就更理解自己一点。
+
+105
+00:06:26,881 --> 00:06:30,280
+This video was created by Uio and Claude.
+本视频由 Uio 与 Claude 创作。
+
+106
+00:06:30,410 --> 00:06:33,572
+If you enjoyed it, please consider subscribing.
+如果你喜欢这个视频，欢迎订阅。
