@@ -25,22 +25,30 @@ function serve() {
   });
 }
 
+// ANGLE backends, fastest first. On the Windows/AMD machine this was built on, OpenGL captures a frame in
+// ~170 ms; D3D11 needs ~1.6 s (or ~0.45 s without GPU compositing). Set ANGLE to force one.
+const BACKENDS = process.env.ANGLE ? [[process.env.ANGLE, []]] : [['gl', []], ['d3d11', ['--disable-gpu-compositing']]];
+
 async function openPage(port) {
-  const browser = await puppeteer.launch({
-    executablePath: CHROME, headless: 'new',
-    args: ['--use-angle=' + (process.env.ANGLE || 'd3d11'), '--ignore-gpu-blocklist', '--hide-scrollbars', '--force-color-profile=srgb', '--disable-background-timer-throttling', '--disable-renderer-backgrounding', '--font-render-hinting=none'],
-    protocolTimeout: 900000,
-  });
-  const page = await browser.newPage();
-  const errors = [];
-  page.on('console', m => { if (m.type() === 'error' || m.type() === 'warning') errors.push(m.text()); });
-  page.on('pageerror', e => errors.push('PAGEERROR ' + e.message));
-  await page.setViewport({ width: 1920, height: 1080, deviceScaleFactor: 1 });
-  await page.goto(`http://127.0.0.1:${port}/web/index.html?render=1`, { waitUntil: 'load' });
-  try { await page.waitForFunction('window.READY === true', { timeout: 120000 }); }
-  catch (e) { console.log('page not ready:', errors.join('\n')); throw e; }
-  const cdp = await page.createCDPSession();
-  return { browser, page, cdp, errors };
+  for (const [angle, extra] of BACKENDS) {
+    const browser = await puppeteer.launch({
+      executablePath: CHROME, headless: 'new',
+      args: ['--use-angle=' + angle, '--ignore-gpu-blocklist', '--hide-scrollbars', '--force-color-profile=srgb', '--disable-background-timer-throttling', '--disable-renderer-backgrounding', '--font-render-hinting=none', ...extra],
+      protocolTimeout: 900000,
+    });
+    const page = await browser.newPage();
+    const errors = [];
+    page.on('console', m => { if (m.type() === 'error' || m.type() === 'warning') errors.push(m.text()); });
+    page.on('pageerror', e => errors.push('PAGEERROR ' + e.message));
+    await page.setViewport({ width: 1920, height: 1080, deviceScaleFactor: 1 });
+    await page.goto(`http://127.0.0.1:${port}/web/index.html?render=1`, { waitUntil: 'load' });
+    try { await page.waitForFunction('window.READY === true', { timeout: 120000 }); }
+    catch (e) { console.log('page not ready:', errors.join(' | ')); await browser.close(); continue; }
+    if (!(await page.evaluate(() => !!GL))) { console.log(`WebGL 2 unavailable with ANGLE=${angle}, trying the next backend`); await browser.close(); continue; }
+    const cdp = await page.createCDPSession();
+    return { browser, page, cdp, errors };
+  }
+  throw new Error('no working WebGL 2 backend');
 }
 
 async function shot(ctx, t, quality = 95) {

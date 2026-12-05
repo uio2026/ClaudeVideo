@@ -1,17 +1,25 @@
+/* Scratch page for tuning shaders and objects outside the film's timeline.
+   node tools/lab.mjs out.jpg [wall | kal | cube]   (writes a 1920x1080 screenshot) */
 window.LAB = () => {
-  let st = CUBE.solved();
-  for (const m of ["R'", "D'", 'R', 'U', "R'", 'D', 'R', "U'"]) st = CUBE.apply(st, m, 1);
-  const mv = CUBE.moved(st);
-  const s0 = CUBE.solved();
-  const cubies = new Set([...mv].map(i => s0[i].p.join()));
-  document.title = JSON.stringify({ n: mv.size, cubies: [...cubies] });
-  let st2 = CUBE.solved();
-  for (const m of ['R', 'U', "R'", "U'"]) st2 = CUBE.apply(st2, m, 1);
-  const c2 = new Set([...CUBE.moved(st2)].map(i => s0[i].p.join()));
-  let st3 = CUBE.solved(); for (let k = 0; k < 4; k++) st3 = CUBE.apply(st3, 'R', 1);
-  document.title += ' | sexy ' + c2.size + ' | R4 ' + CUBE.moved(st3).size;
   const ctx = document.getElementById('c').getContext('2d');
   ctx.fillStyle = '#05040d'; ctx.fillRect(0, 0, W, H);
-  CUBE.draw(ctx, 500, 540, 300, st, { yaw: 0.62, pitch: 0.5, highlight: mv, dim: 0.5 });
-  CUBE.draw(ctx, 1400, 540, 300, CUBE.solved(), { yaw: 0.62, pitch: 0.5 });
+  const arg = new URLSearchParams(location.search).get('arg') || 'wall';
+  if (arg === 'wall') {
+    // all 17 wallpaper groups, from their symmetry operations
+    const panels = WALLPAPER.ORDER.map((g, i) => ({ x: 30 + (i % 6) * 315, y: 30 + Math.floor(i / 6) * 345, w: 295, h: 300, group: g, cell: 92, hue: i * 0.05, msize: 0.15, mc: [0.3, 0.22], radius: 14, showCell: 1 }));
+    ctx.drawImage(GL.wallpaper(panels), 0, 0);
+    WALLPAPER.ORDER.forEach((g, i) => text(ctx, g, 30 + (i % 6) * 315 + 147, 30 + Math.floor(i / 6) * 345 + 318, { size: 24, font: F.sans, color: '#ff0' }));
+  } else if (arg === 'kal') {
+    const v = [{ N: 6, zoom: 2.0, kc: [0.62, 0.62], mode: 1, hue: 0.3 }, { N: 12, zoom: 1.8, kc: [0.7, 0.75], mode: 1, hue: 0.45 }];
+    GL.kaleido({ ...v[0], cx: -9999, cy: -9999, R: 1, bright: 0 });
+    v.forEach((o, i) => GL.kaleido({ ...o, cx: 480 + i * 960, cy: 540, R: 470, bright: 1.1 }, false));
+    ctx.drawImage(GL.canvas, 0, 0);
+  } else if (arg === 'cube') {
+    // the commutator [R' D' R, U] moves exactly three corners
+    let st = CUBE.solved();
+    for (const m of ["R'", "D'", 'R', 'U', "R'", 'D', 'R', "U'"]) st = CUBE.apply(st, m, 1);
+    const mv = CUBE.moved(st);
+    document.title = 'moved stickers: ' + mv.size;
+    CUBE.draw(ctx, 960, 540, 360, st, { yaw: 0.62, pitch: 0.5, highlight: mv, dim: 0.5 });
+  }
 };
