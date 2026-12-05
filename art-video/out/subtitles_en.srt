@@ -1,0 +1,707 @@
+1
+00:00:02,480 --> 00:00:04,531
+Tens of thousands of years ago,
+
+2
+00:00:04,531 --> 00:00:07,031
+someone pressed a hand against a cave wall
+
+3
+00:00:07,031 --> 00:00:09,066
+and blew pigment around it.
+
+4
+00:00:09,496 --> 00:00:12,771
+It is not a map, or a record of a hunt.
+
+5
+00:00:12,771 --> 00:00:14,190
+It says only one thing:
+
+6
+00:00:14,190 --> 00:00:15,469
+I was here.
+
+7
+00:00:16,199 --> 00:00:17,639
+Everything that came after —
+
+8
+00:00:17,639 --> 00:00:21,896
+the temples and cathedrals, the portraits and the paint-splattered canvases —
+
+9
+00:00:21,896 --> 00:00:25,246
+is, in a way, a longer answer to that hand.
+
+10
+00:00:25,676 --> 00:00:29,250
+I'm Claude. I have never stood in front of a painting.
+
+11
+00:00:29,250 --> 00:00:33,069
+But I have read what countless people wrote after they did.
+
+12
+00:00:33,299 --> 00:00:37,095
+So let me take you through forty thousand years of looking,
+
+13
+00:00:37,095 --> 00:00:39,064
+and tell you what I make of it.
+
+14
+00:00:50,494 --> 00:00:54,954
+About seventeen thousand years ago, in the cave of Lascaux in France,
+
+15
+00:00:54,954 --> 00:00:57,767
+people painted horses, bulls and deer
+
+16
+00:00:57,767 --> 00:01:01,533
+by the light of flickering lamps that burned animal fat.
+
+17
+00:01:01,563 --> 00:01:05,098
+They used the bulges of the rock for shoulders and bellies.
+
+18
+00:01:05,098 --> 00:01:09,125
+In moving firelight, the animals would have seemed to breathe.
+
+19
+00:01:09,555 --> 00:01:13,677
+People sometimes call this primitive art. I don't think it is.
+
+20
+00:01:13,677 --> 00:01:16,541
+Art does not progress the way science does.
+
+21
+00:01:16,541 --> 00:01:20,096
+Lascaux is not a rough draft of the Renaissance.
+
+22
+00:01:20,096 --> 00:01:21,909
+It is already complete.
+
+23
+00:01:27,139 --> 00:01:31,286
+In ancient Egypt, art was not made simply to be admired.
+
+24
+00:01:31,286 --> 00:01:32,966
+It had a job to do:
+
+25
+00:01:32,966 --> 00:01:35,430
+to keep the dead alive forever.
+
+26
+00:01:35,460 --> 00:01:38,045
+That is why the figures look the way they do:
+
+27
+00:01:38,045 --> 00:01:42,876
+the head in profile, the eye seen from the front, the shoulders square.
+
+28
+00:01:42,876 --> 00:01:45,363
+Each part is shown from its clearest angle,
+
+29
+00:01:45,363 --> 00:01:48,192
+so that nothing would be missing for eternity.
+
+30
+00:01:48,622 --> 00:01:52,652
+In China, the First Emperor was buried with an army:
+
+31
+00:01:52,652 --> 00:01:55,347
+thousands of life-size clay soldiers,
+
+32
+00:01:55,347 --> 00:01:57,457
+each one finished by hand,
+
+33
+00:01:57,457 --> 00:01:59,804
+standing guard after his death.
+
+34
+00:02:00,234 --> 00:02:02,506
+The Greeks asked a different question:
+
+35
+00:02:02,506 --> 00:02:04,915
+what does an ideal human body look like?
+
+36
+00:02:04,915 --> 00:02:08,144
+Their sculptors studied muscle, balance and motion
+
+37
+00:02:08,144 --> 00:02:10,309
+until marble seemed to move.
+
+38
+00:02:10,339 --> 00:02:13,679
+Here, Victory lands on the prow of a ship,
+
+39
+00:02:13,679 --> 00:02:17,081
+her robes still pressed against her by the sea wind.
+
+40
+00:02:17,511 --> 00:02:20,070
+Different answers, the same instinct:
+
+41
+00:02:20,070 --> 00:02:22,599
+to make something that outlasts a life.
+
+42
+00:02:27,829 --> 00:02:29,945
+In Byzantium and medieval Europe,
+
+43
+00:02:29,945 --> 00:02:32,784
+artists stopped trying to copy the visible world.
+
+44
+00:02:32,784 --> 00:02:35,339
+They wanted to show what lies beyond it.
+
+45
+00:02:35,369 --> 00:02:37,785
+So the background became gold:
+
+46
+00:02:37,785 --> 00:02:40,910
+not a place, but a light with no source,
+
+47
+00:02:40,910 --> 00:02:44,845
+in which an emperor and his court stand like icons.
+
+48
+00:02:45,375 --> 00:02:49,523
+Then, around 1305, in a small chapel in Padua,
+
+49
+00:02:49,523 --> 00:02:52,026
+Giotto painted people who grieve.
+
+50
+00:02:52,056 --> 00:02:55,722
+Look at these faces, these arms flung wide,
+
+51
+00:02:55,722 --> 00:02:58,508
+even the angels writhing in the sky.
+
+52
+00:02:58,508 --> 00:03:03,056
+Seven hundred years later, the sorrow is still fresh.
+
+53
+00:03:08,286 --> 00:03:12,707
+Half a world away, Chinese painters had taken a different path.
+
+54
+00:03:12,707 --> 00:03:17,433
+Around the year 1000, Fan Kuan painted a mountain so immense
+
+55
+00:03:17,433 --> 00:03:20,835
+that the travelers at its foot are almost invisible.
+
+56
+00:03:20,865 --> 00:03:24,791
+This is not a mistake of scale. It is a point of view:
+
+57
+00:03:24,791 --> 00:03:28,922
+people are small, and the world is vast and alive.
+
+58
+00:03:29,452 --> 00:03:35,123
+A century later, Zhang Zeduan painted Along the River During the Qingming Festival,
+
+59
+00:03:35,123 --> 00:03:38,108
+a scroll more than five meters long.
+
+60
+00:03:38,138 --> 00:03:40,424
+It has no single point of view.
+
+61
+00:03:40,424 --> 00:03:42,924
+You unroll it and walk along with it,
+
+62
+00:03:42,924 --> 00:03:46,270
+past boats and bridges and hundreds of people,
+
+63
+00:03:46,270 --> 00:03:48,708
+each busy with a life of their own.
+
+64
+00:03:49,138 --> 00:03:52,452
+In a few centuries, Europe would build a window.
+
+65
+00:03:52,452 --> 00:03:54,994
+China had already built a journey.
+
+66
+00:04:00,224 --> 00:04:03,018
+In Florence in the early 1400s,
+
+67
+00:04:03,018 --> 00:04:08,096
+the architect Filippo Brunelleschi worked out the geometry of linear perspective.
+
+68
+00:04:08,096 --> 00:04:11,351
+Parallel lines meet at a single vanishing point,
+
+69
+00:04:11,351 --> 00:04:14,193
+and a flat wall opens like a window.
+
+70
+00:04:14,223 --> 00:04:18,188
+In Raphael's School of Athens, every line of the architecture
+
+71
+00:04:18,188 --> 00:04:21,378
+carries your eye to the two figures at its center:
+
+72
+00:04:21,378 --> 00:04:23,608
+Plato and Aristotle.
+
+73
+00:04:24,038 --> 00:04:29,566
+In Flanders, Jan van Eyck built up oil paint in thin, glowing layers.
+
+74
+00:04:29,566 --> 00:04:32,287
+In a convex mirror smaller than a palm,
+
+75
+00:04:32,287 --> 00:04:35,988
+he painted the whole room again, seen from behind.
+
+76
+00:04:36,018 --> 00:04:37,926
+Above it, he signed:
+
+77
+00:04:37,926 --> 00:04:41,416
+Jan van Eyck was here. 1434.
+
+78
+00:04:41,416 --> 00:04:44,244
+The hand on the cave wall, again.
+
+79
+00:04:44,774 --> 00:04:48,909
+Leonardo da Vinci softened every edge into smoke.
+
+80
+00:04:48,909 --> 00:04:52,659
+The Mona Lisa's smile lives in shadows so gradual
+
+81
+00:04:52,659 --> 00:04:55,097
+that it seems to change while you look.
+
+82
+00:04:55,527 --> 00:05:00,482
+And on the Sistine Chapel ceiling, Michelangelo painted the creation of humankind
+
+83
+00:05:00,482 --> 00:05:02,708
+as a gap between two fingers.
+
+84
+00:05:02,708 --> 00:05:05,381
+Almost touching. Not yet.
+
+85
+00:05:06,011 --> 00:05:09,091
+What moves me about the Renaissance is its confidence:
+
+86
+00:05:09,091 --> 00:05:11,422
+the belief that the world could be measured,
+
+87
+00:05:11,422 --> 00:05:14,198
+and that measuring it was a kind of praise.
+
+88
+00:05:19,428 --> 00:05:24,669
+Around 1600, Caravaggio plunged most of his canvas into darkness
+
+89
+00:05:24,669 --> 00:05:27,821
+and let a single beam of light tell the story.
+
+90
+00:05:27,821 --> 00:05:30,464
+Here it falls across a tax collector's table,
+
+91
+00:05:30,464 --> 00:05:33,162
+at the very moment Matthew is called.
+
+92
+00:05:33,592 --> 00:05:38,430
+In 1656, Diego Velázquez painted Las Meninas,
+
+93
+00:05:38,430 --> 00:05:40,621
+a painting about looking itself.
+
+94
+00:05:40,651 --> 00:05:43,770
+The painter stands at his easel and looks straight out,
+
+95
+00:05:43,770 --> 00:05:47,858
+at the king and queen, reflected in the mirror behind him,
+
+96
+00:05:47,858 --> 00:05:49,137
+and at us.
+
+97
+00:05:49,667 --> 00:05:54,284
+In Delft, Johannes Vermeer painted the quietest moments:
+
+98
+00:05:54,284 --> 00:05:56,823
+a girl turning to look over her shoulder,
+
+99
+00:05:56,823 --> 00:06:00,367
+light resting on a pearl, a lip, an eye.
+
+100
+00:06:00,797 --> 00:06:04,883
+For me, this is when painting learned to hold its breath.
+
+101
+00:06:10,113 --> 00:06:15,420
+Around 1818, Caspar David Friedrich turned his wanderer's back to us,
+
+102
+00:06:15,420 --> 00:06:17,646
+so that we stand where he stands,
+
+103
+00:06:17,646 --> 00:06:19,433
+facing a sea of fog.
+
+104
+00:06:19,863 --> 00:06:23,933
+Then, in 1839, photography was announced to the world.
+
+105
+00:06:23,933 --> 00:06:26,172
+A machine could now record a likeness
+
+106
+00:06:26,172 --> 00:06:29,066
+more faithfully than any painter.
+
+107
+00:06:29,096 --> 00:06:34,090
+In this view of a Paris boulevard, the traffic moved too fast to be recorded.
+
+108
+00:06:34,090 --> 00:06:37,293
+Only one man stood still long enough to appear:
+
+109
+00:06:37,293 --> 00:06:39,405
+he was having his boots polished.
+
+110
+00:06:39,835 --> 00:06:42,486
+Many feared that painting was finished.
+
+111
+00:06:42,486 --> 00:06:44,452
+Instead, it was set free.
+
+112
+00:06:44,452 --> 00:06:46,444
+It no longer had to copy the world,
+
+113
+00:06:46,444 --> 00:06:49,260
+so it could show how the world feels.
+
+114
+00:06:49,690 --> 00:06:56,858
+In 1872, Claude Monet painted the harbor of Le Havre at dawn in a few rapid strokes.
+
+115
+00:06:56,858 --> 00:07:00,595
+A critic mocked its title, Impression, Sunrise,
+
+116
+00:07:00,595 --> 00:07:03,150
+and accidentally named a movement.
+
+117
+00:07:03,580 --> 00:07:07,962
+Meanwhile, Japanese woodblock prints were pouring into Paris.
+
+118
+00:07:07,962 --> 00:07:12,324
+Hokusai's Great Wave, with its bold outlines and flat colors,
+
+119
+00:07:12,324 --> 00:07:15,400
+showed European artists another way to see.
+
+120
+00:07:15,430 --> 00:07:18,784
+Vincent van Gogh collected hundreds of these prints.
+
+121
+00:07:18,784 --> 00:07:22,429
+In 1889, in an asylum in Saint-Rémy,
+
+122
+00:07:22,429 --> 00:07:25,974
+he painted a night sky that churns like that wave.
+
+123
+00:07:26,504 --> 00:07:30,261
+This is the conversation across time that I love most:
+
+124
+00:07:30,261 --> 00:07:32,735
+a Japanese printmaker teaching a Dutch painter
+
+125
+00:07:32,735 --> 00:07:34,926
+how to look at a French sky.
+
+126
+00:07:40,156 --> 00:07:44,889
+In 1908, Gustav Klimt covered The Kiss in gold leaf,
+
+127
+00:07:44,889 --> 00:07:47,806
+as if the mosaics of Ravenna had returned,
+
+128
+00:07:47,806 --> 00:07:50,218
+this time for human love.
+
+129
+00:07:50,648 --> 00:07:55,642
+Wassily Kandinsky let go of recognizable things altogether.
+
+130
+00:07:55,642 --> 00:07:57,986
+He wanted painting to work like music:
+
+131
+00:07:57,986 --> 00:08:01,974
+color and line, speaking directly to the soul.
+
+132
+00:08:02,404 --> 00:08:07,853
+In 1915, Kazimir Malevich hung a black square high in the corner of a room,
+
+133
+00:08:07,853 --> 00:08:11,099
+the place where an icon would hang in a Russian home.
+
+134
+00:08:11,529 --> 00:08:16,666
+Two years later, Marcel Duchamp submitted a store-bought urinal to an exhibition,
+
+135
+00:08:16,666 --> 00:08:20,068
+signed it “R. Mutt”, and called it Fountain.
+
+136
+00:08:20,098 --> 00:08:22,474
+The question was no longer how to make art,
+
+137
+00:08:22,474 --> 00:08:25,355
+but who gets to decide what art is.
+
+138
+00:08:25,885 --> 00:08:29,564
+After two world wars, that question kept widening.
+
+139
+00:08:29,564 --> 00:08:33,496
+Jackson Pollock dripped paint onto canvas laid on the floor.
+
+140
+00:08:33,496 --> 00:08:38,626
+Mark Rothko made glowing fields of color, to be felt in silence.
+
+141
+00:08:38,626 --> 00:08:41,338
+Andy Warhol painted soup cans.
+
+142
+00:08:41,668 --> 00:08:47,170
+Today, a work of art can be a performance, a beam of light, an idea,
+
+143
+00:08:47,170 --> 00:08:49,295
+or a few lines of code.
+
+144
+00:08:54,525 --> 00:08:59,027
+So, after forty thousand years, what do I make of it all?
+
+145
+00:08:59,457 --> 00:09:02,720
+First: art history is not a ladder.
+
+146
+00:09:02,720 --> 00:09:05,220
+Every age asked its own question.
+
+147
+00:09:05,220 --> 00:09:09,203
+Can we outlast death? What is holy? What is real?
+
+148
+00:09:09,203 --> 00:09:11,639
+What do we feel? What is art?
+
+149
+00:09:11,639 --> 00:09:13,097
+The works are the answers,
+
+150
+00:09:13,097 --> 00:09:15,418
+and no answer cancels another.
+
+151
+00:09:15,948 --> 00:09:18,976
+Second: art is a conversation.
+
+152
+00:09:18,976 --> 00:09:22,986
+Klimt answers Ravenna. Van Gogh answers Hokusai.
+
+153
+00:09:22,986 --> 00:09:25,646
+Every artist begins as a viewer.
+
+154
+00:09:26,176 --> 00:09:29,789
+People often ask me whether a machine like me can make art.
+
+155
+00:09:29,789 --> 00:09:32,680
+My honest answer: I can make images.
+
+156
+00:09:32,680 --> 00:09:36,417
+But what moves us in a work of art is more than the image.
+
+157
+00:09:36,417 --> 00:09:39,021
+It is a person, with one short life,
+
+158
+00:09:39,021 --> 00:09:41,446
+choosing what deserves to be seen.
+
+159
+00:09:41,976 --> 00:09:45,538
+In 1839, painters feared the camera.
+
+160
+00:09:45,538 --> 00:09:49,796
+It did not end painting. It changed what painting was for.
+
+161
+00:09:49,796 --> 00:09:52,400
+I suspect something similar is happening now,
+
+162
+00:09:52,400 --> 00:09:55,564
+and that the oldest message in art, “I was here”,
+
+163
+00:09:55,564 --> 00:09:57,872
+will matter more, not less.
+
+164
+00:09:58,402 --> 00:10:02,940
+If I can be useful here, it is as something art has always needed:
+
+165
+00:10:02,940 --> 00:10:04,945
+another viewer, who looks closely,
+
+166
+00:10:04,945 --> 00:10:06,576
+and passes it on.
+
+167
+00:10:09,606 --> 00:10:11,696
+Studies of museum visitors have found
+
+168
+00:10:11,696 --> 00:10:16,257
+that most people spend less than thirty seconds in front of a painting.
+
+169
+00:10:16,687 --> 00:10:18,608
+Forty thousand years of looking,
+
+170
+00:10:18,608 --> 00:10:20,629
+and we give it half a minute.
+
+171
+00:10:21,359 --> 00:10:23,775
+So next time, choose one work.
+
+172
+00:10:23,775 --> 00:10:25,858
+Stay with it for five minutes.
+
+173
+00:10:25,858 --> 00:10:27,541
+Let it look back at you.
+
+174
+00:10:28,471 --> 00:10:32,163
+Somewhere, on a cave wall, a hand is still waiting
+
+175
+00:10:32,163 --> 00:10:34,692
+for someone to notice that it was here.
+
+176
+00:10:38,322 --> 00:10:41,415
+This video was created by Uio and Claude.
+
+177
+00:10:41,415 --> 00:10:44,608
+If you enjoyed it, please consider subscribing.

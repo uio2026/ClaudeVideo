@@ -1,0 +1,748 @@
+{
+ "_note": "Artworks shown in the film. `file` is the Wikimedia Commons file name; `dl` the width requested from Commons (0 = original). `details` are high-resolution crops (normalised [x0, y0, x1, y1]) that the renderer overlays when the camera zooms in. Credits and licences are filled in by tools/fetch_art.py from Commons metadata.",
+ "works": [
+  {
+   "id": "hands",
+   "file": "Cueva de las Manos-Santa Cruz-Argentina.JPG",
+   "dl": 0,
+   "title": {
+    "en": "Cueva de las Manos",
+    "zh": "手洞岩画"
+   },
+   "artist": {
+    "en": "Hunter-gatherers of Patagonia",
+    "zh": "巴塔哥尼亚的狩猎采集者"
+   },
+   "date": {
+    "en": "c. 11,000–7,000 BCE",
+    "zh": "约公元前 11000—前 7000 年"
+   },
+   "medium": {
+    "en": "Mineral pigment sprayed on rock",
+    "zh": "喷涂于岩壁的矿物颜料"
+   },
+   "place": {
+    "en": "Santa Cruz, Argentina",
+    "zh": "阿根廷 · 圣克鲁斯省"
+   }
+  },
+  {
+   "id": "hand1",
+   "file": "Cueva de las Manos Argentina - panoramio (4).jpg",
+   "dl": 0,
+   "title": {
+    "en": "Cueva de las Manos",
+    "zh": "手洞岩画"
+   },
+   "artist": {
+    "en": "Hunter-gatherers of Patagonia",
+    "zh": "巴塔哥尼亚的狩猎采集者"
+   },
+   "date": {
+    "en": "c. 11,000–7,000 BCE",
+    "zh": "约公元前 11000—前 7000 年"
+   },
+   "medium": {
+    "en": "Mineral pigment sprayed on rock",
+    "zh": "喷涂于岩壁的矿物颜料"
+   },
+   "place": {
+    "en": "Santa Cruz, Argentina",
+    "zh": "阿根廷 · 圣克鲁斯省"
+   }
+  },
+  {
+   "id": "lascaux",
+   "file": "Lascaux, replica 04.JPG",
+   "dl": 0,
+   "title": {
+    "en": "Hall of the Bulls, Lascaux",
+    "zh": "拉斯科洞窟 · 公牛大厅"
+   },
+   "artist": {
+    "en": "Upper Palaeolithic painters",
+    "zh": "旧石器时代晚期的画者"
+   },
+   "date": {
+    "en": "c. 17,000 years ago",
+    "zh": "约一万七千年前"
+   },
+   "medium": {
+    "en": "Mineral pigments on limestone (shown: a faithful replica)",
+    "zh": "石灰岩上的矿物颜料（图为精确复制品）"
+   },
+   "place": {
+    "en": "Montignac, France",
+    "zh": "法国 · 蒙蒂尼亚克"
+   }
+  },
+  {
+   "id": "nebamun",
+   "file": "Tomb of Nebamun.jpg",
+   "dl": 0,
+   "title": {
+    "en": "Nebamun Hunting in the Marshes",
+    "zh": "内巴蒙沼泽狩猎图"
+   },
+   "artist": {
+    "en": "Unknown Egyptian painter",
+    "zh": "佚名古埃及画师"
+   },
+   "date": {
+    "en": "c. 1350 BCE",
+    "zh": "约公元前 1350 年"
+   },
+   "medium": {
+    "en": "Paint on plaster, from a tomb at Thebes",
+    "zh": "灰泥壁画，出自底比斯墓葬"
+   },
+   "place": {
+    "en": "British Museum, London",
+    "zh": "伦敦 · 大英博物馆"
+   },
+   "key": true
+  },
+  {
+   "id": "terracotta",
+   "file": "And this is only one of the pits! (34846848734).jpg",
+   "dl": 3600,
+   "title": {
+    "en": "Terracotta Army",
+    "zh": "秦始皇兵马俑"
+   },
+   "artist": {
+    "en": "Workshops of the Qin dynasty",
+    "zh": "秦代工匠"
+   },
+   "date": {
+    "en": "c. 210 BCE",
+    "zh": "约公元前 210 年"
+   },
+   "medium": {
+    "en": "Terracotta, originally painted",
+    "zh": "陶塑，原有彩绘"
+   },
+   "place": {
+    "en": "Pit 1, Xi'an, China",
+    "zh": "中国西安 · 一号坑"
+   }
+  },
+  {
+   "id": "warriors",
+   "file": "Qin Terracotta Army, Pit 1 09.jpg",
+   "dl": 3600,
+   "title": {
+    "en": "Terracotta Army (detail)",
+    "zh": "秦始皇兵马俑（局部）"
+   },
+   "artist": {
+    "en": "Workshops of the Qin dynasty",
+    "zh": "秦代工匠"
+   },
+   "date": {
+    "en": "c. 210 BCE",
+    "zh": "约公元前 210 年"
+   },
+   "medium": {
+    "en": "Terracotta, originally painted",
+    "zh": "陶塑，原有彩绘"
+   },
+   "place": {
+    "en": "Pit 1, Xi'an, China",
+    "zh": "中国西安 · 一号坑"
+   }
+  },
+  {
+   "id": "nike",
+   "file": "Nike of Samothrace, Paris, Louvre.jpg",
+   "dl": 0,
+   "title": {
+    "en": "Winged Victory of Samothrace",
+    "zh": "萨莫色雷斯的胜利女神"
+   },
+   "artist": {
+    "en": "Unknown Greek sculptor",
+    "zh": "佚名古希腊雕塑家"
+   },
+   "date": {
+    "en": "c. 190 BCE",
+    "zh": "约公元前 190 年"
+   },
+   "medium": {
+    "en": "Parian marble",
+    "zh": "帕罗斯大理石"
+   },
+   "place": {
+    "en": "Louvre, Paris",
+    "zh": "巴黎 · 卢浮宫"
+   }
+  },
+  {
+   "id": "justinian",
+   "file": "Mosaic of Justinian I - Basilica San Vitale(6th Century).jpg",
+   "dl": 3200,
+   "title": {
+    "en": "Emperor Justinian and His Retinue",
+    "zh": "查士丁尼皇帝及其随从"
+   },
+   "artist": {
+    "en": "Byzantine mosaicists",
+    "zh": "拜占庭镶嵌画师"
+   },
+   "date": {
+    "en": "c. 547",
+    "zh": "约 547 年"
+   },
+   "medium": {
+    "en": "Glass and gold tesserae",
+    "zh": "玻璃与金箔镶嵌"
+   },
+   "place": {
+    "en": "Basilica of San Vitale, Ravenna",
+    "zh": "拉文纳 · 圣维塔莱教堂"
+   },
+   "details": [
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.4
+    ]
+   ]
+  },
+  {
+   "id": "giotto",
+   "file": "Compianto sul Cristo morto.jpg",
+   "dl": 4000,
+   "title": {
+    "en": "Lamentation (The Mourning of Christ)",
+    "zh": "哀悼基督"
+   },
+   "artist": {
+    "en": "Giotto di Bondone",
+    "zh": "乔托 · 迪 · 邦多纳"
+   },
+   "date": {
+    "en": "c. 1305",
+    "zh": "约 1305 年"
+   },
+   "medium": {
+    "en": "Fresco",
+    "zh": "湿壁画"
+   },
+   "place": {
+    "en": "Scrovegni Chapel, Padua",
+    "zh": "帕多瓦 · 斯克罗威尼礼拜堂"
+   }
+  },
+  {
+   "id": "fankuan",
+   "file": "谿山行旅图轴.溪山行旅图.宋.范宽.绢本浅设色.台北故宫博物院藏.jpg",
+   "dl": 5000,
+   "title": {
+    "en": "Travelers among Mountains and Streams",
+    "zh": "溪山行旅图"
+   },
+   "artist": {
+    "en": "Fan Kuan",
+    "zh": "范宽"
+   },
+   "date": {
+    "en": "c. 1000",
+    "zh": "约 1000 年 · 北宋"
+   },
+   "medium": {
+    "en": "Ink and light colour on silk, hanging scroll",
+    "zh": "绢本浅设色，立轴"
+   },
+   "place": {
+    "en": "National Palace Museum, Taipei",
+    "zh": "台北故宫博物院"
+   },
+   "hires": true,
+   "details": [
+    [
+     0.64,
+     0.8,
+     0.92,
+     0.9
+    ]
+   ]
+  },
+  {
+   "id": "qingming",
+   "file": "Alongtheriver QingMing.jpg",
+   "dl": 0,
+   "scroll": true,
+   "title": {
+    "en": "Along the River During the Qingming Festival",
+    "zh": "清明上河图"
+   },
+   "artist": {
+    "en": "Zhang Zeduan",
+    "zh": "张择端"
+   },
+   "date": {
+    "en": "12th century",
+    "zh": "12 世纪 · 北宋"
+   },
+   "medium": {
+    "en": "Ink and colour on silk, handscroll, 528 cm long",
+    "zh": "绢本设色手卷，长 528 厘米"
+   },
+   "place": {
+    "en": "Palace Museum, Beijing",
+    "zh": "北京故宫博物院"
+   }
+  },
+  {
+   "id": "athens",
+   "file": "\"The School of Athens\" by Raffaello Sanzio da Urbino.jpg",
+   "dl": 0,
+   "title": {
+    "en": "The School of Athens",
+    "zh": "雅典学院"
+   },
+   "artist": {
+    "en": "Raphael",
+    "zh": "拉斐尔"
+   },
+   "date": {
+    "en": "1509–1511",
+    "zh": "1509—1511 年"
+   },
+   "medium": {
+    "en": "Fresco",
+    "zh": "湿壁画"
+   },
+   "place": {
+    "en": "Apostolic Palace, Vatican",
+    "zh": "梵蒂冈 · 宗座宫"
+   }
+  },
+  {
+   "id": "arnolfini",
+   "file": "The Arnolfini portrait (1434).jpg",
+   "dl": 6000,
+   "title": {
+    "en": "The Arnolfini Portrait",
+    "zh": "阿尔诺芬尼夫妇像"
+   },
+   "artist": {
+    "en": "Jan van Eyck",
+    "zh": "扬 · 凡 · 艾克"
+   },
+   "date": {
+    "en": "1434",
+    "zh": "1434 年"
+   },
+   "medium": {
+    "en": "Oil on oak panel",
+    "zh": "橡木板油画"
+   },
+   "place": {
+    "en": "National Gallery, London",
+    "zh": "伦敦 · 英国国家美术馆"
+   },
+   "hires": true,
+   "details": [
+    [
+     0.4,
+     0.17,
+     0.6,
+     0.36
+    ]
+   ]
+  },
+  {
+   "id": "monalisa",
+   "file": "Mona Lisa, by Leonardo da Vinci, from C2RMF retouched.jpg",
+   "dl": 4000,
+   "title": {
+    "en": "Mona Lisa",
+    "zh": "蒙娜丽莎"
+   },
+   "artist": {
+    "en": "Leonardo da Vinci",
+    "zh": "列奥纳多 · 达 · 芬奇"
+   },
+   "date": {
+    "en": "c. 1503–1519",
+    "zh": "约 1503—1519 年"
+   },
+   "medium": {
+    "en": "Oil on poplar panel",
+    "zh": "杨木板油画"
+   },
+   "place": {
+    "en": "Louvre, Paris",
+    "zh": "巴黎 · 卢浮宫"
+   },
+   "details": [
+    [
+     0.25,
+     0.1,
+     0.65,
+     0.4
+    ]
+   ]
+  },
+  {
+   "id": "adam",
+   "file": "Michelangelo - Creation of Adam (cropped).jpg",
+   "dl": 0,
+   "title": {
+    "en": "The Creation of Adam",
+    "zh": "创造亚当"
+   },
+   "artist": {
+    "en": "Michelangelo",
+    "zh": "米开朗基罗"
+   },
+   "date": {
+    "en": "c. 1512",
+    "zh": "约 1512 年"
+   },
+   "medium": {
+    "en": "Fresco",
+    "zh": "湿壁画"
+   },
+   "place": {
+    "en": "Sistine Chapel, Vatican",
+    "zh": "梵蒂冈 · 西斯廷礼拜堂"
+   },
+   "details": [
+    [
+     0.3,
+     0.36,
+     0.47,
+     0.54
+    ]
+   ]
+  },
+  {
+   "id": "caravaggio",
+   "file": "The Calling of Saint Matthew-Caravaggo (1599-1600).jpg",
+   "dl": 4000,
+   "title": {
+    "en": "The Calling of Saint Matthew",
+    "zh": "圣马太蒙召"
+   },
+   "artist": {
+    "en": "Caravaggio",
+    "zh": "卡拉瓦乔"
+   },
+   "date": {
+    "en": "1599–1600",
+    "zh": "1599—1600 年"
+   },
+   "medium": {
+    "en": "Oil on canvas",
+    "zh": "布面油画"
+   },
+   "place": {
+    "en": "San Luigi dei Francesi, Rome",
+    "zh": "罗马 · 圣王路易堂"
+   }
+  },
+  {
+   "id": "meninas",
+   "file": "Las Meninas, by Diego Velázquez, from Prado in Google EarthFXD.jpg",
+   "dl": 0,
+   "title": {
+    "en": "Las Meninas",
+    "zh": "宫娥"
+   },
+   "artist": {
+    "en": "Diego Velázquez",
+    "zh": "迭戈 · 委拉斯开兹"
+   },
+   "date": {
+    "en": "1656",
+    "zh": "1656 年"
+   },
+   "medium": {
+    "en": "Oil on canvas",
+    "zh": "布面油画"
+   },
+   "place": {
+    "en": "Museo del Prado, Madrid",
+    "zh": "马德里 · 普拉多博物馆"
+   },
+   "details": [
+    [
+     0.05,
+     0.45,
+     0.5,
+     0.75
+    ]
+   ]
+  },
+  {
+   "id": "vermeer",
+   "file": "Meisje met de parel.jpg",
+   "dl": 0,
+   "title": {
+    "en": "Girl with a Pearl Earring",
+    "zh": "戴珍珠耳环的少女"
+   },
+   "artist": {
+    "en": "Johannes Vermeer",
+    "zh": "约翰内斯 · 维米尔"
+   },
+   "date": {
+    "en": "c. 1665",
+    "zh": "约 1665 年"
+   },
+   "medium": {
+    "en": "Oil on canvas",
+    "zh": "布面油画"
+   },
+   "place": {
+    "en": "Mauritshuis, The Hague",
+    "zh": "海牙 · 莫瑞泰斯皇家美术馆"
+   },
+   "details": [
+    [
+     0.2,
+     0.3,
+     0.75,
+     0.65
+    ]
+   ]
+  },
+  {
+   "id": "friedrich",
+   "file": "Caspar David Friedrich - Wanderer above the Sea of Fog.jpeg",
+   "dl": 4000,
+   "title": {
+    "en": "Wanderer above the Sea of Fog",
+    "zh": "雾海上的旅人"
+   },
+   "artist": {
+    "en": "Caspar David Friedrich",
+    "zh": "卡斯帕 · 大卫 · 弗里德里希"
+   },
+   "date": {
+    "en": "c. 1818",
+    "zh": "约 1818 年"
+   },
+   "medium": {
+    "en": "Oil on canvas",
+    "zh": "布面油画"
+   },
+   "place": {
+    "en": "Hamburger Kunsthalle",
+    "zh": "汉堡美术馆"
+   }
+  },
+  {
+   "id": "daguerre",
+   "file": "Boulevard du Temple by Daguerre.jpg",
+   "dl": 0,
+   "title": {
+    "en": "Boulevard du Temple",
+    "zh": "圣殿大道"
+   },
+   "artist": {
+    "en": "Louis Daguerre",
+    "zh": "路易 · 达盖尔"
+   },
+   "date": {
+    "en": "1838",
+    "zh": "1838 年"
+   },
+   "medium": {
+    "en": "Daguerreotype",
+    "zh": "达盖尔银版照片"
+   },
+   "place": {
+    "en": "Paris",
+    "zh": "巴黎"
+   },
+   "details": [
+    [
+     0.12,
+     0.66,
+     0.32,
+     0.84
+    ]
+   ]
+  },
+  {
+   "id": "monet",
+   "file": "Monet - Impression, Sunrise.jpg",
+   "dl": 4000,
+   "title": {
+    "en": "Impression, Sunrise",
+    "zh": "印象 · 日出"
+   },
+   "artist": {
+    "en": "Claude Monet",
+    "zh": "克劳德 · 莫奈"
+   },
+   "date": {
+    "en": "1872",
+    "zh": "1872 年"
+   },
+   "medium": {
+    "en": "Oil on canvas",
+    "zh": "布面油画"
+   },
+   "place": {
+    "en": "Musée Marmottan Monet, Paris",
+    "zh": "巴黎 · 马蒙丹莫奈美术馆"
+   }
+  },
+  {
+   "id": "wave",
+   "file": "The Great Wave off Kanagawa.jpg",
+   "dl": 0,
+   "title": {
+    "en": "The Great Wave off Kanagawa",
+    "zh": "神奈川冲浪里"
+   },
+   "artist": {
+    "en": "Katsushika Hokusai",
+    "zh": "葛饰北斋"
+   },
+   "date": {
+    "en": "c. 1831",
+    "zh": "约 1831 年"
+   },
+   "medium": {
+    "en": "Polychrome woodblock print",
+    "zh": "多色木版画"
+   },
+   "place": {
+    "en": "Impressions in many collections",
+    "zh": "多家博物馆藏有印本"
+   }
+  },
+  {
+   "id": "starry",
+   "file": "Van Gogh - Starry Night 2.jpg",
+   "dl": 0,
+   "title": {
+    "en": "The Starry Night",
+    "zh": "星月夜"
+   },
+   "artist": {
+    "en": "Vincent van Gogh",
+    "zh": "文森特 · 凡 · 高"
+   },
+   "date": {
+    "en": "1889",
+    "zh": "1889 年"
+   },
+   "medium": {
+    "en": "Oil on canvas",
+    "zh": "布面油画"
+   },
+   "place": {
+    "en": "Museum of Modern Art, New York",
+    "zh": "纽约现代艺术博物馆"
+   }
+  },
+  {
+   "id": "kiss",
+   "file": "The Kiss - Gustav Klimt - Google Cultural Institute.jpg",
+   "dl": 4000,
+   "title": {
+    "en": "The Kiss",
+    "zh": "吻"
+   },
+   "artist": {
+    "en": "Gustav Klimt",
+    "zh": "古斯塔夫 · 克里姆特"
+   },
+   "date": {
+    "en": "1907–1908",
+    "zh": "1907—1908 年"
+   },
+   "medium": {
+    "en": "Oil and gold leaf on canvas",
+    "zh": "布面油画与金箔"
+   },
+   "place": {
+    "en": "Belvedere, Vienna",
+    "zh": "维也纳 · 美景宫"
+   }
+  },
+  {
+   "id": "kandinsky",
+   "file": "Composition VII - Wassily Kandinsky, GAC.jpg",
+   "dl": 4000,
+   "title": {
+    "en": "Composition VII",
+    "zh": "构成第七号"
+   },
+   "artist": {
+    "en": "Wassily Kandinsky",
+    "zh": "瓦西里 · 康定斯基"
+   },
+   "date": {
+    "en": "1913",
+    "zh": "1913 年"
+   },
+   "medium": {
+    "en": "Oil on canvas",
+    "zh": "布面油画"
+   },
+   "place": {
+    "en": "Tretyakov Gallery, Moscow",
+    "zh": "莫斯科 · 特列季亚科夫美术馆"
+   }
+  },
+  {
+   "id": "malevich",
+   "file": "Kazimir Malevich, 1915, Black Suprematic Square, oil on linen canvas, 79.5 x 79.5 cm, Tretyakov Gallery, Moscow.jpg",
+   "dl": 0,
+   "title": {
+    "en": "Black Square",
+    "zh": "黑色方块"
+   },
+   "artist": {
+    "en": "Kazimir Malevich",
+    "zh": "卡济米尔 · 马列维奇"
+   },
+   "date": {
+    "en": "1915",
+    "zh": "1915 年"
+   },
+   "medium": {
+    "en": "Oil on linen",
+    "zh": "亚麻布油画"
+   },
+   "place": {
+    "en": "Tretyakov Gallery, Moscow",
+    "zh": "莫斯科 · 特列季亚科夫美术馆"
+   }
+  },
+  {
+   "id": "zeroten",
+   "file": "0.10 Exhibition.jpg",
+   "dl": 0,
+   "title": {
+    "en": "The Last Futurist Exhibition, 0,10",
+    "zh": "“0,10”最后的未来主义画展"
+   },
+   "artist": {
+    "en": "Installation photograph",
+    "zh": "展览现场照片"
+   },
+   "date": {
+    "en": "1915",
+    "zh": "1915 年"
+   },
+   "medium": {
+    "en": "Black Square hangs in the corner, top right",
+    "zh": "《黑色方块》挂在右上方的角落"
+   },
+   "place": {
+    "en": "Petrograd",
+    "zh": "彼得格勒"
+   }
+  }
+ ]
+}

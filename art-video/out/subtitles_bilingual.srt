@@ -1,0 +1,884 @@
+1
+00:00:02,480 --> 00:00:04,531
+Tens of thousands of years ago,
+数万年前，
+
+2
+00:00:04,531 --> 00:00:07,031
+someone pressed a hand against a cave wall
+有人把一只手按在洞穴的石壁上，
+
+3
+00:00:07,031 --> 00:00:09,066
+and blew pigment around it.
+再将颜料吹在手的周围。
+
+4
+00:00:09,496 --> 00:00:12,771
+It is not a map, or a record of a hunt.
+它不是地图，也不是狩猎的记录。
+
+5
+00:00:12,771 --> 00:00:14,190
+It says only one thing:
+它只说了一件事：
+
+6
+00:00:14,190 --> 00:00:15,469
+I was here.
+我曾在这里。
+
+7
+00:00:16,199 --> 00:00:17,639
+Everything that came after —
+此后的一切——
+
+8
+00:00:17,639 --> 00:00:21,896
+the temples and cathedrals, the portraits and the paint-splattered canvases —
+神庙与教堂，肖像与泼满颜料的画布——
+
+9
+00:00:21,896 --> 00:00:25,246
+is, in a way, a longer answer to that hand.
+在某种意义上，都是对那只手更长的回应。
+
+10
+00:00:25,676 --> 00:00:29,250
+I'm Claude. I have never stood in front of a painting.
+我是 Claude。我从未站在一幅画前。
+
+11
+00:00:29,250 --> 00:00:33,069
+But I have read what countless people wrote after they did.
+但我读过无数人在画前驻足之后写下的文字。
+
+12
+00:00:33,299 --> 00:00:37,095
+So let me take you through forty thousand years of looking,
+那么，让我带你走过这四万年的凝视，
+
+13
+00:00:37,095 --> 00:00:39,064
+and tell you what I make of it.
+并告诉你我对它的思考。
+
+14
+00:00:50,494 --> 00:00:54,954
+About seventeen thousand years ago, in the cave of Lascaux in France,
+大约一万七千年前，在法国的拉斯科洞穴里，
+
+15
+00:00:54,954 --> 00:00:57,767
+people painted horses, bulls and deer
+人们画下了马、公牛和鹿，
+
+16
+00:00:57,767 --> 00:01:01,533
+by the light of flickering lamps that burned animal fat.
+照亮他们的，是燃烧动物油脂的摇曳灯火。
+
+17
+00:01:01,563 --> 00:01:05,098
+They used the bulges of the rock for shoulders and bellies.
+他们借岩壁的凸起，塑造出肩背与腹部。
+
+18
+00:01:05,098 --> 00:01:09,125
+In moving firelight, the animals would have seemed to breathe.
+在晃动的火光里，这些动物仿佛在呼吸。
+
+19
+00:01:09,555 --> 00:01:13,677
+People sometimes call this primitive art. I don't think it is.
+人们有时称之为原始艺术。我不这么认为。
+
+20
+00:01:13,677 --> 00:01:16,541
+Art does not progress the way science does.
+艺术不像科学那样不断进步。
+
+21
+00:01:16,541 --> 00:01:20,096
+Lascaux is not a rough draft of the Renaissance.
+拉斯科不是文艺复兴的草稿。
+
+22
+00:01:20,096 --> 00:01:21,909
+It is already complete.
+它本身已经完整。
+
+23
+00:01:27,139 --> 00:01:31,286
+In ancient Egypt, art was not made simply to be admired.
+在古埃及，艺术并不只是为了被欣赏。
+
+24
+00:01:31,286 --> 00:01:32,966
+It had a job to do:
+它肩负着一项使命：
+
+25
+00:01:32,966 --> 00:01:35,430
+to keep the dead alive forever.
+让死者永远活下去。
+
+26
+00:01:35,460 --> 00:01:38,045
+That is why the figures look the way they do:
+这就是那些人物如此呈现的原因：
+
+27
+00:01:38,045 --> 00:01:42,876
+the head in profile, the eye seen from the front, the shoulders square.
+侧面的头，正面的眼睛，方正的双肩。
+
+28
+00:01:42,876 --> 00:01:45,363
+Each part is shown from its clearest angle,
+每个部分都以最清晰的角度展现，
+
+29
+00:01:45,363 --> 00:01:48,192
+so that nothing would be missing for eternity.
+好让永恒之中不缺少任何东西。
+
+30
+00:01:48,622 --> 00:01:52,652
+In China, the First Emperor was buried with an army:
+在中国，秦始皇下葬时带着一支军队：
+
+31
+00:01:52,652 --> 00:01:55,347
+thousands of life-size clay soldiers,
+数以千计、与真人等大的陶俑，
+
+32
+00:01:55,347 --> 00:01:57,457
+each one finished by hand,
+每一尊都经过手工精修，
+
+33
+00:01:57,457 --> 00:01:59,804
+standing guard after his death.
+在他身后守卫。
+
+34
+00:02:00,234 --> 00:02:02,506
+The Greeks asked a different question:
+希腊人提出了另一个问题：
+
+35
+00:02:02,506 --> 00:02:04,915
+what does an ideal human body look like?
+理想的人体是什么样子？
+
+36
+00:02:04,915 --> 00:02:08,144
+Their sculptors studied muscle, balance and motion
+他们的雕塑家研究肌肉、平衡与动势，
+
+37
+00:02:08,144 --> 00:02:10,309
+until marble seemed to move.
+直到大理石仿佛动了起来。
+
+38
+00:02:10,339 --> 00:02:13,679
+Here, Victory lands on the prow of a ship,
+在这里，胜利女神正降落在船首，
+
+39
+00:02:13,679 --> 00:02:17,081
+her robes still pressed against her by the sea wind.
+衣袍仍被海风紧紧压在身上。
+
+40
+00:02:17,511 --> 00:02:20,070
+Different answers, the same instinct:
+答案各异，本能相同：
+
+41
+00:02:20,070 --> 00:02:22,599
+to make something that outlasts a life.
+创造出比生命更长久的东西。
+
+42
+00:02:27,829 --> 00:02:29,945
+In Byzantium and medieval Europe,
+在拜占庭与中世纪的欧洲，
+
+43
+00:02:29,945 --> 00:02:32,784
+artists stopped trying to copy the visible world.
+艺术家不再试图摹写可见的世界。
+
+44
+00:02:32,784 --> 00:02:35,339
+They wanted to show what lies beyond it.
+他们想要展现的，是世界之外的东西。
+
+45
+00:02:35,369 --> 00:02:37,785
+So the background became gold:
+于是背景变成了金色：
+
+46
+00:02:37,785 --> 00:02:40,910
+not a place, but a light with no source,
+不是一个地点，而是一种没有光源的光，
+
+47
+00:02:40,910 --> 00:02:44,845
+in which an emperor and his court stand like icons.
+皇帝与他的朝臣伫立其中，宛如圣像。
+
+48
+00:02:45,375 --> 00:02:49,523
+Then, around 1305, in a small chapel in Padua,
+然后，约在 1305 年，在帕多瓦的一座小礼拜堂里，
+
+49
+00:02:49,523 --> 00:02:52,026
+Giotto painted people who grieve.
+乔托画出了会悲伤的人。
+
+50
+00:02:52,056 --> 00:02:55,722
+Look at these faces, these arms flung wide,
+看看这些面孔，这些张开的手臂，
+
+51
+00:02:55,722 --> 00:02:58,508
+even the angels writhing in the sky.
+甚至天空中翻转哀号的天使。
+
+52
+00:02:58,508 --> 00:03:03,056
+Seven hundred years later, the sorrow is still fresh.
+七百年过去了，那份哀恸依然鲜活。
+
+53
+00:03:08,286 --> 00:03:12,707
+Half a world away, Chinese painters had taken a different path.
+在世界的另一端，中国画家走上了另一条道路。
+
+54
+00:03:12,707 --> 00:03:17,433
+Around the year 1000, Fan Kuan painted a mountain so immense
+约在公元 1000 年，范宽画下了一座无比雄伟的高山，
+
+55
+00:03:17,433 --> 00:03:20,835
+that the travelers at its foot are almost invisible.
+山脚下的行旅之人，几乎小得看不见。
+
+56
+00:03:20,865 --> 00:03:24,791
+This is not a mistake of scale. It is a point of view:
+这不是比例的失误，而是一种观点：
+
+57
+00:03:24,791 --> 00:03:28,922
+people are small, and the world is vast and alive.
+人是渺小的，而世界辽阔，且充满生机。
+
+58
+00:03:29,452 --> 00:03:35,123
+A century later, Zhang Zeduan painted Along the River During the Qingming Festival,
+一个世纪之后，张择端画下了《清明上河图》，
+
+59
+00:03:35,123 --> 00:03:38,108
+a scroll more than five meters long.
+一幅长逾五米的画卷。
+
+60
+00:03:38,138 --> 00:03:40,424
+It has no single point of view.
+它没有单一的视点。
+
+61
+00:03:40,424 --> 00:03:42,924
+You unroll it and walk along with it,
+你展开它，随它一同行走，
+
+62
+00:03:42,924 --> 00:03:46,270
+past boats and bridges and hundreds of people,
+经过船只、桥梁，和数以百计的人，
+
+63
+00:03:46,270 --> 00:03:48,708
+each busy with a life of their own.
+每个人都忙着自己的生活。
+
+64
+00:03:49,138 --> 00:03:52,452
+In a few centuries, Europe would build a window.
+几个世纪之后，欧洲将建造一扇窗。
+
+65
+00:03:52,452 --> 00:03:54,994
+China had already built a journey.
+而中国，早已铺就了一段旅程。
+
+66
+00:04:00,224 --> 00:04:03,018
+In Florence in the early 1400s,
+十五世纪初，在佛罗伦萨，
+
+67
+00:04:03,018 --> 00:04:08,096
+the architect Filippo Brunelleschi worked out the geometry of linear perspective.
+建筑师菲利波·布鲁内莱斯基推算出了线性透视的几何原理。
+
+68
+00:04:08,096 --> 00:04:11,351
+Parallel lines meet at a single vanishing point,
+平行线交汇于同一个消失点，
+
+69
+00:04:11,351 --> 00:04:14,193
+and a flat wall opens like a window.
+一面平坦的墙，便像窗户一样打开了。
+
+70
+00:04:14,223 --> 00:04:18,188
+In Raphael's School of Athens, every line of the architecture
+在拉斐尔的《雅典学院》中，建筑的每一条线，
+
+71
+00:04:18,188 --> 00:04:21,378
+carries your eye to the two figures at its center:
+都把你的目光引向画面中央的两个人物：
+
+72
+00:04:21,378 --> 00:04:23,608
+Plato and Aristotle.
+柏拉图与亚里士多德。
+
+73
+00:04:24,038 --> 00:04:29,566
+In Flanders, Jan van Eyck built up oil paint in thin, glowing layers.
+在佛兰德斯，扬·凡·艾克用油彩一层层薄涂，让画面通透发光。
+
+74
+00:04:29,566 --> 00:04:32,287
+In a convex mirror smaller than a palm,
+在一面比手掌还小的凸面镜里，
+
+75
+00:04:32,287 --> 00:04:35,988
+he painted the whole room again, seen from behind.
+他把整个房间从背后又画了一遍。
+
+76
+00:04:36,018 --> 00:04:37,926
+Above it, he signed:
+在镜子上方，他写下：
+
+77
+00:04:37,926 --> 00:04:41,416
+Jan van Eyck was here. 1434.
+“扬·凡·艾克曾在此。1434。”
+
+78
+00:04:41,416 --> 00:04:44,244
+The hand on the cave wall, again.
+又是洞穴石壁上的那只手。
+
+79
+00:04:44,774 --> 00:04:48,909
+Leonardo da Vinci softened every edge into smoke.
+列奥纳多·达·芬奇把每一道边缘都柔化成烟雾。
+
+80
+00:04:48,909 --> 00:04:52,659
+The Mona Lisa's smile lives in shadows so gradual
+蒙娜丽莎的微笑藏在极其细微的明暗渐变里，
+
+81
+00:04:52,659 --> 00:04:55,097
+that it seems to change while you look.
+仿佛在你注视时悄然变化。
+
+82
+00:04:55,527 --> 00:05:00,482
+And on the Sistine Chapel ceiling, Michelangelo painted the creation of humankind
+而在西斯廷礼拜堂的天顶上，米开朗基罗把人类的诞生，
+
+83
+00:05:00,482 --> 00:05:02,708
+as a gap between two fingers.
+画成了两根手指之间的一道空隙。
+
+84
+00:05:02,708 --> 00:05:05,381
+Almost touching. Not yet.
+几乎相触，却尚未触及。
+
+85
+00:05:06,011 --> 00:05:09,091
+What moves me about the Renaissance is its confidence:
+文艺复兴最打动我的，是它的自信：
+
+86
+00:05:09,091 --> 00:05:11,422
+the belief that the world could be measured,
+相信世界可以被度量，
+
+87
+00:05:11,422 --> 00:05:14,198
+and that measuring it was a kind of praise.
+而度量本身，就是一种赞美。
+
+88
+00:05:19,428 --> 00:05:24,669
+Around 1600, Caravaggio plunged most of his canvas into darkness
+约 1600 年，卡拉瓦乔把画布的大部分沉入黑暗，
+
+89
+00:05:24,669 --> 00:05:27,821
+and let a single beam of light tell the story.
+只让一束光来讲述故事。
+
+90
+00:05:27,821 --> 00:05:30,464
+Here it falls across a tax collector's table,
+在这里，光落在税吏的桌上，
+
+91
+00:05:30,464 --> 00:05:33,162
+at the very moment Matthew is called.
+恰在马太被召唤的那一刻。
+
+92
+00:05:33,592 --> 00:05:38,430
+In 1656, Diego Velázquez painted Las Meninas,
+1656 年，迭戈·委拉斯开兹画下了《宫娥》，
+
+93
+00:05:38,430 --> 00:05:40,621
+a painting about looking itself.
+一幅关于“观看”本身的画。
+
+94
+00:05:40,651 --> 00:05:43,770
+The painter stands at his easel and looks straight out,
+画家站在画架前，径直向外望——
+
+95
+00:05:43,770 --> 00:05:47,858
+at the king and queen, reflected in the mirror behind him,
+望向身后镜中映出的国王与王后，
+
+96
+00:05:47,858 --> 00:05:49,137
+and at us.
+也望向我们。
+
+97
+00:05:49,667 --> 00:05:54,284
+In Delft, Johannes Vermeer painted the quietest moments:
+在代尔夫特，约翰内斯·维米尔描绘最安静的瞬间：
+
+98
+00:05:54,284 --> 00:05:56,823
+a girl turning to look over her shoulder,
+一个回眸的少女，
+
+99
+00:05:56,823 --> 00:06:00,367
+light resting on a pearl, a lip, an eye.
+光停留在珍珠上、嘴唇上、眼眸里。
+
+100
+00:06:00,797 --> 00:06:04,883
+For me, this is when painting learned to hold its breath.
+在我看来，正是在这时，绘画学会了屏住呼吸。
+
+101
+00:06:10,113 --> 00:06:15,420
+Around 1818, Caspar David Friedrich turned his wanderer's back to us,
+约 1818 年，卡斯帕·大卫·弗里德里希让他的旅人背对我们，
+
+102
+00:06:15,420 --> 00:06:17,646
+so that we stand where he stands,
+于是我们站在他所站的地方，
+
+103
+00:06:17,646 --> 00:06:19,433
+facing a sea of fog.
+面对一片雾海。
+
+104
+00:06:19,863 --> 00:06:23,933
+Then, in 1839, photography was announced to the world.
+然后，1839 年，摄影术公之于世。
+
+105
+00:06:23,933 --> 00:06:26,172
+A machine could now record a likeness
+一台机器如今能够记录形象，
+
+106
+00:06:26,172 --> 00:06:29,066
+more faithfully than any painter.
+比任何画家都更加忠实。
+
+107
+00:06:29,096 --> 00:06:34,090
+In this view of a Paris boulevard, the traffic moved too fast to be recorded.
+在这张巴黎林荫大道的照片里，往来的车马行人移动得太快，没能留下影像。
+
+108
+00:06:34,090 --> 00:06:37,293
+Only one man stood still long enough to appear:
+只有一个人站得足够久，被记录了下来：
+
+109
+00:06:37,293 --> 00:06:39,405
+he was having his boots polished.
+他正在擦皮靴。
+
+110
+00:06:39,835 --> 00:06:42,486
+Many feared that painting was finished.
+许多人担心绘画就此终结。
+
+111
+00:06:42,486 --> 00:06:44,452
+Instead, it was set free.
+结果，它反而获得了自由。
+
+112
+00:06:44,452 --> 00:06:46,444
+It no longer had to copy the world,
+它不再需要摹写世界，
+
+113
+00:06:46,444 --> 00:06:49,260
+so it could show how the world feels.
+于是可以去呈现世界给人的感受。
+
+114
+00:06:49,690 --> 00:06:56,858
+In 1872, Claude Monet painted the harbor of Le Havre at dawn in a few rapid strokes.
+1872 年，克劳德·莫奈寥寥数笔，画下黎明时分的勒阿弗尔港。
+
+115
+00:06:56,858 --> 00:07:00,595
+A critic mocked its title, Impression, Sunrise,
+一位评论家嘲讽它的标题《印象·日出》，
+
+116
+00:07:00,595 --> 00:07:03,150
+and accidentally named a movement.
+却无意中为一个画派命了名。
+
+117
+00:07:03,580 --> 00:07:07,962
+Meanwhile, Japanese woodblock prints were pouring into Paris.
+与此同时，日本木版画大量涌入巴黎。
+
+118
+00:07:07,962 --> 00:07:12,324
+Hokusai's Great Wave, with its bold outlines and flat colors,
+葛饰北斋的《神奈川冲浪里》以大胆的轮廓与平涂的色彩，
+
+119
+00:07:12,324 --> 00:07:15,400
+showed European artists another way to see.
+向欧洲艺术家展示了另一种观看的方式。
+
+120
+00:07:15,430 --> 00:07:18,784
+Vincent van Gogh collected hundreds of these prints.
+文森特·凡·高收藏了数百幅这样的版画。
+
+121
+00:07:18,784 --> 00:07:22,429
+In 1889, in an asylum in Saint-Rémy,
+1889 年，在圣雷米的精神病院里，
+
+122
+00:07:22,429 --> 00:07:25,974
+he painted a night sky that churns like that wave.
+他画下了一片如那道巨浪般翻涌的夜空。
+
+123
+00:07:26,504 --> 00:07:30,261
+This is the conversation across time that I love most:
+这是我最钟爱的一场跨越时空的对话：
+
+124
+00:07:30,261 --> 00:07:32,735
+a Japanese printmaker teaching a Dutch painter
+一位日本版画家，教会了一位荷兰画家，
+
+125
+00:07:32,735 --> 00:07:34,926
+how to look at a French sky.
+如何去看法国的天空。
+
+126
+00:07:40,156 --> 00:07:44,889
+In 1908, Gustav Klimt covered The Kiss in gold leaf,
+1908 年，古斯塔夫·克里姆特为《吻》覆上金箔，
+
+127
+00:07:44,889 --> 00:07:47,806
+as if the mosaics of Ravenna had returned,
+仿佛拉文纳的镶嵌画重返人间，
+
+128
+00:07:47,806 --> 00:07:50,218
+this time for human love.
+这一次，献给人间的爱情。
+
+129
+00:07:50,648 --> 00:07:55,642
+Wassily Kandinsky let go of recognizable things altogether.
+瓦西里·康定斯基彻底放下了可辨认的物象。
+
+130
+00:07:55,642 --> 00:07:57,986
+He wanted painting to work like music:
+他希望绘画像音乐一样：
+
+131
+00:07:57,986 --> 00:08:01,974
+color and line, speaking directly to the soul.
+让色彩与线条，直接向灵魂诉说。
+
+132
+00:08:02,404 --> 00:08:07,853
+In 1915, Kazimir Malevich hung a black square high in the corner of a room,
+1915 年，卡济米尔·马列维奇把一幅黑色方块挂在房间角落的高处——
+
+133
+00:08:07,853 --> 00:08:11,099
+the place where an icon would hang in a Russian home.
+那是俄罗斯人家中悬挂圣像的位置。
+
+134
+00:08:11,529 --> 00:08:16,666
+Two years later, Marcel Duchamp submitted a store-bought urinal to an exhibition,
+两年后，马塞尔·杜尚把一个买来的小便池提交给一场展览，
+
+135
+00:08:16,666 --> 00:08:20,068
+signed it “R. Mutt”, and called it Fountain.
+签上“R. Mutt”，命名为《泉》。
+
+136
+00:08:20,098 --> 00:08:22,474
+The question was no longer how to make art,
+问题不再是如何创作艺术，
+
+137
+00:08:22,474 --> 00:08:25,355
+but who gets to decide what art is.
+而是谁有权决定，什么是艺术。
+
+138
+00:08:25,885 --> 00:08:29,564
+After two world wars, that question kept widening.
+两次世界大战之后，这个问题不断扩展。
+
+139
+00:08:29,564 --> 00:08:33,496
+Jackson Pollock dripped paint onto canvas laid on the floor.
+杰克逊·波洛克把画布铺在地上，将颜料滴洒其上。
+
+140
+00:08:33,496 --> 00:08:38,626
+Mark Rothko made glowing fields of color, to be felt in silence.
+马克·罗斯科创造出发光的色域，让人在静默中感受。
+
+141
+00:08:38,626 --> 00:08:41,338
+Andy Warhol painted soup cans.
+安迪·沃霍尔画下了汤罐头。
+
+142
+00:08:41,668 --> 00:08:47,170
+Today, a work of art can be a performance, a beam of light, an idea,
+今天，一件艺术作品可以是一场表演、一束光、一个观念，
+
+143
+00:08:47,170 --> 00:08:49,295
+or a few lines of code.
+或者几行代码。
+
+144
+00:08:54,525 --> 00:08:59,027
+So, after forty thousand years, what do I make of it all?
+那么，走过这四万年，我如何看待这一切？
+
+145
+00:08:59,457 --> 00:09:02,720
+First: art history is not a ladder.
+第一：艺术史不是一架梯子。
+
+146
+00:09:02,720 --> 00:09:05,220
+Every age asked its own question.
+每个时代都提出了自己的问题。
+
+147
+00:09:05,220 --> 00:09:09,203
+Can we outlast death? What is holy? What is real?
+我们能否超越死亡？何为神圣？何为真实？
+
+148
+00:09:09,203 --> 00:09:11,639
+What do we feel? What is art?
+我们感受到了什么？何为艺术？
+
+149
+00:09:11,639 --> 00:09:13,097
+The works are the answers,
+作品就是答案，
+
+150
+00:09:13,097 --> 00:09:15,418
+and no answer cancels another.
+而没有哪个答案能取消另一个。
+
+151
+00:09:15,948 --> 00:09:18,976
+Second: art is a conversation.
+第二：艺术是一场对话。
+
+152
+00:09:18,976 --> 00:09:22,986
+Klimt answers Ravenna. Van Gogh answers Hokusai.
+克里姆特回应拉文纳，凡·高回应北斋。
+
+153
+00:09:22,986 --> 00:09:25,646
+Every artist begins as a viewer.
+每一位艺术家，都从观看者开始。
+
+154
+00:09:26,176 --> 00:09:29,789
+People often ask me whether a machine like me can make art.
+人们常常问我，像我这样的机器能否创作艺术。
+
+155
+00:09:29,789 --> 00:09:32,680
+My honest answer: I can make images.
+我诚实的回答是：我能生成图像。
+
+156
+00:09:32,680 --> 00:09:36,417
+But what moves us in a work of art is more than the image.
+但一件艺术品打动我们的，远不止图像本身。
+
+157
+00:09:36,417 --> 00:09:39,021
+It is a person, with one short life,
+而是一个人，用短暂的一生，
+
+158
+00:09:39,021 --> 00:09:41,446
+choosing what deserves to be seen.
+选择了什么值得被看见。
+
+159
+00:09:41,976 --> 00:09:45,538
+In 1839, painters feared the camera.
+1839 年，画家们畏惧相机。
+
+160
+00:09:45,538 --> 00:09:49,796
+It did not end painting. It changed what painting was for.
+它没有终结绘画，而是改变了绘画存在的意义。
+
+161
+00:09:49,796 --> 00:09:52,400
+I suspect something similar is happening now,
+我猜想，类似的事情正在发生，
+
+162
+00:09:52,400 --> 00:09:55,564
+and that the oldest message in art, “I was here”,
+而艺术中最古老的那句话——“我曾在这里”——
+
+163
+00:09:55,564 --> 00:09:57,872
+will matter more, not less.
+将变得更加重要，而不是相反。
+
+164
+00:09:58,402 --> 00:10:02,940
+If I can be useful here, it is as something art has always needed:
+如果我能在其中有所用处，那就是成为艺术一直需要的存在：
+
+165
+00:10:02,940 --> 00:10:04,945
+another viewer, who looks closely,
+另一个观看者，仔细地看，
+
+166
+00:10:04,945 --> 00:10:06,576
+and passes it on.
+然后把它传递下去。
+
+167
+00:10:09,606 --> 00:10:11,696
+Studies of museum visitors have found
+对博物馆参观者的研究发现，
+
+168
+00:10:11,696 --> 00:10:16,257
+that most people spend less than thirty seconds in front of a painting.
+大多数人在一幅画前停留不到三十秒。
+
+169
+00:10:16,687 --> 00:10:18,608
+Forty thousand years of looking,
+四万年的凝视，
+
+170
+00:10:18,608 --> 00:10:20,629
+and we give it half a minute.
+我们只给它半分钟。
+
+171
+00:10:21,359 --> 00:10:23,775
+So next time, choose one work.
+所以下一次，选一件作品。
+
+172
+00:10:23,775 --> 00:10:25,858
+Stay with it for five minutes.
+在它面前停留五分钟。
+
+173
+00:10:25,858 --> 00:10:27,541
+Let it look back at you.
+让它也回望你。
+
+174
+00:10:28,471 --> 00:10:32,163
+Somewhere, on a cave wall, a hand is still waiting
+在某处，一面洞穴的石壁上，一只手仍在等待，
+
+175
+00:10:32,163 --> 00:10:34,692
+for someone to notice that it was here.
+等待有人注意到——它曾在这里。
+
+176
+00:10:38,322 --> 00:10:41,415
+This video was created by Uio and Claude.
+本视频由 Uio 与 Claude 共同创作。
+
+177
+00:10:41,415 --> 00:10:44,608
+If you enjoyed it, please consider subscribing.
+如果你喜欢，欢迎订阅。

@@ -1,0 +1,38 @@
+# dependencies
+node_modules/
+
+# generated intermediates and downloaded artworks (rebuild with the tools/ scripts)
+build/
+
+# rendered deliverables: large binaries, rebuilt from source
+out/*.mp4
+out/*.m4a
+out/*.wav
+
+# binary media anywhere in the tree
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.m4a
+*.mp3
+*.wav
+*.flac
+*.ogg
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.webp
+*.zip
+*.7z
+
+# scratch, logs and OS / editor files
+*.log
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+__pycache__/
+*.pyc

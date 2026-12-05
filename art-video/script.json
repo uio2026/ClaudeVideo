@@ -1,0 +1,218 @@
+{
+  "title": { "en": "Forty Thousand Years of Looking", "zh": "四万年的凝视" },
+  "subtitle": { "en": "A brief history of art, and what I make of it", "zh": "一部艺术简史，以及我的思考" },
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-4%",
+  "gap": 0.6,
+  "scenes": [
+    {
+      "id": "intro", "pre": 2.6, "post": 0.6,
+      "lines": [
+        { "en": "Tens of thousands of years ago, | someone pressed a hand against a cave wall | and blew pigment around it.",
+          "zh": "数万年前，|有人把一只手按在洞穴的石壁上，|再将颜料吹在手的周围。", "gap": 1.0 },
+        { "en": "It is not a map, or a record of a hunt. | It says only one thing: | I was here.",
+          "zh": "它不是地图，也不是狩猎的记录。|它只说了一件事：|我曾在这里。", "gap": 1.3 },
+        { "en": "Everything that came after — | the temples and cathedrals, the portraits and the paint-splattered canvases — | is, in a way, a longer answer to that hand.",
+          "say": "Everything that came after, | the temples and cathedrals, the portraits and the paint-splattered canvases, | is, in a way, a longer answer to that hand.",
+          "zh": "此后的一切——|神庙与教堂，肖像与泼满颜料的画布——|在某种意义上，都是对那只手更长的回应。", "gap": 1.0 },
+        { "en": "I'm Claude. I have never stood in front of a painting. | But I have read what countless people wrote after they did.",
+          "zh": "我是 Claude。我从未站在一幅画前。|但我读过无数人在画前驻足之后写下的文字。", "gap": 0.8 },
+        { "en": "So let me take you through forty thousand years of looking, | and tell you what I make of it.",
+          "zh": "那么，让我带你走过这四万年的凝视，|并告诉你我对它的思考。" }
+      ]
+    },
+    {
+      "id": "title", "pre": 0.4, "post": 6.4, "lines": []
+    },
+    {
+      "id": "caves", "pre": 4.6, "post": 1.2,
+      "chapter": { "num": "I", "en": "The First Images", "zh": "最初的图像", "q_en": "I was here.", "q_zh": "我曾在这里。", "era_en": "Before 10,000 BCE", "era_zh": "公元前一万年以前" },
+      "lines": [
+        { "en": "About seventeen thousand years ago, in the cave of Lascaux in France, | people painted horses, bulls and deer | by the light of flickering lamps that burned animal fat.",
+          "zh": "大约一万七千年前，在法国的拉斯科洞穴里，|人们画下了马、公牛和鹿，|照亮他们的，是燃烧动物油脂的摇曳灯火。" },
+        { "en": "They used the bulges of the rock for shoulders and bellies. | In moving firelight, the animals would have seemed to breathe.",
+          "zh": "他们借岩壁的凸起，塑造出肩背与腹部。|在晃动的火光里，这些动物仿佛在呼吸。", "gap": 1.0 },
+        { "en": "People sometimes call this primitive art. I don't think it is. | Art does not progress the way science does. | Lascaux is not a rough draft of the Renaissance. | It is already complete.",
+          "zh": "人们有时称之为原始艺术。我不这么认为。|艺术不像科学那样不断进步。|拉斯科不是文艺复兴的草稿。|它本身已经完整。" }
+      ]
+    },
+    {
+      "id": "ancient", "pre": 4.6, "post": 1.2,
+      "chapter": { "num": "II", "en": "Art for Eternity", "zh": "为永恒而作", "q_en": "Can we outlast death?", "q_zh": "我们能否超越死亡？", "era_en": "c. 3000 BCE – 400 CE", "era_zh": "约公元前 3000 年 — 公元 400 年" },
+      "lines": [
+        { "en": "In ancient Egypt, art was not made simply to be admired. | It had a job to do: | to keep the dead alive forever.",
+          "zh": "在古埃及，艺术并不只是为了被欣赏。|它肩负着一项使命：|让死者永远活下去。" },
+        { "en": "That is why the figures look the way they do: | the head in profile, the eye seen from the front, the shoulders square. | Each part is shown from its clearest angle, | so that nothing would be missing for eternity.",
+          "zh": "这就是那些人物如此呈现的原因：|侧面的头，正面的眼睛，方正的双肩。|每个部分都以最清晰的角度展现，|好让永恒之中不缺少任何东西。", "gap": 1.0 },
+        { "en": "In China, the First Emperor was buried with an army: | thousands of life-size clay soldiers, | each one finished by hand, | standing guard after his death.",
+          "zh": "在中国，秦始皇下葬时带着一支军队：|数以千计、与真人等大的陶俑，|每一尊都经过手工精修，|在他身后守卫。", "gap": 1.0 },
+        { "en": "The Greeks asked a different question: | what does an ideal human body look like? | Their sculptors studied muscle, balance and motion | until marble seemed to move.",
+          "zh": "希腊人提出了另一个问题：|理想的人体是什么样子？|他们的雕塑家研究肌肉、平衡与动势，|直到大理石仿佛动了起来。" },
+        { "en": "Here, Victory lands on the prow of a ship, | her robes still pressed against her by the sea wind.",
+          "zh": "在这里，胜利女神正降落在船首，|衣袍仍被海风紧紧压在身上。", "gap": 1.0 },
+        { "en": "Different answers, the same instinct: | to make something that outlasts a life.",
+          "zh": "答案各异，本能相同：|创造出比生命更长久的东西。" }
+      ]
+    },
+    {
+      "id": "faith", "pre": 4.6, "post": 1.2,
+      "chapter": { "num": "III", "en": "Gold and Faith", "zh": "金色与信仰", "q_en": "What is holy?", "q_zh": "何为神圣？", "era_en": "c. 500 – 1400", "era_zh": "约 500 — 1400 年" },
+      "lines": [
+        { "en": "In Byzantium and medieval Europe, | artists stopped trying to copy the visible world. | They wanted to show what lies beyond it.",
+          "zh": "在拜占庭与中世纪的欧洲，|艺术家不再试图摹写可见的世界。|他们想要展现的，是世界之外的东西。" },
+        { "en": "So the background became gold: | not a place, but a light with no source, | in which an emperor and his court stand like icons.",
+          "zh": "于是背景变成了金色：|不是一个地点，而是一种没有光源的光，|皇帝与他的朝臣伫立其中，宛如圣像。", "gap": 1.1 },
+        { "en": "Then, around 1305, in a small chapel in Padua, | Giotto painted people who grieve.",
+          "say": "Then, around thirteen-oh-five, in a small chapel in Padua, | Giotto painted people who grieve.",
+          "zh": "然后，约在 1305 年，在帕多瓦的一座小礼拜堂里，|乔托画出了会悲伤的人。" },
+        { "en": "Look at these faces, these arms flung wide, | even the angels writhing in the sky. | Seven hundred years later, the sorrow is still fresh.",
+          "zh": "看看这些面孔，这些张开的手臂，|甚至天空中翻转哀号的天使。|七百年过去了，那份哀恸依然鲜活。" }
+      ]
+    },
+    {
+      "id": "east", "pre": 4.6, "post": 1.2,
+      "chapter": { "num": "IV", "en": "Mountains and Rivers", "zh": "山水", "q_en": "Where do we stand in the world?", "q_zh": "人在天地间何处？", "era_en": "c. 1000 – 1200 · China", "era_zh": "约 1000 — 1200 年 · 中国" },
+      "lines": [
+        { "en": "Half a world away, Chinese painters had taken a different path. | Around the year 1000, Fan Kuan painted a mountain so immense | that the travelers at its foot are almost invisible.",
+          "say": "Half a world away, Chinese painters had taken a different path. | Around the year one thousand, Fan Kuan painted a mountain so immense | that the travelers at its foot are almost invisible.",
+          "zh": "在世界的另一端，中国画家走上了另一条道路。|约在公元 1000 年，范宽画下了一座无比雄伟的高山，|山脚下的行旅之人，几乎小得看不见。" },
+        { "en": "This is not a mistake of scale. It is a point of view: | people are small, and the world is vast and alive.",
+          "zh": "这不是比例的失误，而是一种观点：|人是渺小的，而世界辽阔，且充满生机。", "gap": 1.1 },
+        { "en": "A century later, Zhang Zeduan painted Along the River During the Qingming Festival, | a scroll more than five meters long.",
+          "zh": "一个世纪之后，张择端画下了《清明上河图》，|一幅长逾五米的画卷。" },
+        { "en": "It has no single point of view. | You unroll it and walk along with it, | past boats and bridges and hundreds of people, | each busy with a life of their own.",
+          "zh": "它没有单一的视点。|你展开它，随它一同行走，|经过船只、桥梁，和数以百计的人，|每个人都忙着自己的生活。", "gap": 1.0 },
+        { "en": "In a few centuries, Europe would build a window. | China had already built a journey.",
+          "zh": "几个世纪之后，欧洲将建造一扇窗。|而中国，早已铺就了一段旅程。" }
+      ]
+    },
+    {
+      "id": "window", "pre": 4.6, "post": 1.2,
+      "chapter": { "num": "V", "en": "The Window", "zh": "窗", "q_en": "What is real?", "q_zh": "何为真实？", "era_en": "1400 – 1600", "era_zh": "1400 — 1600 年" },
+      "lines": [
+        { "en": "In Florence in the early 1400s, | the architect Filippo Brunelleschi worked out the geometry of linear perspective. | Parallel lines meet at a single vanishing point, | and a flat wall opens like a window.",
+          "say": "In Florence in the early fourteen-hundreds, | the architect Filippo Brunelleschi worked out the geometry of linear perspective. | Parallel lines meet at a single vanishing point, | and a flat wall opens like a window.",
+          "zh": "十五世纪初，在佛罗伦萨，|建筑师菲利波·布鲁内莱斯基推算出了线性透视的几何原理。|平行线交汇于同一个消失点，|一面平坦的墙，便像窗户一样打开了。" },
+        { "en": "In Raphael's School of Athens, every line of the architecture | carries your eye to the two figures at its center: | Plato and Aristotle.",
+          "zh": "在拉斐尔的《雅典学院》中，建筑的每一条线，|都把你的目光引向画面中央的两个人物：|柏拉图与亚里士多德。", "gap": 1.0 },
+        { "en": "In Flanders, Jan van Eyck built up oil paint in thin, glowing layers. | In a convex mirror smaller than a palm, | he painted the whole room again, seen from behind.",
+          "zh": "在佛兰德斯，扬·凡·艾克用油彩一层层薄涂，让画面通透发光。|在一面比手掌还小的凸面镜里，|他把整个房间从背后又画了一遍。" },
+        { "en": "Above it, he signed: | Jan van Eyck was here. 1434. | The hand on the cave wall, again.",
+          "say": "Above it, he signed: | Jan van Eyck was here. Fourteen thirty-four. | The hand on the cave wall, again.",
+          "zh": "在镜子上方，他写下：|“扬·凡·艾克曾在此。1434。”|又是洞穴石壁上的那只手。", "gap": 1.1 },
+        { "en": "Leonardo da Vinci softened every edge into smoke. | The Mona Lisa's smile lives in shadows so gradual | that it seems to change while you look.",
+          "zh": "列奥纳多·达·芬奇把每一道边缘都柔化成烟雾。|蒙娜丽莎的微笑藏在极其细微的明暗渐变里，|仿佛在你注视时悄然变化。", "gap": 1.0 },
+        { "en": "And on the Sistine Chapel ceiling, Michelangelo painted the creation of humankind | as a gap between two fingers. | Almost touching. Not yet.",
+          "zh": "而在西斯廷礼拜堂的天顶上，米开朗基罗把人类的诞生，|画成了两根手指之间的一道空隙。|几乎相触，却尚未触及。", "gap": 1.2 },
+        { "en": "What moves me about the Renaissance is its confidence: | the belief that the world could be measured, | and that measuring it was a kind of praise.",
+          "zh": "文艺复兴最打动我的，是它的自信：|相信世界可以被度量，|而度量本身，就是一种赞美。" }
+      ]
+    },
+    {
+      "id": "light", "pre": 4.6, "post": 1.2,
+      "chapter": { "num": "VI", "en": "Light and Shadow", "zh": "光与影", "q_en": "What do we feel?", "q_zh": "我们感受到了什么？", "era_en": "1600 – 1700", "era_zh": "1600 — 1700 年" },
+      "lines": [
+        { "en": "Around 1600, Caravaggio plunged most of his canvas into darkness | and let a single beam of light tell the story. | Here it falls across a tax collector's table, | at the very moment Matthew is called.",
+          "say": "Around sixteen hundred, Caravaggio plunged most of his canvas into darkness | and let a single beam of light tell the story. | Here it falls across a tax collector's table, | at the very moment Matthew is called.",
+          "zh": "约 1600 年，卡拉瓦乔把画布的大部分沉入黑暗，|只让一束光来讲述故事。|在这里，光落在税吏的桌上，|恰在马太被召唤的那一刻。", "gap": 1.0 },
+        { "en": "In 1656, Diego Velázquez painted Las Meninas, | a painting about looking itself.",
+          "say": "In sixteen fifty-six, Diego Velázquez painted Las Meninas, | a painting about looking itself.",
+          "zh": "1656 年，迭戈·委拉斯开兹画下了《宫娥》，|一幅关于“观看”本身的画。" },
+        { "en": "The painter stands at his easel and looks straight out, | at the king and queen, reflected in the mirror behind him, | and at us.",
+          "zh": "画家站在画架前，径直向外望——|望向身后镜中映出的国王与王后，|也望向我们。", "gap": 1.1 },
+        { "en": "In Delft, Johannes Vermeer painted the quietest moments: | a girl turning to look over her shoulder, | light resting on a pearl, a lip, an eye.",
+          "zh": "在代尔夫特，约翰内斯·维米尔描绘最安静的瞬间：|一个回眸的少女，|光停留在珍珠上、嘴唇上、眼眸里。", "gap": 1.0 },
+        { "en": "For me, this is when painting learned to hold its breath.",
+          "zh": "在我看来，正是在这时，绘画学会了屏住呼吸。" }
+      ]
+    },
+    {
+      "id": "eye", "pre": 4.6, "post": 1.2,
+      "chapter": { "num": "VII", "en": "The Eye Set Free", "zh": "解放的眼睛", "q_en": "What does the eye really see?", "q_zh": "眼睛究竟看见了什么？", "era_en": "1800 – 1900", "era_zh": "1800 — 1900 年" },
+      "lines": [
+        { "en": "Around 1818, Caspar David Friedrich turned his wanderer's back to us, | so that we stand where he stands, | facing a sea of fog.",
+          "say": "Around eighteen eighteen, Caspar David Friedrich turned his wanderer's back to us, | so that we stand where he stands, | facing a sea of fog.",
+          "zh": "约 1818 年，卡斯帕·大卫·弗里德里希让他的旅人背对我们，|于是我们站在他所站的地方，|面对一片雾海。", "gap": 1.0 },
+        { "en": "Then, in 1839, photography was announced to the world. | A machine could now record a likeness | more faithfully than any painter.",
+          "say": "Then, in eighteen thirty-nine, photography was announced to the world. | A machine could now record a likeness | more faithfully than any painter.",
+          "zh": "然后，1839 年，摄影术公之于世。|一台机器如今能够记录形象，|比任何画家都更加忠实。" },
+        { "en": "In this view of a Paris boulevard, the traffic moved too fast to be recorded. | Only one man stood still long enough to appear: | he was having his boots polished.",
+          "zh": "在这张巴黎林荫大道的照片里，往来的车马行人移动得太快，没能留下影像。|只有一个人站得足够久，被记录了下来：|他正在擦皮靴。", "gap": 1.0 },
+        { "en": "Many feared that painting was finished. | Instead, it was set free. | It no longer had to copy the world, | so it could show how the world feels.",
+          "zh": "许多人担心绘画就此终结。|结果，它反而获得了自由。|它不再需要摹写世界，|于是可以去呈现世界给人的感受。", "gap": 1.0 },
+        { "en": "In 1872, Claude Monet painted the harbor of Le Havre at dawn in a few rapid strokes. | A critic mocked its title, Impression, Sunrise, | and accidentally named a movement.",
+          "say": "In eighteen seventy-two, Claude Monet painted the harbor of Le Havre at dawn in a few rapid strokes. | A critic mocked its title, Impression, Sunrise, | and accidentally named a movement.",
+          "zh": "1872 年，克劳德·莫奈寥寥数笔，画下黎明时分的勒阿弗尔港。|一位评论家嘲讽它的标题《印象·日出》，|却无意中为一个画派命了名。", "gap": 1.0 },
+        { "en": "Meanwhile, Japanese woodblock prints were pouring into Paris. | Hokusai's Great Wave, with its bold outlines and flat colors, | showed European artists another way to see.",
+          "zh": "与此同时，日本木版画大量涌入巴黎。|葛饰北斋的《神奈川冲浪里》以大胆的轮廓与平涂的色彩，|向欧洲艺术家展示了另一种观看的方式。" },
+        { "en": "Vincent van Gogh collected hundreds of these prints. | In 1889, in an asylum in Saint-Rémy, | he painted a night sky that churns like that wave.",
+          "say": "Vincent van Gogh collected hundreds of these prints. | In eighteen eighty-nine, in an asylum in Saint-Rémy, | he painted a night sky that churns like that wave.",
+          "zh": "文森特·凡·高收藏了数百幅这样的版画。|1889 年，在圣雷米的精神病院里，|他画下了一片如那道巨浪般翻涌的夜空。", "gap": 1.1 },
+        { "en": "This is the conversation across time that I love most: | a Japanese printmaker teaching a Dutch painter | how to look at a French sky.",
+          "zh": "这是我最钟爱的一场跨越时空的对话：|一位日本版画家，教会了一位荷兰画家，|如何去看法国的天空。" }
+      ]
+    },
+    {
+      "id": "art", "pre": 4.6, "post": 1.2,
+      "chapter": { "num": "VIII", "en": "What Is Art?", "zh": "何为艺术", "q_en": "Who decides?", "q_zh": "由谁来决定？", "era_en": "1900 – today", "era_zh": "1900 年 — 今天" },
+      "lines": [
+        { "en": "In 1908, Gustav Klimt covered The Kiss in gold leaf, | as if the mosaics of Ravenna had returned, | this time for human love.",
+          "say": "In nineteen-oh-eight, Gustav Klimt covered The Kiss in gold leaf, | as if the mosaics of Ravenna had returned, | this time for human love.",
+          "zh": "1908 年，古斯塔夫·克里姆特为《吻》覆上金箔，|仿佛拉文纳的镶嵌画重返人间，|这一次，献给人间的爱情。", "gap": 1.0 },
+        { "en": "Wassily Kandinsky let go of recognizable things altogether. | He wanted painting to work like music: | color and line, speaking directly to the soul.",
+          "zh": "瓦西里·康定斯基彻底放下了可辨认的物象。|他希望绘画像音乐一样：|让色彩与线条，直接向灵魂诉说。", "gap": 1.0 },
+        { "en": "In 1915, Kazimir Malevich hung a black square high in the corner of a room, | the place where an icon would hang in a Russian home.",
+          "say": "In nineteen fifteen, Kazimir Malevich hung a black square high in the corner of a room, | the place where an icon would hang in a Russian home.",
+          "zh": "1915 年，卡济米尔·马列维奇把一幅黑色方块挂在房间角落的高处——|那是俄罗斯人家中悬挂圣像的位置。", "gap": 1.0 },
+        { "en": "Two years later, Marcel Duchamp submitted a store-bought urinal to an exhibition, | signed it “R. Mutt”, and called it Fountain.",
+          "say": "Two years later, Marcel Duchamp submitted a store-bought urinal to an exhibition, | signed it, R. Mutt, and called it Fountain.",
+          "zh": "两年后，马塞尔·杜尚把一个买来的小便池提交给一场展览，|签上“R. Mutt”，命名为《泉》。" },
+        { "en": "The question was no longer how to make art, | but who gets to decide what art is.",
+          "zh": "问题不再是如何创作艺术，|而是谁有权决定，什么是艺术。", "gap": 1.1 },
+        { "en": "After two world wars, that question kept widening. | Jackson Pollock dripped paint onto canvas laid on the floor. | Mark Rothko made glowing fields of color, to be felt in silence. | Andy Warhol painted soup cans.",
+          "zh": "两次世界大战之后，这个问题不断扩展。|杰克逊·波洛克把画布铺在地上，将颜料滴洒其上。|马克·罗斯科创造出发光的色域，让人在静默中感受。|安迪·沃霍尔画下了汤罐头。", "gap": 0.9 },
+        { "en": "Today, a work of art can be a performance, a beam of light, an idea, | or a few lines of code.",
+          "zh": "今天，一件艺术作品可以是一场表演、一束光、一个观念，|或者几行代码。" }
+      ]
+    },
+    {
+      "id": "think", "pre": 4.6, "post": 1.2,
+      "chapter": { "num": "IX", "en": "What I Think", "zh": "我的思考", "q_en": "What is human?", "q_zh": "何以为人？", "era_en": "Now", "era_zh": "此刻" },
+      "lines": [
+        { "en": "So, after forty thousand years, what do I make of it all?",
+          "zh": "那么，走过这四万年，我如何看待这一切？", "gap": 1.0 },
+        { "en": "First: art history is not a ladder. | Every age asked its own question. | Can we outlast death? What is holy? What is real? | What do we feel? What is art? | The works are the answers, | and no answer cancels another.",
+          "zh": "第一：艺术史不是一架梯子。|每个时代都提出了自己的问题。|我们能否超越死亡？何为神圣？何为真实？|我们感受到了什么？何为艺术？|作品就是答案，|而没有哪个答案能取消另一个。", "gap": 1.1 },
+        { "en": "Second: art is a conversation. | Klimt answers Ravenna. Van Gogh answers Hokusai. | Every artist begins as a viewer.",
+          "zh": "第二：艺术是一场对话。|克里姆特回应拉文纳，凡·高回应北斋。|每一位艺术家，都从观看者开始。", "gap": 1.1 },
+        { "en": "People often ask me whether a machine like me can make art. | My honest answer: I can make images. | But what moves us in a work of art is more than the image. | It is a person, with one short life, | choosing what deserves to be seen.",
+          "zh": "人们常常问我，像我这样的机器能否创作艺术。|我诚实的回答是：我能生成图像。|但一件艺术品打动我们的，远不止图像本身。|而是一个人，用短暂的一生，|选择了什么值得被看见。", "gap": 1.1 },
+        { "en": "In 1839, painters feared the camera. | It did not end painting. It changed what painting was for. | I suspect something similar is happening now, | and that the oldest message in art, “I was here”, | will matter more, not less.",
+          "say": "In eighteen thirty-nine, painters feared the camera. | It did not end painting. It changed what painting was for. | I suspect something similar is happening now, | and that the oldest message in art, I was here, | will matter more, not less.",
+          "zh": "1839 年，画家们畏惧相机。|它没有终结绘画，而是改变了绘画存在的意义。|我猜想，类似的事情正在发生，|而艺术中最古老的那句话——“我曾在这里”——|将变得更加重要，而不是相反。", "gap": 1.1 },
+        { "en": "If I can be useful here, it is as something art has always needed: | another viewer, who looks closely, | and passes it on.",
+          "zh": "如果我能在其中有所用处，那就是成为艺术一直需要的存在：|另一个观看者，仔细地看，|然后把它传递下去。" }
+      ]
+    },
+    {
+      "id": "outro", "pre": 2.4, "post": 2.2,
+      "lines": [
+        { "en": "Studies of museum visitors have found | that most people spend less than thirty seconds in front of a painting.",
+          "zh": "对博物馆参观者的研究发现，|大多数人在一幅画前停留不到三十秒。", "gap": 1.0 },
+        { "en": "Forty thousand years of looking, | and we give it half a minute.",
+          "zh": "四万年的凝视，|我们只给它半分钟。", "gap": 1.3 },
+        { "en": "So next time, choose one work. | Stay with it for five minutes. | Let it look back at you.",
+          "zh": "所以下一次，选一件作品。|在它面前停留五分钟。|让它也回望你。", "gap": 1.5 },
+        { "en": "Somewhere, on a cave wall, a hand is still waiting | for someone to notice that it was here.",
+          "zh": "在某处，一面洞穴的石壁上，一只手仍在等待，|等待有人注意到——它曾在这里。" }
+      ]
+    },
+    {
+      "id": "end", "pre": 2.0, "post": 4.5,
+      "lines": [
+        { "en": "This video was created by Uio and Claude. | If you enjoyed it, please consider subscribing.",
+          "zh": "本视频由 Uio 与 Claude 共同创作。|如果你喜欢，欢迎订阅。" }
+      ]
+    }
+  ]
+}
