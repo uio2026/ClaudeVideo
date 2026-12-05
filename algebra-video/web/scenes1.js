@@ -91,7 +91,7 @@ SCENES.intro = {
     const meds = [
       [560, tc, C.coral, (x, y, R, lt) => {
         const seq = [{ m: 'R', t0: 0.25, d: 0.75 }, { m: 'U', t0: 1.15, d: 0.75 }, { m: "R'", t0: 2.05, d: 0.75 }, { m: "U'", t0: 2.95, d: 0.75 }, { m: 'F', t0: 3.85, d: 0.75 }];
-        CUBE.draw(ctx, x, y, R * 0.92, CUBE.stateAt(seq, lt), { yaw: -0.62 + lt * 0.18, pitch: -0.52, haloCol: C.coral });
+        CUBE.draw(ctx, x, y, R * 0.92, CUBE.stateAt(seq, lt), { yaw: 0.5 + lt * 0.12, pitch: 0.5, haloCol: C.coral });
       }],
       [960, tw, C.gold, (x, y, R, lt) => {
         starCross(ctx, x, y, 96, { rot: 0.12 + lt * 0.035, x0: x - R, y0: y - R, x1: x + R, y1: y + R, bg: '#dcc89c' });

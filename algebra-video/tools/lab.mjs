@@ -12,6 +12,6 @@ await pg.setViewport({ width: 1920, height: 1080 });
 await pg.goto(`http://127.0.0.1:${srv.address().port}/web/lab.html?arg=${process.argv[3] || ''}`);
 await pg.evaluate(() => document.fonts.ready);
 try { await pg.evaluate(() => window.LAB && window.LAB()); } catch (e) { console.log('ERR', e.message, errs.join(' | ')); }
-fs.writeFileSync(process.argv[2], await pg.screenshot({ type: 'jpeg', quality: 90 }));
+fs.writeFileSync(process.argv[2], await pg.screenshot({ type: 'jpeg', quality: 90 })); console.log(await pg.title());
 if (errs.length) console.log(errs.join('\n'));
 await b.close(); srv.close();

@@ -1,10 +1,17 @@
 window.LAB = () => {
+  let st = CUBE.solved();
+  for (const m of ["R'", "D'", 'R', 'U', "R'", 'D', 'R', "U'"]) st = CUBE.apply(st, m, 1);
+  const mv = CUBE.moved(st);
+  const s0 = CUBE.solved();
+  const cubies = new Set([...mv].map(i => s0[i].p.join()));
+  document.title = JSON.stringify({ n: mv.size, cubies: [...cubies] });
+  let st2 = CUBE.solved();
+  for (const m of ['R', 'U', "R'", "U'"]) st2 = CUBE.apply(st2, m, 1);
+  const c2 = new Set([...CUBE.moved(st2)].map(i => s0[i].p.join()));
+  let st3 = CUBE.solved(); for (let k = 0; k < 4; k++) st3 = CUBE.apply(st3, 'R', 1);
+  document.title += ' | sexy ' + c2.size + ' | R4 ' + CUBE.moved(st3).size;
   const ctx = document.getElementById('c').getContext('2d');
   ctx.fillStyle = '#05040d'; ctx.fillRect(0, 0, W, H);
-  ctx.save(); ctx.beginPath(); ctx.rect(40, 40, 900, 1000); ctx.clip();
-  starCross(ctx, 490, 540, 180, { x0: 40, y0: 40, x1: 940, y1: 1040 });
-  ctx.restore();
-  ctx.save(); ctx.beginPath(); ctx.arc(1420, 540, 300, 0, TAU); ctx.clip();
-  starCross(ctx, 1420, 540, 120, { rot: 0.2, x0: 1100, y0: 220, x1: 1740, y1: 860 });
-  ctx.restore();
+  CUBE.draw(ctx, 500, 540, 300, st, { yaw: 0.62, pitch: 0.5, highlight: mv, dim: 0.5 });
+  CUBE.draw(ctx, 1400, 540, 300, CUBE.solved(), { yaw: 0.62, pitch: 0.5 });
 };
