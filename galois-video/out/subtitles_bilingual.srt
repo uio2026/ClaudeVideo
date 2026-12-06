@@ -870,8 +870,8 @@ Now go the other way, from a group to a field. Let G be a finite group of automo
 
 175
 00:22:40,483 --> 00:22:48,479
-The fixed field L^G is everything in L that every element of G leaves alone. It is a field.
-不动域 L^G 由 L 中被 G 的每个元素都保持不动的元素组成。它是一个域。
+The fixed field Lᴳ is everything in L that every element of G leaves alone. It is a field.
+不动域 Lᴳ 由 L 中被 G 的每个元素都保持不动的元素组成。它是一个域。
 
 176
 00:22:48,709 --> 00:23:01,724
@@ -880,8 +880,8 @@ It really is a field: if σ fixes x and y, it also fixes x + y, x − y, xy and 
 
 177
 00:23:01,954 --> 00:23:08,258
-Artin's theorem: [L : L^G] = |G|. The degree of L over the fixed field is the number of elements of G.
-阿廷定理：[L : L^G] = |G|。L 在不动域上的次数，等于 G 的元素个数。
+Artin's theorem: [L : Lᴳ] = |G|. The degree of L over the fixed field is the number of elements of G.
+阿廷定理：[L : Lᴳ] = |G|。L 在不动域上的次数，等于 G 的元素个数。
 
 178
 00:23:08,488 --> 00:23:24,398
@@ -1000,8 +1000,8 @@ L 中每个元素都是 y 们的组合，系数被每个 σ 保持不动，
 
 201
 00:26:16,627 --> 00:26:25,832
-so this combination of automorphisms vanishes everywhere, contradicting Dedekind. So [L : L^G] = |G|.
-所以这个自同构的组合处处为零，与戴德金引理矛盾。因此 [L : L^G] = |G|。
+so this combination of automorphisms vanishes everywhere, contradicting Dedekind. So [L : Lᴳ] = |G|.
+所以这个自同构的组合处处为零，与戴德金引理矛盾。因此 [L : Lᴳ] = |G|。
 
 202
 00:26:26,062 --> 00:26:32,366
@@ -1020,13 +1020,13 @@ The fundamental theorem says that the subgroups of G and the fields between K an
 
 205
 00:26:49,895 --> 00:27:01,117
-A subgroup H goes to its fixed field, L^H. A field E in between goes to the automorphisms that fix it, Gal(L/E).
-子群 H 对应它的不动域 L^H；中间域 E 对应保持它不动的自同构，即 Gal(L/E)。
+A subgroup H goes to its fixed field, Lᴴ. A field E in between goes to the automorphisms that fix it, Gal(L/E).
+子群 H 对应它的不动域 Lᴴ；中间域 E 对应保持它不动的自同构，即 Gal(L/E)。
 
 206
 00:27:01,347 --> 00:27:10,192
-These two maps are inverse to each other, they reverse inclusion, and [L : L^H] = |H|.
-这两个映射互为逆映射，反转包含关系，并且 [L : L^H] = |H|。
+These two maps are inverse to each other, they reverse inclusion, and [L : Lᴴ] = |H|.
+这两个映射互为逆映射，反转包含关系，并且 [L : Lᴴ] = |H|。
 
 207
 00:27:10,422 --> 00:27:17,955

@@ -696,7 +696,7 @@ Now go the other way, from a group to a field. Let G be a finite group of automo
 
 175
 00:22:40,483 --> 00:22:48,479
-The fixed field L^G is everything in L that every element of G leaves alone. It is a field.
+The fixed field Lᴳ is everything in L that every element of G leaves alone. It is a field.
 
 176
 00:22:48,709 --> 00:23:01,724
@@ -704,7 +704,7 @@ It really is a field: if σ fixes x and y, it also fixes x + y, x − y, xy and 
 
 177
 00:23:01,954 --> 00:23:08,258
-Artin's theorem: [L : L^G] = |G|. The degree of L over the fixed field is the number of elements of G.
+Artin's theorem: [L : Lᴳ] = |G|. The degree of L over the fixed field is the number of elements of G.
 
 178
 00:23:08,488 --> 00:23:24,398
@@ -800,7 +800,7 @@ Every element of L is a combination of the y's with coefficients that every σ l
 
 201
 00:26:16,627 --> 00:26:25,832
-so this combination of automorphisms vanishes everywhere, contradicting Dedekind. So [L : L^G] = |G|.
+so this combination of automorphisms vanishes everywhere, contradicting Dedekind. So [L : Lᴳ] = |G|.
 
 202
 00:26:26,062 --> 00:26:32,366
@@ -816,11 +816,11 @@ The fundamental theorem says that the subgroups of G and the fields between K an
 
 205
 00:26:49,895 --> 00:27:01,117
-A subgroup H goes to its fixed field, L^H. A field E in between goes to the automorphisms that fix it, Gal(L/E).
+A subgroup H goes to its fixed field, Lᴴ. A field E in between goes to the automorphisms that fix it, Gal(L/E).
 
 206
 00:27:01,347 --> 00:27:10,192
-These two maps are inverse to each other, they reverse inclusion, and [L : L^H] = |H|.
+These two maps are inverse to each other, they reverse inclusion, and [L : Lᴴ] = |H|.
 
 207
 00:27:10,422 --> 00:27:17,955

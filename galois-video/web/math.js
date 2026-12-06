@@ -10,6 +10,7 @@ const KIND = {
   example: { en: 'EXAMPLE', zh: '例子', color: C.teal },
   proof: { en: 'PROOF', zh: '证明', color: C.rose },
   fact: { en: 'KEY FACT', zh: '关键事实', color: C.amber },
+  corollary: { en: 'COROLLARY', zh: '推论', color: C.teal },
 };
 // o: {x, y, w, h, title, zh, kind}; draws the card and its header, returns the y where content may start
 function theorem(ctx, o, a = 1) {
@@ -259,4 +260,45 @@ function polyRoots(cf) {
     const q = div(ev(z), d); return [z[0] - q[0], z[1] - q[1]];
   });
   return r;
+}
+
+// the three roots of x^3 - 2 in the complex plane, labelled 1, 2, 3 (∛2, ∛2ω, ∛2ω²).
+// o.move: {kind: 'conj' | 'rot', p} animates complex conjugation or ∛2 -> ∛2ω; o.names shows ∛2-style names
+function cubePlane(ctx, cx, cy, s, a, o = {}) {
+  if (a <= 0.002) return;
+  cplane(ctx, cx, cy, 3.4 * s, 3.2 * s, a);
+  glowStroke(ctx, c => c.arc(cx, cy, s, 0, TAU), 'rgba(215,210,255,0.22)', 1, 0, a);
+  const r = Math.cbrt(2) * s, cols = [C.gold, C.cyan, C.rose];
+  const names = ['∛2', '∛2·ω', '∛2·ω²'];
+  for (let k = 0; k < 3; k++) {
+    let ang = k * TAU / 3, x, y;
+    const m = o.move;
+    if (m && m.kind === 'rot') { ang += eio(m.p) * TAU / 3; x = cx + r * Math.cos(ang); y = cy - r * Math.sin(ang); }
+    else { x = cx + r * Math.cos(ang); y = cy - r * Math.sin(ang); if (m && m.kind === 'conj') y = lerp(y, cy + r * Math.sin(ang), eio(m.p)); }
+    jewel(ctx, x, y, 9, cols[k], a);
+    text(ctx, String(k + 1), x, y - 28, { size: 26, font: F.serif, weight: 600, color: C.white, alpha: a });
+    if (o.names) {
+      if (x > cx + 5) text(ctx, names[k], x + 4, y + 36, { size: 26, font: F.serif, italic: true, color: cols[k], alpha: a * o.names });
+      else text(ctx, names[k], x - 22, y + (y < cy ? -4 : 4), { size: 26, font: F.serif, italic: true, color: cols[k], alpha: a * o.names, align: 'right' });
+    }
+  }
+  if (o.omega) { const x = cx + s * Math.cos(TAU / 3), y = cy - s * Math.sin(TAU / 3); dot(ctx, x, y, 5, C.violet, 8, a * o.omega); text(ctx, 'ω', x + 20, y + 16, { size: 28, font: F.serif, italic: true, color: C.violet, alpha: a * o.omega }); }
+}
+// a Hasse diagram: nodes [[texId, x, y, w, color?]], edges [[i, j, label?]]; o.lab: alpha of edge labels
+function lattice(ctx, nodes, edges, a, o = {}) {
+  if (a <= 0.002) return;
+  for (const [i, j, l] of edges) {
+    const [, x1, y1] = nodes[i], [, x2, y2] = nodes[j];
+    const d = Math.hypot(x2 - x1, y2 - y1), ux = (x2 - x1) / d, uy = (y2 - y1) / d;
+    glowStroke(ctx, c => { c.moveTo(x1 + ux * 34, y1 + uy * 34); c.lineTo(x2 - ux * 34, y2 - uy * 34); }, 'rgba(215,210,255,0.45)', 1.6, 0, a);
+    if (l && o.lab) text(ctx, l, (x1 + x2) / 2 + (x2 >= x1 ? 14 : -14), (y1 + y2) / 2, { size: 24, font: F.serif, weight: 600, color: C.gold, alpha: a * o.lab });
+  }
+  for (const [id, x, y, w, col] of nodes) {
+    const hl = col || 'rgba(215,210,255,0.35)';
+    ctx.save(); ctx.globalAlpha *= a;
+    ctx.fillStyle = 'rgba(14,12,34,0.85)'; ctx.beginPath(); roundRect(ctx, x - w / 2, y - 30, w, 60, 14); ctx.fill();
+    ctx.strokeStyle = hl; ctx.lineWidth = 1.6; if (col) { ctx.shadowColor = col; ctx.shadowBlur = 14; }
+    ctx.beginPath(); roundRect(ctx, x - w / 2, y - 30, w, 60, 14); ctx.stroke(); ctx.restore();
+    tex(id, x, y, { alpha: a });
+  }
 }
