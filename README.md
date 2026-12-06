@@ -4,7 +4,7 @@ Short documentary films made by **Uio and Claude**, where every film is generate
 
 There is no video editor and no timeline to drag clips around in. Uio chooses the subject and directs; Claude writes the script, the animation, the narration pipeline, the subtitles, the music and the build scripts. Running the build turns that code into a finished 1080p film with:
 
-* a **female neural narrator** (Microsoft *Ava*, through [edge-tts](https://github.com/rany2/edge-tts))
+* a **neural narrator**, through [edge-tts](https://github.com/rany2/edge-tts): a female voice (Microsoft *Ava*) by default, and a male voice (Microsoft *Andrew*) for the *Attention Is All You Need* film, at Uio's request
 * **bilingual subtitles** in English and Chinese, burned into the picture and also saved as `.srt` files
 * an **original score**, synthesized sample by sample in Python, with no samples or recordings
 * a **cover image** drawn from a frame of the film
@@ -21,6 +21,7 @@ There is no video editor and no timeline to drag clips around in. Uio chooses th
 | **Turn by Turn** · 一步一转 | a tutorial: solving the 3×3 cube, the Pyraminx and the Megaminx | 11:54 | [`puzzle-video`](puzzle-video/) |
 | **Why There Is No Quintic Formula** · 为什么没有五次方程求根公式 | a complete proof, with Galois theory, that the general quintic has no solution in radicals | 47:07 | [`galois-video`](galois-video/) |
 | **Twilight of the Gods** · 诸神的黄昏 | the Norse myths, retold as one story through real art | 20:25 | [`norse-video`](norse-video/) |
+| **Attention Is All You Need, Explained** · 《Attention Is All You Need》详解 | the Transformer paper, layer by layer, for engineers | 25:39 | [`attention-video`](attention-video/) |
 
 ### The Beauty of Mathematics · 数学之美
 
@@ -53,6 +54,10 @@ The longest and most rigorous film here: a complete proof, step by step, that th
 ### Twilight of the Gods · 诸神的黄昏
 
 The Norse myths told as one story, from the void of Ginnungagap and the giant Ymir to Ragnarök and the green earth rising again from the sea. The seeress of *Völuspá*, who tells Odin the whole history of the world, frames the tale, and her question "Would you know more?" returns at the turning points. In between come Yggdrasil and the nine worlds, Odin's eye and the runes, Loki and his monstrous children, the binding of Fenrir, Thor dressed as a bride, and the death of Baldr. Like the art film, it is carried by real pictures: 63 public-domain paintings, illustrations, Icelandic manuscript drawings and Viking-age picture stones, filmed by a virtual camera cued to the narrator's words. A checker refuses any picture without a free licence and a credit.
+
+### Attention Is All You Need, Explained · 《Attention Is All You Need》详解
+
+The 2017 paper behind today's language models, taken apart for engineers. The film follows the shape of every tensor, from tokens and the embedding table to the next-token probabilities. It works scaled dot-product attention out on screen with real numbers, on the sentence "the cat sat down" and its German translation, then repeats it with the decoder's mask and as cross-attention. Then come multi-head attention, the feed-forward layer, residual connections, positional encoding, the training recipe, and the paper's own tables and attention pictures, and it ends with what came after: GPT, BERT and the Vision Transformer. The paper's Figure 1, redrawn, is the film's map. Every number is checked: facts against the paper's own text, and computed numbers by recomputing them. Unlike the other films, it is narrated by a male voice.
 
 ## How a film is made
 
@@ -130,11 +135,11 @@ Rendered films, covers and other media are not stored in git. They are rebuilt f
 
 ## Making the next film
 
-Ask Claude for a film about a subject. [`CLAUDE.md`](CLAUDE.md) lists what every film gets: a git-managed project, bilingual subtitles, a female narrator, original music, a cover, build and clean scripts for Windows, macOS and Linux, a README, the closing lines, and a short summary added to the list above.
+Ask Claude for a film about a subject. [`CLAUDE.md`](CLAUDE.md) lists what every film gets: a git-managed project, bilingual subtitles, a female narrator (unless Uio asks for another voice, as for the Attention film), original music, a cover, build and clean scripts for Windows, macOS and Linux, a README, the closing lines, and a short summary added to the list above.
 
 ## Credits
 
-Created by Uio and Claude. The mathematics, algebra, stardust, puzzle and quintic films are generated entirely by code. The art, civilization and Norse films also use artworks, photographs and data from public sources such as Wikimedia Commons, credited on screen and in [`art-video/CREDITS.md`](art-video/CREDITS.md), [`civilization-video/CREDITS.md`](civilization-video/CREDITS.md) and [`norse-video/CREDITS.md`](norse-video/CREDITS.md).
+Created by Uio and Claude. The mathematics, algebra, stardust, puzzle and quintic films are generated entirely by code. The art, civilization and Norse films also use artworks, photographs and data from public sources such as Wikimedia Commons, credited on screen and in [`art-video/CREDITS.md`](art-video/CREDITS.md), [`civilization-video/CREDITS.md`](civilization-video/CREDITS.md) and [`norse-video/CREDITS.md`](norse-video/CREDITS.md). The Attention film shows figures and tables from the paper it explains (Vaswani et al., 2017), credited on screen and reproduced with Google's permission for scholarly use; the paper itself is not in this repository.
 
 ## License
 
