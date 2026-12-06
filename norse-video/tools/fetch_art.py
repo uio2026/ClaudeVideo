@@ -10,6 +10,8 @@ Writes
   build/art/<id>__t<k>.jpg          vertical strips of very wide pictures (the handscroll)
   web/art.js                        sizes, file names, wall-label text and credits for the page
   art/credits.json, CREDITS.md      author, licence and source page of every picture (from Commons)
+
+Then runs tools/check_art.py and fails if any picture does not pass it.
 """
 import html, json, os, re, sys, time, urllib.error, urllib.parse, urllib.request
 from PIL import Image
@@ -208,3 +210,8 @@ for w in works:
 with open(os.path.join(ROOT, "CREDITS.md"), "w", encoding="utf-8") as f:
     f.write("\n".join(rows) + "\n")
 print("web/art.js, CREDITS.md written")
+
+# every picture must pass the licence, attribution, size and coverage checks before anything uses it
+import subprocess
+if subprocess.run([sys.executable, os.path.join(ROOT, "tools", "check_art.py")]).returncode:
+    sys.exit(1)

@@ -1,0 +1,17 @@
+{
+  "name": "twilight-of-the-gods",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Twilight of the Gods: a code-generated retelling of the Norse myths through public-domain art, with bilingual subtitles, neural narration and an original score",
+  "license": "MIT",
+  "scripts": {
+    "fetch": "python tools/fetch_art.py",
+    "snap": "node tools/render.mjs snap",
+    "render": "node tools/render.mjs video"
+  },
+  "dependencies": {
+    "@fontsource/cormorant-garamond": "^5.3.0",
+    "@fontsource/inter": "^5.3.0",
+    "puppeteer-core": "^26.0.0"
+  }
+}

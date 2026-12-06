@@ -20,6 +20,7 @@ There is no video editor and no timeline to drag clips around in. Uio chooses th
 | **The Long Fire** · 薪火 | the history of civilization, and where it might go | 12:07 | [`civilization-video`](civilization-video/) |
 | **Turn by Turn** · 一步一转 | a tutorial: solving the 3×3 cube, the Pyraminx and the Megaminx | 11:54 | [`puzzle-video`](puzzle-video/) |
 | **Why There Is No Quintic Formula** · 为什么没有五次方程求根公式 | a complete proof, with Galois theory, that the general quintic has no solution in radicals | 47:07 | [`galois-video`](galois-video/) |
+| **Twilight of the Gods** · 诸神的黄昏 | the Norse myths, retold as one story through real art | 20:25 | [`norse-video`](norse-video/) |
 
 ### The Beauty of Mathematics · 数学之美
 
@@ -48,6 +49,10 @@ A tutorial rather than a documentary: it teaches you to solve the 3×3 cube, the
 ### Why There Is No Quintic Formula · 为什么没有五次方程求根公式
 
 The longest and most rigorous film here: a complete proof, step by step, that the general polynomial of degree five or more has no solution in radicals. It starts from the formulas that do exist, for degrees two, three and four, worked on real examples. It then builds Galois theory from the ground up and proves every step on screen: the tower law, the extension lemma, Artin's theorem, the fundamental theorem of Galois theory, the radical theorem, the Galois group of the general polynomial, and the lemma that every 3-cycle is a commutator of 3-cycles. A proof map in the corner lights up each result as its proof ends, and a separate script checks every computed claim before the film is built.
+
+### Twilight of the Gods · 诸神的黄昏
+
+The Norse myths told as one story, from the void of Ginnungagap and the giant Ymir to Ragnarök and the green earth rising again from the sea. The seeress of *Völuspá*, who tells Odin the whole history of the world, frames the tale, and her question "Would you know more?" returns at the turning points. In between come Yggdrasil and the nine worlds, Odin's eye and the runes, Loki and his monstrous children, the binding of Fenrir, Thor dressed as a bride, and the death of Baldr. Like the art film, it is carried by real pictures: 63 public-domain paintings, illustrations, Icelandic manuscript drawings and Viking-age picture stones, filmed by a virtual camera cued to the narrator's words. A checker refuses any picture without a free licence and a credit.
 
 ## How a film is made
 
@@ -129,10 +134,10 @@ Ask Claude for a film about a subject. [`CLAUDE.md`](CLAUDE.md) lists what every
 
 ## Credits
 
-Created by Uio and Claude. The mathematics, algebra, stardust, puzzle and quintic films are generated entirely by code. The art and civilization films also use artworks, photographs and data from public sources such as Wikimedia Commons, credited on screen and in [`art-video/CREDITS.md`](art-video/CREDITS.md) and [`civilization-video/CREDITS.md`](civilization-video/CREDITS.md).
+Created by Uio and Claude. The mathematics, algebra, stardust, puzzle and quintic films are generated entirely by code. The art, civilization and Norse films also use artworks, photographs and data from public sources such as Wikimedia Commons, credited on screen and in [`art-video/CREDITS.md`](art-video/CREDITS.md), [`civilization-video/CREDITS.md`](civilization-video/CREDITS.md) and [`norse-video/CREDITS.md`](norse-video/CREDITS.md).
 
 ## License
 
 * **Code** (everything that is a program: `tools/`, `web/`, the build scripts): [MIT License](LICENSE).
 * **Films and content** (the rendered films, covers, narration scripts, subtitles and music): [CC BY-NC 4.0](LICENSE-CONTENT.md). Share and adapt them with credit to "Uio and Claude", but not commercially.
-* **Third-party material** (the artworks, photographs and data in the art and civilization films, the fonts, the narration voice) keeps its own license; see [LICENSE-CONTENT.md](LICENSE-CONTENT.md) and each film's `CREDITS.md`.
+* **Third-party material** (the artworks, photographs and data in the art, civilization and Norse films, the fonts, the narration voice) keeps its own license; see [LICENSE-CONTENT.md](LICENSE-CONTENT.md) and each film's `CREDITS.md`.
