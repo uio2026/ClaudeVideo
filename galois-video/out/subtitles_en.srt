@@ -464,7 +464,7 @@ The key computation: if α's minimal polynomial has degree d, then [K(α) : K] =
 
 117
 00:14:33,498 --> 00:14:40,013
-with basis 1, α, α², …, α^(d−1).
+with basis 1, α, α², …, αᵈ⁻¹.
 
 118
 00:14:40,243 --> 00:14:45,915
@@ -556,7 +556,7 @@ For each such root β, exactly one isomorphism from K(α) to K′(β) extends φ
 
 140
 00:17:39,215 --> 00:17:50,499
-both fields have bases 1, α, …, α^(d−1) and 1, β, …, β^(d−1), with the same rules of multiplication.
+both fields have bases 1, α, …, αᵈ⁻¹ and 1, β, …, βᵈ⁻¹, with the same rules of multiplication.
 
 141
 00:17:50,729 --> 00:18:04,730
@@ -792,7 +792,7 @@ Now suppose the degree were r < n, with a basis y₁, …, yᵣ over the fixed f
 
 199
 00:25:59,455 --> 00:26:10,073
-The r equations Σ_σ a_σ σ(yᵢ) = 0 have n unknowns, so they have a nonzero solution.
+The r equations Σ a(σ)·σ(yᵢ) = 0 have n unknowns, so they have a nonzero solution.
 
 200
 00:26:10,303 --> 00:26:16,627
@@ -968,11 +968,11 @@ The other roots of xⁿ − a are α times powers of ζ, all in K(α), so K(α) 
 
 243
 00:32:43,892 --> 00:32:53,219
-Each automorphism σ sends α to α times a root of unity ζ_σ, which σ itself leaves alone.
+Each automorphism σ sends α to α times a root of unity ζ(σ), which σ itself leaves alone.
 
 244
 00:32:53,219 --> 00:33:06,527
-So στ(α) = α ζ_σ ζ_τ: composing automorphisms multiplies roots of unity. The group is cyclic, and in particular abelian.
+So στ(α) = α ζ(σ) ζ(τ): composing automorphisms multiplies roots of unity. The group is cyclic, and in particular abelian.
 
 245
 00:33:06,757 --> 00:33:13,788
@@ -1116,11 +1116,11 @@ The leading term of s₁ is x₁, of s₂ it is x₁x₂, and of sₖ it is x₁
 
 280
 00:38:15,325 --> 00:38:22,084
-Leading terms multiply, so the leading monomial of s₁^a₁ s₂^a₂ … sₙ^aₙ
+Leading terms multiply, so the leading monomial of s₁ᵃ¹ s₂ᵃ² … sₙᵃⁿ
 
 281
 00:38:22,084 --> 00:38:31,045
-is x₁^(a₁+…+aₙ) x₂^(a₂+…+aₙ) … xₙ^aₙ.
+is x₁^(a₁+…+aₙ) x₂^(a₂+…+aₙ) … xₙᵃⁿ.
 
 282
 00:38:31,275 --> 00:38:36,757

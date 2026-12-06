@@ -125,6 +125,8 @@ const PROOF_MAP = (() => {
         if (l > 0) { ctx.shadowColor = col; ctx.shadowBlur = 18 * l + 30 * fresh; }
         ctx.beginPath(); roundRect(ctx, x - w / 2, y - h / 2, w, h, 14); ctx.stroke();
         ctx.restore();
+        const pt = o.pulse && o.pulse[n.id];
+        if (pt !== undefined) { const q = (T - pt) / 1.6; if (q > 0 && q < 1) { ctx.save(); ctx.globalAlpha *= s * (1 - q); ctx.strokeStyle = col; ctx.lineWidth = 3; ctx.shadowColor = col; ctx.shadowBlur = 24; const g = 14 + 30 * eout(q); ctx.beginPath(); roundRect(ctx, x - w / 2 - g, y - h / 2 - g, w + 2 * g, h + 2 * g, 14 + g); ctx.stroke(); ctx.restore(); } }
         text(ctx, n.en, x, y - 10, { size: fs, font: F.serif, weight: 600, color: l > 0.5 ? C.white : 'rgba(230,226,255,0.62)', alpha: s });
         text(ctx, n.zh, x, y + 18, { size: 18, font: F.zhSans, weight: 400, color: l > 0.5 ? C.gold2 : 'rgba(255,231,176,0.45)', alpha: s });
       }
