@@ -92,16 +92,28 @@ tools/data.py ──► web/data.js            │   (E8 projection, root braids
 
 * **Python 3.10+** with `edge-tts` (7.x), `numpy`, `scipy` and `segno`
 * **Node.js 18+** (tested with 26). `npm install` adds `puppeteer-core`, `katex` and the Cormorant Garamond and Inter fonts. Packages go into the one `node_modules` folder shared by all videos (in the parent folder), whether you run `npm install` here or there.
-* **Google Chrome.** The default path is `C:/Program Files/Google/Chrome/Application/chrome.exe`; set `CHROME_PATH` to use another one.
+* **Google Chrome** (or Chromium). `render.mjs` looks in the usual install location on Windows, macOS and Linux; set `CHROME_PATH` if yours is somewhere else.
 * **ffmpeg and ffprobe** on `PATH` (tested with 9.1)
 * **Noto Serif SC** and **Noto Sans SC** installed as system fonts, for the Chinese text
 * **An internet connection, for the TTS step only.** Everything else runs offline.
 
-Tested on Windows 11 with an AMD GPU. The scripts are plain Python and Node and should run on macOS or Linux once `CHROME_PATH` is set.
+Tested on Windows 11 with an AMD GPU. The build scripts and the renderer also handle macOS and Linux (`python3`, Chrome's usual install location, and the Metal or Vulkan graphics backend), but they have not been run there yet.
 
 ## Build
 
-`build/` and `out/*.mp4` are generated and can be deleted at any time. Run these from the project root:
+### In one step
+
+```powershell
+./build.ps1
+```
+
+On Linux or macOS: `./build.sh` (or `pwsh ./build.ps1`). The film is written to `out/the_beauty_of_abstract_algebra.mp4` and the cover to `out/cover.png` and `out/cover.jpg`. To start again from nothing, run `./clean.ps1` (or `./clean.sh`) first; add `-All` (`--all`) to also discard the cached narration.
+
+### Step by step
+
+`build.ps1 -Step <name>` runs one step and `build.ps1 -From <name>` runs a step and everything after it (`build.sh <name>` and `build.sh --from <name>`). The steps are `tts`, `data`, `music`, `render`, `mux` and `cover`.
+
+`build/` and `out/*.mp4` are generated and can be deleted at any time. To run the steps by hand, use these commands from this video's folder. On macOS and Linux, type `python3` where these commands say `python`.
 
 ```powershell
 npm install
@@ -132,7 +144,7 @@ On Windows, if a Python script fails to print non-ASCII text, set `$env:PYTHONIO
 
 `web/timeline.js` and `web/data.js` are committed, so you can preview and render the picture without running the first steps.
 
-The renderer tries Chrome's OpenGL backend first, then falls back to Direct3D 11. On the machine this was built on, OpenGL captures a frame in about 0.2 s and D3D11 in about 0.45 s, so a full render (12,712 frames) takes about 6 minutes with 6 workers. Set `ANGLE=d3d11` (or `gl`, `vulkan`) to force a backend. `node tools/profile.mjs` times frame capture across the film.
+The renderer tries Chrome's OpenGL backend first, then falls back to Direct3D 11 (on macOS it uses Metal, on Linux OpenGL and then Vulkan). On the machine this was built on, OpenGL captures a frame in about 0.2 s and D3D11 in about 0.45 s, so a full render (12,712 frames) takes about 6 minutes with 6 workers. Set `ANGLE=d3d11` (or `gl`, `vulkan`) to force a backend. `node tools/profile.mjs` times frame capture across the film.
 
 ### What to re-run after a change
 

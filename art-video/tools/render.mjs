@@ -14,7 +14,15 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const NODE_MODULES = path.resolve(ROOT, '..', 'node_modules');
 const urlToPath = url => { const u = decodeURIComponent(url.split('?')[0]); return u.startsWith('/node_modules/') ? path.join(NODE_MODULES, u.slice('/node_modules/'.length)) : path.join(ROOT, u); };
 const BUILD = path.join(ROOT, 'build');
-const CHROME = process.env.CHROME_PATH || 'C:/Program Files/Google/Chrome/Application/chrome.exe';
+// Chrome (or Chromium): CHROME_PATH wins, otherwise the usual install location on Windows, macOS or Linux.
+const CHROME = process.env.CHROME_PATH || (() => {
+  const local = process.env.LOCALAPPDATA ? [path.join(process.env.LOCALAPPDATA, 'Google/Chrome/Application/chrome.exe')] : [];
+  const candidates = {
+    win32: ['C:/Program Files/Google/Chrome/Application/chrome.exe', 'C:/Program Files (x86)/Google/Chrome/Application/chrome.exe', ...local],
+    darwin: ['/Applications/Google Chrome.app/Contents/MacOS/Google Chrome', '/Applications/Chromium.app/Contents/MacOS/Chromium'],
+  }[process.platform] || ['/usr/bin/google-chrome', '/usr/bin/google-chrome-stable', '/usr/bin/chromium', '/usr/bin/chromium-browser', '/snap/bin/chromium'];
+  return candidates.find(p => fs.existsSync(p)) || candidates[0];
+})();
 const MIME = { '.png': 'image/png', '.jpg': 'image/jpeg', '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.woff2': 'font/woff2', '.woff': 'font/woff', '.ttf': 'font/ttf', '.json': 'application/json', '.m4a': 'audio/mp4', '.wav': 'audio/wav' };
 
 function serve() {
@@ -31,7 +39,11 @@ function serve() {
 
 // ANGLE backends, fastest first (OpenGL is much faster than D3D11 for screenshots on the machine this was built on).
 // Set ANGLE to force one.
-const BACKENDS = process.env.ANGLE ? [[process.env.ANGLE, []]] : [['gl', []], ['d3d11', ['--disable-gpu-compositing']]];
+// macOS has no D3D11 and Chrome draws through Metal there; Linux falls back from OpenGL to Vulkan.
+const BACKENDS = process.env.ANGLE ? [[process.env.ANGLE, []]]
+  : process.platform === 'win32' ? [['gl', []], ['d3d11', ['--disable-gpu-compositing']]]
+  : process.platform === 'darwin' ? [['metal', []], ['gl', []]]
+  : [['gl', []], ['vulkan', ['--enable-features=Vulkan']]];
 
 async function openPage(port) {
   for (const [angle, extra] of BACKENDS) {

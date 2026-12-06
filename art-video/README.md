@@ -92,12 +92,24 @@ Requirements:
 
 * **Python 3.10+** with `numpy`, `scipy`, `Pillow` and `edge-tts`: `pip install numpy scipy pillow edge-tts`
 * **Node.js 18+**: `npm install` (installs `puppeteer-core` and the fonts). Packages go into the one `node_modules` folder shared by all videos (in the parent folder), whether you run `npm install` here or there.
-* **Google Chrome** (set `CHROME_PATH` if it is not at `C:/Program Files/Google/Chrome/Application/chrome.exe`)
+* **Google Chrome** (or Chromium). `render.mjs` looks in the usual install location on Windows, macOS and Linux; set `CHROME_PATH` if yours is somewhere else.
 * **ffmpeg** on the `PATH`
 * The **Noto Sans SC**, **Noto Serif SC** and **STKaiti** fonts for the Chinese text (installed with Windows; on other systems install Noto CJK)
 * Internet access for the narration voice and for downloading the artworks
 
-Then, from the repository root:
+### In one step
+
+```powershell
+./build.ps1
+```
+
+On Linux or macOS: `./build.sh` (or `pwsh ./build.ps1`). The film is written to `out/forty_thousand_years_of_looking.mp4` and the cover to `out/cover.png` and `out/cover.jpg`. To start again from nothing, run `./clean.ps1` (or `./clean.sh`) first; add `-All` (`--all`) to also discard the downloaded artworks and the cached narration.
+
+### Step by step
+
+`build.ps1 -Step <name>` runs one step and `build.ps1 -From <name>` runs a step and everything after it (`build.sh <name>` and `build.sh --from <name>`). The steps are `assets`, `tts`, `music`, `mix`, `render`, `mux` and `cover`.
+
+By hand, from this video's folder (on macOS and Linux, type `python3` where these commands say `python`):
 
 ```powershell
 npm install

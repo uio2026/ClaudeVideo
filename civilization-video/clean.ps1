@@ -1,24 +1,27 @@
 <#
 .SYNOPSIS
   Removes the files the last build produced, so the next build starts fresh.
+  The subtitles in out/ and web/timeline.js are kept: they are committed to the repository.
 
 .EXAMPLE
-  ./clean.ps1        # remove build outputs and the final film; keep the download and narration caches
-  ./clean.ps1 -All   # remove the whole build/ folder too (pictures are downloaded and the voice re-synthesized next time)
+  ./clean.ps1        # remove build outputs, the final film and the cover; keep build/src (downloads) and build/tts (narration, cached by text)
+  ./clean.ps1 -All   # remove the whole build/ folder too
 #>
 param([switch]$All)
 $ErrorActionPreference = 'Stop'
-Set-Location -Path $PSScriptRoot
+# Work in this script's folder, and return to the caller's folder afterwards.
+Push-Location -Path $PSScriptRoot
+try {
+  function Remove-Path($p) { if (Test-Path $p) { Remove-Item -Recurse -Force -Confirm:$false $p; Write-Host "removed $p" } }
 
-function Remove-Path($p) { if (Test-Path $p) { Remove-Item -Recurse -Force -Confirm:$false $p; Write-Host "removed $p" } }
-
-if ($All) {
-  Remove-Path build
-} elseif (Test-Path build) {
-  # keep build/src (downloads) and build/tts (narration, cached by text) so a rebuild is quick and works offline
-  Get-ChildItem build | Where-Object { $_.Name -notin @('src', 'tts') } | ForEach-Object { Remove-Path $_.FullName }
-}
-Remove-Path out/the_long_fire.mp4
-Remove-Path out/cover.png
-Remove-Path out/cover.jpg
-Write-Host 'clean.'
+  if ($All) {
+    Remove-Path build
+  } elseif (Test-Path build) {
+    # keep build/src (downloads) and build/tts (narration, cached by text) so a rebuild is quick
+    Get-ChildItem build | Where-Object { $_.Name -notin @('src', 'tts') } | ForEach-Object { Remove-Path $_.FullName }
+  }
+  Remove-Path out/the_long_fire.mp4
+  Remove-Path out/cover.png
+  Remove-Path out/cover.jpg
+  Write-Host 'clean.'
+} finally { Pop-Location }
