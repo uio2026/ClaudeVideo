@@ -1,0 +1,1375 @@
+1
+00:00:01,880 --> 00:00:07,189
+In June 2017, eight researchers at Google posted a fifteen-page paper
+
+2
+00:00:07,189 --> 00:00:09,768
+with a title that sounds like a slogan:
+
+3
+00:00:09,768 --> 00:00:12,239
+Attention Is All You Need.
+
+4
+00:00:12,519 --> 00:00:16,105
+Everything in this film comes from the paper itself,
+
+5
+00:00:16,105 --> 00:00:19,405
+and every number on screen has been checked against it.
+
+6
+00:00:19,685 --> 00:00:24,703
+It described a new network for translating text, called the Transformer.
+
+7
+00:00:24,983 --> 00:00:29,026
+The models behind today's chatbots are built from its parts.
+
+8
+00:00:29,306 --> 00:00:31,629
+This film is for engineers.
+
+9
+00:00:31,629 --> 00:00:34,958
+We will take the Transformer apart, block by block,
+
+10
+00:00:34,958 --> 00:00:39,113
+and follow the shape of every tensor from the first word to the last.
+
+11
+00:00:39,393 --> 00:00:43,045
+We will compute attention by hand, with real numbers,
+
+12
+00:00:43,045 --> 00:00:45,476
+and read the paper's own tables.
+
+13
+00:00:45,756 --> 00:00:50,050
+By the end, you should be able to draw the whole architecture from memory.
+
+14
+00:00:56,480 --> 00:00:59,171
+The paper's task is translation:
+
+15
+00:00:59,171 --> 00:01:04,945
+a sequence of words goes in, and a sequence of words in another language comes out.
+
+16
+00:01:05,225 --> 00:01:09,797
+In 2017, the best systems were recurrent neural networks.
+
+17
+00:01:09,797 --> 00:01:14,150
+A recurrent network reads a sentence one token at a time.
+
+18
+00:01:14,430 --> 00:01:17,450
+At each step it updates a hidden state:
+
+19
+00:01:17,450 --> 00:01:22,395
+hₜ is computed from hₜ₋₁ and the current word.
+
+20
+00:01:22,675 --> 00:01:23,905
+That is the problem.
+
+21
+00:01:23,905 --> 00:01:28,655
+Step t cannot start before step t − 1 has finished,
+
+22
+00:01:28,655 --> 00:01:32,547
+so the positions of one sentence cannot be computed in parallel.
+
+23
+00:01:32,827 --> 00:01:36,755
+GPUs are built to do thousands of things at once,
+
+24
+00:01:36,755 --> 00:01:40,266
+and a recurrent network makes them wait in line.
+
+25
+00:01:40,546 --> 00:01:42,079
+There is a second problem.
+
+26
+00:01:42,079 --> 00:01:46,447
+For the word at the end of a sentence to influence the word at the start,
+
+27
+00:01:46,447 --> 00:01:50,103
+the signal must pass through every step in between.
+
+28
+00:01:50,383 --> 00:01:54,282
+Long paths make long-range dependencies hard to learn.
+
+29
+00:01:54,562 --> 00:01:57,266
+Attention was the fix for that second problem.
+
+30
+00:01:57,266 --> 00:02:01,055
+In 2014, Bahdanau, Cho and Bengio
+
+31
+00:02:01,055 --> 00:02:05,332
+let the decoder look back at every input word directly,
+
+32
+00:02:05,332 --> 00:02:08,382
+weighting each one by how relevant it was.
+
+33
+00:02:08,662 --> 00:02:12,300
+But that attention sat on top of a recurrent network,
+
+34
+00:02:12,300 --> 00:02:15,955
+and the recurrence, with its waiting, remained.
+
+35
+00:02:16,235 --> 00:02:18,939
+The paper's bet was simple to say:
+
+36
+00:02:18,939 --> 00:02:22,292
+keep the attention, and throw the recurrence away.
+
+37
+00:02:22,572 --> 00:02:25,276
+No recurrence, no convolutions.
+
+38
+00:02:25,276 --> 00:02:31,708
+In the paper's words, it dispenses with recurrence and convolutions entirely.
+
+39
+00:02:37,138 --> 00:02:40,813
+Before any attention, words must become numbers.
+
+40
+00:02:41,093 --> 00:02:44,679
+The text is cut into tokens with byte-pair encoding:
+
+41
+00:02:44,679 --> 00:02:49,045
+common words stay whole, and rare words are split into pieces.
+
+42
+00:02:49,325 --> 00:02:56,789
+For English and German, the paper used one shared vocabulary of about 37,000 tokens.
+
+43
+00:02:57,069 --> 00:03:00,155
+Each token is a row number in an embedding table
+
+44
+00:03:00,155 --> 00:03:04,560
+of 37,000 rows and 512 columns.
+
+45
+00:03:04,840 --> 00:03:07,321
+Looking up a token returns its row:
+
+46
+00:03:07,321 --> 00:03:12,792
+a vector of 512 numbers. The paper calls this width d_model.
+
+47
+00:03:13,072 --> 00:03:16,289
+The table is learned along with everything else:
+
+48
+00:03:16,289 --> 00:03:20,300
+words that are used in similar ways end up with similar rows.
+
+49
+00:03:20,580 --> 00:03:24,179
+Stack the vectors of a sentence with n tokens,
+
+50
+00:03:24,179 --> 00:03:29,071
+and you have a matrix X of shape [n × 512].
+
+51
+00:03:29,351 --> 00:03:37,381
+One detail: the embeddings are multiplied by √512, about 22.6.
+
+52
+00:03:37,661 --> 00:03:44,418
+From here on, almost every tensor in the encoder keeps that shape, [n × 512].
+
+53
+00:03:44,418 --> 00:03:47,837
+Rows are positions; columns are features.
+
+54
+00:03:48,117 --> 00:03:52,308
+Our running example is the sentence the cat sat down,
+
+55
+00:03:52,308 --> 00:03:57,279
+which the model should translate into German: die Katze setzte sich.
+
+56
+00:03:57,559 --> 00:04:00,026
+Four tokens in, four tokens out.
+
+57
+00:04:00,026 --> 00:04:05,366
+To see the numbers, we will shrink the vectors from 512 numbers to 4.
+
+58
+00:04:05,646 --> 00:04:10,176
+The real model does exactly the same thing, only wider.
+
+59
+00:04:15,606 --> 00:04:19,426
+Now the core of the paper: scaled dot-product attention.
+
+60
+00:04:19,706 --> 00:04:21,858
+Think of a soft dictionary lookup.
+
+61
+00:04:21,858 --> 00:04:25,068
+Each position asks a question: the query.
+
+62
+00:04:25,068 --> 00:04:30,368
+Each position also offers a label, the key, and a content, the value.
+
+63
+00:04:30,648 --> 00:04:33,405
+A query is compared with every key.
+
+64
+00:04:33,405 --> 00:04:37,903
+The better the match, the more of that key's value flows into the answer.
+
+65
+00:04:38,183 --> 00:04:42,637
+The queries, keys and values all come from the same input X,
+
+66
+00:04:42,637 --> 00:04:44,979
+through three learned weight matrices:
+
+67
+00:04:44,979 --> 00:04:52,476
+Q = X W_Q, K = X W_K, and V = X W_V.
+
+68
+00:04:52,756 --> 00:04:58,855
+In our toy example, X is 4 by 4, and so is each weight matrix.
+
+69
+00:04:58,855 --> 00:05:03,826
+These weights are made up for the example; a trained model learns its own.
+
+70
+00:05:04,106 --> 00:05:10,939
+Multiply, and we get Q, K and V: four rows each, one row per word.
+
+71
+00:05:12,869 --> 00:05:16,968
+Step one: compare every query with every key.
+
+72
+00:05:16,968 --> 00:05:19,455
+That is a dot product for each pair,
+
+73
+00:05:19,455 --> 00:05:24,531
+all of them at once, in one matrix product: QKᵀ.
+
+74
+00:05:25,961 --> 00:05:29,600
+The result is a 4 by 4 table of scores.
+
+75
+00:05:29,600 --> 00:05:35,439
+Row i, column j says how well word i's query matches word j's key.
+
+76
+00:05:35,719 --> 00:05:39,805
+Step two: divide by √dₖ.
+
+77
+00:05:39,805 --> 00:05:43,355
+Here dₖ is 4, so we divide by 2.
+
+78
+00:05:44,285 --> 00:05:47,937
+Step three: a softmax, along each row.
+
+79
+00:05:47,937 --> 00:05:53,131
+Every score becomes a positive weight, and each row sums to 1.
+
+80
+00:05:54,561 --> 00:05:55,766
+Read the rows.
+
+81
+00:05:55,766 --> 00:05:58,503
+The word the puts most of its weight on cat.
+
+82
+00:05:58,503 --> 00:05:59,792
+Cat looks at sat.
+
+83
+00:05:59,792 --> 00:06:01,187
+Sat looks back at cat.
+
+84
+00:06:01,187 --> 00:06:02,829
+And down looks at sat.
+
+85
+00:06:03,759 --> 00:06:06,818
+Step four: multiply the weights by V.
+
+86
+00:06:06,818 --> 00:06:10,700
+Each output row is a weighted average of the value vectors,
+
+87
+00:06:10,700 --> 00:06:13,816
+mixed according to that word's row of weights.
+
+88
+00:06:15,246 --> 00:06:19,134
+So the output for cat is mostly the value of sat:
+
+89
+00:06:19,134 --> 00:06:22,460
+the word now carries information about what the cat did.
+
+90
+00:06:22,740 --> 00:06:27,932
+The output has the same shape as the input, four rows of four numbers.
+
+91
+00:06:27,932 --> 00:06:31,797
+Attention keeps the shape, and changes the content.
+
+92
+00:06:32,077 --> 00:06:35,308
+And every operation here is a matrix product,
+
+93
+00:06:35,308 --> 00:06:38,542
+exactly the kind of work a GPU does best.
+
+94
+00:06:38,822 --> 00:06:41,645
+That is the whole of equation 1 in the paper:
+
+95
+00:06:41,645 --> 00:06:50,787
+Attention(Q, K, V) = softmax(QKᵀ / √dₖ) V.
+
+96
+00:06:51,717 --> 00:06:54,632
+Three matrix products and a softmax.
+
+97
+00:06:54,632 --> 00:06:59,313
+No loop over time: every position is computed at once.
+
+98
+00:06:59,593 --> 00:07:02,679
+In the real model the shapes are larger:
+
+99
+00:07:02,679 --> 00:07:07,534
+Q and K are [n × 64], so the scores are [n × n],
+
+100
+00:07:07,534 --> 00:07:11,347
+and every word is compared with every other word in a single step.
+
+101
+00:07:11,627 --> 00:07:15,434
+Now, why divide by √dₖ?
+
+102
+00:07:15,714 --> 00:07:21,642
+Suppose the parts of a query and a key are random, with mean 0 and variance 1.
+
+103
+00:07:21,642 --> 00:07:27,561
+Their dot product adds up dₖ such products, so its variance is dₖ.
+
+104
+00:07:27,841 --> 00:07:33,845
+With dₖ = 64, the scores spread by about 8 in either direction.
+
+105
+00:07:34,125 --> 00:07:38,526
+Feed scores that large to a softmax, and it saturates:
+
+106
+00:07:38,526 --> 00:07:43,287
+one weight is nearly 1, and the rest are nearly 0.
+
+107
+00:07:43,567 --> 00:07:46,455
+Here are eight random scores of that size.
+
+108
+00:07:46,455 --> 00:07:50,903
+Unscaled, the largest weight is almost exactly 1.
+
+109
+00:07:50,903 --> 00:07:54,229
+Divided by 8, the weights spread out again.
+
+110
+00:07:55,159 --> 00:08:00,205
+In a saturated softmax the gradients are tiny, and learning stalls.
+
+111
+00:08:00,205 --> 00:08:07,071
+Dividing by √dₖ keeps the scores, and the gradients, in a healthy range.
+
+112
+00:08:07,351 --> 00:08:10,582
+The paper explains this in a single footnote.
+
+113
+00:08:10,582 --> 00:08:13,118
+It is a small detail that matters.
+
+114
+00:08:19,048 --> 00:08:23,332
+One attention gives each word one way of looking at the sentence.
+
+115
+00:08:23,332 --> 00:08:26,108
+But a word has many relations at once:
+
+116
+00:08:26,108 --> 00:08:29,763
+to its subject, to its verb, to its neighbors.
+
+117
+00:08:30,043 --> 00:08:35,468
+So the paper runs several attentions side by side: multi-head attention.
+
+118
+00:08:35,748 --> 00:08:41,900
+The 512 features are projected 8 different ways, each down to 64 dimensions,
+
+119
+00:08:41,900 --> 00:08:48,963
+with its own W_Q, W_K and W_V of shape [512 × 64].
+
+120
+00:08:49,243 --> 00:08:56,392
+Each of the 8 heads does scaled dot-product attention on its own [n × 64] slices.
+
+121
+00:08:57,822 --> 00:09:02,618
+In the base model, h is 8 and dₖ is 64,
+
+122
+00:09:02,618 --> 00:09:06,313
+and 8 times 64 is 512 again.
+
+123
+00:09:06,593 --> 00:09:14,153
+Their 8 outputs, each [n × 64], are concatenated back into [n × 512],
+
+124
+00:09:14,153 --> 00:09:21,203
+and one more matrix, W_O, of shape [512 × 512], mixes them.
+
+125
+00:09:22,133 --> 00:09:25,311
+Because each head is 8 times narrower,
+
+126
+00:09:25,311 --> 00:09:30,361
+the total cost is about the same as one attention at full width.
+
+127
+00:09:30,641 --> 00:09:38,842
+The four weight matrices of one multi-head attention layer hold about 1.05 million parameters.
+
+128
+00:09:39,122 --> 00:09:40,208
+Why bother?
+
+129
+00:09:40,208 --> 00:09:45,892
+With a single head, everything a word attends to is averaged into one mixture,
+
+130
+00:09:45,892 --> 00:09:48,495
+and different relations blur together.
+
+131
+00:09:48,775 --> 00:09:51,308
+Each head can learn a different kind of relation,
+
+132
+00:09:51,308 --> 00:09:55,858
+and at the end of this film we will see real heads doing exactly that.
+
+133
+00:09:56,138 --> 00:09:57,619
+The paper tested it.
+
+134
+00:09:57,619 --> 00:10:03,842
+In Table 3, rows A, a single head is 0.9 BLEU worse than eight.
+
+135
+00:10:03,842 --> 00:10:07,563
+Sixteen or thirty-two smaller heads are worse again.
+
+136
+00:10:07,843 --> 00:10:10,403
+Figure 2 of the paper draws it:
+
+137
+00:10:10,403 --> 00:10:15,321
+h heads in parallel, concatenated, then a final linear layer.
+
+138
+00:10:20,751 --> 00:10:23,153
+Attention is one sub-layer.
+
+139
+00:10:23,153 --> 00:10:25,390
+An encoder layer has two:
+
+140
+00:10:25,390 --> 00:10:29,624
+multi-head self-attention, then a small feed-forward network.
+
+141
+00:10:29,904 --> 00:10:35,634
+The feed-forward network is applied to every position separately and identically:
+
+142
+00:10:35,634 --> 00:10:45,434
+FFN(x) = max(0, x W_1 + b_1) W_2 + b_2.
+
+143
+00:10:45,714 --> 00:10:52,129
+It widens each 512-number vector to 2,048, applies a ReLU,
+
+144
+00:10:52,129 --> 00:10:54,850
+and brings it back to 512.
+
+145
+00:10:55,780 --> 00:10:59,524
+The paper calls it two convolutions with kernel size 1:
+
+146
+00:10:59,524 --> 00:11:02,916
+the same small network, applied to every row.
+
+147
+00:11:03,196 --> 00:11:08,387
+Around each sub-layer there is a residual connection, then layer normalization:
+
+148
+00:11:08,387 --> 00:11:12,687
+the output is LayerNorm(x + Sublayer(x)).
+
+149
+00:11:13,617 --> 00:11:17,321
+The residual path lets the input skip past the sub-layer,
+
+150
+00:11:17,321 --> 00:11:20,871
+so gradients flow straight through a deep stack.
+
+151
+00:11:21,151 --> 00:11:26,434
+Note the order: in this paper, normalization comes after the addition.
+
+152
+00:11:26,434 --> 00:11:30,984
+Later models moved it before the sub-layer, and we will come back to that.
+
+153
+00:11:31,264 --> 00:11:37,232
+During training, dropout with rate 0.1 is applied to each sub-layer's output,
+
+154
+00:11:37,232 --> 00:11:38,795
+before the addition.
+
+155
+00:11:39,075 --> 00:11:40,371
+Count the parameters:
+
+156
+00:11:40,371 --> 00:11:46,661
+about 1.05 million in the attention, 2.1 million in the feed-forward network,
+
+157
+00:11:46,661 --> 00:11:50,316
+about 3.15 million in one encoder layer.
+
+158
+00:11:50,596 --> 00:11:57,484
+Every sub-layer takes [n × 512] and returns [n × 512].
+
+159
+00:11:57,484 --> 00:12:00,127
+So the layers can be stacked like bricks.
+
+160
+00:12:00,407 --> 00:12:06,082
+The paper stacks 6 identical encoder layers, each with its own weights.
+
+161
+00:12:07,012 --> 00:12:09,742
+Six layers means six rounds:
+
+162
+00:12:09,742 --> 00:12:15,411
+in each round, every word gathers information from the others, and refines it.
+
+163
+00:12:15,691 --> 00:12:21,053
+The words go in at the bottom and come out at the top, still [n × 512],
+
+164
+00:12:21,053 --> 00:12:25,366
+but each vector now describes its word in the context of the whole sentence.
+
+165
+00:12:25,646 --> 00:12:28,113
+This output is the encoder's memory.
+
+166
+00:12:28,113 --> 00:12:29,874
+The decoder will read it.
+
+167
+00:12:35,304 --> 00:12:36,679
+Something is missing.
+
+168
+00:12:36,679 --> 00:12:40,611
+Look again at the attention formula. Where is the word order?
+
+169
+00:12:40,891 --> 00:12:41,898
+Nowhere.
+
+170
+00:12:41,898 --> 00:12:43,674
+Shuffle the input words,
+
+171
+00:12:43,674 --> 00:12:49,027
+and the outputs come out shuffled the same way, with exactly the same values.
+
+172
+00:12:49,957 --> 00:12:54,806
+By itself, self-attention treats a sentence as a bag of words:
+
+173
+00:12:54,806 --> 00:12:58,921
+the cat sat down and down sat the cat look the same.
+
+174
+00:12:59,201 --> 00:13:02,142
+So position must be added to the input.
+
+175
+00:13:02,142 --> 00:13:06,235
+The paper adds a positional encoding to each embedding:
+
+176
+00:13:06,235 --> 00:13:09,442
+another vector of 512 numbers.
+
+177
+00:13:09,722 --> 00:13:11,861
+It is built from sines and cosines:
+
+178
+00:13:11,861 --> 00:13:20,690
+PE(pos, 2i) = sin(pos / 10000^(2i / d_model)),
+
+179
+00:13:20,690 --> 00:13:23,043
+and the odd dimensions use the cosine.
+
+180
+00:13:23,323 --> 00:13:26,408
+The encoding is added, not appended:
+
+181
+00:13:26,408 --> 00:13:30,787
+position and meaning share the same 512 numbers.
+
+182
+00:13:31,067 --> 00:13:35,087
+Each pair of dimensions is a wave with its own frequency.
+
+183
+00:13:35,087 --> 00:13:40,598
+The first pairs change quickly from word to word; the last ones barely change.
+
+184
+00:13:40,878 --> 00:13:47,461
+The wavelengths grow geometrically, from 2π up to nearly 10,000 · 2π.
+
+185
+00:13:47,741 --> 00:13:51,906
+Drawn as an image, with positions down and dimensions across,
+
+186
+00:13:51,906 --> 00:13:54,508
+every row is a different fingerprint.
+
+187
+00:13:55,438 --> 00:13:56,643
+Why waves?
+
+188
+00:13:56,643 --> 00:14:01,827
+Take one pair of dimensions: a sine and a cosine of the same frequency.
+
+189
+00:14:01,827 --> 00:14:07,021
+Moving k positions forward rotates that pair by a fixed angle.
+
+190
+00:14:07,951 --> 00:14:14,748
+So the encoding of position pos + k is a linear function of the encoding of pos,
+
+191
+00:14:14,748 --> 00:14:17,679
+the same function for every pos.
+
+192
+00:14:17,959 --> 00:14:23,108
+The authors hoped this would let the model attend by relative position easily.
+
+193
+00:14:23,388 --> 00:14:26,803
+They also tried learned position embeddings instead.
+
+194
+00:14:26,803 --> 00:14:35,037
+Table 3, row E: 25.7 BLEU against 25.8. Nearly identical.
+
+195
+00:14:35,317 --> 00:14:37,166
+They kept the sinusoids,
+
+196
+00:14:37,166 --> 00:14:42,045
+because they might extend to sentences longer than any seen in training.
+
+197
+00:14:47,475 --> 00:14:50,140
+Now the other half: the decoder.
+
+198
+00:14:50,140 --> 00:14:53,532
+It writes the German sentence, one token at a time.
+
+199
+00:14:53,812 --> 00:14:56,069
+It is also a stack of 6 layers,
+
+200
+00:14:56,069 --> 00:15:01,132
+with the same two sub-layers as the encoder, and a third one between them.
+
+201
+00:15:01,412 --> 00:15:07,037
+Its input is the output sentence so far, shifted right by one position:
+
+202
+00:15:07,037 --> 00:15:11,035
+a start token, then die, Katze, setzte.
+
+203
+00:15:11,315 --> 00:15:13,545
+Position i must predict word i.
+
+204
+00:15:13,545 --> 00:15:19,385
+It may look at the words before it, but never at the word it is trying to predict, or beyond.
+
+205
+00:15:19,665 --> 00:15:22,750
+That is enforced by a mask, inside attention.
+
+206
+00:15:22,750 --> 00:15:28,616
+Before the softmax, every score above the diagonal is set to minus infinity.
+
+207
+00:15:29,546 --> 00:15:32,474
+Here is our worked example again, with the mask.
+
+208
+00:15:32,474 --> 00:15:37,300
+After the softmax, those entries become exactly 0.
+
+209
+00:15:38,230 --> 00:15:43,132
+The first position can only see itself, so its weight is 1.
+
+210
+00:15:43,132 --> 00:15:45,527
+And cat, which looked at sat before,
+
+211
+00:15:45,527 --> 00:15:49,051
+can no longer see it, and turns to the instead.
+
+212
+00:15:49,331 --> 00:15:51,929
+The mask is what makes training fast.
+
+213
+00:15:51,929 --> 00:15:55,140
+The whole target sentence is fed in at once,
+
+214
+00:15:55,140 --> 00:15:59,758
+and every position is trained in parallel, in a single pass,
+
+215
+00:15:59,758 --> 00:16:02,848
+without any position seeing its own answer.
+
+216
+00:16:03,128 --> 00:16:08,750
+Only when the trained model writes a translation does it go one token at a time.
+
+217
+00:16:09,030 --> 00:16:11,958
+The third sub-layer connects the two halves:
+
+218
+00:16:11,958 --> 00:16:16,048
+encoder-decoder attention, also called cross-attention.
+
+219
+00:16:16,328 --> 00:16:18,427
+Its queries come from the decoder.
+
+220
+00:16:18,427 --> 00:16:22,937
+Its keys and values come from the encoder's output, the memory.
+
+221
+00:16:23,217 --> 00:16:28,116
+So each German position can search the whole English sentence for what it needs.
+
+222
+00:16:28,396 --> 00:16:32,456
+So a decoder layer has three sub-layers, in order:
+
+223
+00:16:32,456 --> 00:16:35,245
+masked self-attention over the German so far,
+
+224
+00:16:35,245 --> 00:16:37,351
+cross-attention over the English,
+
+225
+00:16:37,351 --> 00:16:39,216
+and the feed-forward network.
+
+226
+00:16:39,496 --> 00:16:44,779
+In our toy example, the position that must produce Katze attends most to cat,
+
+227
+00:16:44,779 --> 00:16:47,043
+setzte attends to sat,
+
+228
+00:16:47,043 --> 00:16:48,514
+and sich to down.
+
+229
+00:16:49,444 --> 00:16:53,582
+Every decoder position can look at every input word:
+
+230
+00:16:53,582 --> 00:16:58,803
+exactly what the 2014 attention did, now without recurrence.
+
+231
+00:16:59,083 --> 00:17:07,103
+At the top of the decoder, a linear layer turns each 512-number vector into 37,000 scores,
+
+232
+00:17:07,103 --> 00:17:09,340
+one per token in the vocabulary,
+
+233
+00:17:09,340 --> 00:17:12,850
+and a softmax turns them into probabilities.
+
+234
+00:17:13,130 --> 00:17:16,782
+The output is [m × 37,000]:
+
+235
+00:17:16,782 --> 00:17:21,819
+a probability for every possible next token, at every position.
+
+236
+00:17:22,099 --> 00:17:26,829
+One more economy: the same weight matrix is used three times:
+
+237
+00:17:26,829 --> 00:17:31,682
+for the input embedding, the output embedding, and this final linear layer.
+
+238
+00:17:31,962 --> 00:17:36,206
+When translating, the model chooses tokens with beam search:
+
+239
+00:17:36,206 --> 00:17:39,771
+it keeps the 4 best partial translations at each step,
+
+240
+00:17:39,771 --> 00:17:44,308
+with a length penalty α of 0.6.
+
+241
+00:17:49,738 --> 00:17:51,124
+How was it trained?
+
+242
+00:17:51,404 --> 00:17:58,950
+For English to German: the WMT 2014 data, about 4.5 million sentence pairs.
+
+243
+00:17:58,950 --> 00:18:03,198
+For English to French: 36 million sentences.
+
+244
+00:18:03,478 --> 00:18:06,748
+Sentence pairs of similar length were batched together,
+
+245
+00:18:06,748 --> 00:18:12,482
+about 25,000 source tokens and 25,000 target tokens per batch.
+
+246
+00:18:12,762 --> 00:18:18,108
+All of it ran on one machine with 8 NVIDIA P100 GPUs.
+
+247
+00:18:18,388 --> 00:18:22,487
+The base model took about 0.4 seconds per step:
+
+248
+00:18:22,487 --> 00:18:25,735
+100,000 steps, about 12 hours.
+
+249
+00:18:26,015 --> 00:18:28,995
+The big model took 1.0 seconds per step:
+
+250
+00:18:28,995 --> 00:18:32,414
+300,000 steps, 3.5 days.
+
+251
+00:18:32,694 --> 00:18:41,935
+The optimizer was Adam, with β₁ = 0.9, β₂ = 0.98 and ε = 10⁻⁹.
+
+252
+00:18:42,215 --> 00:18:47,129
+The learning rate follows a schedule, equation 3 in the paper:
+
+253
+00:18:47,129 --> 00:18:51,708
+it rises in a straight line for the first 4,000 steps, the warm-up,
+
+254
+00:18:51,708 --> 00:18:55,285
+then falls with the inverse square root of the step number.
+
+255
+00:18:56,215 --> 00:19:01,232
+For the base model it peaks near 0.0007.
+
+256
+00:19:01,512 --> 00:19:03,743
+A common explanation for the warm-up:
+
+257
+00:19:03,743 --> 00:19:08,164
+early on, the weights are random and Adam's estimates are noisy,
+
+258
+00:19:08,164 --> 00:19:10,608
+so the first steps should be small.
+
+259
+00:19:10,888 --> 00:19:13,211
+Two kinds of regularization.
+
+260
+00:19:13,211 --> 00:19:18,448
+First, dropout of 0.1 on every sub-layer's output,
+
+261
+00:19:18,448 --> 00:19:22,116
+and on the sums of embeddings and positional encodings.
+
+262
+00:19:22,396 --> 00:19:26,074
+Second, label smoothing of 0.1.
+
+263
+00:19:26,074 --> 00:19:30,614
+Instead of a target of 1 on the right token and 0 everywhere else,
+
+264
+00:19:30,614 --> 00:19:34,587
+the model trains toward about 0.9 on the right token,
+
+265
+00:19:34,587 --> 00:19:37,058
+with the rest spread over the others.
+
+266
+00:19:37,988 --> 00:19:40,837
+That makes the model less sure of itself.
+
+267
+00:19:40,837 --> 00:19:46,085
+The paper notes it hurts perplexity, but improves accuracy and BLEU.
+
+268
+00:19:46,365 --> 00:19:51,122
+Finally, the weights of the last 5 checkpoints were averaged for the base model,
+
+269
+00:19:51,122 --> 00:19:53,343
+and the last 20 for the big one.
+
+270
+00:19:58,773 --> 00:20:02,556
+Section 4 of the paper asks: why self-attention?
+
+271
+00:20:02,556 --> 00:20:06,408
+Table 1 compares three kinds of layer.
+
+272
+00:20:06,688 --> 00:20:08,879
+First, the work per layer.
+
+273
+00:20:08,879 --> 00:20:14,656
+Self-attention compares every pair of positions: n² · d.
+
+274
+00:20:14,656 --> 00:20:22,272
+A recurrent layer multiplies every position by a d by d matrix: n · d².
+
+275
+00:20:23,202 --> 00:20:28,906
+Self-attention is cheaper whenever the sentence length n is smaller than the width d,
+
+276
+00:20:28,906 --> 00:20:33,114
+and with d at 512, it usually is.
+
+277
+00:20:33,394 --> 00:20:39,950
+For a sentence of 50 tokens: 1.28 million against 13.1 million.
+
+278
+00:20:40,230 --> 00:20:43,382
+Second, the number of sequential steps:
+
+279
+00:20:43,382 --> 00:20:47,629
+a constant for self-attention, n for a recurrent layer.
+
+280
+00:20:47,909 --> 00:20:51,337
+Third, the path between any two positions:
+
+281
+00:20:51,337 --> 00:20:55,811
+one step in self-attention, n steps along a recurrent chain,
+
+282
+00:20:55,811 --> 00:21:00,282
+and a logarithm of n through a stack of dilated convolutions.
+
+283
+00:21:01,212 --> 00:21:05,387
+Short paths make long-range dependencies easier to learn.
+
+284
+00:21:05,667 --> 00:21:07,753
+The price is the n squared.
+
+285
+00:21:07,753 --> 00:21:13,766
+For very long inputs, the paper suggests restricting attention to a neighborhood,
+
+286
+00:21:13,766 --> 00:21:15,961
+and leaves that for future work.
+
+287
+00:21:16,241 --> 00:21:21,235
+And as a side benefit, the paper notes, attention can be inspected:
+
+288
+00:21:21,235 --> 00:21:23,771
+you can see what each head is looking at.
+
+289
+00:21:24,051 --> 00:21:29,137
+For ordinary sentences, then, self-attention is cheaper per layer,
+
+290
+00:21:29,137 --> 00:21:32,779
+fully parallel, and has the shortest paths.
+
+291
+00:21:38,209 --> 00:21:40,687
+Now the results, in Table 2.
+
+292
+00:21:40,967 --> 00:21:46,000
+English to German: the big Transformer scored 28.4 BLEU,
+
+293
+00:21:46,000 --> 00:21:51,340
+more than 2.0 BLEU above the best previous results, ensembles included.
+
+294
+00:21:51,620 --> 00:21:58,506
+The best earlier system, an ensemble of convolutional models, had 26.36.
+
+295
+00:21:58,786 --> 00:22:05,250
+Even the base model, at 27.3, beat every earlier model and ensemble.
+
+296
+00:22:05,530 --> 00:22:11,364
+English to French: 41.8, a new best score for a single model.
+
+297
+00:22:11,644 --> 00:22:12,848
+And the cost.
+
+298
+00:22:12,848 --> 00:22:20,690
+The paper estimates training compute as time, times the number of GPUs, times each GPU's speed:
+
+299
+00:22:20,690 --> 00:22:27,714
+3.3 × 10¹⁸ operations for the base model, and 2.3 × 10¹⁹ for the big one.
+
+300
+00:22:28,644 --> 00:22:33,479
+The strongest ensembles before it had used up to about 10²¹.
+
+301
+00:22:33,479 --> 00:22:37,069
+The Transformer did better, for a fraction of the cost.
+
+302
+00:22:37,349 --> 00:22:41,290
+Table 3 changes the base model one piece at a time.
+
+303
+00:22:41,290 --> 00:22:42,882
+Bigger models are better,
+
+304
+00:22:42,882 --> 00:22:45,382
+dropout matters a great deal,
+
+305
+00:22:45,382 --> 00:22:48,998
+and shrinking the key size dₖ hurts.
+
+306
+00:22:49,278 --> 00:22:54,114
+The base model has 65 million parameters, by the paper's count.
+
+307
+00:22:54,114 --> 00:23:01,995
+Counting from its sizes, with a 37,000-token vocabulary, we get 63.1 million;
+
+308
+00:23:01,995 --> 00:23:06,048
+the exact vocabulary and bookkeeping make the difference.
+
+309
+00:23:06,048 --> 00:23:11,821
+For the big model: 213 million in the paper, 214 million by our count.
+
+310
+00:23:12,101 --> 00:23:16,306
+Table 4 applies the same architecture, with 4 layers,
+
+311
+00:23:16,306 --> 00:23:19,911
+to a different task: parsing English sentences.
+
+312
+00:23:19,911 --> 00:23:27,503
+It scores 91.3 trained on 40,000 sentences, and 92.7 with extra data,
+
+313
+00:23:27,503 --> 00:23:31,711
+as good as or better than most specialized parsers of the time.
+
+314
+00:23:31,991 --> 00:23:35,771
+And the appendix shows what the heads actually learned.
+
+315
+00:23:36,051 --> 00:23:40,150
+In layer 5 of 6, many heads link the verb making
+
+316
+00:23:40,150 --> 00:23:42,624
+to the distant words more difficult,
+
+317
+00:23:42,624 --> 00:23:45,779
+completing the phrase making it more difficult.
+
+318
+00:23:46,709 --> 00:23:49,677
+Two other heads resolve the pronoun its,
+
+319
+00:23:49,677 --> 00:23:53,042
+pointing it back to Law, and to application.
+
+320
+00:23:53,972 --> 00:23:56,624
+Different heads learned different jobs.
+
+321
+00:23:56,624 --> 00:23:59,661
+That is multi-head attention, in a picture.
+
+322
+00:24:05,091 --> 00:24:07,203
+The paper ends with plans:
+
+323
+00:24:07,203 --> 00:24:11,177
+to apply attention to images, audio and video,
+
+324
+00:24:11,177 --> 00:24:13,990
+and to make generation less sequential.
+
+325
+00:24:14,270 --> 00:24:16,945
+What happened next took the Transformer apart.
+
+326
+00:24:17,225 --> 00:24:23,377
+In 2018, the GPT models kept only the decoder, with its mask,
+
+327
+00:24:23,377 --> 00:24:26,756
+trained to predict the next word of ordinary text.
+
+328
+00:24:27,036 --> 00:24:30,237
+The same year, BERT kept only the encoder.
+
+329
+00:24:30,517 --> 00:24:37,285
+In 2020, the Vision Transformer cut images into patches and fed them in as tokens.
+
+330
+00:24:37,565 --> 00:24:42,453
+Later models also moved the layer normalization before each sub-layer,
+
+331
+00:24:42,453 --> 00:24:44,966
+and changed how positions are encoded.
+
+332
+00:24:44,966 --> 00:24:47,963
+But the block you have seen today is still there.
+
+333
+00:24:48,243 --> 00:24:54,027
+Attention, a small feed-forward network, residual connections and normalization,
+
+334
+00:24:54,027 --> 00:24:55,958
+stacked many times.
+
+335
+00:24:56,888 --> 00:25:01,987
+The paper lists its eight authors as equal contributors, in random order:
+
+336
+00:25:01,987 --> 00:25:04,869
+Ashish Vaswani, Noam Shazeer,
+
+337
+00:25:04,869 --> 00:25:07,592
+Niki Parmar, Jakob Uszkoreit,
+
+338
+00:25:07,592 --> 00:25:10,171
+Llion Jones, Aidan Gomez,
+
+339
+00:25:10,171 --> 00:25:13,432
+Łukasz Kaiser and Illia Polosukhin.
+
+340
+00:25:14,362 --> 00:25:15,750
+Fifteen pages,
+
+341
+00:25:15,750 --> 00:25:18,787
+and the field has been building on them ever since.
+
+342
+00:25:19,067 --> 00:25:22,650
+And it all began as a better way to translate a sentence.
+
+343
+00:25:26,580 --> 00:25:29,992
+This video was created by Uio and Claude.
+
+344
+00:25:30,272 --> 00:25:33,474
+If you enjoyed it, please consider subscribing.
