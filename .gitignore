@@ -35,3 +35,6 @@ desktop.ini
 .idea/
 __pycache__/
 *.pyc
+
+# reference papers for upcoming films: kept locally, not redistributed
+papers/
