@@ -1,0 +1,37 @@
+#!/usr/bin/env sh
+# Builds "The Long Fire" from source.
+#   ./build.sh                 everything, in order  -> out/the_long_fire.mp4
+#   ./build.sh music           one step only (assets, tts, music, mix, render, mux)
+#   ./build.sh --from music    this step and every step after it
+#   WORKERS=4 ./build.sh       fewer render workers on a smaller machine
+set -e
+cd "$(dirname "$0")"
+WORKERS="${WORKERS:-6}"
+STEPS="assets tts music mix render mux"
+
+run_step() {
+  echo "== $1"
+  case "$1" in
+    assets) python tools/fetch_assets.py ;;
+    tts)    python tools/tts.py ;;
+    music)  python tools/music.py ;;
+    mix)    python tools/mix.py ;;
+    render) node tools/render.mjs video --workers "$WORKERS" ;;
+    mux)    python tools/mix.py --mux ;;
+    *) echo "unknown step: $1 (use one of: $STEPS)"; exit 1 ;;
+  esac
+}
+
+for tool in python node ffmpeg; do command -v "$tool" >/dev/null 2>&1 || { echo "$tool is not on the PATH (see README.md)"; exit 1; }; done
+[ -d node_modules ] || npm install
+
+if [ "$1" = "--from" ]; then
+  on=0
+  for s in $STEPS; do [ "$s" = "$2" ] && on=1; [ $on = 1 ] && run_step "$s"; done
+  [ $on = 1 ] || { echo "unknown step: $2"; exit 1; }
+elif [ -n "$1" ]; then
+  run_step "$1"
+else
+  for s in $STEPS; do run_step "$s"; done
+fi
+[ -f out/the_long_fire.mp4 ] && echo "-> out/the_long_fire.mp4"
