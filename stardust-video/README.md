@@ -225,10 +225,6 @@ out/                 deliverables
 * **Colour.** Chrome captures full-range JPEG frames. The encoder converts them to BT.709 TV range and writes the colour tags into the bitstream.
 * **Voice licensing.** The narration uses Microsoft's online neural TTS through `edge-tts`. Review Microsoft's terms before distributing the video commercially. The music, visuals and code are original to this project.
 
----
-
-This video was created by Uio and Claude.
-
 ## License
 
 Created by Uio and Claude. The code is under the [MIT License](../LICENSE); the film, its narration, subtitles and music are under [CC BY-NC 4.0](../LICENSE-CONTENT.md). Fonts and the narration voice keep their own licenses (see [LICENSE-CONTENT.md](../LICENSE-CONTENT.md)).
