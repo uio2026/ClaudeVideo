@@ -1,4 +1,4 @@
-/* Scenes: X Keeping Secrets, outro. */
+/* Scenes: X Keeping Secrets, outro, end card. */
 'use strict';
 
 // elliptic curve y^2 = x^3 - x + 1 over the reals and over F_97
@@ -261,6 +261,54 @@ SCENES.outro = {
         text(ctx, 'Narration: neural text-to-speech  ·  Music: an original score generated in code  ·  Visuals: generated in code', 960, 900, { size: 20, font: F.sans, weight: 300, color: 'rgba(240,235,255,0.7)', alpha: cr, ls: 0.6 });
         text(ctx, '旁白：神经网络语音合成  ·  音乐：代码生成的原创配乐  ·  画面：代码生成', 960, 936, { size: 18, font: F.zhSans, color: 'rgba(255,217,143,0.65)', alpha: cr, ls: 1 });
       }
+    }
+  },
+};
+
+// ================================================================== END CARD
+// "This video was created by Uio and Claude. If you enjoyed it, please consider subscribing."
+// The closing kaleidoscope keeps turning, dimmed, behind the credit and a subscribe button.
+SCENES.end = {
+  draw(ctx, S) {
+    const t = S.t, L = (i, w, k) => S.w(i, w, k);
+    const tUio = L(0, 'uio'), tClaude = L(0, 'claude');
+    const tEnj = L(1, 'enjoyed'), tSub = L(1, 'subscribing');
+    const outro = TIMELINE.scenes.find(sc => sc.id === 'outro');
+    const tt = t + S.start - (outro ? outro.start : S.start);       // the outro's clock, so the pattern keeps turning
+    kaleido(ctx, S, { cx: 960, cy: 480, R: 1250, N: 12, zoom: 1.8, mode: 1, hue: 0.45 + tt * 0.008,
+      kc: [0.7 + 0.03 * Math.sin(tt * 0.2), 0.75 + 0.03 * Math.cos(tt * 0.16)], twist: tt * 0.02,
+      bright: lerp(0.6, 0.3, S.io(0, 1.4)) * (1 - 0.6 * S.p(S.dur - 1.6, S.dur)), alpha: 1 });
+    ctx.save(); ctx.fillStyle = 'rgba(8,5,22,0.45)'; ctx.fillRect(0, 0, 1920, 1080); ctx.restore();
+    // created by Uio & Claude
+    text(ctx, 'CREATED BY · 创作', 960, 330, { size: 20, font: F.sans, weight: 600, color: C.cyan, alpha: S.o(0.1, 0.9), ls: 6 });
+    const nf = { size: 92, font: F.serif, weight: 500 }, af = { size: 62, font: F.serif, italic: true };
+    const w1 = measure(ctx, 'Uio', nf), w2 = measure(ctx, ' & ', af), w3 = measure(ctx, 'Claude', nf);
+    const x0 = 960 - (w1 + w2 + w3) / 2;
+    text(ctx, 'Uio', x0, 420, { ...nf, align: 'left', color: '#fbf7ff', alpha: S.o(tUio - 0.3, tUio + 0.4), glow: 24, glowColor: C.violet });
+    text(ctx, '&', x0 + w1 + w2 / 2, 424, { ...af, color: C.gold2, alpha: S.o(tUio, tClaude) });
+    text(ctx, 'Claude', x0 + w1 + w2, 420, { ...nf, align: 'left', color: '#fbf7ff', alpha: S.o(tClaude - 0.3, tClaude + 0.4), glow: 24, glowColor: C.violet });
+    text(ctx, '由 Uio 与 Claude 创作', 960, 500, { size: 26, font: F.zhSerif, color: C.gold2, alpha: S.o(tClaude, tClaude + 0.6) });
+    // subscribe button, pressed on "subscribing"
+    const sA = S.o(tEnj - 0.3, tEnj + 0.4);
+    if (sA > 0) {
+      const bw = 470, bh = 84, bx = 960 - bw / 2, by = 620;
+      const press = S.p(tSub - 0.1, tSub + 0.15) * (1 - S.p(tSub + 0.15, tSub + 0.45));
+      const on = S.o(tSub, tSub + 0.3);
+      ctx.save(); ctx.globalAlpha = sA;
+      ctx.translate(960, by + bh / 2); ctx.scale(1 - 0.05 * press, 1 - 0.05 * press); ctx.translate(-960, -(by + bh / 2));
+      ctx.shadowColor = mixHex(C.violet, C.cyan, on); ctx.shadowBlur = 30 + 30 * on;
+      const g = ctx.createLinearGradient(bx, by, bx + bw, by + bh);
+      g.addColorStop(0, mixHex('#2c2458', '#9a7bff', on)); g.addColorStop(1, mixHex('#1c1a44', '#2ec5f0', on));
+      ctx.fillStyle = g; ctx.beginPath(); roundRect(ctx, bx, by, bw, bh, bh / 2); ctx.fill();
+      ctx.shadowBlur = 0; ctx.strokeStyle = 'rgba(200,235,255,0.7)'; ctx.lineWidth = 1.5; ctx.beginPath(); roundRect(ctx, bx, by, bw, bh, bh / 2); ctx.stroke();
+      ctx.restore();
+      // a little bell that rings when the button is pressed
+      const bxl = bx + 58, byl = by + bh / 2, ring = Math.sin(t * 18) * 0.25 * on * Math.exp(-Math.max(0, t - tSub) * 1.5);
+      ctx.save(); ctx.globalAlpha = sA; ctx.translate(bxl, byl - 4); ctx.rotate(ring);
+      ctx.fillStyle = '#f4f0ff'; ctx.beginPath(); ctx.moveTo(-14, 10); ctx.quadraticCurveTo(-14, -16, 0, -16); ctx.quadraticCurveTo(14, -16, 14, 10); ctx.lineTo(18, 14); ctx.lineTo(-18, 14); ctx.closePath(); ctx.fill();
+      ctx.beginPath(); ctx.arc(0, 18, 4, 0, TAU); ctx.fill(); ctx.restore();
+      text(ctx, on > 0.5 ? 'Subscribed · 已订阅' : 'Subscribe · 订阅', 960 + 28, by + bh / 2 + 1, { size: 32, font: F.sans, weight: 600, color: '#ffffff', alpha: sA });
+      text(ctx, 'Thank you for watching · 感谢观看', 960, 790, { size: 22, font: F.sans, weight: 300, color: 'rgba(240,235,255,0.75)', alpha: S.o(tSub + 0.4, tSub + 1.2), ls: 1 });
     }
   },
 };

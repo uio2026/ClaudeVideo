@@ -232,6 +232,7 @@ const TINT = {
   cyclic: ['#7a4a0d', '#6b1d3b', '#3b2a7a'], iso: ['#0d6b4f', '#1d4a7a', '#3b6b1d'], galois: ['#7a1d2a', '#4a0d5a', '#7a4a1d'],
   fields: ['#1d4a8a', '#0d6b7a', '#4a1d7a'], nature: ['#0d6b5a', '#7a5a0d', '#0d3b7a'], cube: ['#7a2a1d', '#1d5a3b', '#1d2a7a'],
   monster: ['#4a0d7a', '#7a3b0d', '#1d0d5a'], secrets: ['#0d7a4a', '#0d4a7a', '#3b0d7a'], outro: ['#3b1d7a', '#7a1d5e', '#0d4f7a'],
+  end: ['#3b1d7a', '#7a1d5e', '#0d4f7a'],
 };
 const BG = (() => {
   const r = mulberry(11);

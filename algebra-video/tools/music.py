@@ -80,6 +80,8 @@ K0 = int(np.floor(-TITLE_HIT / BEAT))
 
 SECTIONS = [(K0, "intro"), (0, "title")]
 for sc in scenes[1:]:
+    if sc["id"] == "end":                              # the end card sits under the final chord's tail
+        continue
     SECTIONS.append((int(round((sc["start"] + 0.3 - TITLE_HIT) / BEAT)), sc["id"]))
 SECTIONS.append((NB, "final"))
 print(f"tempo {BPM:.2f} BPM, {NB} beats from title hit {TITLE_HIT:.2f}s to final {FINAL_HIT:.2f}s")
@@ -347,8 +349,8 @@ DROPS = {k0 - 1 for k0, _ in SECTIONS[2:]}            # drums breathe on the bea
 events = []                                            # (k_beat_start, section, bar_index_in_section, chord)
 for i, (k0, sid) in enumerate(SECTIONS):
     k1 = SECTIONS[i + 1][0] if i + 1 < len(SECTIONS) else NB + 4
-    if sid == "final":
-        k1 = NB + 8
+    if sid == "final":                                 # hold the final chord until the film ends (under the end card)
+        k1 = max(NB + 8, int(np.ceil((VDUR - TITLE_HIT) / BEAT)))
     prog = CFG[sid]["prog"]
     if sid == "outro":                                 # cadence into the final chord
         nbar = (k1 - k0 + 3) // 4
@@ -373,9 +375,11 @@ for kb, ke, sid, j, ch in events:
     # ---- pad
     lvl = cfg["pad"] * (0.55 if sid == "intro" and t0 < 3 else 1.0)
     cut = cfg["cut"] + (1500 * outro_build if sid == "outro" else 0)
-    put(t0, pad_chord(ch, length if sid != "final" else 7.0, cut, lvl), 0, 1.0, 0.55)
-    if sid == "final":
+    if sid == "final":                                 # one long chord that rings on under the end card
+        if j == 0:
+            put(t0, pad_chord(ch, max(7.0, VDUR - t0), cut, lvl), 0, 1.0, 0.55)
         continue
+    put(t0, pad_chord(ch, length, cut, lvl), 0, 1.0, 0.55)
     # ---- bass
     bm = bass_midi(ch)
     if cfg["bass"] == "long":
@@ -523,7 +527,8 @@ mix *= g
 
 # ------------------------------------------------------------------ master
 fade_in = np.minimum(1, np.arange(N) / (1.5 * SR))
-mix *= fade_in
+fade_out = np.clip((VDUR - 0.2 - np.arange(N) / SR) / 3.5, 0, 1)   # fade with the picture at the very end
+mix *= fade_in * fade_out
 peak = np.max(np.abs(mix))
 mix = np.tanh(mix / peak * 1.1) / np.tanh(1.1) * 0.89
 wavfile.write(os.path.join(BUILD, "music.wav"), SR, mix.T.astype(np.float32))
