@@ -121,6 +121,12 @@ if (mode === 'snap') {
   const probe = await openPage(port);
   const dur = await probe.page.evaluate(() => window.DURATION);
   await probe.browser.close();
+  // the paper's figures live in build/paper (never committed): refuse to render a film with blank figure cards
+  const missing = probe.errors.filter(e => e.includes('missing paper figure'));
+  if (missing.length) {
+    console.error('FAIL ' + missing.join('; ') + '\n     the paper\'s figures are not in build/paper: run the fetch step first (build.ps1 -Step fetch)');
+    process.exit(1);
+  }
   const from = parseFloat(opt('from', '0')), to = parseFloat(opt('to', String(dur)));
   const f0 = Math.round(from * fps), f1 = Math.round(to * fps);
   const total = f1 - f0;
