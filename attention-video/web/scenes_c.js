@@ -276,7 +276,8 @@ SCENES.after = {
         const x = i < 4 ? 640 : 1280, y = 330 + (i % 4) * 90, a = na * vis(S, [7, cues[i], 0, -0.3]);
         text(ctx, `${f} ${l}`, x, y, { size: 40, font: F.serif, weight: 500, color: C.white, alpha: a });
       });
-      text(ctx, 'equal contribution · listing order is random  ·  同等贡献 · 排名随机', 960, 740, { size: 24, font: F.sans, color: C.gold2, alpha: na * vis(S, [7, 'random']) });
+      text(ctx, 'the eight authors  ·  八位作者', 960, 240, { size: 26, font: F.sans, weight: 600, color: C.gold, ls: 3, alpha: na });
+      text(ctx, 'equal contribution · listing order is random  ·  同等贡献 · 排名随机', 960, 740, { size: 24, font: F.sans, color: C.gold2, alpha: na * vis(S, [7, 'contributors']) });
     }
     // fifteen pages; a sentence translated
     const fa = vis(S, 8, 9);

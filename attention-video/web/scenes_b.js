@@ -12,7 +12,7 @@ defs([
   ['h-mh', R`\mathrm{MultiHead}(Q,K,V)=\mathrm{Concat}(\mathrm{head}_1,\dots,\mathrm{head}_8)\,W_O`, 40, C.white],
 ]);
 const HEADPAT = HEADC.map((_, k) => { const r = mulberry(40 + k); return Array.from({ length: 6 }, () => SOFT(Array.from({ length: 6 }, () => gauss(r) * 2.2))); });
-const RELS = [['subject', C.azure, 2, 1], ['verb', C.lime, 1, 2], ['neighbor', C.magenta, 0, 1]];
+const RELS = [['subject', C.azure, 2, 1], ['verb', C.lime, 3, 2], ['neighbor', C.magenta, 0, 1]];   // sat->cat, down->sat, the->cat
 SCENES.heads = {
   draw(ctx, S) {
     const t = S.t;
