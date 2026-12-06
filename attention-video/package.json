@@ -1,0 +1,19 @@
+{
+  "name": "attention-video",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Attention Is All You Need, Explained: a code-generated film taking the Transformer apart layer by layer for engineers, with every number checked against the paper; bilingual subtitles, a male neural narrator and an original score",
+  "license": "MIT",
+  "scripts": {
+    "fetch": "python tools/fetch_paper.py",
+    "verify": "python tools/verify.py",
+    "snap": "node tools/render.mjs snap",
+    "render": "node tools/render.mjs video"
+  },
+  "dependencies": {
+    "@fontsource/cormorant-garamond": "^5.3.0",
+    "@fontsource/inter": "^5.3.0",
+    "katex": "^0.19.1",
+    "puppeteer-core": "^26.0.0"
+  }
+}
