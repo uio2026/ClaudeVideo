@@ -1,0 +1,37 @@
+html, body { margin: 0; padding: 0; background: #000; overflow: hidden; }
+#stage {
+  position: absolute; left: 0; top: 0; width: 1920px; height: 1080px;
+  transform-origin: 0 0; overflow: hidden; background: #05040d;
+}
+#stage canvas { position: absolute; left: 0; top: 0; }
+#tex-layer { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; pointer-events: none; }
+.tex {
+  position: absolute; left: 0; top: 0; white-space: nowrap; display: none;
+  color: #f3f1fb; will-change: transform, opacity;
+}
+.tex .katex { font-size: 1em; }
+.tex .katex-display { margin: 0; }
+
+#subs {
+  position: absolute; left: 0; right: 0; bottom: 44px; text-align: center; pointer-events: none;
+}
+#subs .en {
+  font-family: Inter, "Noto Sans SC", sans-serif; font-weight: 500; font-size: 34px; line-height: 1.25;
+  color: #f7f6fc; letter-spacing: 0.2px;
+  text-shadow: 0 0 6px rgba(0,0,0,0.95), 0 2px 14px rgba(0,0,0,0.9), 0 0 30px rgba(0,0,0,0.6);
+  max-width: 1640px; margin: 0 auto;
+}
+#subs .zh {
+  font-family: "Noto Sans SC", "Microsoft YaHei", sans-serif; font-weight: 500; font-size: 31px; line-height: 1.35;
+  color: #ffd98f; margin-top: 8px; letter-spacing: 1.5px;
+  text-shadow: 0 0 6px rgba(0,0,0,0.95), 0 2px 14px rgba(0,0,0,0.9), 0 0 30px rgba(0,0,0,0.6);
+  max-width: 1640px; margin-left: auto; margin-right: auto;
+}
+
+#controls {
+  position: fixed; left: 0; right: 0; bottom: 0; height: 44px; display: flex; gap: 12px; align-items: center;
+  padding: 0 16px; background: rgba(12,10,26,0.88); font: 14px Inter, sans-serif; color: #ccd;
+}
+#controls button { background: #262040; color: #fff; border: 1px solid #4a3f78; border-radius: 6px; padding: 6px 14px; cursor: pointer; }
+#controls input { flex: 1; }
+body.render #controls { display: none; }
