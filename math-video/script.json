@@ -1,0 +1,438 @@
+{
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-5%",
+  "gap": 0.6,
+  "scenes": [
+    {
+      "id": "intro",
+      "pre": 1.6,
+      "post": 4.2,
+      "lines": [
+        {
+          "en": "Before there were words for it, there was pattern.",
+          "zh": "在人类为它命名之前，图案早已存在。"
+        },
+        {
+          "en": "In the spirals of shells, in the orbits of planets, in the branching of rivers.",
+          "zh": "在贝壳的螺旋里，在行星的轨道上，在河流的分叉中。",
+          "gap": 0.8
+        },
+        {
+          "en": "To read these patterns, we invented a language. We call it mathematics.",
+          "zh": "为了读懂这些图案，我们发明了一种语言——我们称之为数学。"
+        }
+      ]
+    },
+    {
+      "id": "counting",
+      "pre": 1.4,
+      "post": 1.2,
+      "chapter": {
+        "num": "I",
+        "en": "Counting",
+        "zh": "计数"
+      },
+      "lines": [
+        {
+          "en": "It began with counting. Twenty thousand years ago, someone carved notches into a bone.",
+          "zh": "一切始于计数。两万年前，有人在一根骨头上刻下了道道刻痕。",
+          "tag": {
+            "en": "c. 20,000 BCE · Ishango Bone · Central Africa",
+            "zh": "约公元前20000年 · 伊尚戈骨 · 中非"
+          }
+        },
+        {
+          "en": "In Babylon, scribes pressed numbers into clay, and computed the square root of two to better than one part in a million.",
+          "zh": "在古巴比伦，书吏把数字压印在泥板上，算出的二的平方根，误差不到百万分之一。",
+          "tag": {
+            "en": "c. 1800 BCE · Tablet YBC 7289 · Babylon",
+            "zh": "约公元前1800年 · YBC 7289 泥板 · 巴比伦"
+          }
+        }
+      ]
+    },
+    {
+      "id": "greek",
+      "pre": 1.2,
+      "post": 1.0,
+      "chapter": {
+        "num": "II",
+        "en": "Proof",
+        "zh": "证明"
+      },
+      "lines": [
+        {
+          "en": "The Greeks asked a bolder question. Not just how much, but why.",
+          "zh": "古希腊人提出了更大胆的问题：不只是“有多少”，而是“为什么”。",
+          "tag": {
+            "en": "c. 500 BCE · Ancient Greece",
+            "zh": "约公元前500年 · 古希腊"
+          }
+        },
+        {
+          "en": "For every right triangle, a squared plus b squared equals c squared. True forever, everywhere.",
+          "zh": "对每一个直角三角形，a² + b² = c²。永远成立，处处成立。",
+          "tag": {
+            "en": "The Pythagorean Theorem",
+            "zh": "毕达哥拉斯定理 · 勾股定理"
+          },
+          "gap": 0.8
+        },
+        {
+          "en": "Euclid built all of geometry from five simple postulates. Proof was born.",
+          "zh": "欧几里得以五条简单的公设，构建起整座几何大厦。证明，由此诞生。",
+          "tag": {
+            "en": "c. 300 BCE · Euclid's Elements · Alexandria",
+            "zh": "约公元前300年 · 欧几里得《几何原本》· 亚历山大"
+          }
+        },
+        {
+          "en": "And Archimedes trapped pi between polygons of ninety-six sides.",
+          "say": "And Archimedes trapped pie between polygons of ninety-six sides.",
+          "zh": "阿基米德则用九十六边形，把圆周率 π 牢牢夹住。",
+          "tag": {
+            "en": "c. 250 BCE · Archimedes · Syracuse",
+            "zh": "约公元前250年 · 阿基米德 · 叙拉古"
+          }
+        }
+      ]
+    },
+    {
+      "id": "east",
+      "pre": 1.0,
+      "post": 1.0,
+      "chapter": {
+        "num": "III",
+        "en": "Zero & Algebra",
+        "zh": "零与代数"
+      },
+      "lines": [
+        {
+          "en": "In China, Zu Chongzhi pinned pi to seven decimal places, a record that stood for nearly a thousand years.",
+          "say": "In China, Zu Chongzhi pinned pie to seven decimal places, a record that stood for nearly a thousand years.",
+          "zh": "在中国，祖冲之把圆周率精确到小数点后七位，这一纪录保持了近千年。",
+          "tag": {
+            "en": "c. 480 CE · Zu Chongzhi · China",
+            "zh": "约公元480年 · 祖冲之 · 南北朝"
+          }
+        },
+        {
+          "en": "In India, mathematicians gave the world a radical idea: a number for nothing. Zero.",
+          "zh": "在印度，数学家们为世界带来了一个革命性的观念：用一个数来表示“无”——零。",
+          "tag": {
+            "en": "628 CE · Brahmagupta · India",
+            "zh": "公元628年 · 婆罗摩笈多 · 印度"
+          }
+        },
+        {
+          "en": "And in Baghdad, al-Khwarizmi wrote the book of al-jabr, giving us algebra, and the very word algorithm.",
+          "zh": "在巴格达，花拉子米写下《还原与对消》，带来了“代数”，也留下了“算法”一词。",
+          "tag": {
+            "en": "c. 820 CE · House of Wisdom · Baghdad",
+            "zh": "约公元820年 · 智慧宫 · 巴格达"
+          }
+        }
+      ]
+    },
+    {
+      "id": "calculus",
+      "pre": 1.0,
+      "post": 1.2,
+      "chapter": {
+        "num": "IV",
+        "en": "Change",
+        "zh": "变化"
+      },
+      "lines": [
+        {
+          "en": "In 1637, Descartes fused algebra and geometry. Every equation became a curve.",
+          "say": "In sixteen thirty-seven, Descartes fused algebra and geometry. Every equation became a curve.",
+          "zh": "1637年，笛卡尔将代数与几何融为一体，每一个方程都化作一条曲线。",
+          "tag": {
+            "en": "1637 · René Descartes · La Géométrie",
+            "zh": "1637年 · 笛卡尔《几何学》"
+          }
+        },
+        {
+          "en": "Then Newton and Leibniz invented calculus, the mathematics of change.",
+          "zh": "随后，牛顿与莱布尼茨发明了微积分——研究变化的数学。",
+          "tag": {
+            "en": "1660s – 1680s · Newton & Leibniz",
+            "zh": "17世纪60–80年代 · 牛顿与莱布尼茨"
+          }
+        },
+        {
+          "en": "The derivative captures a single instant. The integral sums up the infinite.",
+          "zh": "导数捕捉稍纵即逝的瞬间，积分累加无穷无尽的微小。"
+        },
+        {
+          "en": "With it, Newton showed that one law governs both the falling apple and the orbiting Moon.",
+          "zh": "借助它，牛顿证明了：苹果的坠落与月亮的运行，遵循着同一条定律。",
+          "tag": {
+            "en": "1687 · Principia Mathematica",
+            "zh": "1687年 · 《自然哲学的数学原理》"
+          }
+        }
+      ]
+    },
+    {
+      "id": "euler",
+      "pre": 1.0,
+      "post": 1.2,
+      "chapter": {
+        "num": "V",
+        "en": "Harmony",
+        "zh": "和谐"
+      },
+      "lines": [
+        {
+          "en": "Leonhard Euler wove five fundamental constants into a single, breathtaking equation.",
+          "say": "Leonhard Oiler wove five fundamental constants into a single, breathtaking equation.",
+          "zh": "欧拉将五个最基本的常数，编织进一个令人屏息的等式。",
+          "tag": {
+            "en": "1748 · Leonhard Euler",
+            "zh": "1748年 · 莱昂哈德·欧拉"
+          }
+        },
+        {
+          "en": "e to the i π, plus one, equals zero.",
+          "say": "e to the i pie... plus one... equals zero.",
+          "zh": "e 的 iπ 次方，加一，等于零。",
+          "gap": 1.5
+        },
+        {
+          "en": "Gauss found the bell curve hidden inside randomness.",
+          "zh": "高斯在随机之中，发现了隐藏的钟形曲线。",
+          "tag": {
+            "en": "1809 · Carl Friedrich Gauss",
+            "zh": "1809年 · 卡尔·弗里德里希·高斯"
+          },
+          "gap": 1.1
+        },
+        {
+          "en": "And Fourier showed that any wave is a sum of simple ones. Even a drawing can be traced by spinning circles.",
+          "zh": "傅里叶则揭示：任何波都是简单波的叠加。甚至一幅图画，也能由旋转的圆描绘出来。",
+          "tag": {
+            "en": "1822 · Joseph Fourier",
+            "zh": "1822年 · 约瑟夫·傅里叶"
+          }
+        }
+      ]
+    },
+    {
+      "id": "worlds",
+      "pre": 1.0,
+      "post": 1.0,
+      "chapter": {
+        "num": "VI",
+        "en": "New Worlds",
+        "zh": "新世界"
+      },
+      "lines": [
+        {
+          "en": "Then mathematicians dared to break Euclid's rules, and discovered curved worlds.",
+          "zh": "此后，数学家们敢于打破欧几里得的法则，发现了弯曲的世界。",
+          "tag": {
+            "en": "1830s · Lobachevsky & Bolyai",
+            "zh": "19世纪30年代 · 罗巴切夫斯基与鲍耶"
+          }
+        },
+        {
+          "en": "Riemann's geometry of curved space later became the stage for Einstein's gravity.",
+          "zh": "黎曼的弯曲空间几何，后来成为爱因斯坦引力理论的舞台。",
+          "tag": {
+            "en": "1854 · Bernhard Riemann  →  1915 · General Relativity",
+            "zh": "1854年 · 黎曼  →  1915年 · 广义相对论"
+          }
+        },
+        {
+          "en": "Galois uncovered the hidden symmetries of equations.",
+          "say": "Galwah uncovered the hidden symmetries of equations.",
+          "zh": "伽罗瓦揭开了方程中隐藏的对称。",
+          "tag": {
+            "en": "1832 · Évariste Galois",
+            "zh": "1832年 · 埃瓦里斯特·伽罗瓦"
+          },
+          "gap": 0.9
+        },
+        {
+          "en": "And Cantor proved that some infinities are larger than others.",
+          "zh": "康托尔则证明：有些无穷，比另一些更大。",
+          "tag": {
+            "en": "1874 – 1891 · Georg Cantor",
+            "zh": "1874–1891年 · 格奥尔格·康托尔"
+          }
+        }
+      ]
+    },
+    {
+      "id": "logic",
+      "pre": 1.0,
+      "post": 1.4,
+      "chapter": {
+        "num": "VII",
+        "en": "Logic & Chaos",
+        "zh": "逻辑与混沌"
+      },
+      "lines": [
+        {
+          "en": "In 1931, Kurt Gödel proved that any consistent system of axioms rich enough for arithmetic contains truths it cannot prove.",
+          "say": "In nineteen thirty-one, Kurt Gödel proved that any consistent system of axioms rich enough for arithmetic contains truths it cannot prove.",
+          "zh": "1931年，哥德尔证明：任何足以描述算术的自洽公理体系，都包含着它无法证明的真命题。",
+          "tag": {
+            "en": "1931 · Kurt Gödel",
+            "zh": "1931年 · 库尔特·哥德尔"
+          }
+        },
+        {
+          "en": "Alan Turing imagined a machine made of pure logic, the blueprint of every computer today.",
+          "zh": "艾伦·图灵构想出一台由纯粹逻辑构成的机器——今天每一台计算机的蓝图。",
+          "tag": {
+            "en": "1936 · Alan Turing",
+            "zh": "1936年 · 艾伦·图灵"
+          }
+        },
+        {
+          "en": "Edward Lorenz found chaos in the weather. The flap of a butterfly's wing can change the storm.",
+          "zh": "爱德华·洛伦兹在天气中发现了混沌：一只蝴蝶扇动翅膀，就可能改变一场风暴。",
+          "tag": {
+            "en": "1963 · Edward Lorenz",
+            "zh": "1963年 · 爱德华·洛伦兹"
+          }
+        },
+        {
+          "en": "And Benoit Mandelbrot revealed that one tiny formula, z squared plus c, holds infinite complexity.",
+          "say": "And Benwah Mandelbrot revealed that one tiny formula, z squared plus c, holds infinite complexity.",
+          "zh": "曼德博则揭示：一个小小的公式 z² + c，竟蕴含着无穷的复杂。",
+          "tag": {
+            "en": "1980 · Benoit Mandelbrot",
+            "zh": "1980年 · 本华·曼德博"
+          }
+        }
+      ]
+    },
+    {
+      "id": "frontiers",
+      "pre": 1.0,
+      "post": 1.2,
+      "chapter": {
+        "num": "VIII",
+        "en": "Frontiers",
+        "zh": "前沿"
+      },
+      "lines": [
+        {
+          "en": "Some puzzles take centuries. Fermat's Last Theorem waited more than three hundred and fifty years, until Andrew Wiles proved it in 1994.",
+          "say": "Some puzzles take centuries. Fermat's Last Theorem waited more than three hundred and fifty years, until Andrew Wiles proved it in nineteen ninety-four.",
+          "zh": "有些谜题需要几个世纪。费马大定理等待了三百五十多年，直到1994年才被安德鲁·怀尔斯证明。",
+          "tag": {
+            "en": "1637  →  1994 · Fermat's Last Theorem",
+            "zh": "1637  →  1994 · 费马大定理"
+          }
+        },
+        {
+          "en": "In 2003, Grigori Perelman proved the Poincaré conjecture, about the very shape of space.",
+          "say": "In two thousand and three, Grigori Perelman proved the Poincaré conjecture, about the very shape of space.",
+          "zh": "2003年，格里戈里·佩雷尔曼证明了庞加莱猜想——一个关于空间本身形状的问题。",
+          "tag": {
+            "en": "2003 · Grigori Perelman",
+            "zh": "2003年 · 格里戈里·佩雷尔曼"
+          }
+        },
+        {
+          "en": "Yet the primes guarded their deepest secret for more than a century and a half: the Riemann Hypothesis.",
+          "zh": "而素数最深的秘密——黎曼猜想，被守护了一个半世纪之久。",
+          "tag": {
+            "en": "1859 · The Riemann Hypothesis",
+            "zh": "1859年 · 黎曼猜想"
+          }
+        },
+        {
+          "en": "Then, in November 2026, Levent Alpöge, working with AI, announced a proof, checked line by line by machine.",
+          "say": "Then, in November twenty twenty-six, Levent Alpuhgay, working with A.I., announced a proof, checked line by line by machine.",
+          "zh": "直到2026年11月，莱文特·阿尔珀格借助人工智能宣布了证明——由机器逐行验证。",
+          "tag": {
+            "en": "1859  →  2026 · Levent Alpöge · proof checked in Lean",
+            "zh": "1859  →  2026 · 莱文特·阿尔珀格 · Lean 形式化验证"
+          }
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "pre": 1.0,
+      "post": 1.4,
+      "chapter": {
+        "num": "IX",
+        "en": "Mathematics at Work",
+        "zh": "数学在身边"
+      },
+      "lines": [
+        {
+          "en": "And this abstract language now runs our world.",
+          "zh": "而这门抽象的语言，如今正驱动着我们的世界。",
+          "gap": 0.8
+        },
+        {
+          "en": "Your phone finds you through geometry, timed so precisely that it must correct for Einstein's relativity.",
+          "zh": "你的手机借助几何为你定位，计时之精确，甚至必须修正爱因斯坦的相对论效应。",
+          "tag": {
+            "en": "GPS · Trilateration + Relativity",
+            "zh": "全球定位系统 · 三边测量 + 相对论"
+          }
+        },
+        {
+          "en": "Your messages are guarded by prime numbers too large to factor.",
+          "zh": "你的信息，由大到无法分解的素数守护。",
+          "tag": {
+            "en": "1977 · RSA Cryptography",
+            "zh": "1977年 · RSA 公钥加密"
+          }
+        },
+        {
+          "en": "Fourier's waves compress your music and photos, and let doctors see inside the body.",
+          "zh": "傅里叶的波压缩着你的音乐与照片，也让医生得以看见身体内部。",
+          "tag": {
+            "en": "MP3 · JPEG · MRI",
+            "zh": "MP3 · JPEG · 核磁共振"
+          }
+        },
+        {
+          "en": "Maxwell's equations carry every radio wave and Wi-Fi signal.",
+          "zh": "麦克斯韦方程组，承载着每一道无线电波与每一个 Wi-Fi 信号。",
+          "tag": {
+            "en": "1865 · James Clerk Maxwell",
+            "zh": "1865年 · 詹姆斯·克拉克·麦克斯韦"
+          }
+        },
+        {
+          "en": "And artificial intelligence learns by descending gradients through billions of dimensions.",
+          "zh": "而人工智能，正沿着梯度下降，在数十亿维的空间中学习。",
+          "tag": {
+            "en": "Machine Learning · Gradient Descent",
+            "zh": "机器学习 · 梯度下降"
+          }
+        }
+      ]
+    },
+    {
+      "id": "outro",
+      "pre": 1.2,
+      "post": 7.0,
+      "lines": [
+        {
+          "en": "From a notched bone to thinking machines, mathematics is humanity's longest conversation with the universe.",
+          "zh": "从一根刻痕骨头到会思考的机器，数学是人类与宇宙之间最悠长的对话。"
+        },
+        {
+          "en": "It is the art of seeing the invisible. And it is still being written.",
+          "zh": "它是看见无形之物的艺术。而这部史诗，仍在书写。"
+        },
+        {
+          "en": "Perhaps the next chapter is yours.",
+          "zh": "也许，下一章，就由你来书写。"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+# Shared rules for every video project in this repository.
+# Each video folder may add its own .gitignore on top of these.
+
+# dependencies
+node_modules/
+
+# generated intermediates (rebuild with each video's tools/ scripts)
+build/
+
+# rendered deliverables: large binaries, rebuilt from source
+out/*.mp4
+out/*.m4a
+out/*.wav
+
+# binary media anywhere in the tree
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.m4a
+*.mp3
+*.wav
+*.flac
+*.ogg
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.webp
+*.tif
+*.zip
+*.7z
+
+# scratch, logs and OS / editor files
+*.log
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+__pycache__/
+*.pyc

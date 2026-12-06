@@ -1,0 +1,163 @@
+1
+00:00:01,500 --> 00:00:04,397
+Before there were words for it, there was pattern.
+
+2
+00:00:04,547 --> 00:00:10,444
+In the spirals of shells, in the orbits of planets, in the branching of rivers.
+
+3
+00:00:10,794 --> 00:00:16,362
+To read these patterns, we invented a language. We call it mathematics.
+
+4
+00:00:21,512 --> 00:00:28,001
+It began with counting. Twenty thousand years ago, someone carved notches into a bone.
+
+5
+00:00:28,151 --> 00:00:36,469
+In Babylon, scribes pressed numbers into clay, and computed the square root of two to better than one part in a million.
+
+6
+00:00:38,419 --> 00:00:42,764
+The Greeks asked a bolder question. Not just how much, but why.
+
+7
+00:00:42,914 --> 00:00:50,443
+For every right triangle, a squared plus b squared equals c squared. True forever, everywhere.
+
+8
+00:00:50,793 --> 00:00:56,375
+Euclid built all of geometry from five simple postulates. Proof was born.
+
+9
+00:00:56,525 --> 00:01:01,291
+And Archimedes trapped pi between polygons of ninety-six sides.
+
+10
+00:01:02,841 --> 00:01:11,120
+In China, Zu Chongzhi pinned pi to seven decimal places, a record that stood for nearly a thousand years.
+
+11
+00:01:11,270 --> 00:01:18,034
+In India, mathematicians gave the world a radical idea: a number for nothing. Zero.
+
+12
+00:01:18,184 --> 00:01:25,568
+And in Baghdad, al-Khwarizmi wrote the book of al-jabr, giving us algebra, and the very word algorithm.
+
+13
+00:01:27,118 --> 00:01:34,673
+In 1637, Descartes fused algebra and geometry. Every equation became a curve.
+
+14
+00:01:34,823 --> 00:01:39,681
+Then Newton and Leibniz invented calculus, the mathematics of change.
+
+15
+00:01:39,831 --> 00:01:45,149
+The derivative captures a single instant. The integral sums up the infinite.
+
+16
+00:01:45,299 --> 00:01:51,012
+With it, Newton showed that one law governs both the falling apple and the orbiting Moon.
+
+17
+00:01:52,762 --> 00:01:58,646
+Leonhard Euler wove five fundamental constants into a single, breathtaking equation.
+
+18
+00:01:58,796 --> 00:02:02,141
+e to the i π, plus one, equals zero.
+
+19
+00:02:03,191 --> 00:02:07,023
+Gauss found the bell curve hidden inside randomness.
+
+20
+00:02:07,673 --> 00:02:15,149
+And Fourier showed that any wave is a sum of simple ones. Even a drawing can be traced by spinning circles.
+
+21
+00:02:16,899 --> 00:02:22,323
+Then mathematicians dared to break Euclid's rules, and discovered curved worlds.
+
+22
+00:02:22,473 --> 00:02:27,752
+Riemann's geometry of curved space later became the stage for Einstein's gravity.
+
+23
+00:02:27,902 --> 00:02:31,628
+Galois uncovered the hidden symmetries of equations.
+
+24
+00:02:32,078 --> 00:02:36,317
+And Cantor proved that some infinities are larger than others.
+
+25
+00:02:37,867 --> 00:02:47,264
+In 1931, Kurt Gödel proved that any consistent system of axioms rich enough for arithmetic contains truths it cannot prove.
+
+26
+00:02:47,414 --> 00:02:53,759
+Alan Turing imagined a machine made of pure logic, the blueprint of every computer today.
+
+27
+00:02:53,909 --> 00:03:00,438
+Edward Lorenz found chaos in the weather. The flap of a butterfly's wing can change the storm.
+
+28
+00:03:00,588 --> 00:03:08,327
+And Benoit Mandelbrot revealed that one tiny formula, z squared plus c, holds infinite complexity.
+
+29
+00:03:10,277 --> 00:03:20,345
+Some puzzles take centuries. Fermat's Last Theorem waited more than three hundred and fifty years, until Andrew Wiles proved it in 1994.
+
+30
+00:03:20,495 --> 00:03:27,603
+In 2003, Grigori Perelman proved the Poincaré conjecture, about the very shape of space.
+
+31
+00:03:27,753 --> 00:03:34,492
+Yet the primes guarded their deepest secret for more than a century and a half: the Riemann Hypothesis.
+
+32
+00:03:34,642 --> 00:03:43,526
+Then, in November 2026, Levent Alpöge, working with AI, announced a proof, checked line by line by machine.
+
+33
+00:03:45,276 --> 00:03:49,029
+And this abstract language now runs our world.
+
+34
+00:03:49,379 --> 00:03:56,395
+Your phone finds you through geometry, timed so precisely that it must correct for Einstein's relativity.
+
+35
+00:03:56,545 --> 00:04:00,600
+Your messages are guarded by prime numbers too large to factor.
+
+36
+00:04:00,750 --> 00:04:06,542
+Fourier's waves compress your music and photos, and let doctors see inside the body.
+
+37
+00:04:06,692 --> 00:04:11,695
+Maxwell's equations carry every radio wave and Wi-Fi signal.
+
+38
+00:04:11,845 --> 00:04:17,677
+And artificial intelligence learns by descending gradients through billions of dimensions.
+
+39
+00:04:19,827 --> 00:04:27,040
+From a notched bone to thinking machines, mathematics is humanity's longest conversation with the universe.
+
+40
+00:04:27,190 --> 00:04:31,574
+It is the art of seeing the invisible. And it is still being written.
+
+41
+00:04:31,724 --> 00:04:34,292
+Perhaps the next chapter is yours.
