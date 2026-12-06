@@ -1,0 +1,335 @@
+1
+00:00:02,080 --> 00:00:07,304
+Turn a snowflake by a sixth of a circle, and nothing seems to change.
+
+2
+00:00:07,734 --> 00:00:13,238
+Twist a cube. Tile a palace wall. Swap the roots of an equation.
+
+3
+00:00:13,768 --> 00:00:17,352
+Behind them all is one idea: symmetry.
+
+4
+00:00:17,352 --> 00:00:20,455
+And its language is abstract algebra.
+
+5
+00:00:26,285 --> 00:00:31,084
+A symmetry is a motion that leaves an object looking exactly the same.
+
+6
+00:00:31,064 --> 00:00:35,711
+A square has eight: four rotations, counting the one that does nothing,
+
+7
+00:00:35,711 --> 00:00:37,684
+and four reflections.
+
+8
+00:00:37,664 --> 00:00:41,102
+Number its corners, and each symmetry becomes a shuffle
+
+9
+00:00:41,102 --> 00:00:44,258
+we can track, count, and combine.
+
+10
+00:00:46,488 --> 00:00:50,808
+Do one symmetry, then another, and you get a symmetry again.
+
+11
+00:00:50,788 --> 00:00:54,855
+A quarter turn followed by a flip is just another flip.
+
+12
+00:00:54,835 --> 00:00:59,084
+Record every pairing, and an eight-by-eight mosaic appears,
+
+13
+00:00:59,084 --> 00:01:03,850
+with each symmetry exactly once in every row and column.
+
+14
+00:01:03,830 --> 00:01:07,977
+Now forget the square. Only four rules remain.
+
+15
+00:01:07,957 --> 00:01:12,046
+Combining never leaves the set. Grouping doesn't matter.
+
+16
+00:01:12,046 --> 00:01:16,160
+One move does nothing. Every move can be undone.
+
+17
+00:01:16,140 --> 00:01:18,354
+Anything that obeys them is a group,
+
+18
+00:01:18,354 --> 00:01:23,199
+a name first given by a young Frenchman, Évariste Galois.
+
+19
+00:01:25,429 --> 00:01:31,159
+The simplest groups run like clocks. Nine hours after ten o'clock, it is seven.
+
+20
+00:01:31,139 --> 00:01:37,214
+On a twelve-hour dial, step by five, and you visit every hour before coming home.
+
+21
+00:01:37,194 --> 00:01:40,538
+Step by four, and you are trapped in a triangle:
+
+22
+00:01:40,538 --> 00:01:43,788
+a smaller group living inside the larger one.
+
+23
+00:01:43,768 --> 00:01:49,271
+Lagrange's theorem: the size of every subgroup divides the size of the group.
+
+24
+00:01:49,251 --> 00:01:53,367
+Multiply instead of add, join each number to its double,
+
+25
+00:01:53,367 --> 00:01:56,590
+and a cardioid blooms from straight lines.
+
+26
+00:01:58,820 --> 00:02:02,196
+Now, the quiet power of abstraction.
+
+27
+00:02:02,176 --> 00:02:07,759
+Quarter turns of a square. Powers of i. A clock with four hours.
+
+28
+00:02:07,739 --> 00:02:11,975
+They look unrelated, yet their tables match perfectly.
+
+29
+00:02:11,975 --> 00:02:16,248
+They are isomorphic: one structure in different clothes.
+
+30
+00:02:16,228 --> 00:02:21,581
+Logarithms are an isomorphism too, turning multiplication into addition:
+
+31
+00:02:21,581 --> 00:02:23,833
+the secret of the slide rule.
+
+32
+00:02:26,063 --> 00:02:31,910
+Babylon solved the quadratic. Renaissance Italy cracked the cubic and the quartic.
+
+33
+00:02:31,890 --> 00:02:36,131
+But for the quintic, every search for a formula failed.
+
+34
+00:02:36,111 --> 00:02:42,691
+In 1832, on the night before a fatal duel, twenty-year-old Galois wrote down why.
+
+35
+00:02:42,671 --> 00:02:45,058
+Every equation hides a group:
+
+36
+00:02:45,058 --> 00:02:50,209
+the ways its roots can be shuffled without breaking any algebraic relation.
+
+37
+00:02:50,189 --> 00:02:56,398
+Move the coefficients around a loop, and the roots braid around each other, trading places.
+
+38
+00:02:56,378 --> 00:02:59,735
+An equation is solvable by radicals exactly when its group
+
+39
+00:02:59,735 --> 00:03:03,251
+breaks down into simple, commutative layers.
+
+40
+00:03:03,231 --> 00:03:07,453
+The quintic's group contains the sixty rotations of the icosahedron,
+
+41
+00:03:07,453 --> 00:03:09,506
+and they refuse to break.
+
+42
+00:03:09,486 --> 00:03:16,119
+No formula will ever exist. Not for lack of cleverness. Symmetry forbids it.
+
+43
+00:03:18,549 --> 00:03:25,383
+Rings and fields carry two operations, addition and multiplication, woven together.
+
+44
+00:03:25,363 --> 00:03:30,742
+On a clock with a prime number of hours, you can divide by anything but zero.
+
+45
+00:03:30,742 --> 00:03:32,967
+The clock becomes a field.
+
+46
+00:03:32,947 --> 00:03:36,531
+Add i to the integers, and primes change character.
+
+47
+00:03:36,531 --> 00:03:40,671
+Five splits into two plus i, times two minus i.
+
+48
+00:03:40,651 --> 00:03:44,953
+Exactly the primes one more than a multiple of four split this way:
+
+49
+00:03:44,953 --> 00:03:48,721
+Fermat's two-square theorem, reborn in algebra.
+
+50
+00:03:48,701 --> 00:03:54,134
+At eighteen, Gauss used the symmetries of seventeen to build a regular seventeen-gon
+
+51
+00:03:54,134 --> 00:03:59,391
+with compass and straightedge, the first new one in two thousand years.
+
+52
+00:04:01,621 --> 00:04:06,580
+Every repeating wall pattern belongs to one of just seventeen symmetry groups.
+
+53
+00:04:06,560 --> 00:04:09,891
+Craftsmen in Granada explored them for centuries
+
+54
+00:04:09,891 --> 00:04:14,856
+before Fedorov proved the list complete in 1891.
+
+55
+00:04:14,836 --> 00:04:20,685
+In three dimensions there are two hundred and thirty, and they classify every crystal.
+
+56
+00:04:20,665 --> 00:04:25,725
+In 1918, Emmy Noether, soon to reshape algebra itself,
+
+57
+00:04:25,725 --> 00:04:30,610
+proved that every continuous symmetry of physics brings a conservation law.
+
+58
+00:04:30,590 --> 00:04:38,553
+Symmetry in time conserves energy. In space, momentum. In rotation, angular momentum.
+
+59
+00:04:38,533 --> 00:04:46,311
+In 1962, Murray Gell-Mann arranged particles by the group SU(3), and found one place empty.
+
+60
+00:04:46,291 --> 00:04:52,765
+He predicted the particle that should fill it. Two years later, the omega minus was found.
+
+61
+00:04:54,995 --> 00:04:58,304
+The Rubik's cube is a group you can hold in your hand.
+
+62
+00:04:58,284 --> 00:05:01,004
+It has forty-three quintillion positions,
+
+63
+00:05:01,004 --> 00:05:05,171
+yet every one can be solved in twenty moves or fewer.
+
+64
+00:05:05,151 --> 00:05:10,317
+Solvers rely on commutators: move, move, undo, undo.
+
+65
+00:05:10,317 --> 00:05:12,928
+They disturb only a few pieces.
+
+66
+00:05:15,158 --> 00:05:20,276
+Just as numbers are built from primes, finite groups are built from simple groups.
+
+67
+00:05:20,256 --> 00:05:23,614
+Classifying them took about a hundred mathematicians,
+
+68
+00:05:23,614 --> 00:05:27,262
+tens of thousands of pages, and half a century.
+
+69
+00:05:27,242 --> 00:05:33,650
+The answer: eighteen infinite families, and twenty-six rebels that fit no family at all.
+
+70
+00:05:33,630 --> 00:05:39,612
+The largest, the Monster, has about eight times ten to the fifty-three elements.
+
+71
+00:05:39,592 --> 00:05:46,732
+The smallest space it can act on has 196,883 dimensions.
+
+72
+00:05:46,712 --> 00:05:56,559
+In 1978, John McKay spotted 196,884 inside a famous function from number theory.
+
+73
+00:05:56,559 --> 00:05:58,625
+The Monster, plus one.
+
+74
+00:05:58,605 --> 00:06:05,372
+Richard Borcherds proved this monstrous moonshine was no coincidence, and won a Fields Medal.
+
+75
+00:06:07,802 --> 00:06:13,633
+Points on an elliptic curve can be added. A line through two points meets a third.
+
+76
+00:06:13,633 --> 00:06:16,457
+Reflect it, and you have their sum.
+
+77
+00:06:16,437 --> 00:06:21,071
+Over a finite field, the curve shatters into scattered points.
+
+78
+00:06:21,071 --> 00:06:25,411
+Adding is easy. Undoing it is practically impossible.
+
+79
+00:06:25,391 --> 00:06:30,535
+That one-way street guards your messages, your payments, and much of the internet.
+
+80
+00:06:30,515 --> 00:06:36,963
+And when a QR code is scratched, polynomials over finite fields rebuild what was lost.
+
+81
+00:06:38,993 --> 00:06:43,406
+Abstract algebra asks not what things are, but how they combine.
+
+82
+00:06:43,736 --> 00:06:48,065
+From that one question come crystals and unsolvable equations,
+
+83
+00:06:48,065 --> 00:06:50,862
+new particles and kept secrets.
+
+84
+00:06:51,392 --> 00:06:56,669
+Look closely at anything beautiful, and you may find a group hiding inside.

@@ -1,0 +1,223 @@
+{
+  "title": { "en": "The Beauty of Abstract Algebra", "zh": "抽象代数之美" },
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-6%",
+  "gap": 0.55,
+  "scenes": [
+    {
+      "id": "intro", "pre": 2.2, "post": 4.6,
+      "lines": [
+        { "en": "Turn a snowflake by a sixth of a circle, and nothing seems to change.",
+          "zh": "把一片雪花旋转六分之一圈，一切仿佛都没有改变。", "gap": 1.0 },
+        { "en": "Twist a cube. Tile a palace wall. Swap the roots of an equation.",
+          "zh": "拧动一个魔方，铺满一面宫墙，交换一个方程的根。", "gap": 1.1 },
+        { "en": "Behind them all is one idea: symmetry. | And its language is abstract algebra.",
+          "zh": "它们背后是同一个思想：对称。|而描述它的语言，就是抽象代数。" }
+      ]
+    },
+    {
+      "id": "symmetry", "pre": 1.8, "post": 1.0,
+      "chapter": { "num": "I", "en": "Symmetry", "zh": "对称" },
+      "lines": [
+        { "en": "A symmetry is a motion that leaves an object looking exactly the same.",
+          "zh": "对称，是一种让物体看起来与原来完全相同的变换。" },
+        { "en": "A square has eight: four rotations, counting the one that does nothing, | and four reflections.",
+          "zh": "正方形恰有八种对称：四种旋转（包括“什么也不做”），|以及四种翻折。" },
+        { "en": "Number its corners, and each symmetry becomes a shuffle | we can track, count, and combine.",
+          "zh": "给四个角编上号，每种对称就成了一次重排——|可以追踪、计数，也可以组合。" }
+      ]
+    },
+    {
+      "id": "group", "pre": 1.8, "post": 1.0,
+      "chapter": { "num": "II", "en": "The Group", "zh": "群" },
+      "lines": [
+        { "en": "Do one symmetry, then another, and you get a symmetry again.",
+          "zh": "先做一种对称，再做另一种，结果仍然是一种对称。" },
+        { "en": "A quarter turn followed by a flip is just another flip.",
+          "zh": "先旋转四分之一圈，再翻折，结果只是另一种翻折。" },
+        { "en": "Record every pairing, and an eight-by-eight mosaic appears, | with each symmetry exactly once in every row and column.",
+          "zh": "记下所有的组合，一幅八乘八的马赛克便浮现出来：|每种对称在每一行、每一列中恰好出现一次。" },
+        { "en": "Now forget the square. Only four rules remain.",
+          "zh": "现在，忘掉正方形。只剩下四条规则。" },
+        { "en": "Combining never leaves the set. Grouping doesn't matter. | One move does nothing. Every move can be undone.",
+          "zh": "组合不会越出集合；结合的次序无关紧要；|有一步“什么也不做”；每一步都可以撤销。" },
+        { "en": "Anything that obeys them is a group, | a name first given by a young Frenchman, Évariste Galois.",
+          "say": "Anything that obeys them is a group, | a name first given by a young Frenchman, Evariste Galwah.",
+          "zh": "凡是满足这些规则的结构，都叫作“群”——|这个名字最早出自一位法国青年：埃瓦里斯特·伽罗瓦。",
+          "tag": { "en": "c. 1830 · Évariste Galois · Paris", "zh": "约1830年 · 埃瓦里斯特·伽罗瓦 · 巴黎" } }
+      ]
+    },
+    {
+      "id": "cyclic", "pre": 1.8, "post": 1.0,
+      "chapter": { "num": "III", "en": "Clockwork", "zh": "时钟算术" },
+      "lines": [
+        { "en": "The simplest groups run like clocks. Nine hours after ten o'clock, it is seven.",
+          "zh": "最简单的群像时钟一样运转：十点再过九个小时，是七点。",
+          "tag": { "en": "1801 · Gauss, Disquisitiones Arithmeticae", "zh": "1801年 · 高斯《算术研究》" } },
+        { "en": "On a twelve-hour dial, step by five, and you visit every hour before coming home.",
+          "zh": "在十二小时的表盘上每次走五格，你会走遍每一个钟点，再回到起点。" },
+        { "en": "Step by four, and you are trapped in a triangle: | a smaller group living inside the larger one.",
+          "zh": "每次走四格，你就被困在一个三角形里——|一个藏在大群之中的小群。" },
+        { "en": "Lagrange's theorem: the size of every subgroup divides the size of the group.",
+          "zh": "拉格朗日定理：任何子群的大小，都整除整个群的大小。",
+          "tag": { "en": "1771 · Joseph-Louis Lagrange", "zh": "1771年 · 拉格朗日" } },
+        { "en": "Multiply instead of add, join each number to its double, | and a cardioid blooms from straight lines.",
+          "zh": "把加法换成乘法，将每个数与它的两倍相连，|一条心脏线便从直线中绽放。" }
+      ]
+    },
+    {
+      "id": "iso", "pre": 1.8, "post": 1.0,
+      "chapter": { "num": "IV", "en": "Isomorphism", "zh": "同构" },
+      "lines": [
+        { "en": "Now, the quiet power of abstraction.",
+          "zh": "接下来，是抽象那安静的力量。" },
+        { "en": "Quarter turns of a square. Powers of i. A clock with four hours.",
+          "say": "Quarter turns of a square. Powers of eye. A clock with four hours.",
+          "zh": "正方形的四分之一旋转；i 的各次幂；只有四个钟点的时钟。" },
+        { "en": "They look unrelated, yet their tables match perfectly. | They are isomorphic: one structure in different clothes.",
+          "zh": "它们看似毫不相干，运算表却完全吻合。|它们是“同构”的：同一种结构，穿着不同的外衣。" },
+        { "en": "Logarithms are an isomorphism too, turning multiplication into addition: | the secret of the slide rule.",
+          "zh": "对数也是一种同构，它把乘法变成加法——|这正是计算尺的奥秘。",
+          "tag": { "en": "1614 · John Napier", "zh": "1614年 · 约翰·纳皮尔" } }
+      ]
+    },
+    {
+      "id": "galois", "pre": 1.8, "post": 1.2,
+      "chapter": { "num": "V", "en": "The Unsolvable", "zh": "不可解" },
+      "lines": [
+        { "en": "Babylon solved the quadratic. Renaissance Italy cracked the cubic and the quartic.",
+          "zh": "巴比伦人解出了二次方程，文艺复兴时期的意大利攻克了三次和四次方程。",
+          "tag": { "en": "1545 · Gerolamo Cardano, Ars Magna", "zh": "1545年 · 卡尔达诺《大术》" } },
+        { "en": "But for the quintic, every search for a formula failed.",
+          "zh": "然而对于五次方程，寻找公式的一切努力都失败了。",
+          "tag": { "en": "1799–1824 · Ruffini, Abel: no general formula", "zh": "1799–1824年 · 鲁菲尼、阿贝尔：不存在一般公式" } },
+        { "en": "In 1832, on the night before a fatal duel, twenty-year-old Galois wrote down why.",
+          "say": "In eighteen thirty-two, on the night before a fatal duel, twenty-year-old Galwah wrote down why.",
+          "zh": "1832年，在一场致命决斗的前夜，二十岁的伽罗瓦写下了其中的原因。",
+          "tag": { "en": "29 May 1832 · Paris", "zh": "1832年5月29日 · 巴黎" } },
+        { "en": "Every equation hides a group: | the ways its roots can be shuffled without breaking any algebraic relation.",
+          "zh": "每个方程都隐藏着一个群：|在不破坏任何代数关系的前提下，重排其根的所有方式。" },
+        { "en": "Move the coefficients around a loop, and the roots braid around each other, trading places.",
+          "zh": "让系数沿着一个环路移动，根就会彼此缠绕，交换位置。" },
+        { "en": "An equation is solvable by radicals exactly when its group | breaks down into simple, commutative layers.",
+          "zh": "一个方程能用根式求解，当且仅当它的群|可以分解为一层层简单的、可交换的部分。" },
+        { "en": "The quintic's group contains the sixty rotations of the icosahedron, | and they refuse to break.",
+          "zh": "五次方程的群包含正二十面体的六十种旋转，|而它们拒绝被拆分。" },
+        { "en": "No formula will ever exist. Not for lack of cleverness. Symmetry forbids it.",
+          "zh": "求根公式永远不会存在。不是因为不够聪明，而是对称性不允许。" }
+      ]
+    },
+    {
+      "id": "fields", "pre": 1.8, "post": 1.0,
+      "chapter": { "num": "VI", "en": "Rings & Fields", "zh": "环与域" },
+      "lines": [
+        { "en": "Rings and fields carry two operations, addition and multiplication, woven together.",
+          "zh": "环与域拥有两种运算：加法与乘法，彼此交织。" },
+        { "en": "On a clock with a prime number of hours, you can divide by anything but zero. | The clock becomes a field.",
+          "zh": "在钟点数为素数的时钟上，除了零，你可以除以任何数。|这个时钟就成了一个“域”。" },
+        { "en": "Add i to the integers, and primes change character. | Five splits into two plus i, times two minus i.",
+          "say": "Add eye to the integers, and primes change character. | Five splits into two plus eye, times two minus eye.",
+          "zh": "把 i 加入整数，素数就变了性格：|5 分解为 (2+i) 乘以 (2−i)。" },
+        { "en": "Exactly the primes one more than a multiple of four split this way: | Fermat's two-square theorem, reborn in algebra.",
+          "zh": "恰好是那些比 4 的倍数多 1 的素数会这样分解——|这是费马平方和定理在代数中的重生。" },
+        { "en": "At eighteen, Gauss used the symmetries of seventeen to build a regular seventeen-gon | with compass and straightedge, the first new one in two thousand years.",
+          "zh": "十八岁的高斯利用十七的对称性，作出了正十七边形——|只用圆规和直尺，两千年来第一个新的可作正多边形。",
+          "tag": { "en": "1796 · Carl Friedrich Gauss", "zh": "1796年 · 卡尔·弗里德里希·高斯" } }
+      ]
+    },
+    {
+      "id": "nature", "pre": 1.8, "post": 1.0,
+      "chapter": { "num": "VII", "en": "Symmetry of Nature", "zh": "自然之对称" },
+      "lines": [
+        { "en": "Every repeating wall pattern belongs to one of just seventeen symmetry groups.",
+          "zh": "每一种周期性的平面图案，都属于区区十七种对称群之一。" },
+        { "en": "Craftsmen in Granada explored them for centuries | before Fedorov proved the list complete in 1891.",
+          "say": "Craftsmen in Granada explored them for centuries | before Fyodorov proved the list complete in eighteen ninety-one.",
+          "zh": "早在费奥多罗夫于1891年证明这份清单完整之前，|格拉纳达的工匠已经探索它们好几个世纪了。",
+          "tag": { "en": "14th century · The Alhambra, Granada", "zh": "14世纪 · 格拉纳达，阿尔罕布拉宫" } },
+        { "en": "In three dimensions there are two hundred and thirty, and they classify every crystal.",
+          "zh": "在三维空间中有二百三十种，它们为每一种晶体分类。",
+          "tag": { "en": "1891 · Fedorov, Schoenflies: 230 space groups", "zh": "1891年 · 费奥多罗夫、熊夫利：230种空间群" } },
+        { "en": "In 1918, Emmy Noether, soon to reshape algebra itself, | proved that every continuous symmetry of physics brings a conservation law.",
+          "say": "In nineteen eighteen, Emmy Nurter, soon to reshape algebra itself, | proved that every continuous symmetry of physics brings a conservation law.",
+          "zh": "1918年，即将重塑整个代数学的艾米·诺特证明：|物理学中的每一种连续对称，都带来一条守恒律。",
+          "tag": { "en": "1918 · Emmy Noether · Göttingen", "zh": "1918年 · 艾米·诺特 · 哥廷根" } },
+        { "en": "Symmetry in time conserves energy. In space, momentum. In rotation, angular momentum.",
+          "zh": "时间的对称守恒能量；空间的对称守恒动量；旋转的对称守恒角动量。" },
+        { "en": "In 1962, Murray Gell-Mann arranged particles by the group SU(3), and found one place empty.",
+          "say": "In nineteen sixty-two, Murray Gell-Mann arranged particles by the group S U three, and found one place empty.",
+          "zh": "1962年，默里·盖尔曼按照群 SU(3) 排列粒子，发现有一个位置是空的。",
+          "tag": { "en": "1962 · Murray Gell-Mann · CERN", "zh": "1962年 · 默里·盖尔曼 · 欧洲核子研究中心" } },
+        { "en": "He predicted the particle that should fill it. Two years later, the omega minus was found.",
+          "zh": "他预言了填补这个空位的粒子。两年后，Ω⁻ 粒子被发现了。",
+          "tag": { "en": "1964 · Brookhaven National Laboratory", "zh": "1964年 · 布鲁克海文国家实验室" } }
+      ]
+    },
+    {
+      "id": "cube", "pre": 1.8, "post": 1.0,
+      "chapter": { "num": "VIII", "en": "The Cube", "zh": "魔方" },
+      "lines": [
+        { "en": "The Rubik's cube is a group you can hold in your hand.",
+          "zh": "魔方是一个可以握在手中的群。",
+          "tag": { "en": "1974 · Ernő Rubik · Budapest", "zh": "1974年 · 鲁比克·艾尔诺 · 布达佩斯" } },
+        { "en": "It has forty-three quintillion positions, | yet every one can be solved in twenty moves or fewer.",
+          "zh": "它有四千三百多亿亿种状态，|但每一种都能在二十步之内复原。",
+          "tag": { "en": "2010 · “God's number” is 20", "zh": "2010年 · “上帝之数”是 20" } },
+        { "en": "Solvers rely on commutators: move, move, undo, undo. | They disturb only a few pieces.",
+          "zh": "玩家依靠“交换子”：做一步，再做一步，撤销，再撤销——|只扰动少数几块。" }
+      ]
+    },
+    {
+      "id": "monster", "pre": 1.8, "post": 1.2,
+      "chapter": { "num": "IX", "en": "The Monster", "zh": "魔群" },
+      "lines": [
+        { "en": "Just as numbers are built from primes, finite groups are built from simple groups.",
+          "zh": "正如整数由素数构成，有限群由“单群”构成。" },
+        { "en": "Classifying them took about a hundred mathematicians, | tens of thousands of pages, and half a century.",
+          "zh": "为它们完成分类，动用了约百位数学家、|数万页论文，历时半个世纪。",
+          "tag": { "en": "c. 1955–2004 · Classification of finite simple groups", "zh": "约1955–2004年 · 有限单群分类" } },
+        { "en": "The answer: eighteen infinite families, and twenty-six rebels that fit no family at all.",
+          "zh": "答案是：十八个无穷族，以及二十六个不属于任何族的“叛逆者”。" },
+        { "en": "The largest, the Monster, has about eight times ten to the fifty-three elements.",
+          "zh": "其中最大的“魔群”，约有 8×10⁵³ 个元素。" },
+        { "en": "The smallest space it can act on has 196,883 dimensions.",
+          "say": "The smallest space it can act on has one hundred ninety-six thousand, eight hundred and eighty-three dimensions.",
+          "zh": "它能作用的最小空间，有 196883 维。" },
+        { "en": "In 1978, John McKay spotted 196,884 inside a famous function from number theory. | The Monster, plus one.",
+          "say": "In nineteen seventy-eight, John McKay spotted one hundred ninety-six thousand, eight hundred and eighty-four inside a famous function from number theory. | The Monster, plus one.",
+          "zh": "1978年，约翰·麦凯在数论的一个著名函数中发现了 196884——|正是魔群的维数加一。",
+          "tag": { "en": "1978 · John McKay", "zh": "1978年 · 约翰·麦凯" } },
+        { "en": "Richard Borcherds proved this monstrous moonshine was no coincidence, and won a Fields Medal.",
+          "zh": "理查德·博彻兹证明了这“魔群月光”并非巧合，并因此获得菲尔兹奖。",
+          "tag": { "en": "1992 proof · 1998 Fields Medal", "zh": "1992年证明 · 1998年菲尔兹奖" } }
+      ]
+    },
+    {
+      "id": "secrets", "pre": 1.8, "post": 1.0,
+      "chapter": { "num": "X", "en": "Keeping Secrets", "zh": "守护秘密" },
+      "lines": [
+        { "en": "Points on an elliptic curve can be added. A line through two points meets a third. | Reflect it, and you have their sum.",
+          "zh": "椭圆曲线上的点可以相加：过两点的直线与曲线交于第三点，|把它翻折过来，就是两点之和。" },
+        { "en": "Over a finite field, the curve shatters into scattered points. | Adding is easy. Undoing it is practically impossible.",
+          "zh": "在有限域上，曲线碎裂成散落的点。|相加很容易，逆推却几乎不可能。",
+          "tag": { "en": "1985 · Koblitz & Miller: elliptic-curve cryptography", "zh": "1985年 · 科布利茨与米勒：椭圆曲线密码" } },
+        { "en": "That one-way street guards your messages, your payments, and much of the internet.",
+          "zh": "正是这条单行道，守护着你的信息、你的支付，以及互联网的很大一部分。" },
+        { "en": "And when a QR code is scratched, polynomials over finite fields rebuild what was lost.",
+          "zh": "当二维码被划伤时，有限域上的多项式会重建丢失的部分。",
+          "tag": { "en": "1960 · Reed–Solomon codes", "zh": "1960年 · 里德–所罗门码" } }
+      ]
+    },
+    {
+      "id": "outro", "pre": 1.6, "post": 7.5,
+      "lines": [
+        { "en": "Abstract algebra asks not what things are, but how they combine.",
+          "zh": "抽象代数追问的，不是事物是什么，而是它们如何组合。", "gap": 0.9 },
+        { "en": "From that one question come crystals and unsolvable equations, | new particles and kept secrets.",
+          "zh": "从这一个问题出发，有了晶体与不可解的方程，|有了新的粒子与守住的秘密。", "gap": 1.1 },
+        { "en": "Look closely at anything beautiful, and you may find a group hiding inside.",
+          "zh": "仔细凝视任何美丽的事物，你或许会发现，其中藏着一个群。" }
+      ]
+    }
+  ]
+}
