@@ -24,7 +24,7 @@
       ]
     },
     {
-      "id": "void", "pre": 1.4, "post": 3,
+      "id": "void", "pre": 4.5, "post": 3,
       "chapter": { "num": "I", "en": "Fire and Ice", "zh": "火与冰" },
       "lines": [
         { "en": "In the beginning there was no sand, no sea, no cold waves, no earth below and no sky above. | There was only Ginnungagap, the yawning void.",
@@ -54,7 +54,7 @@
       ]
     },
     {
-      "id": "tree", "pre": 1.4, "post": 3,
+      "id": "tree", "pre": 4.5, "post": 3,
       "chapter": { "num": "II", "en": "The Tree", "zh": "世界树" },
       "lines": [
         { "en": "At the centre of everything stands a tree: the ash Yggdrasil. | Its branches spread over the whole sky, and its roots reach down into all the worlds.",
@@ -78,7 +78,7 @@
       ]
     },
     {
-      "id": "wisdom", "pre": 1.4, "post": 3,
+      "id": "wisdom", "pre": 4.5, "post": 3,
       "chapter": { "num": "III", "en": "The Price of Wisdom", "zh": "智慧的代价" },
       "lines": [
         { "en": "Odin ruled the gods from Asgard, from a high seat where he could look into every world. | But seeing was not enough. He wanted to know.",
@@ -105,7 +105,7 @@
       ]
     },
     {
-      "id": "loki", "pre": 1.4, "post": 3,
+      "id": "loki", "pre": 4.5, "post": 3,
       "chapter": { "num": "IV", "en": "Loki", "zh": "洛基" },
       "lines": [
         { "en": "Among the gods lived one who was not quite a god. | Loki was the son of a giant, but long ago he and Odin had mixed their blood and sworn to be brothers.",
@@ -141,7 +141,7 @@
       ]
     },
     {
-      "id": "fenrir", "pre": 1.4, "post": 3,
+      "id": "fenrir", "pre": 4.5, "post": 3,
       "chapter": { "num": "V", "en": "The Binding of Fenrir", "zh": "束缚芬里尔" },
       "lines": [
         { "en": "Only one god dared to feed the wolf: Tyr, the bravest of them all.",
@@ -168,7 +168,7 @@
       ]
     },
     {
-      "id": "hammer", "pre": 1.4, "post": 3,
+      "id": "hammer", "pre": 4.5, "post": 3,
       "chapter": { "num": "VI", "en": "The Theft of the Hammer", "zh": "神锤失窃" },
       "lines": [
         { "en": "One morning, Thor woke up and reached for his hammer. It was gone.",
@@ -204,7 +204,7 @@
       ]
     },
     {
-      "id": "baldr", "pre": 1.4, "post": 3,
+      "id": "baldr", "pre": 4.5, "post": 3,
       "chapter": { "num": "VII", "en": "The Death of Baldr", "zh": "巴德尔之死" },
       "lines": [
         { "en": "Odin's son Baldr was the best of the gods: so fair that light shone from him, wise, gentle, and loved by all.",
@@ -253,7 +253,7 @@
       ]
     },
     {
-      "id": "bound", "pre": 1.4, "post": 3,
+      "id": "bound", "pre": 4.5, "post": 3,
       "chapter": { "num": "VIII", "en": "Loki Bound", "zh": "被缚的洛基" },
       "lines": [
         { "en": "Now the gods hunted him. Loki fled to a mountain, and hid in a waterfall in the shape of a salmon.",
@@ -272,7 +272,7 @@
       ]
     },
     {
-      "id": "ragnarok", "pre": 1.4, "post": 3,
+      "id": "ragnarok", "pre": 4.5, "post": 3,
       "chapter": { "num": "IX", "en": "Ragnarök", "zh": "诸神黄昏" },
       "lines": [
         { "en": "First comes the winter. Three winters, one after another, with no summer in between: the Fimbulwinter.",
@@ -318,7 +318,7 @@
       ]
     },
     {
-      "id": "rising", "pre": 1.4, "post": 3,
+      "id": "rising", "pre": 4.5, "post": 3,
       "chapter": { "num": "X", "en": "The World Rises", "zh": "世界重生" },
       "lines": [
         { "en": "But the seeress sees further. | Out of the sea the earth rises again, green and fair.",
@@ -343,7 +343,7 @@
       ]
     },
     {
-      "id": "epilogue", "pre": 1.4, "post": 3,
+      "id": "epilogue", "pre": 4.5, "post": 3,
       "chapter": { "num": "XI", "en": "Where the Stories Live", "zh": "故事留存之处" },
       "lines": [
         { "en": "These stories almost disappeared.",

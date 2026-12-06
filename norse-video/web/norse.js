@@ -59,10 +59,15 @@ function nameTag(ctx, on, en, zh, x, y, a, align = 'left') {
   ctx.fillStyle = C.gold; ctx.fillRect(align === 'right' ? x - 2 + dx : x + dx, y - 40, 2, 92 * k);
   const tx = align === 'right' ? x - 20 : x + 20, al = align === 'right' ? 'right' : 'left';
   text(ctx, on, tx + dx, y - 6, { size: 46, italic: true, weight: 500, color: C.goldL, align: al, shadow: 'rgba(0,0,0,0.9)', shadowBlur: 12 });
-  text(ctx, en, tx + dx, y + 36, { size: 22, font: F.sans, weight: 500, color: C.ivory, align: al, ls: 1, shadow: 'rgba(0,0,0,0.9)', shadowBlur: 8 });
-  const ew = measure(ctx, en, { size: 22, font: F.sans, weight: 500, ls: 1 });
-  text(ctx, '·  ' + zh, align === 'right' ? tx + dx - ew - 12 : tx + dx + ew + 12, y + 37, { size: 21, font: F.zhSans, weight: 500, color: C.goldL,
-    align: al === 'right' ? 'right' : 'left', shadow: 'rgba(0,0,0,0.9)', shadowBlur: 8 });
+  if (align !== 'right') text(ctx, en, tx + dx, y + 36, { size: 22, font: F.sans, weight: 500, color: C.ivory, align: al, ls: 1, shadow: 'rgba(0,0,0,0.9)', shadowBlur: 8 });
+  if (align === 'right') {   // read left to right: "English  ·  中文", ending at the right edge
+    const zw = measure(ctx, zh, { size: 21, font: F.zhSans, weight: 500 });
+    text(ctx, zh, tx + dx, y + 37, { size: 21, font: F.zhSans, weight: 500, color: C.goldL, align: 'right', shadow: 'rgba(0,0,0,0.9)', shadowBlur: 8 });
+    text(ctx, en + '  ·', tx + dx - zw - 10, y + 36, { size: 22, font: F.sans, weight: 500, color: C.ivory, align: 'right', ls: 1, shadow: 'rgba(0,0,0,0.9)', shadowBlur: 8 });
+  } else {
+    const ew = measure(ctx, en, { size: 22, font: F.sans, weight: 500, ls: 1 });
+    text(ctx, '·  ' + zh, tx + dx + ew + 12, y + 37, { size: 21, font: F.zhSans, weight: 500, color: C.goldL, align: 'left', shadow: 'rgba(0,0,0,0.9)', shadowBlur: 8 });
+  }
   ctx.restore();
 }
 // right-aligned variant measured from the English text first
@@ -131,13 +136,15 @@ const WORLDS = [
   ['Miðgarðr', 'Midgard', '米德加德', 0, 0], ['Jötunheimr', 'Jotunheim', '约顿海姆', -1.25, 0.02], ['Svartálfaheimr', 'Svartalfheim', '斯瓦塔尔海姆', 1.25, 0.02],
   ['Múspellsheimr', 'Muspelheim', '穆斯贝尔海姆', -1.0, 0.76], ['Niflheimr', 'Niflheim', '尼福尔海姆', 1.0, 0.76], ['Hel', 'Hel', '赫尔', 0, 1.0],
 ];
-function worldMap(ctx, cx, cy, s, a, burn = 0, t = 0) {
+function worldMap(ctx, cx, cy, s, a, burn = 0, t = 0, rev = null) {
   if (a <= 0.003) return;
   ctx.save(); ctx.globalAlpha *= a;
   ctx.strokeStyle = 'rgba(236,213,156,0.55)'; ctx.lineWidth = 2;
   ctx.beginPath(); ctx.moveTo(cx, cy - s * 1.15); ctx.lineTo(cx, cy + s * 1.15); ctx.stroke();
   for (const [, , , u, v] of WORLDS) if (u) { ctx.beginPath(); ctx.moveTo(cx, cy + v * s * 0.9); ctx.quadraticCurveTo(cx + u * s * 0.4, cy + v * s, cx + u * s, cy + v * s); ctx.stroke(); }
   WORLDS.forEach(([on, en, zh, u, v], i) => {
+    const ra = rev ? rev(i) : 1; if (ra <= 0.003) return;
+    ctx.save(); ctx.globalAlpha *= ra;
     const x = cx + u * s, y = cy + v * s, b = clamp(burn * 10 - i * 0.9);
     const r = 34;
     const gl = ctx.createRadialGradient(x, y, 0, x, y, r * 2.4);
@@ -147,6 +154,41 @@ function worldMap(ctx, cx, cy, s, a, burn = 0, t = 0) {
     ctx.strokeStyle = b > 0 ? `rgba(255,${Math.round(180 - 120 * b)},60,1)` : C.gold; ctx.lineWidth = 1.8; ctx.beginPath(); ctx.arc(x, y, r, 0, TAU); ctx.stroke();
     text(ctx, on, x, y - r - 30, { size: 30, italic: true, weight: 500, color: C.goldL, shadow: 'rgba(0,0,0,0.95)', shadowBlur: 10 });
     text(ctx, en + ' · ' + zh, x, y + r + 24, { size: 18, font: F.sans, weight: 500, color: C.ivory, shadow: 'rgba(0,0,0,0.95)', shadowBlur: 8 });
+    ctx.restore();
+  });
+  ctx.restore();
+}
+
+// Elder Futhark runes as strokes in a unit box (x 0..0.6, y 0..1), so no runic font is needed
+const RUNES = {
+  f: [[0.1, 0, 0.1, 1], [0.1, 0.1, 0.5, 0.0], [0.1, 0.35, 0.5, 0.22]],          // fehu
+  u: [[0.1, 1, 0.1, 0], [0.1, 0, 0.5, 0.25], [0.5, 0.25, 0.5, 1]],               // uruz
+  th: [[0.1, 0, 0.1, 1], [0.1, 0.28, 0.45, 0.5], [0.45, 0.5, 0.1, 0.72]],        // thurisaz
+  a: [[0.1, 0, 0.1, 1], [0.1, 0.0, 0.5, 0.2], [0.1, 0.25, 0.5, 0.45]],          // ansuz
+  r: [[0.1, 0, 0.1, 1], [0.1, 0, 0.45, 0.22], [0.45, 0.22, 0.1, 0.45], [0.1, 0.45, 0.5, 1]], // raidho
+  k: [[0.45, 0.1, 0.1, 0.45], [0.1, 0.45, 0.45, 0.8]],                            // kaunan
+  g: [[0.05, 0.1, 0.55, 0.9], [0.55, 0.1, 0.05, 0.9]],                            // gebo
+  w: [[0.1, 0, 0.1, 1], [0.1, 0, 0.45, 0.2], [0.45, 0.2, 0.1, 0.42]],            // wunjo
+  h: [[0.1, 0, 0.1, 1], [0.5, 0, 0.5, 1], [0.1, 0.35, 0.5, 0.6]],                // hagalaz
+  n: [[0.3, 0, 0.3, 1], [0.1, 0.35, 0.5, 0.6]],                                   // naudiz
+  i: [[0.3, 0, 0.3, 1]],                                                           // isaz
+  t: [[0.3, 0, 0.3, 1], [0.3, 0, 0.05, 0.3], [0.3, 0, 0.55, 0.3]],               // tiwaz (Tyr's rune)
+};
+// a row of runes drawn on with progress p, glowing
+function runeRow(ctx, keys, cx, cy, size, p, a = 1) {
+  if (a <= 0.003 || p <= 0) return;
+  const step = size * 0.85, x0 = cx - (keys.length - 1) * step / 2 - size * 0.3;
+  ctx.save(); ctx.globalAlpha *= a; ctx.lineCap = 'round'; ctx.lineJoin = 'round';
+  ctx.strokeStyle = '#ffe3a0'; ctx.shadowColor = 'rgba(255,190,80,0.9)'; ctx.shadowBlur = size * 0.35; ctx.lineWidth = size * 0.07;
+  keys.forEach((k, i) => {
+    const q = clamp(p * keys.length - i); if (q <= 0) return;
+    const segs = RUNES[k], x = x0 + i * step, y = cy - size / 2;
+    ctx.beginPath();
+    segs.forEach(([a1, b1, a2, b2], j) => {
+      const sq = clamp(q * segs.length - j); if (sq <= 0) return;
+      ctx.moveTo(x + a1 * size, y + b1 * size); ctx.lineTo(x + lerp(a1, a2, sq) * size, y + lerp(b1, b2, sq) * size);
+    });
+    ctx.stroke();
   });
   ctx.restore();
 }
