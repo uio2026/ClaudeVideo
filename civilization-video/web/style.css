@@ -1,0 +1,24 @@
+html, body { margin: 0; padding: 0; background: #000; overflow: hidden; }
+#stage {
+  position: absolute; left: 0; top: 0; width: 1920px; height: 1080px;
+  transform-origin: 0 0; overflow: hidden; background: #0b0907;
+}
+#stage canvas { position: absolute; left: 0; top: 0; }
+#subs { position: absolute; left: 0; right: 0; bottom: 40px; text-align: center; pointer-events: none; }
+#subs .en {
+  font-family: Inter, "Noto Sans SC", sans-serif; font-weight: 500; font-size: 34px; line-height: 1.25;
+  color: #f8f4ec; letter-spacing: 0.2px; max-width: 1640px; margin: 0 auto;
+  text-shadow: 0 0 6px rgba(0,0,0,0.95), 0 2px 14px rgba(0,0,0,0.9), 0 0 30px rgba(0,0,0,0.6);
+}
+#subs .zh {
+  font-family: "Noto Sans SC", "Microsoft YaHei", sans-serif; font-weight: 500; font-size: 31px; line-height: 1.35;
+  color: #f3d79b; margin: 8px auto 0; letter-spacing: 1.5px; max-width: 1640px;
+  text-shadow: 0 0 6px rgba(0,0,0,0.95), 0 2px 14px rgba(0,0,0,0.9), 0 0 30px rgba(0,0,0,0.6);
+}
+#controls {
+  position: fixed; left: 0; right: 0; bottom: 0; height: 44px; display: flex; gap: 12px; align-items: center;
+  padding: 0 16px; background: rgba(20,16,12,0.9); font: 14px Inter, sans-serif; color: #dcd2c0;
+}
+#controls button { background: #2e261c; color: #fff; border: 1px solid #6b5636; border-radius: 6px; padding: 6px 14px; cursor: pointer; }
+#controls input { flex: 1; }
+body.render #controls { display: none; }

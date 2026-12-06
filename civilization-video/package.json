@@ -1,0 +1,17 @@
+{
+  "name": "the-long-fire",
+  "version": "1.0.0",
+  "private": true,
+  "description": "The Long Fire: a code-generated film about the history of human civilization and its possible futures, with bilingual subtitles, neural narration and an original score",
+  "type": "module",
+  "scripts": {
+    "snap": "node tools/render.mjs snap",
+    "render": "node tools/render.mjs video"
+  },
+  "dependencies": {
+    "@fontsource/cinzel": "^5.2.0",
+    "@fontsource/cormorant-garamond": "^5.2.0",
+    "@fontsource/inter": "^5.2.0",
+    "puppeteer-core": "^24.0.0"
+  }
+}

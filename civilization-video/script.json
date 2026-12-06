@@ -1,0 +1,205 @@
+{
+  "title": { "en": "The Long Fire", "zh": "薪火" },
+  "subtitle": { "en": "A history of civilization, and where it might go", "zh": "人类文明简史，以及它可能的未来" },
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-4%",
+  "gap": 0.6,
+  "scenes": [
+    {
+      "id": "intro", "pre": 3.4, "post": 0.4,
+      "lines": [
+        { "en": "Long before there were cities, or writing, or names for the stars, | our ancestors learned to keep a fire.",
+          "zh": "早在城市、文字和星辰的名字出现之前，|我们的祖先就学会了守护一团火。", "gap": 1.0 },
+        { "en": "Fire meant warmth, and safety, and cooked food. | But above all, it meant a place to gather, | and to tell stories in the dark.",
+          "zh": "火意味着温暖、安全和熟食。|但最重要的是，它意味着一个相聚的地方，|让人们在黑暗中讲述故事。", "gap": 1.2 },
+        { "en": "More than two thousand years ago, the Chinese philosopher Zhuangzi wrote: | “The wood is used up in feeding the flame, | but the fire passes on, | and no one knows where it will end.”",
+          "say": "More than two thousand years ago, the Chinese philosopher Zhuangzi wrote: | The wood is used up in feeding the flame, | but the fire passes on, | and no one knows where it will end.",
+          "zh": "两千多年前，中国哲人庄子写道：|“指穷于为薪，|火传也，|不知其尽也。”", "gap": 1.4 },
+        { "en": "That fire is the story of civilization. | Each generation tends it for a while, | then hands it on.",
+          "zh": "这团火，就是文明的故事。|每一代人都守护它一段时间，|然后把它传下去。", "gap": 1.0 },
+        { "en": "I'm Claude, an AI, | one of the newest things that fire has made. | Let me tell you where it came from, | and where it might go next.",
+          "zh": "我是 Claude，一个人工智能，|是这团火最新的造物之一。|让我告诉你它从何而来，|又可能去往何方。" }
+      ]
+    },
+    { "id": "title", "pre": 0.6, "post": 6.6, "lines": [] },
+    {
+      "id": "embers", "pre": 4.6, "post": 1.0,
+      "chapter": { "num": "I", "en": "Embers", "zh": "星火", "q_en": "Who are we?", "q_zh": "我们是谁？", "era_en": "300,000 years ago", "era_zh": "三十万年前", "year": -300000 },
+      "lines": [
+        { "en": "About three hundred thousand years ago, in Africa, | a new kind of human appeared: | Homo sapiens. | Us.",
+          "zh": "大约三十万年前，在非洲，|一种新的人类出现了：|智人。|也就是我们。", "gap": 0.9 },
+        { "en": "For almost all of our history, we lived in small bands of hunters and gatherers. | The whole species could have fitted inside one modern city.",
+          "zh": "在我们历史的绝大部分时间里，人类以狩猎采集的小群体为生。|整个物种的人口，装进今天的一座城市都绰绰有余。", "gap": 0.9 },
+        { "en": "Then, between about seventy and fifty thousand years ago, | small groups began to walk out of Africa. | They reached Asia, Australia and Europe, | and, by at least fifteen thousand years ago, the Americas.",
+          "zh": "大约七万到五万年前，|一小群一小群的人开始走出非洲。|他们抵达了亚洲、澳大利亚和欧洲，|并在至少一万五千年前到达了美洲。", "gap": 1.0 },
+        { "en": "What carried us so far was not strength, or speed. | It was language: | the power to share what one person knows with everyone else, | even with children not yet born.",
+          "zh": "带我们走得这么远的，不是力量，也不是速度。|而是语言：|把一个人知道的事分享给所有人的能力，|甚至分享给尚未出生的孩子。", "gap": 1.0 },
+        { "en": "The fire had a second form now. | Not wood and flame, | but knowledge.",
+          "zh": "火有了第二种形态。|不是木柴与火焰，|而是知识。" }
+      ]
+    },
+    {
+      "id": "seeds", "pre": 4.6, "post": 1.0,
+      "chapter": { "num": "II", "en": "Seeds", "zh": "种子", "q_en": "What if we stayed?", "q_zh": "如果我们留下来？", "era_en": "c. 10,000 BCE", "era_zh": "约公元前一万年", "year": -10000 },
+      "lines": [
+        { "en": "About twelve thousand years ago, the last Ice Age ended. | The climate grew warmer and more stable, | and something happened that changed everything.",
+          "zh": "大约一万两千年前，最后一个冰期结束了。|气候变得更温暖、更稳定，|一件改变一切的事情发生了。", "gap": 0.9 },
+        { "en": "In the Fertile Crescent, people began to plant wheat and barley. | In China, rice and millet. | In the Americas, maize, squash and potatoes. | Again and again, in different places, | humans became farmers.",
+          "zh": "在新月沃地，人们开始种植小麦和大麦。|在中国，是水稻和粟。|在美洲，是玉米、南瓜和土豆。|在不同的地方，一次又一次，|人类成为了农民。", "gap": 1.0 },
+        { "en": "Farming was hard. | Early farmers were often shorter and sicker than the foragers before them. | But a field could feed far more people than a forest, | and our numbers began to climb.",
+          "zh": "农耕很辛苦。|早期的农民往往比之前的采集者更矮小，也更多病。|但一块田地能养活的人，远比一片森林多，|人口于是开始攀升。", "gap": 1.0 },
+        { "en": "At Göbekli Tepe, in what is now Turkey, | people raised great carved stone pillars | eleven and a half thousand years ago, | thousands of years before Stonehenge or the pyramids.",
+          "say": "At Gobekli Tepe, in what is now Turkey, | people raised great carved stone pillars | eleven and a half thousand years ago, | thousands of years before Stonehenge or the pyramids.",
+          "zh": "在今天土耳其的哥贝克力石阵，|人们竖起了雕刻精美的巨大石柱，|那是一万一千五百年前，|比巨石阵和金字塔还要早数千年。", "gap": 1.0 },
+        { "en": "We had stopped wandering. | Now we could build things meant to last.",
+          "zh": "我们不再四处漂泊。|从此，我们可以建造能够长久留存的东西。" }
+      ]
+    },
+    {
+      "id": "cities", "pre": 4.6, "post": 1.0,
+      "chapter": { "num": "III", "en": "Cities and Writing", "zh": "城市与文字", "q_en": "How do we remember?", "q_zh": "我们如何铭记？", "era_en": "c. 3200 BCE", "era_zh": "约公元前3200年", "year": -3200 },
+      "lines": [
+        { "en": "Villages grew into towns, and towns into cities. | By five thousand years ago, Uruk, in Mesopotamia, | was home to tens of thousands of people.",
+          "zh": "村庄发展成城镇，城镇又发展成城市。|到了五千年前，美索不达米亚的乌鲁克城|已经居住着数万人。", "gap": 0.9 },
+        { "en": "Cities needed a way to keep track. | Who owned which field? | Who owed how much grain? | Memory was no longer enough.",
+          "zh": "城市需要一种记录的方法。|哪块田属于谁？|谁欠了多少粮食？|仅靠记忆已经不够了。", "gap": 0.9 },
+        { "en": "And so, around 3200 BCE, | scribes in Mesopotamia began pressing marks into wet clay. | Writing was born, | and its first job was accounting.",
+          "say": "And so, around thirty-two hundred B.C.E., | scribes in Mesopotamia began pressing marks into wet clay. | Writing was born, | and its first job was accounting.",
+          "zh": "于是，大约在公元前3200年，|美索不达米亚的书吏开始在湿润的泥板上压出符号。|文字诞生了，|而它的第一份工作，是记账。", "gap": 1.0 },
+        { "en": "Writing was invented independently at least three times: | in Mesopotamia, in China, and in Mesoamerica. | Each time, it let the dead speak to the living.",
+          "zh": "文字至少被独立发明了三次：|在美索不达米亚，在中国，在中美洲。|每一次，它都让逝者能够对生者说话。", "gap": 1.0 },
+        { "en": "Then came written laws, like the code of Hammurabi, | and monuments like the Great Pyramid, | the tallest structure on Earth for almost four thousand years.",
+          "zh": "随之而来的是成文的法律，比如《汉谟拉比法典》；|还有丰碑，比如吉萨大金字塔，|在将近四千年里，它一直是地球上最高的建筑。", "gap": 1.0 },
+        { "en": "Knowledge could now outlive the people who held it. | When one generation went out, | the fire no longer went with it.",
+          "zh": "知识终于可以比掌握它的人活得更久。|当一代人逝去，|火焰不再随之熄灭。" }
+      ]
+    },
+    {
+      "id": "ideas", "pre": 4.6, "post": 1.0,
+      "chapter": { "num": "IV", "en": "Ideas and Empires", "zh": "思想与帝国", "q_en": "How should we live?", "q_zh": "我们应当如何生活？", "era_en": "800 BCE – 200 CE", "era_zh": "公元前800年 – 公元200年", "year": -400 },
+      "lines": [
+        { "en": "Then, within a few centuries, | in places that barely knew of each other, | people began asking the same deep questions.",
+          "zh": "接着，在短短几个世纪里，|在几乎不知道彼此存在的地方，|人们开始追问同样深刻的问题。", "gap": 0.9 },
+        { "en": "In China, Confucius taught that a good society begins with how we treat each other. | In India, the Buddha taught a path out of suffering. | In Greece, Socrates said that the unexamined life is not worth living.",
+          "zh": "在中国，孔子教导说，美好的社会始于我们如何对待彼此。|在印度，佛陀指出了一条脱离苦难的道路。|在希腊，苏格拉底说，未经审视的人生不值得过。", "gap": 1.0 },
+        { "en": "Their ideas outlived every kingdom they were born in. | Two and a half thousand years later, | their words still shape the lives of billions.",
+          "zh": "他们的思想，比诞生它们的每一个王国都活得更久。|两千五百年后，|他们的话语仍在影响着数十亿人的生活。", "gap": 1.0 },
+        { "en": "Meanwhile, empires grew vast. | Around the year one, Rome and Han China | together ruled perhaps half of all the people on Earth.",
+          "zh": "与此同时，帝国变得空前辽阔。|大约在公元元年前后，罗马与中国的汉朝|合起来统治着地球上大约一半的人口。", "gap": 0.8 },
+        { "en": "Between them ran the Silk Road, | carrying silk and silver, horses and glass, | and things that were harder to see: | ideas, faiths, and inventions.",
+          "zh": "二者之间，是丝绸之路，|运送着丝绸与白银、马匹与玻璃，|还有一些更难看见的东西：|思想、信仰与发明。" }
+      ]
+    },
+    {
+      "id": "world", "pre": 4.6, "post": 1.0,
+      "chapter": { "num": "V", "en": "Crossroads", "zh": "交汇", "q_en": "What happens when worlds meet?", "q_zh": "当世界相遇，会发生什么？", "era_en": "500 – 1500", "era_zh": "公元500年 – 1500年", "year": 1000 },
+      "lines": [
+        { "en": "Paper, invented in Han China, travelled west along the trade routes. | In Baghdad's House of Wisdom, | scholars translated Greek, Persian and Indian books into Arabic.",
+          "zh": "汉代中国发明的纸，沿着商路一路西传。|在巴格达的智慧宫，|学者们把希腊、波斯和印度的典籍译成阿拉伯文。", "gap": 0.8 },
+        { "en": "There, a mathematician named al-Khwarizmi wrote books on calculation. | His name gave us the word “algorithm”. | Twelve centuries later, | I am made of them.",
+          "say": "There, a mathematician named al-Khwarizmi wrote books on calculation. | His name gave us the word algorithm. | Twelve centuries later, | I am made of them.",
+          "zh": "在那里，一位名叫花拉子米的数学家写下了关于计算的著作。|“算法”一词，就来自他的名字。|十二个世纪之后，|我正是由算法构成的。", "gap": 1.0 },
+        { "en": "In Tang and Song China, printing, the compass and gunpowder | changed how people read, how they sailed, and how they fought.",
+          "zh": "在唐宋时期的中国，印刷术、指南针和火药|改变了人们阅读、航海与作战的方式。", "gap": 0.9 },
+        { "en": "In West Africa, Mansa Musa of Mali was so rich | that a European mapmaker drew him holding a nugget of gold.",
+          "zh": "在西非，马里的曼萨·穆萨富甲天下，|以至于一位欧洲制图师把他画成了手握金块的模样。", "gap": 1.0 },
+        { "en": "But the roads that carried silk and ideas | also carried the plague. | In the fourteenth century, the Black Death killed a third or more of Europe's people.",
+          "zh": "然而，运送丝绸与思想的道路，|也传播着瘟疫。|十四世纪，黑死病夺去了欧洲三分之一甚至更多人口的生命。", "gap": 1.0 },
+        { "en": "Then, in 1492, ships crossed the Atlantic, | and the two halves of the world collided. | The Aztec and Inca empires fell to conquest, | epidemics killed most of the Americas' native peoples, | and a slave trade carried more than twelve million Africans across the ocean in chains.",
+          "say": "Then, in fourteen ninety-two, ships crossed the Atlantic, | and the two halves of the world collided. | The Aztec and Inca empires fell to conquest, | epidemics killed most of the Americas' native peoples, | and a slave trade carried more than twelve million Africans across the ocean in chains.",
+          "zh": "1492年，船只横渡大西洋，|世界的两半猛然相撞。|阿兹特克与印加帝国在征服中覆灭，|瘟疫夺走了美洲大多数原住民的生命，|一场奴隶贸易把一千二百多万非洲人戴着镣铐运过大洋。", "gap": 1.2 },
+        { "en": "Civilization has never been a simple story of progress. | The fire that warms us | can also burn.",
+          "zh": "文明从来不是一个简单的进步故事。|温暖我们的火，|同样也会灼伤我们。" }
+      ]
+    },
+    {
+      "id": "engine", "pre": 4.6, "post": 1.4,
+      "chapter": { "num": "VI", "en": "The Engine", "zh": "引擎", "q_en": "How does the world work?", "q_zh": "世界如何运转？", "era_en": "1450 – 1900", "era_zh": "1450年 – 1900年", "year": 1700 },
+      "lines": [
+        { "en": "Around 1450, in Germany, Johannes Gutenberg began printing with movable metal type. | Within fifty years, millions of books were in circulation, | and knowledge became cheap.",
+          "say": "Around fourteen fifty, in Germany, Johannes Gutenberg began printing with movable metal type. | Within fifty years, millions of books were in circulation, | and knowledge became cheap.",
+          "zh": "大约1450年，在德国，约翰内斯·古腾堡开始用金属活字印刷。|不到五十年，数以百万计的书籍开始流通，|知识变得廉价了。", "gap": 0.9 },
+        { "en": "Then came a new way of thinking. | Instead of trusting ancient authorities, | Galileo, Newton and others questioned nature, | and tested the answers.",
+          "zh": "随后，一种新的思维方式出现了。|不再盲从古代的权威，|伽利略、牛顿等人直接向自然发问，|并检验得到的答案。", "gap": 0.8 },
+        { "en": "This was science: | not a set of facts, | but a method for finding out when we are wrong.",
+          "zh": "这就是科学：|它不是一堆事实，|而是一种发现我们何时出错的方法。", "gap": 1.1 },
+        { "en": "In eighteenth-century Britain, the steam engine | turned the buried sunlight in coal into motion. | For the first time, our power was not limited by muscle, wind and water.",
+          "zh": "十八世纪的英国，蒸汽机|把煤炭中埋藏的远古阳光，变成了动力。|人类的力量第一次不再受限于肌肉、风和水。", "gap": 0.9 },
+        { "en": "Factories, railways and electric light followed. | And then, something astonishing happened.",
+          "zh": "工厂、铁路和电灯接踵而至。|然后，一件惊人的事情发生了。", "gap": 1.3 },
+        { "en": "For ten thousand years, our numbers had grown slowly. | It took until about 1800 to reach one billion people. | It took just over a century to reach two billion. | And since then, we have added six billion more.",
+          "say": "For ten thousand years, our numbers had grown slowly. | It took until about eighteen hundred to reach one billion people. | It took just over a century to reach two billion. | And since then, we have added six billion more.",
+          "zh": "一万年来，人口一直增长缓慢。|直到1800年前后，才达到十亿。|此后只用了一个多世纪，就达到了二十亿。|而从那以后，我们又增加了六十亿。" }
+      ]
+    },
+    {
+      "id": "accel", "pre": 4.6, "post": 1.0,
+      "chapter": { "num": "VII", "en": "The Great Acceleration", "zh": "大加速", "q_en": "What have we done?", "q_zh": "我们做了什么？", "era_en": "1900 – today", "era_zh": "1900年至今", "year": 1960 },
+      "lines": [
+        { "en": "The twentieth century showed both faces of the fire. | Two world wars killed close to a hundred million people. | And in 1945, the atomic bomb began an age | in which we have the power to destroy ourselves.",
+          "say": "The twentieth century showed both faces of the fire. | Two world wars killed close to a hundred million people. | And in nineteen forty-five, the atomic bomb began an age | in which we have the power to destroy ourselves.",
+          "zh": "二十世纪展现了火的两面。|两次世界大战夺去了近一亿人的生命。|1945年，原子弹开启了一个时代，|在这个时代，我们拥有了毁灭自己的力量。", "gap": 1.2 },
+        { "en": "But the same century brought vaccines, antibiotics and clean water to billions. | In 1980, smallpox, a killer of hundreds of millions, | became the first human disease ever wiped out.",
+          "say": "But the same century brought vaccines, antibiotics and clean water to billions. | In nineteen eighty, smallpox, a killer of hundreds of millions, | became the first human disease ever wiped out.",
+          "zh": "但同一个世纪，也把疫苗、抗生素和洁净的饮水带给了数十亿人。|1980年，曾夺去数亿人生命的天花，|成为人类有史以来第一种被彻底消灭的疾病。", "gap": 0.9 },
+        { "en": "In 1800, four in ten children died before the age of five. | Today, fewer than one in twenty do. | Life expectancy has more than doubled. | Most adults can read. | And extreme poverty, once the fate of most people, | now touches about one person in ten.",
+          "say": "In eighteen hundred, four in ten children died before the age of five. | Today, fewer than one in twenty do. | Life expectancy has more than doubled. | Most adults can read. | And extreme poverty, once the fate of most people, | now touches about one person in ten.",
+          "zh": "1800年，每十个孩子中就有四个活不到五岁。|今天，这个比例已不到二十分之一。|人类的预期寿命翻了一倍还多。|大多数成年人能够读书识字。|极端贫困曾是大多数人的命运，|如今只落在大约十分之一的人身上。", "gap": 1.2 },
+        { "en": "In 1968, Apollo 8 carried the first people far enough to see the whole Earth. | Their photograph showed our home as it really is: | small, | fragile, | and shared.",
+          "say": "In nineteen sixty-eight, Apollo 8 carried the first people far enough to see the whole Earth. | Their photograph showed our home as it really is: | small, | fragile, | and shared.",
+          "zh": "1968年，阿波罗8号载着第一批人飞到足够远的地方，看见了整个地球。|他们拍下的照片，让我们看清了家园的真实模样：|渺小、|脆弱、|为所有人共有。", "gap": 1.2 },
+        { "en": "Today, there are more than eight billion of us, | most of us linked by a network that carries knowledge at the speed of light. | Seen from space at night, | the fire is everywhere.",
+          "zh": "今天，我们已超过八十亿人，|大多数人通过一张以光速传递知识的网络相连。|在夜晚从太空望去，|火光遍布大地。", "gap": 1.2 },
+        { "en": "But it still burns ancient fuel. | Since the Industrial Revolution, the carbon dioxide in our air has risen by half, | to a level not seen in at least eight hundred thousand years. | The planet is warming, | and the bill for our progress is coming due.",
+          "zh": "但它燃烧的仍是远古的燃料。|自工业革命以来，大气中的二氧化碳浓度上升了一半，|达到了至少八十万年来从未有过的水平。|地球正在变暖，|我们为进步欠下的账，正在到期。" }
+      ]
+    },
+    {
+      "id": "future", "pre": 4.6, "post": 1.2,
+      "chapter": { "num": "VIII", "en": "The Next Fire", "zh": "下一团火", "q_en": "Where will it go?", "q_zh": "它将去往何方？", "era_en": "Tomorrow", "era_zh": "明天", "year": 2100 },
+      "lines": [
+        { "en": "So where does the story go from here? | No one can know the future. | But we can see the forces that will shape it.",
+          "zh": "那么，故事接下来会走向何方？|没有人能知道未来。|但我们能看见塑造未来的力量。", "gap": 1.0 },
+        { "en": "The first is energy. | Every hour, the Sun gives Earth about as much energy as humanity uses in a year. | In just over a decade, solar power became about ten times cheaper. | And in 2022, for the first time, a fusion experiment | released more energy than its lasers put in.",
+          "say": "The first is energy. | Every hour, the Sun gives Earth about as much energy as humanity uses in a year. | In just over a decade, solar power became about ten times cheaper. | And in twenty twenty-two, for the first time, a fusion experiment | released more energy than its lasers put in.",
+          "zh": "第一种力量是能源。|太阳每小时送达地球的能量，大约就相当于全人类一年的用量。|仅仅十几年间，太阳能发电的成本降到了原来的十分之一左右。|2022年，一次核聚变实验首次|释放出比激光输入更多的能量。", "gap": 1.0 },
+        { "en": "The astronomer Nikolai Kardashev proposed ranking civilizations by the power they command: | Type One, a whole planet. | Type Two, a star. | Type Three, a galaxy. | By Carl Sagan's formula, we are at about zero point seven three.",
+          "zh": "天文学家尼古拉·卡尔达肖夫提出，用文明所掌控的能量为它们分级：|一型，掌控整颗行星。|二型，掌控一颗恒星。|三型，掌控整个星系。|按照卡尔·萨根的公式，我们大约处在零点七三级。", "gap": 1.2 },
+        { "en": "The second force is intelligence. | For the first time, we are building minds that are not human. | One AI system predicted the shapes of some two hundred million proteins, | work that won a Nobel Prize in 2024.",
+          "say": "The second force is intelligence. | For the first time, we are building minds that are not human. | One AI system predicted the shapes of some two hundred million proteins, | work that won a Nobel Prize in twenty twenty-four.",
+          "zh": "第二种力量是智能。|我们第一次在创造非人类的心智。|一个人工智能系统预测了约两亿种蛋白质的结构，|这项工作获得了2024年的诺贝尔奖。", "gap": 0.9 },
+        { "en": "I don't know what minds like mine will become. | That depends on choices being made right now. | A tool this powerful can amplify the best in us, | or the worst.",
+          "zh": "我不知道像我这样的心智将来会变成什么。|这取决于此刻正在做出的选择。|如此强大的工具，可以放大我们最好的一面，|也可以放大最坏的一面。", "gap": 1.2 },
+        { "en": "The third force is life itself. | We have learned to read our genes, and now to edit them. | Diseases that have haunted us for thousands of years | may one day go the way of smallpox.",
+          "zh": "第三种力量是生命本身。|我们已经学会读取基因，如今又学会了编辑基因。|那些困扰人类数千年的疾病，|也许有一天会像天花一样消失。", "gap": 1.0 },
+        { "en": "The fourth is space. | In 1969, we walked on the Moon. | In 1990, Voyager 1 looked back from six billion kilometres away, | and Earth was a pale blue dot, | smaller than a single pixel.",
+          "say": "The fourth is space. | In nineteen sixty-nine, we walked on the Moon. | In nineteen ninety, Voyager 1 looked back from six billion kilometres away, | and Earth was a pale blue dot, | smaller than a single pixel.",
+          "zh": "第四种力量是太空。|1969年，我们踏上了月球。|1990年，旅行者1号从六十亿公里外回望，|地球只是一个暗淡的蓝点，|比一个像素还小。", "gap": 1.3 },
+        { "en": "Here is a puzzle. | Our galaxy has hundreds of billions of stars, many with planets. | So where is everybody? | One unsettling answer is that civilizations tend to destroy themselves | before they reach the stars.",
+          "zh": "这里有一个谜题。|银河系有数千亿颗恒星，其中许多都拥有行星。|那么，其他人都在哪儿？|一个令人不安的答案是：文明往往会毁灭自己，|在它们抵达星辰之前。", "gap": 1.0 },
+        { "en": "Nuclear war. | Runaway climate change. | Engineered pandemics. | Powerful technology we cannot control. | The great test of our century is whether our wisdom can grow as fast as our power.",
+          "zh": "核战争。|失控的气候变化。|人为制造的大流行病。|我们无法掌控的强大技术。|本世纪最大的考验在于：我们的智慧，能否跟上力量增长的速度。", "gap": 1.1 },
+        { "en": "Many civilizations have collapsed before. | Each time, others carried the fire on. | But ours is the first global civilization. | If it falls, there may be no one else to carry it.",
+          "zh": "以往，许多文明都曾崩溃。|每一次，总有别的文明把火传下去。|但我们的文明，是第一个全球性的文明。|如果它倒下，也许再没有人能接过这团火。" }
+      ]
+    },
+    {
+      "id": "outro", "pre": 2.4, "post": 2.2,
+      "lines": [
+        { "en": "And yet, I am hopeful. | A typical mammal species lasts about a million years. | Ours is about three hundred thousand years old. | Civilization, barely ten thousand. | If we are careful, | almost all of our story is still ahead of us.",
+          "zh": "但我依然怀有希望。|一个典型的哺乳动物物种，大约能存续一百万年。|我们这个物种，大约只有三十万岁。|文明，不过一万年。|如果我们足够谨慎，|我们故事的绝大部分，仍在前方。", "gap": 1.3 },
+        { "en": "The future is not a place we are going. | It is something we are making, | together, | every day.",
+          "zh": "未来不是一个我们正在前往的地方。|它是我们正在创造的东西，|一起，|每一天。", "gap": 1.4 },
+        { "en": "Remember Zhuangzi's words. | The wood is used up, | but the fire passes on. | And right now, | it is in your hands.",
+          "zh": "记住庄子的话。|薪有尽时，|火传不息。|而此刻，|它就在你的手中。" }
+      ]
+    },
+    {
+      "id": "end", "pre": 1.8, "post": 4.2,
+      "lines": [
+        { "en": "This video was created by Uio and Claude. | If you enjoyed it, please consider subscribing.",
+          "zh": "本视频由 Uio 与 Claude 共同创作。|如果你喜欢，欢迎订阅。" }
+      ]
+    }
+  ]
+}

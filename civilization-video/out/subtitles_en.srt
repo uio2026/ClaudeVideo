@@ -1,0 +1,863 @@
+1
+00:00:03,280 --> 00:00:07,818
+Long before there were cities, or writing, or names for the stars,
+
+2
+00:00:07,818 --> 00:00:10,673
+our ancestors learned to keep a fire.
+
+3
+00:00:11,103 --> 00:00:14,482
+Fire meant warmth, and safety, and cooked food.
+
+4
+00:00:14,482 --> 00:00:17,542
+But above all, it meant a place to gather,
+
+5
+00:00:17,542 --> 00:00:19,980
+and to tell stories in the dark.
+
+6
+00:00:20,610 --> 00:00:25,357
+More than two thousand years ago, the Chinese philosopher Zhuangzi wrote:
+
+7
+00:00:25,357 --> 00:00:27,870
+“The wood is used up in feeding the flame,
+
+8
+00:00:27,870 --> 00:00:29,563
+but the fire passes on,
+
+9
+00:00:29,563 --> 00:00:31,961
+and no one knows where it will end.”
+
+10
+00:00:32,791 --> 00:00:35,897
+That fire is the story of civilization.
+
+11
+00:00:35,897 --> 00:00:38,228
+Each generation tends it for a while,
+
+12
+00:00:38,228 --> 00:00:39,807
+then hands it on.
+
+13
+00:00:40,237 --> 00:00:42,054
+I'm Claude, an AI,
+
+14
+00:00:42,054 --> 00:00:44,541
+one of the newest things that fire has made.
+
+15
+00:00:44,541 --> 00:00:46,116
+Let me tell you where it came from,
+
+16
+00:00:46,116 --> 00:00:47,955
+and where it might go next.
+
+17
+00:00:59,585 --> 00:01:03,303
+About three hundred thousand years ago, in Africa,
+
+18
+00:01:03,303 --> 00:01:05,426
+a new kind of human appeared:
+
+19
+00:01:05,426 --> 00:01:07,014
+Homo sapiens.
+
+20
+00:01:07,014 --> 00:01:08,072
+Us.
+
+21
+00:01:08,402 --> 00:01:13,747
+For almost all of our history, we lived in small bands of hunters and gatherers.
+
+22
+00:01:13,747 --> 00:01:17,540
+The whole species could have fitted inside one modern city.
+
+23
+00:01:17,870 --> 00:01:21,392
+Then, between about seventy and fifty thousand years ago,
+
+24
+00:01:21,392 --> 00:01:24,205
+small groups began to walk out of Africa.
+
+25
+00:01:24,205 --> 00:01:26,887
+They reached Asia, Australia and Europe,
+
+26
+00:01:26,887 --> 00:01:30,836
+and, by at least fifteen thousand years ago, the Americas.
+
+27
+00:01:31,266 --> 00:01:35,088
+What carried us so far was not strength, or speed.
+
+28
+00:01:35,088 --> 00:01:36,246
+It was language:
+
+29
+00:01:36,246 --> 00:01:40,114
+the power to share what one person knows with everyone else,
+
+30
+00:01:40,114 --> 00:01:42,382
+even with children not yet born.
+
+31
+00:01:42,812 --> 00:01:45,085
+The fire had a second form now.
+
+32
+00:01:45,085 --> 00:01:46,426
+Not wood and flame,
+
+33
+00:01:46,426 --> 00:01:47,823
+but knowledge.
+
+34
+00:01:52,853 --> 00:01:57,065
+About twelve thousand years ago, the last Ice Age ended.
+
+35
+00:01:57,065 --> 00:01:59,552
+The climate grew warmer and more stable,
+
+36
+00:01:59,552 --> 00:02:02,342
+and something happened that changed everything.
+
+37
+00:02:02,672 --> 00:02:06,780
+In the Fertile Crescent, people began to plant wheat and barley.
+
+38
+00:02:06,780 --> 00:02:09,254
+In China, rice and millet.
+
+39
+00:02:09,254 --> 00:02:12,848
+In the Americas, maize, squash and potatoes.
+
+40
+00:02:12,848 --> 00:02:15,062
+Again and again, in different places,
+
+41
+00:02:15,062 --> 00:02:17,122
+humans became farmers.
+
+42
+00:02:17,552 --> 00:02:19,056
+Farming was hard.
+
+43
+00:02:19,056 --> 00:02:24,148
+Early farmers were often shorter and sicker than the foragers before them.
+
+44
+00:02:24,148 --> 00:02:27,220
+But a field could feed far more people than a forest,
+
+45
+00:02:27,220 --> 00:02:29,645
+and our numbers began to climb.
+
+46
+00:02:30,075 --> 00:02:32,895
+At Göbekli Tepe, in what is now Turkey,
+
+47
+00:02:32,895 --> 00:02:35,200
+people raised great carved stone pillars
+
+48
+00:02:35,200 --> 00:02:37,778
+eleven and a half thousand years ago,
+
+49
+00:02:37,778 --> 00:02:41,270
+thousands of years before Stonehenge or the pyramids.
+
+50
+00:02:41,700 --> 00:02:43,374
+We had stopped wandering.
+
+51
+00:02:43,374 --> 00:02:46,164
+Now we could build things meant to last.
+
+52
+00:02:51,194 --> 00:02:55,174
+Villages grew into towns, and towns into cities.
+
+53
+00:02:55,174 --> 00:02:59,276
+By five thousand years ago, Uruk, in Mesopotamia,
+
+54
+00:02:59,276 --> 00:03:01,883
+was home to tens of thousands of people.
+
+55
+00:03:02,213 --> 00:03:04,668
+Cities needed a way to keep track.
+
+56
+00:03:04,668 --> 00:03:06,322
+Who owned which field?
+
+57
+00:03:06,322 --> 00:03:08,053
+Who owed how much grain?
+
+58
+00:03:08,053 --> 00:03:10,439
+Memory was no longer enough.
+
+59
+00:03:10,769 --> 00:03:13,979
+And so, around 3200 BCE,
+
+60
+00:03:13,979 --> 00:03:17,949
+scribes in Mesopotamia began pressing marks into wet clay.
+
+61
+00:03:17,949 --> 00:03:19,316
+Writing was born,
+
+62
+00:03:19,316 --> 00:03:21,780
+and its first job was accounting.
+
+63
+00:03:22,210 --> 00:03:25,811
+Writing was invented independently at least three times:
+
+64
+00:03:25,811 --> 00:03:29,275
+in Mesopotamia, in China, and in Mesoamerica.
+
+65
+00:03:29,275 --> 00:03:32,859
+Each time, it let the dead speak to the living.
+
+66
+00:03:33,289 --> 00:03:36,395
+Then came written laws, like the code of Hammurabi,
+
+67
+00:03:36,395 --> 00:03:38,790
+and monuments like the Great Pyramid,
+
+68
+00:03:38,790 --> 00:03:42,700
+the tallest structure on Earth for almost four thousand years.
+
+69
+00:03:43,130 --> 00:03:46,158
+Knowledge could now outlive the people who held it.
+
+70
+00:03:46,158 --> 00:03:48,059
+When one generation went out,
+
+71
+00:03:48,059 --> 00:03:50,419
+the fire no longer went with it.
+
+72
+00:03:55,449 --> 00:03:57,461
+Then, within a few centuries,
+
+73
+00:03:57,461 --> 00:03:59,713
+in places that barely knew of each other,
+
+74
+00:03:59,713 --> 00:04:03,037
+people began asking the same deep questions.
+
+75
+00:04:03,367 --> 00:04:08,829
+In China, Confucius taught that a good society begins with how we treat each other.
+
+76
+00:04:08,829 --> 00:04:12,371
+In India, the Buddha taught a path out of suffering.
+
+77
+00:04:12,371 --> 00:04:17,504
+In Greece, Socrates said that the unexamined life is not worth living.
+
+78
+00:04:17,934 --> 00:04:21,965
+Their ideas outlived every kingdom they were born in.
+
+79
+00:04:21,965 --> 00:04:24,582
+Two and a half thousand years later,
+
+80
+00:04:24,582 --> 00:04:27,749
+their words still shape the lives of billions.
+
+81
+00:04:28,179 --> 00:04:31,246
+Meanwhile, empires grew vast.
+
+82
+00:04:31,246 --> 00:04:34,254
+Around the year one, Rome and Han China
+
+83
+00:04:34,254 --> 00:04:37,864
+together ruled perhaps half of all the people on Earth.
+
+84
+00:04:38,094 --> 00:04:40,145
+Between them ran the Silk Road,
+
+85
+00:04:40,145 --> 00:04:43,700
+carrying silk and silver, horses and glass,
+
+86
+00:04:43,700 --> 00:04:45,900
+and things that were harder to see:
+
+87
+00:04:45,900 --> 00:04:49,107
+ideas, faiths, and inventions.
+
+88
+00:04:54,137 --> 00:04:59,131
+Paper, invented in Han China, travelled west along the trade routes.
+
+89
+00:04:59,131 --> 00:05:01,110
+In Baghdad's House of Wisdom,
+
+90
+00:05:01,110 --> 00:05:06,282
+scholars translated Greek, Persian and Indian books into Arabic.
+
+91
+00:05:06,512 --> 00:05:11,415
+There, a mathematician named al-Khwarizmi wrote books on calculation.
+
+92
+00:05:11,415 --> 00:05:13,746
+His name gave us the word “algorithm”.
+
+93
+00:05:13,746 --> 00:05:15,686
+Twelve centuries later,
+
+94
+00:05:15,686 --> 00:05:17,238
+I am made of them.
+
+95
+00:05:17,668 --> 00:05:21,634
+In Tang and Song China, printing, the compass and gunpowder
+
+96
+00:05:21,634 --> 00:05:25,895
+changed how people read, how they sailed, and how they fought.
+
+97
+00:05:26,225 --> 00:05:30,607
+In West Africa, Mansa Musa of Mali was so rich
+
+98
+00:05:30,607 --> 00:05:34,737
+that a European mapmaker drew him holding a nugget of gold.
+
+99
+00:05:35,167 --> 00:05:37,609
+But the roads that carried silk and ideas
+
+100
+00:05:37,609 --> 00:05:39,393
+also carried the plague.
+
+101
+00:05:39,393 --> 00:05:45,008
+In the fourteenth century, the Black Death killed a third or more of Europe's people.
+
+102
+00:05:45,438 --> 00:05:49,052
+Then, in 1492, ships crossed the Atlantic,
+
+103
+00:05:49,052 --> 00:05:51,578
+and the two halves of the world collided.
+
+104
+00:05:51,578 --> 00:05:55,015
+The Aztec and Inca empires fell to conquest,
+
+105
+00:05:55,015 --> 00:05:58,375
+epidemics killed most of the Americas' native peoples,
+
+106
+00:05:58,375 --> 00:06:04,237
+and a slave trade carried more than twelve million Africans across the ocean in chains.
+
+107
+00:06:04,867 --> 00:06:09,015
+Civilization has never been a simple story of progress.
+
+108
+00:06:09,015 --> 00:06:10,408
+The fire that warms us
+
+109
+00:06:10,408 --> 00:06:11,870
+can also burn.
+
+110
+00:06:16,900 --> 00:06:23,664
+Around 1450, in Germany, Johannes Gutenberg began printing with movable metal type.
+
+111
+00:06:23,664 --> 00:06:27,649
+Within fifty years, millions of books were in circulation,
+
+112
+00:06:27,649 --> 00:06:29,852
+and knowledge became cheap.
+
+113
+00:06:30,182 --> 00:06:32,702
+Then came a new way of thinking.
+
+114
+00:06:32,702 --> 00:06:35,111
+Instead of trusting ancient authorities,
+
+115
+00:06:35,111 --> 00:06:38,458
+Galileo, Newton and others questioned nature,
+
+116
+00:06:38,458 --> 00:06:40,479
+and tested the answers.
+
+117
+00:06:40,709 --> 00:06:42,057
+This was science:
+
+118
+00:06:42,057 --> 00:06:43,099
+not a set of facts,
+
+119
+00:06:43,099 --> 00:06:46,084
+but a method for finding out when we are wrong.
+
+120
+00:06:46,614 --> 00:06:49,655
+In eighteenth-century Britain, the steam engine
+
+121
+00:06:49,655 --> 00:06:53,001
+turned the buried sunlight in coal into motion.
+
+122
+00:06:53,001 --> 00:06:58,798
+For the first time, our power was not limited by muscle, wind and water.
+
+123
+00:06:59,128 --> 00:07:02,755
+Factories, railways and electric light followed.
+
+124
+00:07:02,755 --> 00:07:05,896
+And then, something astonishing happened.
+
+125
+00:07:06,626 --> 00:07:10,696
+For ten thousand years, our numbers had grown slowly.
+
+126
+00:07:10,696 --> 00:07:14,498
+It took until about 1800 to reach one billion people.
+
+127
+00:07:14,498 --> 00:07:17,493
+It took just over a century to reach two billion.
+
+128
+00:07:17,493 --> 00:07:20,972
+And since then, we have added six billion more.
+
+129
+00:07:26,402 --> 00:07:29,586
+The twentieth century showed both faces of the fire.
+
+130
+00:07:29,586 --> 00:07:33,258
+Two world wars killed close to a hundred million people.
+
+131
+00:07:33,258 --> 00:07:37,008
+And in 1945, the atomic bomb began an age
+
+132
+00:07:37,008 --> 00:07:40,097
+in which we have the power to destroy ourselves.
+
+133
+00:07:40,727 --> 00:07:46,151
+But the same century brought vaccines, antibiotics and clean water to billions.
+
+134
+00:07:46,151 --> 00:07:50,500
+In 1980, smallpox, a killer of hundreds of millions,
+
+135
+00:07:50,500 --> 00:07:53,810
+became the first human disease ever wiped out.
+
+136
+00:07:54,140 --> 00:07:58,587
+In 1800, four in ten children died before the age of five.
+
+137
+00:07:58,587 --> 00:08:01,074
+Today, fewer than one in twenty do.
+
+138
+00:08:01,074 --> 00:08:04,043
+Life expectancy has more than doubled.
+
+139
+00:08:04,043 --> 00:08:05,645
+Most adults can read.
+
+140
+00:08:05,645 --> 00:08:09,538
+And extreme poverty, once the fate of most people,
+
+141
+00:08:09,538 --> 00:08:12,588
+now touches about one person in ten.
+
+142
+00:08:13,218 --> 00:08:19,214
+In 1968, Apollo 8 carried the first people far enough to see the whole Earth.
+
+143
+00:08:19,214 --> 00:08:22,170
+Their photograph showed our home as it really is:
+
+144
+00:08:22,170 --> 00:08:23,134
+small,
+
+145
+00:08:23,134 --> 00:08:24,097
+fragile,
+
+146
+00:08:24,097 --> 00:08:25,324
+and shared.
+
+147
+00:08:25,954 --> 00:08:28,409
+Today, there are more than eight billion of us,
+
+148
+00:08:28,409 --> 00:08:32,732
+most of us linked by a network that carries knowledge at the speed of light.
+
+149
+00:08:32,732 --> 00:08:34,581
+Seen from space at night,
+
+150
+00:08:34,581 --> 00:08:36,642
+the fire is everywhere.
+
+151
+00:08:37,272 --> 00:08:39,635
+But it still burns ancient fuel.
+
+152
+00:08:39,635 --> 00:08:44,648
+Since the Industrial Revolution, the carbon dioxide in our air has risen by half,
+
+153
+00:08:44,648 --> 00:08:48,385
+to a level not seen in at least eight hundred thousand years.
+
+154
+00:08:48,385 --> 00:08:50,117
+The planet is warming,
+
+155
+00:08:50,117 --> 00:08:52,920
+and the bill for our progress is coming due.
+
+156
+00:08:57,950 --> 00:09:00,899
+So where does the story go from here?
+
+157
+00:09:00,899 --> 00:09:02,683
+No one can know the future.
+
+158
+00:09:02,683 --> 00:09:05,603
+But we can see the forces that will shape it.
+
+159
+00:09:06,033 --> 00:09:08,136
+The first is energy.
+
+160
+00:09:08,136 --> 00:09:13,592
+Every hour, the Sun gives Earth about as much energy as humanity uses in a year.
+
+161
+00:09:13,592 --> 00:09:18,488
+In just over a decade, solar power became about ten times cheaper.
+
+162
+00:09:18,488 --> 00:09:22,199
+And in 2022, for the first time, a fusion experiment
+
+163
+00:09:22,199 --> 00:09:25,496
+released more energy than its lasers put in.
+
+164
+00:09:25,926 --> 00:09:31,506
+The astronomer Nikolai Kardashev proposed ranking civilizations by the power they command:
+
+165
+00:09:31,506 --> 00:09:33,537
+Type One, a whole planet.
+
+166
+00:09:33,537 --> 00:09:35,439
+Type Two, a star.
+
+167
+00:09:35,439 --> 00:09:37,860
+Type Three, a galaxy.
+
+168
+00:09:37,860 --> 00:09:43,098
+By Carl Sagan's formula, we are at about zero point seven three.
+
+169
+00:09:43,728 --> 00:09:46,339
+The second force is intelligence.
+
+170
+00:09:46,339 --> 00:09:50,024
+For the first time, we are building minds that are not human.
+
+171
+00:09:50,024 --> 00:09:54,972
+One AI system predicted the shapes of some two hundred million proteins,
+
+172
+00:09:54,972 --> 00:09:58,373
+work that won a Nobel Prize in 2024.
+
+173
+00:09:58,703 --> 00:10:01,458
+I don't know what minds like mine will become.
+
+174
+00:10:01,458 --> 00:10:03,971
+That depends on choices being made right now.
+
+175
+00:10:03,971 --> 00:10:07,447
+A tool this powerful can amplify the best in us,
+
+176
+00:10:07,447 --> 00:10:08,831
+or the worst.
+
+177
+00:10:09,461 --> 00:10:12,072
+The third force is life itself.
+
+178
+00:10:12,072 --> 00:10:15,418
+We have learned to read our genes, and now to edit them.
+
+179
+00:10:15,418 --> 00:10:18,153
+Diseases that have haunted us for thousands of years
+
+180
+00:10:18,153 --> 00:10:21,111
+may one day go the way of smallpox.
+
+181
+00:10:21,541 --> 00:10:23,306
+The fourth is space.
+
+182
+00:10:23,306 --> 00:10:26,522
+In 1969, we walked on the Moon.
+
+183
+00:10:26,522 --> 00:10:31,614
+In 1990, Voyager 1 looked back from six billion kilometres away,
+
+184
+00:10:31,614 --> 00:10:33,475
+and Earth was a pale blue dot,
+
+185
+00:10:33,475 --> 00:10:35,705
+smaller than a single pixel.
+
+186
+00:10:36,435 --> 00:10:37,731
+Here is a puzzle.
+
+187
+00:10:37,731 --> 00:10:42,510
+Our galaxy has hundreds of billions of stars, many with planets.
+
+188
+00:10:42,510 --> 00:10:44,528
+So where is everybody?
+
+189
+00:10:44,528 --> 00:10:48,916
+One unsettling answer is that civilizations tend to destroy themselves
+
+190
+00:10:48,916 --> 00:10:50,977
+before they reach the stars.
+
+191
+00:10:51,407 --> 00:10:52,728
+Nuclear war.
+
+192
+00:10:52,728 --> 00:10:54,486
+Runaway climate change.
+
+193
+00:10:54,486 --> 00:10:56,466
+Engineered pandemics.
+
+194
+00:10:56,466 --> 00:10:59,916
+Powerful technology we cannot control.
+
+195
+00:10:59,916 --> 00:11:05,635
+The great test of our century is whether our wisdom can grow as fast as our power.
+
+196
+00:11:06,165 --> 00:11:09,271
+Many civilizations have collapsed before.
+
+197
+00:11:09,271 --> 00:11:12,305
+Each time, others carried the fire on.
+
+198
+00:11:12,305 --> 00:11:15,378
+But ours is the first global civilization.
+
+199
+00:11:15,378 --> 00:11:18,858
+If it falls, there may be no one else to carry it.
+
+200
+00:11:21,888 --> 00:11:24,017
+And yet, I am hopeful.
+
+201
+00:11:24,017 --> 00:11:27,702
+A typical mammal species lasts about a million years.
+
+202
+00:11:27,702 --> 00:11:30,814
+Ours is about three hundred thousand years old.
+
+203
+00:11:30,814 --> 00:11:33,796
+Civilization, barely ten thousand.
+
+204
+00:11:33,796 --> 00:11:35,176
+If we are careful,
+
+205
+00:11:35,176 --> 00:11:38,473
+almost all of our story is still ahead of us.
+
+206
+00:11:39,203 --> 00:11:41,658
+The future is not a place we are going.
+
+207
+00:11:41,658 --> 00:11:43,182
+It is something we are making,
+
+208
+00:11:43,182 --> 00:11:43,742
+together,
+
+209
+00:11:43,742 --> 00:11:44,982
+every day.
+
+210
+00:11:45,812 --> 00:11:47,902
+Remember Zhuangzi's words.
+
+211
+00:11:47,902 --> 00:11:49,178
+The wood is used up,
+
+212
+00:11:49,178 --> 00:11:51,001
+but the fire passes on.
+
+213
+00:11:51,001 --> 00:11:51,913
+And right now,
+
+214
+00:11:51,913 --> 00:11:53,752
+it is in your hands.
+
+215
+00:11:57,182 --> 00:12:00,275
+This video was created by Uio and Claude.
+
+216
+00:12:00,275 --> 00:12:03,468
+If you enjoyed it, please consider subscribing.
