@@ -23,7 +23,8 @@ run_step() {
 }
 
 for tool in python node ffmpeg; do command -v "$tool" >/dev/null 2>&1 || { echo "$tool is not on the PATH (see README.md)"; exit 1; }; done
-[ -d node_modules ] || npm install
+# Packages are shared by all videos in ../node_modules; npm install here fills that shared folder.
+[ -d ../node_modules ] || npm install
 
 if [ "$1" = "--from" ]; then
   on=0

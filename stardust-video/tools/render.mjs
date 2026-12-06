@@ -9,6 +9,9 @@ import { fileURLToPath } from 'node:url';
 import puppeteer from 'puppeteer-core';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+// Packages live in the single node_modules shared by all videos (one folder up); /node_modules/ URLs are served from there.
+const NODE_MODULES = path.resolve(ROOT, '..', 'node_modules');
+const urlToPath = url => { const u = decodeURIComponent(url.split('?')[0]); return u.startsWith('/node_modules/') ? path.join(NODE_MODULES, u.slice('/node_modules/'.length)) : path.join(ROOT, u); };
 const BUILD = path.join(ROOT, 'build');
 const CHROME = process.env.CHROME_PATH || 'C:/Program Files/Google/Chrome/Application/chrome.exe';
 const MIME = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.woff2': 'font/woff2', '.woff': 'font/woff', '.ttf': 'font/ttf', '.json': 'application/json', '.m4a': 'audio/mp4', '.wav': 'audio/wav' };
@@ -16,8 +19,8 @@ const MIME = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css
 function serve() {
   return new Promise(res => {
     const srv = http.createServer((req, rsp) => {
-      const p = path.join(ROOT, decodeURIComponent(req.url.split('?')[0]));
-      if (!p.startsWith(ROOT) || !fs.existsSync(p) || fs.statSync(p).isDirectory()) { rsp.writeHead(404); rsp.end(); return; }
+      const p = urlToPath(req.url);
+      if (!(p.startsWith(ROOT) || p.startsWith(NODE_MODULES)) || !fs.existsSync(p) || fs.statSync(p).isDirectory()) { rsp.writeHead(404); rsp.end(); return; }
       rsp.writeHead(200, { 'Content-Type': MIME[path.extname(p)] || 'application/octet-stream' });
       fs.createReadStream(p).pipe(rsp);
     });

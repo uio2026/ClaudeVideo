@@ -28,7 +28,8 @@ $steps = [ordered]@{
 foreach ($tool in 'python', 'node', 'ffmpeg') {
   if (-not (Get-Command $tool -ErrorAction SilentlyContinue)) { throw "$tool is not on the PATH (see README.md, 'Requirements')" }
 }
-if (-not (Test-Path node_modules)) { Write-Host '== npm install' -ForegroundColor Cyan; npm install; if ($LASTEXITCODE) { throw 'npm install failed' } }
+# Packages are shared by all videos in ..\node_modules; npm install here fills that shared folder.
+if (-not (Test-Path ..\node_modules)) { Write-Host '== npm install' -ForegroundColor Cyan; npm install; if ($LASTEXITCODE) { throw 'npm install failed' } }
 
 $names = @($steps.Keys)
 if ($Step) { $run = @($Step) }

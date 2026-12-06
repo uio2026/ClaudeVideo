@@ -90,7 +90,7 @@ tools/data.py ──► web/data.js            │   (E8 projection, root braids
 ## Requirements
 
 * **Python 3.10+** with `edge-tts` (7.x), `numpy`, `scipy` and `segno`
-* **Node.js 18+** (tested with 26). `npm install` adds `puppeteer-core`, `katex` and the Cormorant Garamond and Inter fonts.
+* **Node.js 18+** (tested with 26). `npm install` adds `puppeteer-core`, `katex` and the Cormorant Garamond and Inter fonts. Packages go into the one `node_modules` folder shared by all videos (in the parent folder), whether you run `npm install` here or there.
 * **Google Chrome.** The default path is `C:/Program Files/Google/Chrome/Application/chrome.exe`; set `CHROME_PATH` to use another one.
 * **ffmpeg and ffprobe** on `PATH` (tested with 9.1)
 * **Noto Serif SC** and **Noto Sans SC** installed as system fonts, for the Chinese text

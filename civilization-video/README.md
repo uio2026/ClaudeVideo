@@ -94,7 +94,7 @@ All instruments are synthesized in `tools/music.py` (shared with the sibling fil
 ### Requirements
 
 * **Python 3.10+** with `numpy`, `scipy`, `Pillow` and `edge-tts`: `pip install numpy scipy pillow edge-tts`
-* **Node.js 18+** (`npm install` fetches `puppeteer-core` and the fonts)
+* **Node.js 18+** (`npm install` fetches `puppeteer-core` and the fonts). Packages go into the one `node_modules` folder shared by all videos (in the parent folder), whether you run `npm install` here or there.
 * **Google Chrome** (set `CHROME_PATH` if it is not at `C:/Program Files/Google/Chrome/Application/chrome.exe`)
 * **ffmpeg** on the `PATH`
 * The **STKaiti**, **Noto Sans SC**, **Noto Serif SC** and **Palatino Linotype** fonts for Chinese and Greek text (installed with Windows; elsewhere install Noto CJK and a polytonic Greek font)
