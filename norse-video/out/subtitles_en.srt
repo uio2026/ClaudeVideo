@@ -1,0 +1,799 @@
+1
+00:00:01,880 --> 00:00:04,583
+Before the world, there was a voice.
+
+2
+00:00:05,113 --> 00:00:15,860
+In an old poem called Völuspá, the Prophecy of the Seeress, Odin, father of the gods, sits before a wise woman who remembers everything.
+
+3
+00:00:16,390 --> 00:00:20,764
+"I remember giants, born at the dawn of time," she says.
+
+4
+00:00:21,294 --> 00:00:23,053
+He wants to know what is coming.
+
+5
+00:00:23,053 --> 00:00:30,342
+She tells him all of it: how the world was made, how the gods will die, and what comes after.
+
+6
+00:00:30,872 --> 00:00:35,586
+And again and again, she asks him: Would you know more?
+
+7
+00:00:36,116 --> 00:00:39,825
+This is her story. It begins with nothing at all.
+
+8
+00:00:43,655 --> 00:00:51,868
+In the beginning there was no sand, no sea, no cold waves, no earth below and no sky above.
+
+9
+00:00:51,868 --> 00:00:55,298
+There was only Ginnungagap, the yawning void.
+
+10
+00:00:55,828 --> 00:01:00,970
+To the north lay Niflheim, a world of ice and freezing mist.
+
+11
+00:01:00,970 --> 00:01:08,463
+To the south lay Muspelheim, a world of fire, guarded by the giant Surtr with a flaming sword.
+
+12
+00:01:08,993 --> 00:01:12,750
+Where the ice met the heat, it began to melt.
+
+13
+00:01:12,750 --> 00:01:17,716
+From the dripping frost a living thing took shape: the giant Ymir.
+
+14
+00:01:18,246 --> 00:01:24,570
+A cow, Auðumbla, was born from the ice as well, and Ymir drank her milk.
+
+15
+00:01:24,570 --> 00:01:33,585
+She licked the salty ice, and from it, over three days, she freed a man: Buri, the first of the gods.
+
+16
+00:01:34,115 --> 00:01:39,338
+Buri's grandsons were three brothers: Odin, Vili and Vé.
+
+17
+00:01:39,338 --> 00:01:44,549
+They looked at Ymir, father of all the frost giants, and they killed him.
+
+18
+00:01:45,079 --> 00:01:50,683
+So much blood poured from his wounds that it drowned nearly all the frost giants.
+
+19
+00:01:50,683 --> 00:01:53,706
+From his body the brothers built the world.
+
+20
+00:01:54,236 --> 00:02:00,669
+His flesh became the earth, his blood the sea, his bones the mountains and his teeth the stones.
+
+21
+00:02:00,669 --> 00:02:07,645
+His skull became the sky, held up by four dwarfs, and his brains were flung up to be the clouds.
+
+22
+00:02:08,175 --> 00:02:15,607
+In the middle they set Midgard, the world of humans, fenced against the giants with Ymir's eyebrows.
+
+23
+00:02:16,137 --> 00:02:20,545
+Walking by the shore, the brothers found two trees.
+
+24
+00:02:20,545 --> 00:02:28,161
+They gave them breath, mind and warm blood, and made the first man and woman, Ask and Embla.
+
+25
+00:02:28,691 --> 00:02:35,375
+The world was made from a killing. The gods would never forget it, and neither would the giants.
+
+26
+00:02:39,205 --> 00:02:44,021
+At the centre of everything stands a tree: the ash Yggdrasil.
+
+27
+00:02:44,021 --> 00:02:50,441
+Its branches spread over the whole sky, and its roots reach down into all the worlds.
+
+28
+00:02:50,971 --> 00:03:00,325
+Nine worlds hang upon it. Asgard, home of the gods. Midgard, home of humans. Jotunheim, land of the giants.
+
+29
+00:03:00,325 --> 00:03:04,720
+And far below, Hel, the cold realm of the dead.
+
+30
+00:03:05,250 --> 00:03:09,754
+Three roots hold it, and beside each one lies a well.
+
+31
+00:03:09,754 --> 00:03:17,505
+At the Well of Urd sit the Norns, three women who water the tree and carve into wood the lives of every being.
+
+32
+00:03:18,035 --> 00:03:24,855
+Every day the gods ride over the rainbow bridge, Bifrost, to hold their council beneath the tree.
+
+33
+00:03:25,385 --> 00:03:29,243
+Not even the gods can change what the Norns have carved.
+
+34
+00:03:29,773 --> 00:03:33,067
+The tree is alive, and it suffers.
+
+35
+00:03:33,067 --> 00:03:39,704
+An eagle sits at its top. Deep below, the dragon Níðhöggr gnaws at its roots.
+
+36
+00:03:40,234 --> 00:03:46,735
+A squirrel, Ratatoskr, runs up and down the trunk, carrying insults between them.
+
+37
+00:03:46,735 --> 00:03:50,940
+Deer eat its leaves, and its bark rots at the side.
+
+38
+00:03:51,470 --> 00:03:57,108
+Yggdrasil holds up the world. But it is wounded, and it trembles.
+
+39
+00:04:00,938 --> 00:04:07,099
+Odin ruled the gods from Asgard, from a high seat where he could look into every world.
+
+40
+00:04:07,099 --> 00:04:10,462
+But seeing was not enough. He wanted to know.
+
+41
+00:04:10,992 --> 00:04:16,976
+Under one root of the tree lies the well of Mímir, the wisest of all beings.
+
+42
+00:04:16,976 --> 00:04:20,081
+Whoever drinks its water gains wisdom.
+
+43
+00:04:20,611 --> 00:04:23,932
+Mímir asked a price for one drink: an eye.
+
+44
+00:04:23,932 --> 00:04:27,580
+Odin gave his own eye, and left it in the well.
+
+45
+00:04:28,110 --> 00:04:35,460
+Even that was not enough. Odin wanted the runes, the secret signs that hold power over the world.
+
+46
+00:04:35,990 --> 00:04:41,757
+So he hanged himself on Yggdrasil, wounded by his own spear, for nine nights,
+
+47
+00:04:41,757 --> 00:04:46,601
+with no bread and no drink: himself given to himself.
+
+48
+00:04:47,131 --> 00:04:54,290
+On the ninth night he looked down, cried out, and seized the runes. Then he fell.
+
+49
+00:04:54,820 --> 00:05:01,987
+Every morning two ravens fly out over the world: Huginn, Thought, and Muninn, Memory.
+
+50
+00:05:01,987 --> 00:05:06,369
+Every evening they come back and tell Odin all they have seen.
+
+51
+00:05:06,899 --> 00:05:14,276
+Two wolves lie at his feet. Odin gives them all the meat from his table, and lives on wine alone.
+
+52
+00:05:14,806 --> 00:05:19,676
+Odin knew more than any god. And so he knew how it would all end.
+
+53
+00:05:19,676 --> 00:05:21,082
+Would you know more?
+
+54
+00:05:24,912 --> 00:05:28,764
+Among the gods lived one who was not quite a god.
+
+55
+00:05:28,764 --> 00:05:36,460
+Loki was the son of a giant, but long ago he and Odin had mixed their blood and sworn to be brothers.
+
+56
+00:05:36,990 --> 00:05:42,241
+He was handsome, quick and clever, and he could change his shape.
+
+57
+00:05:42,241 --> 00:05:45,618
+He got the gods into trouble, and then out of it again.
+
+58
+00:05:46,148 --> 00:05:52,410
+One night, for a joke, he cut off all the golden hair of Sif, Thor's wife.
+
+59
+00:05:52,940 --> 00:06:01,058
+Thor, god of thunder and the strongest of the gods, caught him and would have broken every bone in his body.
+
+60
+00:06:01,058 --> 00:06:06,934
+So Loki promised her new hair, made of real gold, that would grow like hair.
+
+61
+00:06:07,464 --> 00:06:12,050
+He went to the dwarfs, the finest smiths in all the worlds.
+
+62
+00:06:12,050 --> 00:06:19,583
+They made the golden hair, a ship that could be folded into a pocket, and a spear for Odin that never misses.
+
+63
+00:06:20,113 --> 00:06:24,427
+Then Loki bet his own head that two other dwarfs could not do better.
+
+64
+00:06:24,427 --> 00:06:31,077
+They made a golden boar, a ring that drips eight new rings every ninth night, and a hammer.
+
+65
+00:06:31,607 --> 00:06:36,642
+While they worked, a fly kept biting the smith. It was Loki.
+
+66
+00:06:36,642 --> 00:06:44,230
+So the hammer came out with a handle a little too short. Its name was Mjölnir, and it was the best treasure of all.
+
+67
+00:06:46,060 --> 00:06:54,021
+It never missed, and it always came back to Thor's hand. With it, Thor kept the giants out of Asgard.
+
+68
+00:06:54,551 --> 00:07:01,616
+Thor rode in a chariot pulled by two goats, and when he drove it, thunder rolled across the sky.
+
+69
+00:07:02,146 --> 00:07:08,191
+But Loki had secrets. With a giantess, Angrboda, he had three children.
+
+70
+00:07:08,721 --> 00:07:17,349
+A wolf, Fenrir. A serpent, Jörmungandr. And a girl, Hel, half alive and half dead.
+
+71
+00:07:17,879 --> 00:07:22,878
+The Norns had warned the gods: these children would bring great harm.
+
+72
+00:07:23,408 --> 00:07:26,227
+So Odin had them brought to Asgard.
+
+73
+00:07:26,227 --> 00:07:33,475
+He threw the serpent into the sea, where it grew until it circled all of Midgard and bit its own tail.
+
+74
+00:07:34,005 --> 00:07:37,354
+He sent Hel down to rule the world of the dead.
+
+75
+00:07:37,354 --> 00:07:42,129
+And the wolf, the gods kept among themselves, where they could watch it.
+
+76
+00:07:45,959 --> 00:07:51,991
+Only one god dared to feed the wolf: Tyr, the bravest of them all.
+
+77
+00:07:52,521 --> 00:07:57,358
+Fenrir grew every day, and every day the gods were more afraid.
+
+78
+00:07:57,888 --> 00:08:04,063
+They made a great iron chain, and asked the wolf, as a game, to test his strength.
+
+79
+00:08:04,063 --> 00:08:06,882
+He stretched once, and it broke.
+
+80
+00:08:07,412 --> 00:08:10,529
+They made a second chain, twice as strong.
+
+81
+00:08:10,529 --> 00:08:14,585
+Fenrir shook himself, and it burst into pieces.
+
+82
+00:08:15,115 --> 00:08:22,737
+So Odin sent to the dwarfs, and they made a ribbon, soft and smooth as silk, called Gleipnir.
+
+83
+00:08:23,267 --> 00:08:30,773
+It was made of six things: the sound of a cat's footsteps, the beard of a woman, the roots of a mountain,
+
+84
+00:08:30,773 --> 00:08:38,809
+the sinews of a bear, the breath of a fish and the spit of a bird. That is why none of them exist anymore.
+
+85
+00:08:39,339 --> 00:08:42,838
+The wolf looked at the thin ribbon and smelled a trick.
+
+86
+00:08:42,838 --> 00:08:49,366
+He would let them tie him, he said, only if one of them put a hand in his mouth as a pledge.
+
+87
+00:08:49,896 --> 00:08:53,190
+The gods looked at each other. No one moved.
+
+88
+00:08:53,190 --> 00:08:58,428
+Then Tyr stepped forward, and laid his right hand between the wolf's jaws.
+
+89
+00:08:58,958 --> 00:09:04,183
+They bound him. The harder Fenrir struggled, the tighter the ribbon held.
+
+90
+00:09:04,183 --> 00:09:08,537
+Everyone laughed, except Tyr. He lost his hand.
+
+91
+00:09:10,367 --> 00:09:16,352
+They fastened the wolf to a rock deep under the earth, and wedged a sword between his jaws.
+
+92
+00:09:16,352 --> 00:09:23,383
+There he lies, howling, and the foam from his mouth runs out as a river. He is waiting.
+
+93
+00:09:27,213 --> 00:09:32,429
+One morning, Thor woke up and reached for his hammer. It was gone.
+
+94
+00:09:32,959 --> 00:09:40,377
+His beard bristled and his hair stood on end. Without Mjölnir, Asgard had no defence.
+
+95
+00:09:40,907 --> 00:09:45,737
+Loki borrowed Freyja's cloak of falcon feathers and flew to Jotunheim.
+
+96
+00:09:45,737 --> 00:09:52,184
+There sat Thrym, lord of the giants, plaiting gold collars for his dogs.
+
+97
+00:09:52,714 --> 00:09:58,482
+Yes, he had the hammer, he said. He had buried it eight leagues under the earth.
+
+98
+00:09:58,482 --> 00:10:05,241
+He would give it back for one thing only: Freyja, the most beautiful of the goddesses, as his bride.
+
+99
+00:10:05,771 --> 00:10:15,105
+When Freyja heard, she was so angry that the whole hall shook, and her famous necklace burst apart. She would not go.
+
+100
+00:10:15,635 --> 00:10:18,114
+Then Heimdall had an idea.
+
+101
+00:10:18,114 --> 00:10:20,390
+Dress Thor as the bride.
+
+102
+00:10:20,920 --> 00:10:24,703
+Thor refused. The gods would laugh at him forever.
+
+103
+00:10:24,703 --> 00:10:31,204
+But Loki reminded him: without the hammer, the giants would soon be living in Asgard.
+
+104
+00:10:31,734 --> 00:10:39,050
+So they put Thor in a wedding dress, with a bridal veil, Freyja's necklace and keys jingling at his belt.
+
+105
+00:10:39,050 --> 00:10:43,024
+And Loki went with him, dressed as the bridesmaid.
+
+106
+00:10:43,554 --> 00:10:50,096
+At the wedding feast, the bride ate a whole ox, eight salmon and all the sweets meant for the women,
+
+107
+00:10:50,096 --> 00:10:52,684
+and drank three barrels of mead.
+
+108
+00:10:53,214 --> 00:11:01,325
+Thrym was amazed. Loki explained: Freyja has not eaten for eight nights, so eager was she to come.
+
+109
+00:11:01,855 --> 00:11:09,837
+Thrym lifted the veil for a kiss, and leapt back the whole length of the hall. Her eyes burned like fire!
+
+110
+00:11:09,837 --> 00:11:15,740
+Loki explained: Freyja has not slept for eight nights, so eager was she to come.
+
+111
+00:11:16,270 --> 00:11:22,533
+Then Thrym called for the hammer, to lay it in the bride's lap and bless the marriage.
+
+112
+00:11:23,063 --> 00:11:28,823
+Thor's heart laughed in his chest. He gripped Mjölnir, and the wedding was over.
+
+113
+00:11:29,353 --> 00:11:32,369
+It was the last time the gods would laugh.
+
+114
+00:11:36,199 --> 00:11:45,437
+Odin's son Baldr was the best of the gods: so fair that light shone from him, wise, gentle, and loved by all.
+
+115
+00:11:45,967 --> 00:11:49,336
+Then Baldr began to dream of his own death.
+
+116
+00:11:49,866 --> 00:11:55,389
+Odin saddled Sleipnir, his eight-legged horse, and rode down towards Hel.
+
+117
+00:11:55,389 --> 00:12:00,762
+There he woke a dead seeress from her grave, to ask what the dreams meant.
+
+118
+00:12:01,292 --> 00:12:07,909
+The mead is brewed, she said. The benches are spread. Hel is waiting for Baldr.
+
+119
+00:12:08,439 --> 00:12:10,755
+His mother Frigg would not accept it.
+
+120
+00:12:10,755 --> 00:12:15,782
+She went through all the worlds and made everything swear never to harm her son:
+
+121
+00:12:15,782 --> 00:12:24,538
+fire and water, iron and stone, earth and trees, sickness, beasts, birds and serpents.
+
+122
+00:12:25,068 --> 00:12:32,595
+Then the gods made a game of it. They threw spears and stones at Baldr, and laughed when nothing could hurt him.
+
+123
+00:12:33,125 --> 00:12:34,870
+Loki did not laugh.
+
+124
+00:12:34,870 --> 00:12:39,803
+He took the shape of an old woman and asked Frigg: has everything sworn?
+
+125
+00:12:39,803 --> 00:12:46,779
+Everything, she said, except a little sprig of mistletoe. It seemed too young to ask.
+
+126
+00:12:47,309 --> 00:12:50,495
+Loki cut the mistletoe and made a dart from it.
+
+127
+00:12:50,495 --> 00:12:55,461
+He found Baldr's blind brother Hodr, standing at the edge of the game.
+
+128
+00:12:55,991 --> 00:13:00,895
+Why aren't you throwing? Loki asked. Let me guide your hand.
+
+129
+00:13:01,425 --> 00:13:06,902
+Hodr threw. The dart went through Baldr, and he fell down dead.
+
+130
+00:13:08,732 --> 00:13:12,814
+It was the worst thing that had ever happened to gods and men.
+
+131
+00:13:12,814 --> 00:13:16,992
+The gods could not even speak. They could only weep.
+
+132
+00:13:17,522 --> 00:13:21,564
+They laid Baldr on his great ship and set it on fire.
+
+133
+00:13:21,564 --> 00:13:26,747
+His wife Nanna's heart broke with grief, and she was laid beside him.
+
+134
+00:13:27,277 --> 00:13:34,015
+Odin leaned over his son on the pyre and whispered something in his ear. No one knows what he said.
+
+135
+00:13:34,545 --> 00:13:41,393
+Baldr's brother Hermod rode Sleipnir for nine nights down to Hel, and leapt over the gates of the dead.
+
+136
+00:13:41,923 --> 00:13:50,400
+Hel made an offer. If everything in the worlds, alive and dead, will weep for Baldr, he may go home.
+
+137
+00:13:50,930 --> 00:13:58,151
+And everything wept: people and animals, the earth, the stones, the trees and every metal,
+
+138
+00:13:58,151 --> 00:14:01,174
+the way frost weeps when it meets the warmth.
+
+139
+00:14:01,704 --> 00:14:06,914
+Except one giantess, sitting in a cave, who called herself Thokk.
+
+140
+00:14:06,914 --> 00:14:09,319
+Let Hel keep what she has, she said.
+
+141
+00:14:09,319 --> 00:14:10,820
+It was Loki.
+
+142
+00:14:14,650 --> 00:14:22,000
+Now the gods hunted him. Loki fled to a mountain, and hid in a waterfall in the shape of a salmon.
+
+143
+00:14:22,530 --> 00:14:26,871
+They caught him in a net, a net that Loki himself had invented.
+
+144
+00:14:26,871 --> 00:14:32,530
+Thor grabbed the salmon by its tail, and that is why salmon are narrow at the tail.
+
+145
+00:14:33,060 --> 00:14:39,241
+They bound Loki across three stones in a cave, with the entrails of his own son.
+
+146
+00:14:39,771 --> 00:14:43,459
+A serpent was hung above his face, dripping venom.
+
+147
+00:14:43,459 --> 00:14:48,643
+His wife Sigyn stands beside him, holding a bowl to catch the poison.
+
+148
+00:14:49,173 --> 00:14:53,269
+But when the bowl is full, she has to turn away to empty it.
+
+149
+00:14:53,269 --> 00:15:01,699
+Then the venom falls on his face, and he writhes so hard that the whole earth shakes. People call it an earthquake.
+
+150
+00:15:02,229 --> 00:15:06,108
+There he lies, waiting, like his son the wolf.
+
+151
+00:15:06,108 --> 00:15:07,419
+Would you know more?
+
+152
+00:15:11,249 --> 00:15:19,359
+First comes the winter. Three winters, one after another, with no summer in between: the Fimbulwinter.
+
+153
+00:15:19,889 --> 00:15:25,860
+Snow drives in from every side, the frost is hard and the winds are sharp.
+
+154
+00:15:25,860 --> 00:15:29,875
+Brothers kill brothers, and no one spares his own kin.
+
+155
+00:15:30,405 --> 00:15:36,200
+Then the wolf that has chased the sun since the beginning of time catches it, and swallows it.
+
+156
+00:15:36,200 --> 00:15:40,486
+Another wolf takes the moon. The stars fall from the sky.
+
+157
+00:15:41,016 --> 00:15:49,059
+The earth shakes so hard that trees are torn out and mountains fall, and every chain and every bond breaks.
+
+158
+00:15:49,589 --> 00:15:57,856
+Fenrir is free. He runs with his jaws gaping, the lower jaw on the earth and the upper against the sky.
+
+159
+00:15:57,856 --> 00:16:00,770
+He would open them wider, if there were room.
+
+160
+00:16:01,300 --> 00:16:06,076
+Jörmungandr rises from the sea, and the oceans flood the land.
+
+161
+00:16:06,076 --> 00:16:09,764
+He spits poison over the sky and the water.
+
+162
+00:16:10,294 --> 00:16:16,184
+A ship breaks loose: Naglfar, made from the uncut nails of the dead.
+
+163
+00:16:16,184 --> 00:16:20,253
+The giants sail it to the battle, and Loki comes with them.
+
+164
+00:16:20,783 --> 00:16:27,664
+From the south comes Surtr, with fire before him and behind, his sword brighter than the sun.
+
+165
+00:16:27,664 --> 00:16:31,298
+As his army rides over the rainbow bridge, it breaks.
+
+166
+00:16:31,828 --> 00:16:37,732
+Then Heimdall, the watchman of the gods, stands up and blows the Gjallarhorn,
+
+167
+00:16:37,732 --> 00:16:39,790
+and every god wakes.
+
+168
+00:16:40,320 --> 00:16:48,077
+The gods arm themselves, and the dead warriors Odin has gathered in Valhalla march out with them to the field of Vigrid.
+
+169
+00:16:48,607 --> 00:16:55,889
+Odin rides out first, in a golden helmet, with his spear in his hand. He goes against the wolf.
+
+170
+00:16:56,419 --> 00:16:58,361
+Fenrir swallows him.
+
+171
+00:17:00,191 --> 00:17:06,040
+Then Odin's son Víðarr comes. He sets one foot on the wolf's lower jaw,
+
+172
+00:17:06,040 --> 00:17:10,639
+takes the upper jaw in his hand, and tears the wolf's mouth apart.
+
+173
+00:17:11,169 --> 00:17:15,632
+Thor meets the serpent at last, and kills it with Mjölnir.
+
+174
+00:17:15,632 --> 00:17:20,204
+Then he walks nine steps, and falls dead from its poison.
+
+175
+00:17:20,734 --> 00:17:27,031
+Freyr fights Surtr without a sword, for he gave his own away long ago, and he falls.
+
+176
+00:17:27,031 --> 00:17:33,247
+Tyr and the hound Garm kill each other. Loki and Heimdall kill each other.
+
+177
+00:17:33,777 --> 00:17:38,960
+Then Surtr flings fire over the earth, and burns all the worlds.
+
+178
+00:17:38,960 --> 00:17:46,072
+The sun turns black, the earth sinks into the sea, and the flames leap against the sky itself.
+
+179
+00:17:49,902 --> 00:17:52,028
+But the seeress sees further.
+
+180
+00:17:52,028 --> 00:17:56,777
+Out of the sea the earth rises again, green and fair.
+
+181
+00:17:57,307 --> 00:18:04,045
+Waterfalls tumble, an eagle hunts fish from the cliffs, and fields grow without being sown.
+
+182
+00:18:04,575 --> 00:18:09,527
+Víðarr and Váli are alive, and Thor's sons hold Mjölnir.
+
+183
+00:18:09,527 --> 00:18:13,582
+Baldr and Hodr come back from Hel, together.
+
+184
+00:18:14,112 --> 00:18:20,538
+In the grass they find the golden game pieces the gods once played with, and they talk about the old days.
+
+185
+00:18:21,068 --> 00:18:27,597
+Two humans, Líf and Lífthrasir, who hid in the tree through the fire, come out,
+
+186
+00:18:27,597 --> 00:18:33,187
+living on the morning dew. From them, the world is filled with people again.
+
+187
+00:18:33,717 --> 00:18:39,179
+The sun had a daughter before the wolf took her, and now she rides her mother's path.
+
+188
+00:18:39,709 --> 00:18:46,977
+The seeress sees a hall fairer than the sun, roofed with gold, where good people will live for ever.
+
+189
+00:18:47,507 --> 00:18:54,782
+The last thing the seeress sees is the dark dragon Níðhöggr, flying up from below with the dead in his wings.
+
+190
+00:18:54,782 --> 00:18:56,678
+Now she will sink.
+
+191
+00:19:00,508 --> 00:19:03,116
+These stories almost disappeared.
+
+192
+00:19:03,646 --> 00:19:09,555
+The Vikings did not write them down. For centuries they told them aloud, in poems.
+
+193
+00:19:10,085 --> 00:19:12,986
+What survives comes mostly from Iceland.
+
+194
+00:19:12,986 --> 00:19:19,535
+A handful of old poems in one manuscript, the Codex Regius, written around 1270,
+
+195
+00:19:19,535 --> 00:19:27,911
+and a handbook for poets, written around 1220 by Snorri Sturluson, two centuries after Iceland became Christian.
+
+196
+00:19:28,441 --> 00:19:34,017
+Almost everything we know of Odin, Thor and Loki passed through those few pages.
+
+197
+00:19:34,017 --> 00:19:35,368
+Would you know more?
+
+198
+00:19:35,898 --> 00:19:38,764
+Then read them. They are still there.
+
+199
+00:19:41,594 --> 00:19:45,140
+This video was created by Uio and Claude.
+
+200
+00:19:45,270 --> 00:19:48,666
+If you enjoyed it, please consider subscribing.

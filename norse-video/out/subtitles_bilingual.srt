@@ -1,0 +1,999 @@
+1
+00:00:01,880 --> 00:00:04,583
+Before the world, there was a voice.
+世界之前，有一个声音。
+
+2
+00:00:05,113 --> 00:00:15,860
+In an old poem called Völuspá, the Prophecy of the Seeress, Odin, father of the gods, sits before a wise woman who remembers everything.
+在一首名为《女先知的预言》的古诗里，众神之父奥丁坐在一位记得一切的智慧女人面前。
+
+3
+00:00:16,390 --> 00:00:20,764
+"I remember giants, born at the dawn of time," she says.
+“我记得那些巨人，他们生于时间的黎明。”她说。
+
+4
+00:00:21,294 --> 00:00:23,053
+He wants to know what is coming.
+他想知道将要发生什么。
+
+5
+00:00:23,053 --> 00:00:30,342
+She tells him all of it: how the world was made, how the gods will die, and what comes after.
+她把一切都告诉了他：世界如何被造，诸神将如何死去，以及死亡之后会有什么。
+
+6
+00:00:30,872 --> 00:00:35,586
+And again and again, she asks him: Would you know more?
+她一次又一次地问他：你还想知道更多吗？
+
+7
+00:00:36,116 --> 00:00:39,825
+This is her story. It begins with nothing at all.
+这就是她讲的故事。它从一片虚无开始。
+
+8
+00:00:43,655 --> 00:00:51,868
+In the beginning there was no sand, no sea, no cold waves, no earth below and no sky above.
+太初之时，没有沙，没有海，没有冰冷的浪，下无大地，上无天空。
+
+9
+00:00:51,868 --> 00:00:55,298
+There was only Ginnungagap, the yawning void.
+只有金伦加鸿沟，张着大口的虚空。
+
+10
+00:00:55,828 --> 00:01:00,970
+To the north lay Niflheim, a world of ice and freezing mist.
+北方是尼福尔海姆，冰与寒雾的世界。
+
+11
+00:01:00,970 --> 00:01:08,463
+To the south lay Muspelheim, a world of fire, guarded by the giant Surtr with a flaming sword.
+南方是穆斯贝尔海姆，火的世界，由手持火焰之剑的巨人苏尔特尔守卫。
+
+12
+00:01:08,993 --> 00:01:12,750
+Where the ice met the heat, it began to melt.
+冰与热相遇之处，冰开始融化。
+
+13
+00:01:12,750 --> 00:01:17,716
+From the dripping frost a living thing took shape: the giant Ymir.
+在滴落的寒霜中，一个活物成形了：巨人尤弥尔。
+
+14
+00:01:18,246 --> 00:01:24,570
+A cow, Auðumbla, was born from the ice as well, and Ymir drank her milk.
+一头名叫欧德姆布拉的母牛也从冰中诞生，尤弥尔喝她的乳汁。
+
+15
+00:01:24,570 --> 00:01:33,585
+She licked the salty ice, and from it, over three days, she freed a man: Buri, the first of the gods.
+她舔舐咸冰，用了三天，从冰中舔出一个人：布利，诸神中的第一位。
+
+16
+00:01:34,115 --> 00:01:39,338
+Buri's grandsons were three brothers: Odin, Vili and Vé.
+布利的孙子是三兄弟：奥丁、维利和维。
+
+17
+00:01:39,338 --> 00:01:44,549
+They looked at Ymir, father of all the frost giants, and they killed him.
+他们看着尤弥尔——所有霜巨人的祖先——然后杀死了他。
+
+18
+00:01:45,079 --> 00:01:50,683
+So much blood poured from his wounds that it drowned nearly all the frost giants.
+他的伤口涌出的血太多，几乎淹死了所有的霜巨人。
+
+19
+00:01:50,683 --> 00:01:53,706
+From his body the brothers built the world.
+三兄弟用他的身体造出了世界。
+
+20
+00:01:54,236 --> 00:02:00,669
+His flesh became the earth, his blood the sea, his bones the mountains and his teeth the stones.
+他的肉成了大地，血成了海洋，骨头成了山岭，牙齿成了石头。
+
+21
+00:02:00,669 --> 00:02:07,645
+His skull became the sky, held up by four dwarfs, and his brains were flung up to be the clouds.
+他的头骨成了天空，由四个矮人撑起；他的脑浆被抛上天，化作云朵。
+
+22
+00:02:08,175 --> 00:02:15,607
+In the middle they set Midgard, the world of humans, fenced against the giants with Ymir's eyebrows.
+他们在中央安放了米德加德——人类的世界，并用尤弥尔的眉毛围成篱笆，抵御巨人。
+
+23
+00:02:16,137 --> 00:02:20,545
+Walking by the shore, the brothers found two trees.
+三兄弟沿着海岸行走，发现了两棵树。
+
+24
+00:02:20,545 --> 00:02:28,161
+They gave them breath, mind and warm blood, and made the first man and woman, Ask and Embla.
+他们赋予它们呼吸、心智和温暖的血液，造出了第一个男人和第一个女人：阿斯克和恩布拉。
+
+25
+00:02:28,691 --> 00:02:35,375
+The world was made from a killing. The gods would never forget it, and neither would the giants.
+世界诞生于一场杀戮。诸神永远不会忘记，巨人们也不会。
+
+26
+00:02:39,205 --> 00:02:44,021
+At the centre of everything stands a tree: the ash Yggdrasil.
+万物的中心矗立着一棵树：梣树世界树。
+
+27
+00:02:44,021 --> 00:02:50,441
+Its branches spread over the whole sky, and its roots reach down into all the worlds.
+它的枝条遍布整个天空，根须深入所有世界。
+
+28
+00:02:50,971 --> 00:03:00,325
+Nine worlds hang upon it. Asgard, home of the gods. Midgard, home of humans. Jotunheim, land of the giants.
+九个世界悬挂在它身上。阿斯加德，诸神的家园。米德加德，人类的家园。约顿海姆，巨人的国度。
+
+29
+00:03:00,325 --> 00:03:04,720
+And far below, Hel, the cold realm of the dead.
+而在遥远的下方，是赫尔，死者冰冷的国度。
+
+30
+00:03:05,250 --> 00:03:09,754
+Three roots hold it, and beside each one lies a well.
+三条树根支撑着它，每条根旁都有一口泉。
+
+31
+00:03:09,754 --> 00:03:17,505
+At the Well of Urd sit the Norns, three women who water the tree and carve into wood the lives of every being.
+在乌尔德之泉边坐着诺伦三女神，她们浇灌这棵树，并在木头上刻下每个生灵的命运。
+
+32
+00:03:18,035 --> 00:03:24,855
+Every day the gods ride over the rainbow bridge, Bifrost, to hold their council beneath the tree.
+诸神每天都骑马越过彩虹桥比弗罗斯特，在树下举行议事会。
+
+33
+00:03:25,385 --> 00:03:29,243
+Not even the gods can change what the Norns have carved.
+即使是诸神，也无法改变诺伦刻下的命运。
+
+34
+00:03:29,773 --> 00:03:33,067
+The tree is alive, and it suffers.
+这棵树是活的，而且在受苦。
+
+35
+00:03:33,067 --> 00:03:39,704
+An eagle sits at its top. Deep below, the dragon Níðhöggr gnaws at its roots.
+一只鹰栖在树顶。在深深的下方，巨龙尼德霍格啃噬着它的根。
+
+36
+00:03:40,234 --> 00:03:46,735
+A squirrel, Ratatoskr, runs up and down the trunk, carrying insults between them.
+一只名叫拉塔托斯克的松鼠在树干上来回奔跑，在它们之间传递恶语。
+
+37
+00:03:46,735 --> 00:03:50,940
+Deer eat its leaves, and its bark rots at the side.
+鹿群啃食它的叶子，它的树皮在一侧腐烂。
+
+38
+00:03:51,470 --> 00:03:57,108
+Yggdrasil holds up the world. But it is wounded, and it trembles.
+世界树撑起了世界。但它已经受伤，在颤抖。
+
+39
+00:04:00,938 --> 00:04:07,099
+Odin ruled the gods from Asgard, from a high seat where he could look into every world.
+奥丁在阿斯加德统领诸神，他的高座能望见每一个世界。
+
+40
+00:04:07,099 --> 00:04:10,462
+But seeing was not enough. He wanted to know.
+但看见还不够。他想要知道。
+
+41
+00:04:10,992 --> 00:04:16,976
+Under one root of the tree lies the well of Mímir, the wisest of all beings.
+世界树的一条根下，是密米尔之泉。密米尔是一切生灵中最有智慧的。
+
+42
+00:04:16,976 --> 00:04:20,081
+Whoever drinks its water gains wisdom.
+谁喝了泉水，就能获得智慧。
+
+43
+00:04:20,611 --> 00:04:23,932
+Mímir asked a price for one drink: an eye.
+密米尔要的代价是：一只眼睛，换一口泉水。
+
+44
+00:04:23,932 --> 00:04:27,580
+Odin gave his own eye, and left it in the well.
+奥丁献出了自己的一只眼睛，把它留在了泉中。
+
+45
+00:04:28,110 --> 00:04:35,460
+Even that was not enough. Odin wanted the runes, the secret signs that hold power over the world.
+这还不够。奥丁想要卢恩文字——那些掌握着世界力量的秘密符号。
+
+46
+00:04:35,990 --> 00:04:41,757
+So he hanged himself on Yggdrasil, wounded by his own spear, for nine nights,
+于是他把自己吊在世界树上，用自己的长矛刺伤自己，整整九个夜晚，
+
+47
+00:04:41,757 --> 00:04:46,601
+with no bread and no drink: himself given to himself.
+不吃也不喝：把自己献祭给自己。
+
+48
+00:04:47,131 --> 00:04:54,290
+On the ninth night he looked down, cried out, and seized the runes. Then he fell.
+第九夜，他向下望去，一声呼喊，抓住了卢恩文字。然后他坠落下来。
+
+49
+00:04:54,820 --> 00:05:01,987
+Every morning two ravens fly out over the world: Huginn, Thought, and Muninn, Memory.
+每天早晨，两只渡鸦飞越世界：胡金，意为“思想”；穆宁，意为“记忆”。
+
+50
+00:05:01,987 --> 00:05:06,369
+Every evening they come back and tell Odin all they have seen.
+每天傍晚，它们回来，把所见的一切告诉奥丁。
+
+51
+00:05:06,899 --> 00:05:14,276
+Two wolves lie at his feet. Odin gives them all the meat from his table, and lives on wine alone.
+两头狼卧在他的脚边。奥丁把桌上的肉都给了它们，自己只靠饮酒为生。
+
+52
+00:05:14,806 --> 00:05:19,676
+Odin knew more than any god. And so he knew how it would all end.
+奥丁比任何神都知道得多。所以他也知道，一切将如何终结。
+
+53
+00:05:19,676 --> 00:05:21,082
+Would you know more?
+你还想知道更多吗？
+
+54
+00:05:24,912 --> 00:05:28,764
+Among the gods lived one who was not quite a god.
+诸神之中，住着一个不完全是神的人。
+
+55
+00:05:28,764 --> 00:05:36,460
+Loki was the son of a giant, but long ago he and Odin had mixed their blood and sworn to be brothers.
+洛基是巨人的儿子，但很久以前，他和奥丁曾歃血为盟，结为兄弟。
+
+56
+00:05:36,990 --> 00:05:42,241
+He was handsome, quick and clever, and he could change his shape.
+他英俊、敏捷、聪明，还能变换形体。
+
+57
+00:05:42,241 --> 00:05:45,618
+He got the gods into trouble, and then out of it again.
+他总是给诸神惹麻烦，然后又帮他们脱身。
+
+58
+00:05:46,148 --> 00:05:52,410
+One night, for a joke, he cut off all the golden hair of Sif, Thor's wife.
+有一天夜里，为了开个玩笑，他剪掉了托尔的妻子希芙的满头金发。
+
+59
+00:05:52,940 --> 00:06:01,058
+Thor, god of thunder and the strongest of the gods, caught him and would have broken every bone in his body.
+托尔，雷神，诸神中最强壮的一位，抓住了他，要把他浑身的骨头都打断。
+
+60
+00:06:01,058 --> 00:06:06,934
+So Loki promised her new hair, made of real gold, that would grow like hair.
+于是洛基答应为希芙弄来新的头发，用真金打造，而且能像头发一样生长。
+
+61
+00:06:07,464 --> 00:06:12,050
+He went to the dwarfs, the finest smiths in all the worlds.
+他去找矮人，各个世界里最好的工匠。
+
+62
+00:06:12,050 --> 00:06:19,583
+They made the golden hair, a ship that could be folded into a pocket, and a spear for Odin that never misses.
+他们打造了金发、一艘能折起来放进口袋的船，还有一支送给奥丁的百发百中的长矛。
+
+63
+00:06:20,113 --> 00:06:24,427
+Then Loki bet his own head that two other dwarfs could not do better.
+接着，洛基拿自己的脑袋打赌，说另外两个矮人做不出更好的东西。
+
+64
+00:06:24,427 --> 00:06:31,077
+They made a golden boar, a ring that drips eight new rings every ninth night, and a hammer.
+他们做出了一头金色的野猪、一枚每九夜就滴落出八枚新戒指的指环，还有一把锤子。
+
+65
+00:06:31,607 --> 00:06:36,642
+While they worked, a fly kept biting the smith. It was Loki.
+他们工作时，一只苍蝇不停地叮咬铁匠。那就是洛基。
+
+66
+00:06:36,642 --> 00:06:44,230
+So the hammer came out with a handle a little too short. Its name was Mjölnir, and it was the best treasure of all.
+所以锤子打出来时，锤柄短了一点。它的名字叫妙尔尼尔，是所有宝物中最好的一件。
+
+67
+00:06:46,060 --> 00:06:54,021
+It never missed, and it always came back to Thor's hand. With it, Thor kept the giants out of Asgard.
+它从不失手，而且总会回到托尔手中。凭着它，托尔把巨人挡在阿斯加德之外。
+
+68
+00:06:54,551 --> 00:07:01,616
+Thor rode in a chariot pulled by two goats, and when he drove it, thunder rolled across the sky.
+托尔乘坐一辆由两只山羊拉的战车，每当他驾车驰过，雷声便滚过天空。
+
+69
+00:07:02,146 --> 00:07:08,191
+But Loki had secrets. With a giantess, Angrboda, he had three children.
+但洛基有他的秘密。他和女巨人安格尔伯达生了三个孩子。
+
+70
+00:07:08,721 --> 00:07:17,349
+A wolf, Fenrir. A serpent, Jörmungandr. And a girl, Hel, half alive and half dead.
+一头狼，芬里尔。一条蛇，耶梦加得。还有一个女孩，赫尔，半身是活人，半身是死人。
+
+71
+00:07:17,879 --> 00:07:22,878
+The Norns had warned the gods: these children would bring great harm.
+诺伦早已警告过诸神：这三个孩子会带来大灾祸。
+
+72
+00:07:23,408 --> 00:07:26,227
+So Odin had them brought to Asgard.
+于是奥丁命人把他们带到阿斯加德。
+
+73
+00:07:26,227 --> 00:07:33,475
+He threw the serpent into the sea, where it grew until it circled all of Midgard and bit its own tail.
+他把巨蛇扔进大海，它在海里越长越大，直到环绕整个米德加德，咬住了自己的尾巴。
+
+74
+00:07:34,005 --> 00:07:37,354
+He sent Hel down to rule the world of the dead.
+他把赫尔送下去统治亡者的世界。
+
+75
+00:07:37,354 --> 00:07:42,129
+And the wolf, the gods kept among themselves, where they could watch it.
+至于那头狼，诸神把它留在身边，好看着它。
+
+76
+00:07:45,959 --> 00:07:51,991
+Only one god dared to feed the wolf: Tyr, the bravest of them all.
+只有一位神敢喂这头狼：提尔，诸神中最勇敢的一位。
+
+77
+00:07:52,521 --> 00:07:57,358
+Fenrir grew every day, and every day the gods were more afraid.
+芬里尔一天天长大，诸神也一天比一天害怕。
+
+78
+00:07:57,888 --> 00:08:04,063
+They made a great iron chain, and asked the wolf, as a game, to test his strength.
+他们打造了一条巨大的铁链，像做游戏一样请狼试试自己的力气。
+
+79
+00:08:04,063 --> 00:08:06,882
+He stretched once, and it broke.
+他只伸展了一下，铁链就断了。
+
+80
+00:08:07,412 --> 00:08:10,529
+They made a second chain, twice as strong.
+他们又打造了第二条铁链，比第一条坚固一倍。
+
+81
+00:08:10,529 --> 00:08:14,585
+Fenrir shook himself, and it burst into pieces.
+芬里尔抖了抖身子，铁链就碎成了片。
+
+82
+00:08:15,115 --> 00:08:22,737
+So Odin sent to the dwarfs, and they made a ribbon, soft and smooth as silk, called Gleipnir.
+于是奥丁派人去找矮人，他们做出了一条丝带，柔软光滑如绸，名叫格莱普尼尔。
+
+83
+00:08:23,267 --> 00:08:30,773
+It was made of six things: the sound of a cat's footsteps, the beard of a woman, the roots of a mountain,
+它由六样东西制成：猫的脚步声、女人的胡须、山的根、
+
+84
+00:08:30,773 --> 00:08:38,809
+the sinews of a bear, the breath of a fish and the spit of a bird. That is why none of them exist anymore.
+熊的筋、鱼的呼吸和鸟的唾液。正因为如此，这些东西如今都不存在了。
+
+85
+00:08:39,339 --> 00:08:42,838
+The wolf looked at the thin ribbon and smelled a trick.
+狼看着那条细细的丝带，嗅到了诡计的气味。
+
+86
+00:08:42,838 --> 00:08:49,366
+He would let them tie him, he said, only if one of them put a hand in his mouth as a pledge.
+他说，只有一位神把手放进他嘴里作为保证，他才肯让他们绑。
+
+87
+00:08:49,896 --> 00:08:53,190
+The gods looked at each other. No one moved.
+诸神面面相觑。没有人动。
+
+88
+00:08:53,190 --> 00:08:58,428
+Then Tyr stepped forward, and laid his right hand between the wolf's jaws.
+这时提尔走上前，把右手放进了狼的嘴里。
+
+89
+00:08:58,958 --> 00:09:04,183
+They bound him. The harder Fenrir struggled, the tighter the ribbon held.
+他们绑住了他。芬里尔挣扎得越厉害，丝带就勒得越紧。
+
+90
+00:09:04,183 --> 00:09:08,537
+Everyone laughed, except Tyr. He lost his hand.
+所有人都笑了，只有提尔没有。他失去了他的手。
+
+91
+00:09:10,367 --> 00:09:16,352
+They fastened the wolf to a rock deep under the earth, and wedged a sword between his jaws.
+他们把狼拴在大地深处的一块岩石上，在他的上下颚之间撑进一把剑。
+
+92
+00:09:16,352 --> 00:09:23,383
+There he lies, howling, and the foam from his mouth runs out as a river. He is waiting.
+他躺在那里嚎叫，从他嘴里流出的涎沫汇成了一条河。他在等待。
+
+93
+00:09:27,213 --> 00:09:32,429
+One morning, Thor woke up and reached for his hammer. It was gone.
+一天早晨，托尔醒来伸手去拿锤子。锤子不见了。
+
+94
+00:09:32,959 --> 00:09:40,377
+His beard bristled and his hair stood on end. Without Mjölnir, Asgard had no defence.
+他的胡子竖了起来，头发根根直立。没有了妙尔尼尔，阿斯加德就失去了防御。
+
+95
+00:09:40,907 --> 00:09:45,737
+Loki borrowed Freyja's cloak of falcon feathers and flew to Jotunheim.
+洛基借来芙蕾雅的鹰羽斗篷，飞到了约顿海姆。
+
+96
+00:09:45,737 --> 00:09:52,184
+There sat Thrym, lord of the giants, plaiting gold collars for his dogs.
+巨人之王索列姆正坐在那里，给他的狗编织金项圈。
+
+97
+00:09:52,714 --> 00:09:58,482
+Yes, he had the hammer, he said. He had buried it eight leagues under the earth.
+是的，锤子在他这里，他说。他把它埋在了地下八里格深的地方。
+
+98
+00:09:58,482 --> 00:10:05,241
+He would give it back for one thing only: Freyja, the most beautiful of the goddesses, as his bride.
+只有一个条件他才会归还：娶芙蕾雅为妻，她是女神中最美丽的。
+
+99
+00:10:05,771 --> 00:10:15,105
+When Freyja heard, she was so angry that the whole hall shook, and her famous necklace burst apart. She would not go.
+芙蕾雅听说后怒不可遏，整座大厅都在颤抖，她那条著名的项链也崩裂了。她绝不肯去。
+
+100
+00:10:15,635 --> 00:10:18,114
+Then Heimdall had an idea.
+这时，海姆达尔想出了一个主意。
+
+101
+00:10:18,114 --> 00:10:20,390
+Dress Thor as the bride.
+让托尔扮成新娘。
+
+102
+00:10:20,920 --> 00:10:24,703
+Thor refused. The gods would laugh at him forever.
+托尔拒绝了。诸神会永远笑话他。
+
+103
+00:10:24,703 --> 00:10:31,204
+But Loki reminded him: without the hammer, the giants would soon be living in Asgard.
+但洛基提醒他：没有锤子，巨人很快就会住进阿斯加德。
+
+104
+00:10:31,734 --> 00:10:39,050
+So they put Thor in a wedding dress, with a bridal veil, Freyja's necklace and keys jingling at his belt.
+于是他们给托尔穿上婚纱，戴上新娘的面纱和芙蕾雅的项链，腰间挂着叮当作响的钥匙。
+
+105
+00:10:39,050 --> 00:10:43,024
+And Loki went with him, dressed as the bridesmaid.
+洛基也跟着去了，扮成伴娘。
+
+106
+00:10:43,554 --> 00:10:50,096
+At the wedding feast, the bride ate a whole ox, eight salmon and all the sweets meant for the women,
+婚宴上，新娘吃掉了一整头牛、八条鲑鱼，还有所有为女宾准备的甜点，
+
+107
+00:10:50,096 --> 00:10:52,684
+and drank three barrels of mead.
+又喝下了三桶蜂蜜酒。
+
+108
+00:10:53,214 --> 00:11:01,325
+Thrym was amazed. Loki explained: Freyja has not eaten for eight nights, so eager was she to come.
+索列姆大吃一惊。洛基解释说：芙蕾雅八个晚上没吃东西了，她太想来了。
+
+109
+00:11:01,855 --> 00:11:09,837
+Thrym lifted the veil for a kiss, and leapt back the whole length of the hall. Her eyes burned like fire!
+索列姆掀起面纱想亲一下，却吓得跳回到大厅的另一头。她的眼睛像火一样燃烧！
+
+110
+00:11:09,837 --> 00:11:15,740
+Loki explained: Freyja has not slept for eight nights, so eager was she to come.
+洛基解释说：芙蕾雅八个晚上没睡觉了，她太想来了。
+
+111
+00:11:16,270 --> 00:11:22,533
+Then Thrym called for the hammer, to lay it in the bride's lap and bless the marriage.
+于是索列姆命人取来锤子，放在新娘的膝上，为婚礼祝福。
+
+112
+00:11:23,063 --> 00:11:28,823
+Thor's heart laughed in his chest. He gripped Mjölnir, and the wedding was over.
+托尔的心在胸中大笑。他握住了妙尔尼尔，婚礼就此结束。
+
+113
+00:11:29,353 --> 00:11:32,369
+It was the last time the gods would laugh.
+那是诸神最后一次欢笑。
+
+114
+00:11:36,199 --> 00:11:45,437
+Odin's son Baldr was the best of the gods: so fair that light shone from him, wise, gentle, and loved by all.
+奥丁的儿子巴德尔是诸神中最好的一位：他是如此俊美，身上散发着光芒；他聪慧、温和，受到所有人的爱戴。
+
+115
+00:11:45,967 --> 00:11:49,336
+Then Baldr began to dream of his own death.
+后来，巴德尔开始梦见自己的死亡。
+
+116
+00:11:49,866 --> 00:11:55,389
+Odin saddled Sleipnir, his eight-legged horse, and rode down towards Hel.
+奥丁给他的八足神驹斯雷普尼尔套上马鞍，骑往赫尔。
+
+117
+00:11:55,389 --> 00:12:00,762
+There he woke a dead seeress from her grave, to ask what the dreams meant.
+他在那里把一位死去的女先知从坟墓中唤醒，询问这些梦的含义。
+
+118
+00:12:01,292 --> 00:12:07,909
+The mead is brewed, she said. The benches are spread. Hel is waiting for Baldr.
+她说，蜂蜜酒已经酿好，长凳已经铺开。赫尔在等巴德尔。
+
+119
+00:12:08,439 --> 00:12:10,755
+His mother Frigg would not accept it.
+他的母亲弗丽嘉不肯接受。
+
+120
+00:12:10,755 --> 00:12:15,782
+She went through all the worlds and made everything swear never to harm her son:
+她走遍所有的世界，让万物发誓永远不伤害她的儿子：
+
+121
+00:12:15,782 --> 00:12:24,538
+fire and water, iron and stone, earth and trees, sickness, beasts, birds and serpents.
+火与水，铁与石，泥土与树木，疾病、走兽、飞鸟和毒蛇。
+
+122
+00:12:25,068 --> 00:12:32,595
+Then the gods made a game of it. They threw spears and stones at Baldr, and laughed when nothing could hurt him.
+于是诸神把这当成了游戏。他们向巴德尔投掷长矛和石块，看着什么都伤不了他，便哈哈大笑。
+
+123
+00:12:33,125 --> 00:12:34,870
+Loki did not laugh.
+洛基没有笑。
+
+124
+00:12:34,870 --> 00:12:39,803
+He took the shape of an old woman and asked Frigg: has everything sworn?
+他变成一个老妇人去问弗丽嘉：万物都发誓了吗？
+
+125
+00:12:39,803 --> 00:12:46,779
+Everything, she said, except a little sprig of mistletoe. It seemed too young to ask.
+她说，都发誓了，只有一小枝槲寄生没有。它看起来太小了，不必让它发誓。
+
+126
+00:12:47,309 --> 00:12:50,495
+Loki cut the mistletoe and made a dart from it.
+洛基割下槲寄生，削成一支飞镖。
+
+127
+00:12:50,495 --> 00:12:55,461
+He found Baldr's blind brother Hodr, standing at the edge of the game.
+他找到了巴德尔的盲眼兄弟霍德尔，他正站在游戏的边上。
+
+128
+00:12:55,991 --> 00:13:00,895
+Why aren't you throwing? Loki asked. Let me guide your hand.
+你怎么不投？洛基问。我来帮你瞄准。
+
+129
+00:13:01,425 --> 00:13:06,902
+Hodr threw. The dart went through Baldr, and he fell down dead.
+霍德尔投了出去。飞镖穿透了巴德尔，他倒地而死。
+
+130
+00:13:08,732 --> 00:13:12,814
+It was the worst thing that had ever happened to gods and men.
+这是神和人遭遇过的最悲惨的事。
+
+131
+00:13:12,814 --> 00:13:16,992
+The gods could not even speak. They could only weep.
+诸神甚至说不出话来，只能哭泣。
+
+132
+00:13:17,522 --> 00:13:21,564
+They laid Baldr on his great ship and set it on fire.
+他们把巴德尔放在他的大船上，点燃了船。
+
+133
+00:13:21,564 --> 00:13:26,747
+His wife Nanna's heart broke with grief, and she was laid beside him.
+他的妻子南娜心碎而死，被安放在他身旁。
+
+134
+00:13:27,277 --> 00:13:34,015
+Odin leaned over his son on the pyre and whispered something in his ear. No one knows what he said.
+奥丁俯身在火葬堆上的儿子耳边，低声说了些什么。没有人知道他说了什么。
+
+135
+00:13:34,545 --> 00:13:41,393
+Baldr's brother Hermod rode Sleipnir for nine nights down to Hel, and leapt over the gates of the dead.
+巴德尔的兄弟赫尔莫德骑着斯雷普尼尔，奔驰九夜到达赫尔，跃过了亡者之门。
+
+136
+00:13:41,923 --> 00:13:50,400
+Hel made an offer. If everything in the worlds, alive and dead, will weep for Baldr, he may go home.
+赫尔提出了一个条件：如果世间万物，无论生死，都为巴德尔哭泣，他就可以回家。
+
+137
+00:13:50,930 --> 00:13:58,151
+And everything wept: people and animals, the earth, the stones, the trees and every metal,
+于是万物都哭了：人和动物，大地、石头、树木和所有的金属，
+
+138
+00:13:58,151 --> 00:14:01,174
+the way frost weeps when it meets the warmth.
+就像霜遇到温暖时那样流泪。
+
+139
+00:14:01,704 --> 00:14:06,914
+Except one giantess, sitting in a cave, who called herself Thokk.
+只有一个坐在山洞里的女巨人除外，她自称索克。
+
+140
+00:14:06,914 --> 00:14:09,319
+Let Hel keep what she has, she said.
+她说，让赫尔留着她得到的吧。
+
+141
+00:14:09,319 --> 00:14:10,820
+It was Loki.
+那就是洛基。
+
+142
+00:14:14,650 --> 00:14:22,000
+Now the gods hunted him. Loki fled to a mountain, and hid in a waterfall in the shape of a salmon.
+如今诸神开始追捕他。洛基逃到一座山上，化作一条鲑鱼藏在瀑布里。
+
+143
+00:14:22,530 --> 00:14:26,871
+They caught him in a net, a net that Loki himself had invented.
+他们用网抓住了他——那张网正是洛基自己发明的。
+
+144
+00:14:26,871 --> 00:14:32,530
+Thor grabbed the salmon by its tail, and that is why salmon are narrow at the tail.
+托尔抓住了鲑鱼的尾巴，所以直到今天，鲑鱼的尾巴都很细。
+
+145
+00:14:33,060 --> 00:14:39,241
+They bound Loki across three stones in a cave, with the entrails of his own son.
+他们把洛基绑在山洞里的三块石头上，用的是他亲生儿子的肠子。
+
+146
+00:14:39,771 --> 00:14:43,459
+A serpent was hung above his face, dripping venom.
+一条蛇被挂在他的脸上方，毒液不断滴落。
+
+147
+00:14:43,459 --> 00:14:48,643
+His wife Sigyn stands beside him, holding a bowl to catch the poison.
+他的妻子西格恩站在他身边，捧着一只碗接住毒液。
+
+148
+00:14:49,173 --> 00:14:53,269
+But when the bowl is full, she has to turn away to empty it.
+但碗满了的时候，她不得不转身把它倒掉。
+
+149
+00:14:53,269 --> 00:15:01,699
+Then the venom falls on his face, and he writhes so hard that the whole earth shakes. People call it an earthquake.
+这时毒液就滴在他脸上，他剧烈地扭动，整个大地都在震动。人们把这叫作地震。
+
+150
+00:15:02,229 --> 00:15:06,108
+There he lies, waiting, like his son the wolf.
+他躺在那里等待，就像他的儿子——那头狼。
+
+151
+00:15:06,108 --> 00:15:07,419
+Would you know more?
+你还想知道更多吗？
+
+152
+00:15:11,249 --> 00:15:19,359
+First comes the winter. Three winters, one after another, with no summer in between: the Fimbulwinter.
+首先到来的是冬天。连续三个冬天，中间没有夏天：芬布尔之冬。
+
+153
+00:15:19,889 --> 00:15:25,860
+Snow drives in from every side, the frost is hard and the winds are sharp.
+大雪从四面八方袭来，寒霜凛冽，狂风刺骨。
+
+154
+00:15:25,860 --> 00:15:29,875
+Brothers kill brothers, and no one spares his own kin.
+兄弟相残，没有人放过自己的亲人。
+
+155
+00:15:30,405 --> 00:15:36,200
+Then the wolf that has chased the sun since the beginning of time catches it, and swallows it.
+接着，那头自太初以来一直追逐太阳的狼终于追上了它，将它吞下。
+
+156
+00:15:36,200 --> 00:15:40,486
+Another wolf takes the moon. The stars fall from the sky.
+另一头狼吞下了月亮。星辰从天空坠落。
+
+157
+00:15:41,016 --> 00:15:49,059
+The earth shakes so hard that trees are torn out and mountains fall, and every chain and every bond breaks.
+大地剧烈地震动，树木连根拔起，山岭崩塌，所有的锁链和束缚都断了。
+
+158
+00:15:49,589 --> 00:15:57,856
+Fenrir is free. He runs with his jaws gaping, the lower jaw on the earth and the upper against the sky.
+芬里尔自由了。他张着巨口奔跑，下颚贴着大地，上颚抵着天空。
+
+159
+00:15:57,856 --> 00:16:00,770
+He would open them wider, if there were room.
+如果有空间，他还会张得更大。
+
+160
+00:16:01,300 --> 00:16:06,076
+Jörmungandr rises from the sea, and the oceans flood the land.
+耶梦加得从海中升起，海水淹没了陆地。
+
+161
+00:16:06,076 --> 00:16:09,764
+He spits poison over the sky and the water.
+他向天空和海面喷吐毒液。
+
+162
+00:16:10,294 --> 00:16:16,184
+A ship breaks loose: Naglfar, made from the uncut nails of the dead.
+一艘船挣脱了束缚：纳吉尔法，用死者未剪的指甲造成。
+
+163
+00:16:16,184 --> 00:16:20,253
+The giants sail it to the battle, and Loki comes with them.
+巨人们驾着它奔赴战场，洛基也和他们一起来了。
+
+164
+00:16:20,783 --> 00:16:27,664
+From the south comes Surtr, with fire before him and behind, his sword brighter than the sun.
+从南方来的是苏尔特尔，前后都燃着火焰，他的剑比太阳还要明亮。
+
+165
+00:16:27,664 --> 00:16:31,298
+As his army rides over the rainbow bridge, it breaks.
+当他的大军驶过彩虹桥时，桥断了。
+
+166
+00:16:31,828 --> 00:16:37,732
+Then Heimdall, the watchman of the gods, stands up and blows the Gjallarhorn,
+这时，诸神的守望者海姆达尔站起身来，吹响了加拉尔号角，
+
+167
+00:16:37,732 --> 00:16:39,790
+and every god wakes.
+所有的神都醒了。
+
+168
+00:16:40,320 --> 00:16:48,077
+The gods arm themselves, and the dead warriors Odin has gathered in Valhalla march out with them to the field of Vigrid.
+诸神披挂上阵，奥丁在英灵殿中聚集的阵亡勇士也随他们一起，向维格利德平原进发。
+
+169
+00:16:48,607 --> 00:16:55,889
+Odin rides out first, in a golden helmet, with his spear in his hand. He goes against the wolf.
+奥丁第一个出战，头戴金盔，手握长矛。他迎向那头狼。
+
+170
+00:16:56,419 --> 00:16:58,361
+Fenrir swallows him.
+芬里尔吞下了他。
+
+171
+00:17:00,191 --> 00:17:06,040
+Then Odin's son Víðarr comes. He sets one foot on the wolf's lower jaw,
+接着，奥丁的儿子维达来了。他一只脚踩住狼的下颚，
+
+172
+00:17:06,040 --> 00:17:10,639
+takes the upper jaw in his hand, and tears the wolf's mouth apart.
+一只手抓住上颚，把狼的嘴撕裂开来。
+
+173
+00:17:11,169 --> 00:17:15,632
+Thor meets the serpent at last, and kills it with Mjölnir.
+托尔终于迎战巨蛇，用妙尔尼尔杀死了它。
+
+174
+00:17:15,632 --> 00:17:20,204
+Then he walks nine steps, and falls dead from its poison.
+然后他走了九步，倒地而亡，死于蛇毒。
+
+175
+00:17:20,734 --> 00:17:27,031
+Freyr fights Surtr without a sword, for he gave his own away long ago, and he falls.
+弗雷没有剑，只能与苏尔特尔搏斗，因为他很久以前把自己的剑送了人，他倒下了。
+
+176
+00:17:27,031 --> 00:17:33,247
+Tyr and the hound Garm kill each other. Loki and Heimdall kill each other.
+提尔与恶犬加姆同归于尽。洛基与海姆达尔同归于尽。
+
+177
+00:17:33,777 --> 00:17:38,960
+Then Surtr flings fire over the earth, and burns all the worlds.
+然后，苏尔特尔把火焰抛向大地，烧毁了所有的世界。
+
+178
+00:17:38,960 --> 00:17:46,072
+The sun turns black, the earth sinks into the sea, and the flames leap against the sky itself.
+太阳变黑，大地沉入海中，火焰直扑天空。
+
+179
+00:17:49,902 --> 00:17:52,028
+But the seeress sees further.
+但女先知看得更远。
+
+180
+00:17:52,028 --> 00:17:56,777
+Out of the sea the earth rises again, green and fair.
+大地从海中再次升起，碧绿而美丽。
+
+181
+00:17:57,307 --> 00:18:04,045
+Waterfalls tumble, an eagle hunts fish from the cliffs, and fields grow without being sown.
+瀑布奔流，一只鹰在悬崖上捕鱼，田野不经播种便长出了庄稼。
+
+182
+00:18:04,575 --> 00:18:09,527
+Víðarr and Váli are alive, and Thor's sons hold Mjölnir.
+维达和瓦利活了下来，托尔的儿子们握着妙尔尼尔。
+
+183
+00:18:09,527 --> 00:18:13,582
+Baldr and Hodr come back from Hel, together.
+巴德尔和霍德尔一起从赫尔归来。
+
+184
+00:18:14,112 --> 00:18:20,538
+In the grass they find the golden game pieces the gods once played with, and they talk about the old days.
+他们在草丛中找到了诸神从前玩过的金色棋子，谈论着往昔的岁月。
+
+185
+00:18:21,068 --> 00:18:27,597
+Two humans, Líf and Lífthrasir, who hid in the tree through the fire, come out,
+两个人类——利夫与利夫斯拉西尔——在大火中藏在树里，如今走了出来，
+
+186
+00:18:27,597 --> 00:18:33,187
+living on the morning dew. From them, the world is filled with people again.
+以晨露为生。世界再次因他们而人丁兴旺。
+
+187
+00:18:33,717 --> 00:18:39,179
+The sun had a daughter before the wolf took her, and now she rides her mother's path.
+太阳在被狼吞下之前生了一个女儿，如今她沿着母亲的路驰过天空。
+
+188
+00:18:39,709 --> 00:18:46,977
+The seeress sees a hall fairer than the sun, roofed with gold, where good people will live for ever.
+女先知看见一座比太阳还要美丽的大厅，屋顶覆盖着黄金，善良的人们将在那里永远生活。
+
+189
+00:18:47,507 --> 00:18:54,782
+The last thing the seeress sees is the dark dragon Níðhöggr, flying up from below with the dead in his wings.
+女先知看见的最后一样东西，是黑色的巨龙尼德霍格从下方飞起，翅膀上驮着死者。
+
+190
+00:18:54,782 --> 00:18:56,678
+Now she will sink.
+现在，她要沉下去了。
+
+191
+00:19:00,508 --> 00:19:03,116
+These stories almost disappeared.
+这些故事几乎消失了。
+
+192
+00:19:03,646 --> 00:19:09,555
+The Vikings did not write them down. For centuries they told them aloud, in poems.
+维京人并没有把它们写下来。几个世纪以来，他们用诗歌口口相传。
+
+193
+00:19:10,085 --> 00:19:12,986
+What survives comes mostly from Iceland.
+流传下来的主要来自冰岛。
+
+194
+00:19:12,986 --> 00:19:19,535
+A handful of old poems in one manuscript, the Codex Regius, written around 1270,
+一部约写于 1270 年的手稿《皇家手稿》里的几首古诗，
+
+195
+00:19:19,535 --> 00:19:27,911
+and a handbook for poets, written around 1220 by Snorri Sturluson, two centuries after Iceland became Christian.
+以及斯诺里·斯图鲁松约在 1220 年为诗人写下的一本手册，那时冰岛皈依基督教已有两百年。
+
+196
+00:19:28,441 --> 00:19:34,017
+Almost everything we know of Odin, Thor and Loki passed through those few pages.
+我们对奥丁、托尔和洛基的几乎全部了解，都来自那寥寥几页。
+
+197
+00:19:34,017 --> 00:19:35,368
+Would you know more?
+你还想知道更多吗？
+
+198
+00:19:35,898 --> 00:19:38,764
+Then read them. They are still there.
+那就去读读它们吧。它们还在那里。
+
+199
+00:19:41,594 --> 00:19:45,140
+This video was created by Uio and Claude.
+本视频由 Uio 与 Claude 创作。
+
+200
+00:19:45,270 --> 00:19:48,666
+If you enjoyed it, please consider subscribing.
+如果你喜欢这个视频，欢迎订阅。
