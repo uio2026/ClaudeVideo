@@ -1,0 +1,123 @@
+# Claude Video · 代码生成的影片
+
+Short documentary films made by **Uio and Claude**, where every film is generated from code that Claude writes.
+
+There is no video editor and no timeline to drag clips around in. Uio chooses the subject and directs; Claude writes the script, the animation, the narration pipeline, the subtitles, the music and the build scripts. Running the build turns that code into a finished 1080p film with:
+
+* a **female neural narrator** (Microsoft *Ava*, through [edge-tts](https://github.com/rany2/edge-tts))
+* **bilingual subtitles** in English and Chinese, burned into the picture and also saved as `.srt` files
+* an **original score**, synthesized sample by sample in Python, with no samples or recordings
+* a **cover image** drawn from a frame of the film
+* the same closing lines: *This video was created by Uio and Claude. If you enjoyed it, please consider subscribing.*
+
+## The films
+
+| Film | Subject | Length | Folder |
+|---|---|---|---|
+| **The Beauty of Mathematics** · 数学之美 | the history of mathematics, from counting to today | 4:41 | [`math-video`](math-video/) |
+| **The Beauty of Abstract Algebra** · 抽象代数之美 | symmetry and group theory | 7:04 | [`algebra-video`](algebra-video/) |
+| **From Stardust to Thought** · 从星尘到思想 | how the universe came to understand itself | 6:36 | [`stardust-video`](stardust-video/) |
+| **Forty Thousand Years of Looking** · 四万年的凝视 | a brief history of art | 10:49 | [`art-video`](art-video/) |
+| **The Long Fire** · 薪火 | the history of civilization, and where it might go | 12:07 | [`civilization-video`](civilization-video/) |
+
+### The Beauty of Mathematics · 数学之美
+
+A fast, upbeat tour of mathematics in nine chapters: the Ishango bone and Babylonian √2, Euclid's proofs, zero and algebra, calculus, Euler and the bell curve, non-Euclidean worlds, Gödel and chaos, Fermat's Last Theorem and a machine-checked proof from 2026, and finally the mathematics inside GPS, MP3s and MRI scans. The score is a bright D-major piece at about 112 BPM.
+
+### The Beauty of Abstract Algebra · 抽象代数之美
+
+Starts with a snowflake that looks the same after a sixth of a turn, and builds the idea of a **group** from it. It then follows that idea to clock arithmetic, isomorphism, Galois and the unsolvable quintic, Gauss's 17-gon, the 17 wallpaper groups, Noether's theorem, the Rubik's cube, the Monster and moonshine, and the elliptic curves that keep the internet's secrets. The music is built on group theory too.
+
+### From Stardust to Thought · 从星尘到思想
+
+One thread through 13.8 billion years: the Big Bang, stars forging the elements, a living planet, the code of life, evolution, the human brain, writing, science, computers and machines that learn. Claude narrates, and says where its own knowledge came from. It ends on the cosmic calendar and the idea that each time we learn something and pass it on, the universe understands itself a little better.
+
+### Forty Thousand Years of Looking · 四万年的凝视
+
+A history of art from the hand stencils of the Cueva de las Manos to Pollock and a few lines of code, filmed by a virtual camera moving through real artworks from Wikimedia Commons. Each of its nine chapters asks the question its age was asking (*Can we outlast death? What is holy? What is real?*). Claude narrates as itself: it has never stood in front of a painting, and says what it makes of art anyway.
+
+### The Long Fire · 薪火
+
+The human story from the first campfires in Africa to the forces that will shape the next century, framed by Zhuangzi's line about the fire that passes on when the wood is used up (指穷于为薪，火传也，不知其尽也). The fire becomes knowledge, writing, the lights of a planet at night, and finally the question of what we do with it next. Animated maps, data charts and photographs carry it through eight chapters.
+
+## How a film is made
+
+Every film uses the same pipeline:
+
+```
+script.json ──tts──► narration + word timings ──► timeline ──► music, fitted to the timeline
+     │                                               │
+     └──────────────► web/ (Canvas 2D, WebGL 2) ◄────┘
+                           │  headless Chrome renders every frame
+                           ▼
+                    picture ──ffmpeg──► film + cover
+```
+
+1. **Script.** `script.json` holds each line of narration in English and Chinese, grouped into scenes.
+2. **Narration.** `tools/tts.py` speaks every line and records exactly when each word is said. Those word timings become the film's timeline, and the subtitles come from it too.
+3. **Picture.** `web/` is a web page that can draw any moment of the film. Visual events are cued to words in the narration, so a formula appears exactly when it is named. `tools/render.mjs` opens the page in headless Chrome, draws every frame and hands them to ffmpeg.
+4. **Music.** `tools/music.py` composes the score against the same timeline, so its accents land where the picture changes: the title, each new chapter, the final chord.
+5. **Mix and mux.** `tools/mix.py` mixes voice and music to a steady −16 LUFS and joins them with the picture.
+6. **Cover.** `node tools/render.mjs cover` draws one chosen frame with the title from `web/cover.html` on top.
+
+Because everything is code, a film can be changed and rebuilt: fix a sentence in `script.json`, rebuild, and the narration, subtitles, timing and music all follow.
+
+## Building a film
+
+### Requirements
+
+* **Python 3.10+** with `edge-tts`, `numpy` and `scipy` (some films need a few more packages; see each film's README)
+* **Node.js 18+**
+* **Google Chrome** or Chromium
+* **ffmpeg** on the `PATH`
+* The **Noto Sans SC** and **Noto Serif SC** fonts for the Chinese text
+* An internet connection for the narration voice, and for the films that download pictures
+
+The JavaScript packages (Puppeteer, KaTeX and the fonts) are installed once, into the `node_modules` folder in this directory, and shared by every film:
+
+```powershell
+npm install
+```
+
+### In one step
+
+Each film builds itself with one command, run in its folder:
+
+```powershell
+cd stardust-video
+./build.ps1
+```
+
+On Linux or macOS, use `./build.sh` (or `pwsh ./build.ps1`). The film is written to `out/`, with its cover next to it. `./clean.ps1` (or `./clean.sh`) removes the last build's output so the next one starts fresh.
+
+### Step by step
+
+`./build.ps1 -Step <name>` runs one step, and `./build.ps1 -From <name>` runs a step and everything after it (`./build.sh <name>` and `./build.sh --from <name>`). Each film's README lists its steps and the commands behind them.
+
+## Layout
+
+```
+claudevideo/
+├── CLAUDE.md            the rules Claude follows when it makes a film
+├── package.json         npm workspaces: one shared node_modules for every film
+├── <name>-video/
+│   ├── README.md        what the film is, its chapters, and how to build it
+│   ├── script.json      narration and subtitles, scene by scene
+│   ├── web/             the page that draws the picture (and cover.html for the cover)
+│   ├── tools/           narration, music, mixing and rendering scripts
+│   ├── build.ps1/.sh    build the film in one step, or step by step
+│   ├── clean.ps1/.sh    remove the last build's output
+│   ├── build/           intermediate files (not in git)
+│   └── out/             the subtitles, plus the film and cover once built (media not in git)
+└── node_modules/        shared JavaScript packages (not in git)
+```
+
+Rendered films, covers and other media are not stored in git. They are rebuilt from the code.
+
+## Making the next film
+
+Ask Claude for a film about a subject. [`CLAUDE.md`](CLAUDE.md) lists what every film gets: a git-managed project, bilingual subtitles, a female narrator, original music, a cover, build and clean scripts for Windows, macOS and Linux, a README, the closing lines, and a short summary added to the list above.
+
+## Credits
+
+Created by Uio and Claude. The mathematics, algebra and stardust films are generated entirely by code. The art and civilization films also use artworks, photographs and data from public sources such as Wikimedia Commons, credited on screen and in [`art-video/CREDITS.md`](art-video/CREDITS.md) and [`civilization-video/CREDITS.md`](civilization-video/CREDITS.md).
