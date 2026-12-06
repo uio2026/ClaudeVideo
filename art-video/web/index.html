@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link rel="icon" href="data:,">
+<title>Forty Thousand Years of Looking · 四万年的凝视</title>
+<link rel="stylesheet" href="../node_modules/@fontsource/cormorant-garamond/300.css">
+<link rel="stylesheet" href="../node_modules/@fontsource/cormorant-garamond/400.css">
+<link rel="stylesheet" href="../node_modules/@fontsource/cormorant-garamond/500.css">
+<link rel="stylesheet" href="../node_modules/@fontsource/cormorant-garamond/600.css">
+<link rel="stylesheet" href="../node_modules/@fontsource/cormorant-garamond/300-italic.css">
+<link rel="stylesheet" href="../node_modules/@fontsource/cormorant-garamond/400-italic.css">
+<link rel="stylesheet" href="../node_modules/@fontsource/cormorant-garamond/500-italic.css">
+<link rel="stylesheet" href="../node_modules/@fontsource/inter/300.css">
+<link rel="stylesheet" href="../node_modules/@fontsource/inter/400.css">
+<link rel="stylesheet" href="../node_modules/@fontsource/inter/500.css">
+<link rel="stylesheet" href="../node_modules/@fontsource/inter/600.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="stage">
+  <canvas id="c" width="1920" height="1080"></canvas>
+  <canvas id="hud" width="1920" height="1080"></canvas>
+  <div id="subs"><div class="en"></div><div class="zh"></div></div>
+</div>
+<div id="controls">
+  <button id="play">▶ Play</button>
+  <input id="scrub" type="range" min="0" max="1000" value="0">
+  <span id="clock">0:00</span>
+</div>
+<audio id="audio" preload="auto"></audio>
+<script src="timeline.js"></script>
+<script src="art.js"></script>
+<script src="core.js"></script>
+<script src="scenes_a.js"></script>
+<script src="scenes_b.js"></script>
+<script src="scenes_c.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
