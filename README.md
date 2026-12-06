@@ -18,6 +18,7 @@ There is no video editor and no timeline to drag clips around in. Uio chooses th
 | **From Stardust to Thought** · 从星尘到思想 | how the universe came to understand itself | 6:36 | [`stardust-video`](stardust-video/) |
 | **Forty Thousand Years of Looking** · 四万年的凝视 | a brief history of art | 10:49 | [`art-video`](art-video/) |
 | **The Long Fire** · 薪火 | the history of civilization, and where it might go | 12:07 | [`civilization-video`](civilization-video/) |
+| **Turn by Turn** · 一步一转 | a tutorial: solving the 3×3 cube, the Pyraminx and the Megaminx | 11:54 | [`puzzle-video`](puzzle-video/) |
 
 ### The Beauty of Mathematics · 数学之美
 
@@ -38,6 +39,10 @@ A history of art from the hand stencils of the Cueva de las Manos to Pollock and
 ### The Long Fire · 薪火
 
 The human story from the first campfires in Africa to the forces that will shape the next century, framed by Zhuangzi's line about the fire that passes on when the wood is used up (指穷于为薪，火传也，不知其尽也). The fire becomes knowledge, writing, the lights of a planet at night, and finally the question of what we do with it next. Animated maps, data charts and photographs carry it through eight chapters.
+
+### Turn by Turn · 一步一转
+
+A tutorial rather than a documentary: it teaches you to solve the 3×3 cube, the Pyraminx and the Megaminx with beginner layer-by-layer methods, following one real solve of each puzzle step by step, with every move named on screen as the narrator says it. A small puzzle engine builds each puzzle from geometry, simulates every turn and draws every frame, and every algorithm and stage in the film was checked in that simulator before it was rendered. Along the way it shows how much the three puzzles share: the Megaminx is solved with the cube's own moves.
 
 ## How a film is made
 
@@ -119,7 +124,7 @@ Ask Claude for a film about a subject. [`CLAUDE.md`](CLAUDE.md) lists what every
 
 ## Credits
 
-Created by Uio and Claude. The mathematics, algebra and stardust films are generated entirely by code. The art and civilization films also use artworks, photographs and data from public sources such as Wikimedia Commons, credited on screen and in [`art-video/CREDITS.md`](art-video/CREDITS.md) and [`civilization-video/CREDITS.md`](civilization-video/CREDITS.md).
+Created by Uio and Claude. The mathematics, algebra, stardust and puzzle films are generated entirely by code. The art and civilization films also use artworks, photographs and data from public sources such as Wikimedia Commons, credited on screen and in [`art-video/CREDITS.md`](art-video/CREDITS.md) and [`civilization-video/CREDITS.md`](civilization-video/CREDITS.md).
 
 ## License
 

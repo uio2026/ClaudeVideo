@@ -1,0 +1,507 @@
+1
+00:00:01,280 --> 00:00:05,706
+Scrambled, every one of these puzzles looks impossible.
+
+2
+00:00:05,686 --> 00:00:10,552
+The cube alone can be mixed into forty-three quintillion different positions.
+
+3
+00:00:10,532 --> 00:00:13,411
+But you don't need to be a genius to solve them.
+
+4
+00:00:13,411 --> 00:00:18,229
+You need a plan, a few short sequences of moves, and a little patience.
+
+5
+00:00:18,209 --> 00:00:22,618
+In this film, we'll solve three puzzles, step by step:
+
+6
+00:00:22,618 --> 00:00:26,567
+the classic three-by-three cube, the four-sided Pyraminx,
+
+7
+00:00:26,567 --> 00:00:29,005
+and the twelve-sided Megaminx.
+
+8
+00:00:28,985 --> 00:00:34,808
+And here is the secret that makes it easier: the same few ideas solve all three.
+
+9
+00:00:41,238 --> 00:00:45,904
+First, let's meet the cube. It's made of three kinds of pieces.
+
+10
+00:00:45,884 --> 00:00:49,148
+The six centres never move relative to each other,
+
+11
+00:00:49,148 --> 00:00:52,597
+and each one decides the colour of its face.
+
+12
+00:00:52,577 --> 00:00:58,161
+Yellow is opposite white, green is opposite blue, and orange is opposite red.
+
+13
+00:00:58,141 --> 00:01:01,982
+Edges have two colours. Corners have three.
+
+14
+00:01:01,962 --> 00:01:06,543
+So you never solve stickers. You solve pieces:
+
+15
+00:01:06,543 --> 00:01:10,471
+each piece belongs between the centres that match its colours.
+
+16
+00:01:10,451 --> 00:01:15,285
+To follow the moves, we name each face by where it is as you hold the cube:
+
+17
+00:01:15,285 --> 00:01:18,534
+Front, Right, Up, Left, Back and Down.
+
+18
+00:01:18,514 --> 00:01:24,691
+A letter on its own means a quarter turn clockwise, as if you were looking straight at that face.
+
+19
+00:01:24,691 --> 00:01:27,595
+Like this: R. And U.
+
+20
+00:01:27,575 --> 00:01:32,236
+A letter with a small mark means counterclockwise: R prime.
+
+21
+00:01:32,236 --> 00:01:35,020
+And a two means a half turn: U two.
+
+22
+00:01:35,000 --> 00:01:38,464
+We'll hold the cube with yellow on top and green in front,
+
+23
+00:01:38,464 --> 00:01:41,687
+and keep it that way unless the film turns it for you.
+
+24
+00:01:47,917 --> 00:01:54,271
+Step one: a white cross on the bottom. The easiest way there is to grow a daisy first.
+
+25
+00:01:54,251 --> 00:02:01,563
+A daisy is the yellow centre on top, with four white edges around it, white side up, like petals.
+
+26
+00:02:01,543 --> 00:02:05,380
+Find a white edge and lift it up next to the yellow centre.
+
+27
+00:02:05,380 --> 00:02:10,065
+If its spot is taken by a petal, turn the top first to make room.
+
+28
+00:02:10,045 --> 00:02:16,347
+Here, one petal is already in place. F, then L prime, adds a second.
+
+29
+00:02:16,977 --> 00:02:19,448
+A single F adds the third.
+
+30
+00:02:19,778 --> 00:02:27,237
+For the last one, we turn the top to protect the petals: U, F prime, R, F.
+
+31
+00:02:27,867 --> 00:02:29,881
+Now bring each petal down.
+
+32
+00:02:29,881 --> 00:02:36,229
+Turn the top until a petal's other colour matches the centre below it, then turn that face twice.
+
+33
+00:02:36,209 --> 00:02:40,622
+This one matches orange, on the right: U, then R two.
+
+34
+00:02:41,052 --> 00:02:44,734
+Green, blue and red go down the same way.
+
+35
+00:02:47,364 --> 00:02:49,618
+Underneath, there's a white cross,
+
+36
+00:02:49,618 --> 00:02:53,267
+and every edge matches the centre on its side.
+
+37
+00:02:56,297 --> 00:03:00,869
+Step two finishes the white layer, with the four white corners.
+
+38
+00:03:00,849 --> 00:03:03,223
+Find a white corner in the top layer,
+
+39
+00:03:03,223 --> 00:03:07,377
+and turn the top until it sits right above the spot where it belongs.
+
+40
+00:03:08,007 --> 00:03:11,378
+Hold the cube so that spot is at the front right.
+
+41
+00:03:11,378 --> 00:03:16,529
+Then repeat four moves: R, U, R prime, U prime.
+
+42
+00:03:16,959 --> 00:03:23,500
+Keep repeating until the corner drops in with white facing down. This one needed it only once.
+
+43
+00:03:23,480 --> 00:03:29,262
+The next one takes five rounds. Don't worry: it always works within five.
+
+44
+00:03:33,292 --> 00:03:35,618
+The third drops in after one.
+
+45
+00:03:37,648 --> 00:03:41,338
+If a white corner is stuck in the bottom layer in the wrong spot,
+
+46
+00:03:41,338 --> 00:03:45,518
+hold it at the front right and do the four moves once to lift it out.
+
+47
+00:03:46,948 --> 00:03:49,606
+Then put it in like any other corner.
+
+48
+00:03:52,436 --> 00:03:54,145
+The white layer is done,
+
+49
+00:03:54,145 --> 00:03:56,557
+and each side shows a little T.
+
+50
+00:03:59,387 --> 00:04:05,834
+Step three fills the middle layer. Only four edges are missing, and none of them has yellow on it.
+
+51
+00:04:05,814 --> 00:04:09,079
+Find an edge in the top layer without yellow.
+
+52
+00:04:09,079 --> 00:04:13,206
+Turn the top until its front colour matches the centre below it.
+
+53
+00:04:13,186 --> 00:04:18,716
+Then look at its top colour. It tells you whether the edge goes to the left or to the right.
+
+54
+00:04:18,696 --> 00:04:25,662
+This one goes left: U prime, L prime, U, L, U, F, U prime, F prime.
+
+55
+00:04:26,092 --> 00:04:33,365
+To go right, it's the mirror image: U, R, U prime, R prime, U prime, F prime, U, F.
+
+56
+00:04:33,995 --> 00:04:37,273
+If an edge is stuck in the middle layer the wrong way round,
+
+57
+00:04:37,273 --> 00:04:41,652
+use the right-hand moves once to swap it out, then put it in normally.
+
+58
+00:04:47,082 --> 00:04:50,924
+Two layers done. Only the yellow layer is left.
+
+59
+00:04:53,554 --> 00:05:00,413
+Step four makes a yellow cross on top. Ignore the corners for now; only the edges matter.
+
+60
+00:05:00,393 --> 00:05:04,926
+You'll see one of three shapes: a dot, an L, or a line.
+
+61
+00:05:04,906 --> 00:05:10,450
+The move is: F, R, U, R prime, U prime, F prime.
+
+62
+00:05:10,880 --> 00:05:14,455
+From a dot, do it once, and you get an L.
+
+63
+00:05:14,435 --> 00:05:20,976
+Hold the L at the back left, like nine o'clock on a clock, and do it again. That makes a line.
+
+64
+00:05:23,606 --> 00:05:28,032
+Hold the line from left to right, and once more makes the cross.
+
+65
+00:05:30,662 --> 00:05:33,541
+Step five puts the cross's edges in their places,
+
+66
+00:05:33,541 --> 00:05:37,017
+so each one matches the centre on its side.
+
+67
+00:05:36,997 --> 00:05:40,567
+Turn the top until two edges next to each other match.
+
+68
+00:05:40,567 --> 00:05:43,072
+Hold them at the back and on the right.
+
+69
+00:05:43,702 --> 00:05:49,485
+Then: R, U, R prime, U, R, U two, R prime, and one more U.
+
+70
+00:05:50,115 --> 00:05:56,350
+If the two matching edges are opposite each other, do the moves once from any side, and look again.
+
+71
+00:05:58,780 --> 00:06:05,028
+Step six moves the yellow corners into their places. Don't worry about how they're twisted yet.
+
+72
+00:06:05,008 --> 00:06:10,299
+A corner is in place when it sits between the three centres that match its colours.
+
+73
+00:06:10,279 --> 00:06:14,253
+Find a corner that's in place, and hold it at the back left.
+
+74
+00:06:14,883 --> 00:06:20,413
+Then: U, L, U prime, R prime, U, L prime, U prime, R.
+
+75
+00:06:20,843 --> 00:06:25,624
+That swaps the other three around. Repeat until all four are in place.
+
+76
+00:06:25,624 --> 00:06:30,761
+If no corner is in place yet, do the moves once from anywhere first.
+
+77
+00:06:33,191 --> 00:06:36,966
+The last step twists the corners so yellow faces up.
+
+78
+00:06:36,946 --> 00:06:40,588
+Turn the top to bring a twisted corner to the front right.
+
+79
+00:06:41,218 --> 00:06:50,060
+Repeat: R prime, D prime, R, D, until yellow faces up. That's two times or four.
+
+80
+00:06:52,290 --> 00:06:58,006
+The rest of the cube will look broken while you do this. That's normal. Trust it.
+
+81
+00:06:57,986 --> 00:07:02,985
+Then turn only the top to bring the next twisted corner to the front right, and repeat.
+
+82
+00:07:07,815 --> 00:07:13,065
+When every corner shows yellow on top, turn the top into place, and...
+
+83
+00:07:13,295 --> 00:07:17,376
+solved. That's the whole cube, from start to finish.
+
+84
+00:07:27,906 --> 00:07:33,250
+Next, the Pyraminx. It looks harder, but it's the easiest of the three.
+
+85
+00:07:33,230 --> 00:07:35,870
+It has four tips that turn on their own,
+
+86
+00:07:35,870 --> 00:07:39,970
+four three-coloured centres underneath them, and six edges.
+
+87
+00:07:39,950 --> 00:07:45,622
+We name the corners by where they point: Up, Left, Right and Back.
+
+88
+00:07:45,622 --> 00:07:51,026
+A capital letter turns two layers. A small letter turns just the tip.
+
+89
+00:07:54,856 --> 00:08:01,449
+Step one: the tips. Turn each tip until its colours match the centre right below it.
+
+90
+00:08:02,879 --> 00:08:07,354
+Step two: choose a colour for the bottom. We'll use yellow.
+
+91
+00:08:07,354 --> 00:08:13,157
+Turn each bottom corner, with its tip, until its yellow side faces down.
+
+92
+00:08:14,787 --> 00:08:17,998
+Step three: the three bottom edges.
+
+93
+00:08:17,998 --> 00:08:23,974
+Lift a corner out of the way, turn the top, and put the corner back: R, U prime, R prime.
+
+94
+00:08:24,304 --> 00:08:26,802
+B prime, U prime, B.
+
+95
+00:08:27,132 --> 00:08:31,306
+And R prime, U, R. The bottom is done.
+
+96
+00:08:31,736 --> 00:08:36,995
+Only three edges are left. If all three need to move round, use:
+
+97
+00:08:36,995 --> 00:08:40,750
+R, U, R prime, U, R, U, R prime.
+
+98
+00:08:41,380 --> 00:08:45,855
+If two edges are in place but flipped, hold them at the front, and use:
+
+99
+00:08:45,855 --> 00:08:50,873
+R, U prime, R prime, U, R prime, L, R, L prime.
+
+100
+00:08:51,703 --> 00:08:53,829
+And the Pyraminx is solved.
+
+101
+00:08:57,259 --> 00:09:01,361
+Finally, the Megaminx: twelve faces, fifty moving pieces,
+
+102
+00:09:01,361 --> 00:09:05,010
+and about ten to the sixty-eighth power positions.
+
+103
+00:09:04,990 --> 00:09:08,467
+It looks frightening, but it's built like the cube with more faces,
+
+104
+00:09:08,467 --> 00:09:11,583
+and you already know almost every move you need.
+
+105
+00:09:11,563 --> 00:09:17,626
+On the Megaminx, a turn is a fifth of a full circle, and a two means two fifths.
+
+106
+00:09:20,656 --> 00:09:25,556
+Start with a white star: five white edges around the white centre.
+
+107
+00:09:25,556 --> 00:09:30,933
+Bring each one to the face of its colour, then turn that face to send it home.
+
+108
+00:09:34,363 --> 00:09:37,827
+Next, the white corners, with the moves you already know:
+
+109
+00:09:37,827 --> 00:09:42,593
+R, U, R prime, U prime, repeated until the corner drops in.
+
+110
+00:09:51,023 --> 00:09:53,396
+Then the five edges just above,
+
+111
+00:09:53,396 --> 00:09:56,486
+with the same middle-layer moves as on the cube.
+
+112
+00:10:05,416 --> 00:10:08,894
+From here, build the next two layers in pairs.
+
+113
+00:10:08,894 --> 00:10:16,079
+Lift a slot out of the way, bring its piece over, and put it back, with short moves like R, U, R prime.
+
+114
+00:10:17,509 --> 00:10:23,731
+Take your time here. Solve one pair at a time, and never break what you've already finished.
+
+115
+00:10:30,161 --> 00:10:36,289
+Now only the grey face is left, and the moves are the ones you used on the cube's last layer.
+
+116
+00:10:36,269 --> 00:10:41,839
+F, R, U, R prime, U prime, F prime, makes a grey star.
+
+117
+00:10:44,269 --> 00:10:50,433
+R, U, R prime, U, R, U two prime, R prime, puts the edges in place.
+
+118
+00:10:50,433 --> 00:10:54,028
+Notice the two fifths, turned counterclockwise.
+
+119
+00:10:57,458 --> 00:11:04,797
+U, L, U prime, R prime, U, L prime, U prime, R, cycles the corners, just like on the cube.
+
+120
+00:11:06,227 --> 00:11:13,791
+And R prime, D prime, R, D, twists each corner until grey faces up.
+
+121
+00:11:20,221 --> 00:11:22,201
+That's the Megaminx.
+
+122
+00:11:24,831 --> 00:11:27,298
+Three puzzles, one way of thinking:
+
+123
+00:11:27,298 --> 00:11:30,999
+solve a little at a time, and never break what you've built.
+
+124
+00:11:30,979 --> 00:11:35,924
+Your first solve will take a while. By the tenth, it will feel easy.
+
+125
+00:11:35,904 --> 00:11:39,998
+So pick up a puzzle, scramble it, and solve it yourself.
+
+126
+00:11:44,828 --> 00:11:48,111
+This video was created by Uio and Claude.
+
+127
+00:11:48,241 --> 00:11:51,630
+If you enjoyed it, please consider subscribing.

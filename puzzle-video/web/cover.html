@@ -1,0 +1,31 @@
+<!-- Cover title layer, drawn over one frame of the film by `node tools/render.mjs cover`.
+     data-time picks the frame: 3.6 s, the three puzzles scrambled, before any text appears. -->
+<div id="cover" data-time="3.6">
+<style>
+  #stage { translate: 0 120px; scale: 1.12; transform-origin: 50% 60%; }
+  #cover { position: fixed; inset: 0; width: 1920px; height: 1080px; z-index: 50; pointer-events: none; }
+  #cover .shade { position: absolute; inset: 0;
+    background: linear-gradient(to bottom, rgba(8,6,24,0.97) 0%, rgba(8,6,24,0.9) 22%, rgba(8,6,24,0.35) 40%, rgba(8,6,24,0) 52%); }
+  #cover .block { position: absolute; left: 0; right: 0; top: 64px; text-align: center; color: #fff8e8; }
+  #cover .en { font: 500 150px/1 "Cormorant Garamond", serif; letter-spacing: 0.16em; margin-right: -0.16em; text-transform: uppercase;
+    text-shadow: 0 0 44px rgba(255,200,110,0.45), 0 4px 18px rgba(0,0,0,0.85); }
+  #cover .row { display: flex; align-items: center; justify-content: center; gap: 30px; margin-top: 26px; }
+  #cover .zh { font: 500 62px/1 "Noto Serif SC", serif; letter-spacing: 0.4em; margin-right: -0.4em; color: #ffe7b0;
+    text-shadow: 0 0 24px rgba(255,190,90,0.4), 0 3px 12px rgba(0,0,0,0.8); }
+  #cover .dot { width: 8px; height: 8px; border-radius: 50%; background: #ffd27a; box-shadow: 0 0 12px #ffd27a; }
+  #cover .tag { font: 500 34px/1 Inter, sans-serif; color: #f4f2fb; letter-spacing: 0.02em; }
+  #cover .tag-zh { margin-top: 14px; font: 400 26px/1.4 "Noto Sans SC", sans-serif; letter-spacing: 0.18em; color: rgba(255,231,176,0.85); }
+  #cover .credit { position: absolute; right: 64px; bottom: 46px; font: 300 22px/1 Inter, sans-serif;
+    letter-spacing: 0.32em; text-transform: uppercase; color: rgba(255,255,255,0.7); text-shadow: 0 2px 8px rgba(0,0,0,0.9); }
+  #cover .badge { position: absolute; left: 64px; bottom: 40px; font: 600 24px/1 Inter, sans-serif; letter-spacing: 0.2em;
+    color: #1a1206; background: #ffd27a; padding: 12px 20px; border-radius: 10px; box-shadow: 0 0 24px rgba(255,210,122,0.5); }
+</style>
+<div class="shade"></div>
+<div class="block">
+  <div class="en">Turn by Turn</div>
+  <div class="row"><div class="zh">一步一转</div><div class="dot"></div><div class="tag">Solve the Cube, the Pyraminx &amp; the Megaminx</div></div>
+  <div class="tag-zh">学会三阶魔方、金字塔魔方与五魔方</div>
+</div>
+<div class="badge">BEGINNER METHOD · STEP BY STEP</div>
+<div class="credit">Uio &amp; Claude</div>
+</div>

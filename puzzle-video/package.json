@@ -1,0 +1,17 @@
+{
+  "name": "turn-by-turn",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Turn by Turn: a code-generated tutorial film on solving the 3x3 cube, the Pyraminx and the Megaminx, with bilingual subtitles, neural narration and an original score",
+  "license": "MIT",
+  "scripts": {
+    "solve": "node tools/solve.mjs",
+    "snap": "node tools/render.mjs snap",
+    "render": "node tools/render.mjs video"
+  },
+  "dependencies": {
+    "@fontsource/cormorant-garamond": "^5.3.0",
+    "@fontsource/inter": "^5.3.0",
+    "puppeteer-core": "^26.0.0"
+  }
+}

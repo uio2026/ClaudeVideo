@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><link rel="icon" href="data:,">
+<style>html,body{margin:0;background:#0b0a16}</style></head>
+<body><canvas id="c" width="1920" height="1080"></canvas>
+<script src="puzzle.js"></script>
+<script>
+// Scratch page for checking how the puzzles draw at different angles: node tools/lab.mjs out.png
+const ctx = document.getElementById('c').getContext('2d');
+ctx.fillStyle = '#100e24'; ctx.fillRect(0, 0, 1920, 1080);
+const M = PUZ.megaminx();
+[-0.4, -0.2, 0, 0.2, 0.4, 0.6].forEach((y, i) => {
+  const cx = 330 + (i % 3) * 630, cy = 280 + Math.floor(i / 3) * 520;
+  PUZ.draw(ctx, M, PUZ.solved(M), { cam: PUZ.camTilt([1, 0, 0, 0], 0.18 - y, 0.5), cx, cy, scale: 190 });
+});
+window.READY = true;
+</script></body></html>
