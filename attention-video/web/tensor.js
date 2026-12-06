@@ -30,13 +30,13 @@ function fmtNum(v, digits = 2) {
 
 // A matrix as a grid. o: {cell = 62, gap = 5, digits = 2, kind, vmax, label, shape, alpha, reveal (rows, 0..1),
 // hi: {rows, cols, cells}, hiColor, mask (0..1: shade above the diagonal), values = true, rows / cols (token labels),
-// cellAlpha(i, j) -> 0..1, size (font), labelTex (a KaTeX id instead of label text)}. Returns the box and a cell locator.
+// cellAlpha(i, j) -> 0..1, size (font), labelTex (a KaTeX id instead of label text), key (names it in LAYOUT warnings)}. Returns the box and a cell locator.
 function grid(ctx, M, x, y, o = {}) {
   const n = M.length, m = M[0].length;
   const cs = o.cell || 62, gp = o.gap ?? 5, A = o.alpha ?? 1;
   const w = m * cs + (m - 1) * gp, h = n * cs + (n - 1) * gp;
   const box = { x, y, w, h, cs, gp, at: (i, j) => [x + j * (cs + gp) + cs / 2, y + i * (cs + gp) + cs / 2] };
-  layoutCheck(o.label || 'grid', x - (o.rows ? 120 : 0), y - (o.cols ? 40 : 0) - (o.label || o.labelTex ? 50 : 0), w + (o.rows ? 120 : 0), h + (o.cols ? 40 : 0) + (o.label || o.labelTex ? 50 : 0) + (o.shape ? 34 : 0));
+  layoutCheck(o.key || o.label || 'grid', x - (o.rows ? 120 : 0), y - (o.cols ? 40 : 0) - (o.label || o.labelTex ? 50 : 0), w + (o.rows ? 120 : 0), h + (o.cols ? 40 : 0) + (o.label || o.labelTex ? 50 : 0) + (o.shape ? 34 : 0));
   if (A <= 0.002) return box;
   const vmax = o.vmax ?? Math.max(1e-9, ...M.flat().filter(v => v != null).map(Math.abs));
   const rev = o.reveal ?? 1;

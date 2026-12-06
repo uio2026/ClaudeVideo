@@ -10,7 +10,7 @@ for (const id in (window.PAPER || {})) {
   im.src = PAPER[id].src;
 }
 const FIG_SEEN = new Set();
-const FIG_BOX = { x: 120, y: 70, w: 1680, h: 770 };   // z = 1 fits the image inside this box (above the subtitles)
+const FIG_BOX = { x: 150, y: 205, w: 1540, h: 640 };  // z = 1 fits the image here: below the chapter title and the corner map, above the subtitles
 
 // cam: {u, v, z} = centre of view in image fractions, zoom (1 = whole image fits FIG_BOX); o: {box, credit = true, card = true}
 function paperFig(ctx, id, cam, a = 1, o = {}) {
@@ -35,7 +35,7 @@ function paperFig(ctx, id, cam, a = 1, o = {}) {
   if (im && im.complete && im.naturalWidth) ctx.drawImage(im, dx, dy, dw, dh);
   ctx.restore();
   if (o.credit !== false) figCredit(ctx, id, a);
-  return { x: dx, y: dy, w: dw, h: dh, sc, map: (fu, fv) => [dx + fu * dw, dy + fv * dh] };
+  return { x: dx, y: dy, w: dw, h: dh, sc, vis: { x: vx, y: vy, w: vw, h: vh }, map: (fu, fv) => [dx + fu * dw, dy + fv * dh] };
 }
 // the credit line (bottom-left, above the subtitles)
 function figCredit(ctx, id, a = 1) {
@@ -46,7 +46,9 @@ function figCredit(ctx, id, a = 1) {
 // a highlight rectangle over part of a figure, in image fractions [u0, v0, u1, v1]
 function figMark(ctx, r, rect, col = C.gold, a = 1) {
   if (!r || a <= 0.002) return;
-  const [x0, y0] = r.map(rect[0], rect[1]), [x1, y1] = r.map(rect[2], rect[3]);
+  let [x0, y0] = r.map(rect[0], rect[1]), [x1, y1] = r.map(rect[2], rect[3]);
+  const v = r.vis; x0 = Math.max(x0, v.x + 4); x1 = Math.min(x1, v.x + v.w - 4); y0 = Math.max(y0, v.y + 4); y1 = Math.min(y1, v.y + v.h - 4);
+  if (x1 <= x0 || y1 <= y0) return;
   glowStroke(ctx, c => roundRect(c, x0 - 6, y0 - 6, x1 - x0 + 12, y1 - y0 + 12, 8), col, 3, 16, a);
 }
 
