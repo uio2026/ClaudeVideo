@@ -17,7 +17,10 @@ function chapterScene(build, o = {}) {
     draw(ctx, S, T) {
       if (!shots) shots = build(S);
       BG.wall(ctx);
+      ctx.save();
+      if (o.pre) o.pre(ctx, S, T);           // e.g. a shake applied to the pictures only
       runShots(ctx, S, shots);
+      ctx.restore();
       if (o.over) o.over(ctx, S, T);
       const t0 = S.s(0);
       chapterCard(ctx, S, 1 - sstep(t0 - 1.4, t0 - 0.3, S.t));
