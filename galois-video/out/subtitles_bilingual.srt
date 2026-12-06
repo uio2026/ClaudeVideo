@@ -410,8 +410,8 @@ The cosets of a subgroup H never overlap, and each has exactly as many elements 
 
 83
 00:10:20,085 --> 00:10:30,934
-so ∣H∣ divides ∣G∣. That is Lagrange's theorem, and it is why G/N has ∣G∣ / ∣N∣ elements.
-所以 ∣H∣ 整除 ∣G∣。这就是拉格朗日定理，也说明了 G/N 有 ∣G∣ / ∣N∣ 个元素。
+so |H| divides |G|. That is Lagrange's theorem, and it is why G/N has |G| / |N| elements.
+所以 |H| 整除 |G|。这就是拉格朗日定理，也说明了 G/N 有 |G| / |N| 个元素。
 
 84
 00:10:31,164 --> 00:10:34,187
@@ -880,13 +880,13 @@ It really is a field: if σ fixes x and y, it also fixes x + y, x − y, xy and 
 
 177
 00:23:01,954 --> 00:23:08,258
-Artin's theorem: [L : L^G] = ∣G∣. The degree of L over the fixed field is the number of elements of G.
-阿廷定理：[L : L^G] = ∣G∣。L 在不动域上的次数，等于 G 的元素个数。
+Artin's theorem: [L : L^G] = |G|. The degree of L over the fixed field is the number of elements of G.
+阿廷定理：[L : L^G] = |G|。L 在不动域上的次数，等于 G 的元素个数。
 
 178
 00:23:08,488 --> 00:23:24,398
-Example: L = ℂ and G = {identity, complex conjugation}. The fixed field is ℝ, and indeed [ℂ : ℝ] = 2 = ∣G∣.
-例子：L = ℂ，G = {恒等, 复共轭}。不动域是 ℝ，而确实 [ℂ : ℝ] = 2 = ∣G∣。
+Example: L = ℂ and G = {identity, complex conjugation}. The fixed field is ℝ, and indeed [ℂ : ℝ] = 2 = |G|.
+例子：L = ℂ，G = {恒等, 复共轭}。不动域是 ℝ，而确实 [ℂ : ℝ] = 2 = |G|。
 
 179
 00:23:24,628 --> 00:23:33,887
@@ -895,13 +895,13 @@ Another: L = ℚ(√2, √3) and G = {identity, σ}, where σ changes the sign o
 
 180
 00:23:33,887 --> 00:23:40,184
-The fixed field is ℚ(√3), and [ℚ(√2, √3) : ℚ(√3)] = 2 = ∣G∣.
-不动域是 ℚ(√3)，而 [ℚ(√2, √3) : ℚ(√3)] = 2 = ∣G∣。
+The fixed field is ℚ(√3), and [ℚ(√2, √3) : ℚ(√3)] = 2 = |G|.
+不动域是 ℚ(√3)，而 [ℚ(√2, √3) : ℚ(√3)] = 2 = |G|。
 
 181
 00:23:40,414 --> 00:23:49,931
-First, the degree is at most ∣G∣. Say G has n elements, and take any n + 1 elements x₁, …, xₙ₊₁ of L.
-首先，次数至多为 ∣G∣。设 G 有 n 个元素，任取 L 中 n + 1 个元素 x₁、…、xₙ₊₁。
+First, the degree is at most |G|. Say G has n elements, and take any n + 1 elements x₁, …, xₙ₊₁ of L.
+首先，次数至多为 |G|。设 G 有 n 个元素，任取 L 中 n + 1 个元素 x₁、…、xₙ₊₁。
 
 182
 00:23:49,931 --> 00:23:53,185
@@ -1000,8 +1000,8 @@ L 中每个元素都是 y 们的组合，系数被每个 σ 保持不动，
 
 201
 00:26:16,627 --> 00:26:25,832
-so this combination of automorphisms vanishes everywhere, contradicting Dedekind. So [L : L^G] = ∣G∣.
-所以这个自同构的组合处处为零，与戴德金引理矛盾。因此 [L : L^G] = ∣G∣。
+so this combination of automorphisms vanishes everywhere, contradicting Dedekind. So [L : L^G] = |G|.
+所以这个自同构的组合处处为零，与戴德金引理矛盾。因此 [L : L^G] = |G|。
 
 202
 00:26:26,062 --> 00:26:32,366
@@ -1025,8 +1025,8 @@ A subgroup H goes to its fixed field, L^H. A field E in between goes to the auto
 
 206
 00:27:01,347 --> 00:27:10,192
-These two maps are inverse to each other, they reverse inclusion, and [L : L^H] = ∣H∣.
-这两个映射互为逆映射，反转包含关系，并且 [L : L^H] = ∣H∣。
+These two maps are inverse to each other, they reverse inclusion, and [L : L^H] = |H|.
+这两个映射互为逆映射，反转包含关系，并且 [L : L^H] = |H|。
 
 207
 00:27:10,422 --> 00:27:17,955
@@ -1050,8 +1050,8 @@ so Gal(L/E) has exactly [L : E] elements.
 
 211
 00:27:41,628 --> 00:27:51,077
-Its fixed field contains E, and by Artin, L has degree ∣Gal(L/E)∣ = [L : E] over it.
-它的不动域包含 E，而由阿廷定理，L 在这个不动域上的次数是 ∣Gal(L/E)∣ = [L : E]。
+Its fixed field contains E, and by Artin, L has degree |Gal(L/E)| = [L : E] over it.
+它的不动域包含 E，而由阿廷定理，L 在这个不动域上的次数是 |Gal(L/E)| = [L : E]。
 
 212
 00:27:51,077 --> 00:27:57,143
@@ -1065,8 +1065,8 @@ Now start with a subgroup H, with fixed field F. Then Gal(L/F) contains H.
 
 214
 00:28:05,668 --> 00:28:15,783
-By Artin, [L : F] = ∣H∣, and by our counting theorem, Gal(L/F) also has [L : F] elements.
-由阿廷定理，[L : F] = ∣H∣；由前面的计数定理，Gal(L/F) 也恰好有 [L : F] 个元素。
+By Artin, [L : F] = |H|, and by our counting theorem, Gal(L/F) also has [L : F] elements.
+由阿廷定理，[L : F] = |H|；由前面的计数定理，Gal(L/F) 也恰好有 [L : F] 个元素。
 
 215
 00:28:16,013 --> 00:28:22,731
@@ -1145,8 +1145,8 @@ The normal subgroup A₃ matches ℚ(ω), a splitting field; the three subgroups
 
 230
 00:30:31,625 --> 00:30:44,648
-Check the numbers: ℚ(ω) has degree 2 over ℚ, its subgroup A₃ has 3 elements, and [L : ℚ(ω)] = 3 = ∣A₃∣.
-核对一下数字：ℚ(ω) 在 ℚ 上的次数是 2，它对应的子群 A₃ 有 3 个元素，而 [L : ℚ(ω)] = 3 = ∣A₃∣。
+Check the numbers: ℚ(ω) has degree 2 over ℚ, its subgroup A₃ has 3 elements, and [L : ℚ(ω)] = 3 = |A₃|.
+核对一下数字：ℚ(ω) 在 ℚ 上的次数是 2，它对应的子群 A₃ 有 3 个元素，而 [L : ℚ(ω)] = 3 = |A₃|。
 
 231
 00:30:44,648 --> 00:30:53,377

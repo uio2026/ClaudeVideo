@@ -328,7 +328,7 @@ The cosets of a subgroup H never overlap, and each has exactly as many elements 
 
 83
 00:10:20,085 --> 00:10:30,934
-so ∣H∣ divides ∣G∣. That is Lagrange's theorem, and it is why G/N has ∣G∣ / ∣N∣ elements.
+so |H| divides |G|. That is Lagrange's theorem, and it is why G/N has |G| / |N| elements.
 
 84
 00:10:31,164 --> 00:10:34,187
@@ -704,11 +704,11 @@ It really is a field: if σ fixes x and y, it also fixes x + y, x − y, xy and 
 
 177
 00:23:01,954 --> 00:23:08,258
-Artin's theorem: [L : L^G] = ∣G∣. The degree of L over the fixed field is the number of elements of G.
+Artin's theorem: [L : L^G] = |G|. The degree of L over the fixed field is the number of elements of G.
 
 178
 00:23:08,488 --> 00:23:24,398
-Example: L = ℂ and G = {identity, complex conjugation}. The fixed field is ℝ, and indeed [ℂ : ℝ] = 2 = ∣G∣.
+Example: L = ℂ and G = {identity, complex conjugation}. The fixed field is ℝ, and indeed [ℂ : ℝ] = 2 = |G|.
 
 179
 00:23:24,628 --> 00:23:33,887
@@ -716,11 +716,11 @@ Another: L = ℚ(√2, √3) and G = {identity, σ}, where σ changes the sign o
 
 180
 00:23:33,887 --> 00:23:40,184
-The fixed field is ℚ(√3), and [ℚ(√2, √3) : ℚ(√3)] = 2 = ∣G∣.
+The fixed field is ℚ(√3), and [ℚ(√2, √3) : ℚ(√3)] = 2 = |G|.
 
 181
 00:23:40,414 --> 00:23:49,931
-First, the degree is at most ∣G∣. Say G has n elements, and take any n + 1 elements x₁, …, xₙ₊₁ of L.
+First, the degree is at most |G|. Say G has n elements, and take any n + 1 elements x₁, …, xₙ₊₁ of L.
 
 182
 00:23:49,931 --> 00:23:53,185
@@ -800,7 +800,7 @@ Every element of L is a combination of the y's with coefficients that every σ l
 
 201
 00:26:16,627 --> 00:26:25,832
-so this combination of automorphisms vanishes everywhere, contradicting Dedekind. So [L : L^G] = ∣G∣.
+so this combination of automorphisms vanishes everywhere, contradicting Dedekind. So [L : L^G] = |G|.
 
 202
 00:26:26,062 --> 00:26:32,366
@@ -820,7 +820,7 @@ A subgroup H goes to its fixed field, L^H. A field E in between goes to the auto
 
 206
 00:27:01,347 --> 00:27:10,192
-These two maps are inverse to each other, they reverse inclusion, and [L : L^H] = ∣H∣.
+These two maps are inverse to each other, they reverse inclusion, and [L : L^H] = |H|.
 
 207
 00:27:10,422 --> 00:27:17,955
@@ -840,7 +840,7 @@ so Gal(L/E) has exactly [L : E] elements.
 
 211
 00:27:41,628 --> 00:27:51,077
-Its fixed field contains E, and by Artin, L has degree ∣Gal(L/E)∣ = [L : E] over it.
+Its fixed field contains E, and by Artin, L has degree |Gal(L/E)| = [L : E] over it.
 
 212
 00:27:51,077 --> 00:27:57,143
@@ -852,7 +852,7 @@ Now start with a subgroup H, with fixed field F. Then Gal(L/F) contains H.
 
 214
 00:28:05,668 --> 00:28:15,783
-By Artin, [L : F] = ∣H∣, and by our counting theorem, Gal(L/F) also has [L : F] elements.
+By Artin, [L : F] = |H|, and by our counting theorem, Gal(L/F) also has [L : F] elements.
 
 215
 00:28:16,013 --> 00:28:22,731
@@ -916,7 +916,7 @@ The normal subgroup A₃ matches ℚ(ω), a splitting field; the three subgroups
 
 230
 00:30:31,625 --> 00:30:44,648
-Check the numbers: ℚ(ω) has degree 2 over ℚ, its subgroup A₃ has 3 elements, and [L : ℚ(ω)] = 3 = ∣A₃∣.
+Check the numbers: ℚ(ω) has degree 2 over ℚ, its subgroup A₃ has 3 elements, and [L : ℚ(ω)] = 3 = |A₃|.
 
 231
 00:30:44,648 --> 00:30:53,377

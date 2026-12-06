@@ -38,16 +38,17 @@ function theorem(ctx, o, a = 1) {
 }
 
 // ------------------------------------------------------------------ proof steps, one per narrated line
-// items: [[lineIdx, texId, cueWord?], ...]; each step is wiped in when its line (or cue word) is spoken,
+// items: [[lineIdx, texId, cueWord?, k?], ...]; each step is wiped in when its line (or k-th cue word) is spoken,
 // numbered, and dimmed once the next one arrives. o: {dy, alpha, num}
 function steps(ctx, S, items, x, y, o = {}) {
   const dy = o.dy || 76, A = o.alpha ?? 1;
-  items.forEach(([li, id, word], k) => {
-    const t0 = word ? S.w(li, word) : S.s(li);
+  const at = it => it[2] ? S.w(it[0], it[2], it[3] || 0) : S.s(it[0]);
+  items.forEach(([li, id, word, kk], k) => {
+    const t0 = at(items[k]);
     const a = sstep(t0 - 0.2, t0 + 0.5, S.t) * A;
     if (a <= 0.002) return;
     const next = items[k + 1];
-    const t1 = next ? (next[2] ? S.w(next[0], next[2]) : S.s(next[0])) : 1e9;
+    const t1 = next ? at(next) : 1e9;
     const dim = 1 - 0.38 * sstep(t1 - 0.2, t1 + 0.6, S.t);
     const yy = y + k * dy;
     if (o.num !== false) {
@@ -132,3 +133,130 @@ const PROOF_MAP = (() => {
   return { draw, nodes, unlit: T => Object.values(nodes).filter(n => n.lit > T).map(n => n.id) };
 })();
 window.PROOF_MAP = PROOF_MAP;
+
+// ------------------------------------------------------------------ cues and panels
+// A cue is a line index (its start), [line, 'end'], or [line, word, k?, dt?] (the k-th spoken word starting so, plus dt).
+function cue(S, c) {
+  if (c == null) return 1e9;
+  if (typeof c === 'number') return S.s(c);
+  if (c[1] === 'end') return S.e(c[0]) + (c[2] || 0);
+  return S.w(c[0], c[1], c[2] || 0) + (c[3] || 0);
+}
+// 0..1 visibility between two cues, with a soft fade in and a quicker fade out
+function vis(S, from, to, d = 0.6) {
+  const a = cue(S, from), b = to == null ? 1e9 : cue(S, to);
+  return sstep(a - 0.15, a + d, S.t) * (1 - sstep(b - 0.55, b + 0.05, S.t));
+}
+// progress 0..1 of an animation that starts at a cue and lasts dur seconds
+function prog(S, c, dur = 1) { return clamp((S.t - cue(S, c)) / dur); }
+// a formula between two cues; o.wipe reveals it left to right as it arrives
+function show(S, id, x, y, from, to, o = {}) {
+  const a = vis(S, from, to) * (o.alpha ?? 1);
+  if (a > 0.002) tex(id, x, y, { ...o, alpha: a, reveal: o.wipe ? eout((S.t - cue(S, from) + 0.15) / (o.wipeDur || 1.1)) : 1 });
+  return a;
+}
+// canvas text between two cues
+function label(ctx, S, s, x, y, from, to, o = {}) {
+  const a = vis(S, from, to) * (o.alpha ?? 1);
+  if (a > 0.002) text(ctx, s, x, y, { ...o, alpha: a });
+  return a;
+}
+// panels: [{from, to, tex: [[id, x, y, {at?, wipe?, ...}]], labels: [[s, x, y, {at?, ...}]], draw(ctx, S, a)}]
+// a panel is visible between its cues; an item's own `at` cue delays it inside the panel
+function panels(ctx, S, list) {
+  for (const P of list) {
+    const pa = vis(S, P.from, P.to);
+    if (pa <= 0.002) continue;
+    if (P.draw) { ctx.save(); P.draw(ctx, S, pa); ctx.restore(); }
+    for (const [id, x, y, o = {}] of P.tex || []) {
+      const from = o.at ?? P.from;
+      const a = pa * vis(S, from, o.until ?? null) * (o.alpha ?? 1);
+      if (a > 0.002) tex(id, x, y, { ...o, alpha: a, reveal: o.wipe ? eout((S.t - cue(S, from) + 0.15) / (o.wipeDur || 1.1)) : 1 });
+    }
+    for (const [s, x, y, o = {}] of P.labels || []) {
+      const a = pa * vis(S, o.at ?? P.from, o.until ?? null) * (o.alpha ?? 1);
+      if (a > 0.002) text(ctx, s, x, y, { ...o, alpha: a });
+    }
+  }
+}
+// register formulas at page setup: defs([[id, latex, size?, color?], ...])
+function defs(list) { SETUP.push(() => { for (const [id, l, s, c] of list) defTex(id, l, s || 48, c || C.white); }); }
+
+// ------------------------------------------------------------------ shared pictures
+// n labelled dots on a circle; perm (0-based array, perm[i] = image of i) moves tokens along arcs with progress p
+function permDots(ctx, cx, cy, R, n, perm, p, a = 1, o = {}) {
+  if (a <= 0.002) return;
+  const pos = i => { const t = -PI / 2 + i * TAU / n; return [cx + R * Math.cos(t), cy + R * Math.sin(t)]; };
+  const cols = o.colors || [C.gold, C.cyan, C.rose, C.lime, C.violet, C.amber, C.teal];
+  ctx.save(); ctx.globalAlpha *= a;
+  for (let i = 0; i < n; i++) { const [x, y] = pos(i); dot(ctx, x, y, 30, 'rgba(215,210,255,0.08)'); glowStroke(ctx, c => c.arc(x, y, 30, 0, TAU), 'rgba(215,210,255,0.35)', 1.2, 0); }
+  if (perm && o.arrows !== false) for (let i = 0; i < n; i++) {
+    const j = perm[i]; if (j === i) continue;
+    const [x1, y1] = pos(i), [x2, y2] = pos(j);
+    const mx = (x1 + x2) / 2 + (cx - (x1 + x2) / 2) * -0.25, my = (y1 + y2) / 2 + (cy - (y1 + y2) / 2) * -0.25;
+    const bend = (x1 + x2 === 2 * cx && y1 + y2 === 2 * cy) ? 0 : 1;
+    const qx = lerp((x1 + x2) / 2, mx, bend) + (y2 - y1) * 0.18, qy = lerp((y1 + y2) / 2, my, bend) - (x2 - x1) * 0.18;
+    const sh = 36 / Math.hypot(x2 - x1, y2 - y1);
+    const P0 = [lerp(x1, qx, sh), lerp(y1, qy, sh)], P2 = [lerp(x2, qx, sh), lerp(y2, qy, sh)];
+    glowStroke(ctx, c => { c.moveTo(P0[0], P0[1]); c.quadraticCurveTo(qx, qy, P2[0], P2[1]); }, hexA(o.arrow || C.gold, 0.7), 2, 6);
+    const ang = Math.atan2(P2[1] - qy, P2[0] - qx);
+    glowStroke(ctx, c => arrowHead(c, P2[0], P2[1], ang, 12), hexA(o.arrow || C.gold, 0.8), 2, 6);
+  }
+  const lbl = o.labels || Array.from({ length: n }, (_, i) => String(i + 1));
+  for (let i = 0; i < n; i++) {
+    const src = o.from ? o.from[i] : i, j = perm ? perm[src] : src;
+    const [x1, y1] = pos(src), [x2, y2] = pos(j);
+    const e = eio(p);
+    const qx = (x1 + x2) / 2 + (y2 - y1) * 0.18, qy = (y1 + y2) / 2 - (x2 - x1) * 0.18;
+    const x = (1 - e) * (1 - e) * x1 + 2 * (1 - e) * e * qx + e * e * x2, y = (1 - e) * (1 - e) * y1 + 2 * (1 - e) * e * qy + e * e * y2;
+    jewel(ctx, x, y, 11, cols[i % cols.length], 1);
+    text(ctx, lbl[i], x, y - 30, { size: 26, font: F.serif, weight: 600, color: C.white });
+  }
+  ctx.restore();
+}
+// a labelled rounded box (English over Chinese), centred at x, y; returns its width
+function pill(ctx, x, y, en, zh, col = C.gold, a = 1, o = {}) {
+  if (a <= 0.002) return 0;
+  const fs = o.size || 28;
+  const w = o.w || Math.max(measure(ctx, en, { size: fs, font: F.serif, weight: 600 }), zh ? measure(ctx, zh, { size: 18, font: F.zhSans }) : 0) + 44;
+  const h = o.h || (zh ? 72 : 54);
+  ctx.save(); ctx.globalAlpha *= a;
+  ctx.fillStyle = o.fill || 'rgba(14,12,34,0.7)'; ctx.beginPath(); roundRect(ctx, x - w / 2, y - h / 2, w, h, 14); ctx.fill();
+  ctx.strokeStyle = hexA(col, 0.85); ctx.lineWidth = 1.6; if (o.glow) { ctx.shadowColor = col; ctx.shadowBlur = o.glow; }
+  ctx.beginPath(); roundRect(ctx, x - w / 2, y - h / 2, w, h, 14); ctx.stroke();
+  ctx.restore();
+  text(ctx, en, x, y - (zh ? 11 : 0), { size: fs, font: F.serif, weight: 600, color: o.color || C.white, alpha: a });
+  if (zh) text(ctx, zh, x, y + 19, { size: 18, font: F.zhSans, weight: 400, color: C.gold2, alpha: a * 0.9 });
+  return w;
+}
+// straight arrow from (x1, y1) to (x2, y2), drawn up to progress p
+function arrow(ctx, x1, y1, x2, y2, col = C.gold, a = 1, p = 1, w = 2.2) {
+  if (a <= 0.002 || p <= 0) return;
+  const x = lerp(x1, x2, p), y = lerp(y1, y2, p);
+  glowStroke(ctx, c => { c.moveTo(x1, y1); c.lineTo(x, y); }, col, w, 8, a);
+  glowStroke(ctx, c => arrowHead(c, x, y, Math.atan2(y2 - y1, x2 - x1), 13), col, w, 8, a);
+}
+// a red cross
+function cross(ctx, x, y, r, a = 1) {
+  glowStroke(ctx, c => { c.moveTo(x - r, y - r); c.lineTo(x + r, y + r); c.moveTo(x + r, y - r); c.lineTo(x - r, y + r); }, C.red, 4, 12, a);
+}
+// complex-plane axes centred at cx, cy
+function cplane(ctx, cx, cy, w, h, a = 1) {
+  if (a <= 0.002) return;
+  glowStroke(ctx, c => { c.moveTo(cx - w / 2, cy); c.lineTo(cx + w / 2, cy); c.moveTo(cx, cy - h / 2); c.lineTo(cx, cy + h / 2); }, 'rgba(215,210,255,0.4)', 1.2, 0, a);
+  text(ctx, 'Re', cx + w / 2 + 22, cy, { size: 20, font: F.sans, color: C.dim, alpha: a });
+  text(ctx, 'Im', cx, cy - h / 2 - 20, { size: 20, font: F.sans, color: C.dim, alpha: a });
+}
+// roots of a polynomial (coefficients highest first, real) by Durand–Kerner
+function polyRoots(cf) {
+  const n = cf.length - 1, a = cf.map(c => c / cf[0]);
+  const mul = (p, q) => [p[0] * q[0] - p[1] * q[1], p[0] * q[1] + p[1] * q[0]];
+  const div = (p, q) => { const d = q[0] * q[0] + q[1] * q[1]; return [(p[0] * q[0] + p[1] * q[1]) / d, (p[1] * q[0] - p[0] * q[1]) / d]; };
+  const ev = z => a.reduce((s, c) => { const m = mul(s, z); return [m[0] + c, m[1]]; }, [0, 0]);
+  let r = Array.from({ length: n }, (_, k) => { const t = 0.4 + k * TAU / n; return [1.1 * Math.cos(t), 1.1 * Math.sin(t)]; });
+  for (let it = 0; it < 500; it++) r = r.map((z, i) => {
+    let d = [1, 0]; r.forEach((w, j) => { if (j !== i) d = mul(d, [z[0] - w[0], z[1] - w[1]]); });
+    const q = div(ev(z), d); return [z[0] - q[0], z[1] - q[1]];
+  });
+  return r;
+}

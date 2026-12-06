@@ -7,7 +7,8 @@ Reads script.json and writes:
   out/subtitles_en.srt, out/subtitles_zh.srt, out/subtitles_bilingual.srt
 
 A " | " inside a line's `en` / `zh` / `say` text splits it into subtitle chunks that are
-shown one after another, each starting when its first word is spoken.
+shown one after another, each starting when its first word is spoken. Absolute-value bars are
+therefore written "∣" (U+2223) in the script and shown as "|" in the subtitles.
 """
 import asyncio, hashlib, inspect, json, os, re, subprocess, types, wave
 import numpy as np
@@ -127,7 +128,8 @@ async def main():
             clip_start = t - first
             clips.append((clip_start, audio))
             W = [{"w": w["w"], "t": round(clip_start + w["t"], 3)} for w in words]
-            en_parts, zh_parts = split(ln["en"]), split(ln["zh"])
+            # "|" separates chunks, so the script writes absolute-value bars as "∣" (U+2223); show them as "|"
+            en_parts, zh_parts = [p.replace("∣", "|") for p in split(ln["en"])], [p.replace("∣", "|") for p in split(ln["zh"])]
             assert len(en_parts) == len(zh_parts) == len(ln["_say_parts"]), f"chunk mismatch in line {line_no}"
             starts = [W[j]["t"] for j in chunk_word_index(ln["_say_parts"], words)]
             end = clip_start + last
