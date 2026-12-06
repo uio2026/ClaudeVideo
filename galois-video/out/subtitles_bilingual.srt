@@ -1,0 +1,1734 @@
+1
+00:00:01,280 --> 00:00:07,679
+Four thousand years ago, scribes in Babylon could already solve quadratic equations.
+四千年前，巴比伦的书吏就已经会解二次方程了。
+
+2
+00:00:07,909 --> 00:00:14,987
+In sixteenth-century Italy, a contest of secrets produced formulas for the cubic and the quartic.
+十六世纪的意大利，一场关于秘密的较量，催生了三次和四次方程的求根公式。
+
+3
+00:00:15,217 --> 00:00:21,922
+Scipione del Ferro found the cubic first and kept it secret. Tartaglia found it again,
+希皮奥内·德尔·费罗最先找到三次方程的解法，却秘而不宣。塔尔塔利亚再次发现了它，
+
+4
+00:00:21,922 --> 00:00:29,116
+and Cardano published it in 1545, together with his student Ferrari's solution of the quartic.
+卡尔达诺在 1545 年将其发表，同时发表的还有他的学生费拉里对四次方程的解法。
+
+5
+00:00:29,346 --> 00:00:35,344
+Then, for almost three hundred years, the greatest mathematicians searched for a formula for the quintic,
+此后将近三百年，最伟大的数学家们一直在寻找五次方程的公式，
+
+6
+00:00:35,344 --> 00:00:39,535
+the equation of degree five, and every attempt failed.
+也就是次数为五的方程，但每一次尝试都失败了。
+
+7
+00:00:39,765 --> 00:00:48,997
+In 1799, Paolo Ruffini claimed it was impossible. In 1824, Niels Henrik Abel proved it.
+1799年，鲁菲尼宣称这是不可能的。1824年，阿贝尔证明了它。
+
+8
+00:00:48,997 --> 00:00:55,525
+And in 1832, Évariste Galois, twenty years old, explained why.
+而在1832年，年仅二十岁的伽罗瓦，解释了其中的原因。
+
+9
+00:00:55,755 --> 00:01:03,724
+Abel's proof was short and dense. Galois found the deeper reason: a symmetry hidden among the roots.
+阿贝尔的证明简短而艰深。伽罗瓦找到了更深层的原因：隐藏在根之间的对称性。
+
+10
+00:01:03,724 --> 00:01:06,312
+That is the path this film follows.
+本片走的正是这条路。
+
+11
+00:01:06,542 --> 00:01:10,149
+This film proves it, completely, step by step:
+这部影片将一步一步、完整地证明：
+
+12
+00:01:10,149 --> 00:01:15,359
+the general polynomial of degree five or more has no solution in radicals.
+五次及以上的一般多项式，没有根式解。
+
+13
+00:01:15,589 --> 00:01:19,563
+That means there is no formula that builds the roots out of the coefficients
+也就是说，不存在这样一个公式：
+
+14
+00:01:19,563 --> 00:01:25,099
+using only addition, subtraction, multiplication, division, and roots.
+只用加、减、乘、除和开方，从系数算出方程的根。
+
+15
+00:01:25,329 --> 00:01:28,379
+It does not mean such equations can't be solved.
+这并不是说这类方程解不出来。
+
+16
+00:01:28,379 --> 00:01:38,671
+Every quintic has five roots, computers find them to any precision, and some quintics, like x⁵ = 2, have perfectly good formulas.
+每个五次方程都有五个根，计算机可以把它们算到任意精度，有些五次方程，比如 x⁵ = 2，也有完全正常的公式。
+
+17
+00:01:38,901 --> 00:01:44,166
+What fails is one formula that works for every equation of degree five.
+不存在的，是对所有五次方程都适用的那一个公式。
+
+18
+00:01:44,166 --> 00:01:50,313
+To see why, we need two ideas, groups and fields, and then one beautiful bridge between them.
+要明白原因，我们需要两个概念：群和域，以及连接它们的一座美丽的桥梁。
+
+19
+00:01:54,143 --> 00:02:08,368
+Start with what works. For ax² + bx + c = 0, the roots are (−b ± √(b² − 4ac)) / 2a.
+先看有公式的情形。对于 ax² + bx + c = 0，它的根是 (−b ± √(b² − 4ac)) / 2a。
+
+20
+00:02:08,598 --> 00:02:19,250
+Check it on x² − 5x + 6: the formula gives 2 and 3, and indeed 2 × 3 = 6 and 2 + 3 = 5.
+用 x² − 5x + 6 检验：公式给出 2 和 3，而确实 2 × 3 = 6，2 + 3 = 5。
+
+21
+00:02:19,480 --> 00:02:34,907
+Where does it come from? Complete the square: x² + (b/a)x = −c/a becomes (x + b/2a)² = (b² − 4ac) / 4a².
+它从何而来？配方：x² + (b/a)x = −c/a 变成 (x + b/2a)² = (b² − 4ac) / 4a²。
+
+22
+00:02:34,907 --> 00:02:39,588
+Take the square root of both sides, and subtract b/2a.
+两边开平方，再减去 b/2a。
+
+23
+00:02:39,818 --> 00:02:49,151
+Notice the plus or minus. A square root has two values, and the formula produces both roots at once by taking both.
+注意那个“正负号”。平方根有两个值，公式同时取这两个值，就一次得到了两个根。
+
+24
+00:02:49,381 --> 00:02:57,445
+The two roots also obey simple relations: their sum is −b/a and their product is c/a.
+两个根还满足简单的关系：它们的和是 −b/a，积是 c/a。
+
+25
+00:02:57,445 --> 00:03:04,517
+Relations like these, between the roots and the coefficients, hold in every degree, and they will matter later.
+根与系数之间的这类关系在任何次数下都成立，后面会很重要。
+
+26
+00:03:04,747 --> 00:03:13,985
+For the cubic, first shift x to remove the x² term. That leaves x³ + px + q = 0.
+对于三次方程，先平移 x，消去 x² 项，得到 x³ + px + q = 0。
+
+27
+00:03:14,215 --> 00:03:15,254
+Cardano's formula:
+卡尔达诺公式：
+
+28
+00:03:15,254 --> 00:03:23,610
+x is the cube root of −q/2 + √(q²/4 + p³/27),
+x 等于 −q/2 + √(q²/4 + p³/27) 的立方根，
+
+29
+00:03:23,610 --> 00:03:29,350
+plus the cube root of −q/2 − √(q²/4 + p³/27).
+加上 −q/2 − √(q²/4 + p³/27) 的立方根。
+
+30
+00:03:29,580 --> 00:03:46,645
+Try it on x³ − 6x − 9. The square root is 3.5, so x is ∛8 + ∛1 = 2 + 1 = 3. And 27 − 18 − 9 = 0.
+用 x³ − 6x − 9 试一试。平方根是 3.5，所以 x = ∛8 + ∛1 = 2 + 1 = 3。而 27 − 18 − 9 = 0。
+
+31
+00:03:46,875 --> 00:03:57,262
+Where does Cardano's formula come from? Write x = u + v. Then x³ = u³ + v³ + 3uv(u + v),
+卡尔达诺公式从何而来？令 x = u + v。则 x³ = u³ + v³ + 3uv(u + v)，
+
+32
+00:03:57,262 --> 00:04:09,048
+so if 3uv = −p, the equation becomes u³ + v³ = −q, while u³v³ = −p³/27.
+所以若 3uv = −p，方程就变成 u³ + v³ = −q，同时 u³v³ = −p³/27。
+
+33
+00:04:09,278 --> 00:04:19,257
+So u³ and v³ are the two roots of a quadratic, t² + qt − p³/27 = 0.
+所以 u³ 和 v³ 是一个二次方程 t² + qt − p³/27 = 0 的两个根。
+
+34
+00:04:19,257 --> 00:04:29,767
+In our example that is t² − 9t + 8 = 0, with roots 8 and 1: the cube roots 2 and 1 we just added.
+在我们的例子中就是 t² − 9t + 8 = 0，根为 8 和 1：正是刚才相加的立方根 2 和 1 的来源。
+
+35
+00:04:29,997 --> 00:04:35,308
+This time the roots are nested: a square root sits inside a cube root.
+这一次，根式是嵌套的：平方根藏在立方根里面。
+
+36
+00:04:35,538 --> 00:04:42,759
+Notice the pattern: a hard equation is reduced to an easier one, whose roots are then used to build the answer.
+注意其中的规律：把难的方程化为较容易的方程，再用后者的根搭建出答案。
+
+37
+00:04:42,759 --> 00:04:49,519
+Galois theory explains exactly why this works up to degree four, and why it must fail at five.
+伽罗瓦理论恰恰解释了为什么这个方法在四次以内行得通，而到五次必然失败。
+
+38
+00:04:49,749 --> 00:04:56,494
+For the quartic, Ferrari reduced the problem to a cubic, called the resolvent, and then to two quadratics.
+对于四次方程，费拉里把问题化归为一个三次方程，称为预解式，再化归为两个二次方程。
+
+39
+00:04:56,494 --> 00:05:01,487
+His formula has square roots inside cube roots inside square roots.
+他的公式里，平方根套在立方根里，立方根又套在平方根里。
+
+40
+00:05:01,717 --> 00:05:12,165
+For example, x⁴ − 10x² + 1 has the four roots ±√2 ± √3.
+例如，x⁴ − 10x² + 1 的四个根是 ±√2 ± √3。
+
+41
+00:05:12,395 --> 00:05:16,844
+All three formulas are built the same way: start from the coefficients,
+这三个公式的构造方式完全一样：从系数出发，
+
+42
+00:05:16,844 --> 00:05:25,886
+and use only plus, minus, times, divide, and taking roots. Such an expression is called an expression in radicals.
+只用加、减、乘、除和开方。这样的式子叫做根式表达式。
+
+43
+00:05:26,116 --> 00:05:34,342
+Here is the precise version. Let K be the field of everything we can build from the coefficients with the four operations.
+下面是精确的说法。设 K 是用四则运算从系数能构造出的一切数组成的域。
+
+44
+00:05:34,342 --> 00:05:40,898
+Adjoin one root of something already in K, then a root of something already built, and so on.
+先添加 K 中某个数的一个根，再添加已构造出的某个数的一个根，如此继续。
+
+45
+00:05:41,128 --> 00:05:48,512
+This gives a tower of fields, K₀ ⊂ K₁ ⊂ … ⊂ Kᵣ,
+这样就得到一个域的塔：K₀ ⊂ K₁ ⊂ … ⊂ Kᵣ，
+
+46
+00:05:48,512 --> 00:05:56,073
+where each step adds one element α with αⁿ in the step below.
+每一步添加一个元素 α，并且 αⁿ 属于下面一层。
+
+47
+00:05:56,303 --> 00:06:02,383
+An equation is solvable by radicals if all its roots lie at the top of such a tower.
+如果一个方程的所有根都落在这样一座塔的顶层，就说它可以用根式求解。
+
+48
+00:06:02,383 --> 00:06:08,884
+We will show that for the general equation of degree five, no tower ever reaches the roots.
+我们将证明：对于一般的五次方程，任何一座塔都到达不了它的根。
+
+49
+00:06:11,714 --> 00:06:17,603
+The first idea is symmetry. Take five dots, labelled one to five.
+第一个概念是对称。取五个点，标上一到五。
+
+50
+00:06:17,603 --> 00:06:23,873
+A permutation shuffles them: each dot goes to a dot, and no two go to the same place.
+置换就是把它们重新排列：每个点去到一个点，而且没有两个点去到同一个地方。
+
+51
+00:06:24,103 --> 00:06:36,059
+We write shuffles as cycles. (1 2 3) means: 1 goes to 2, 2 goes to 3, and 3 goes back to 1. Everything else stays put.
+我们用轮换来写置换。(1 2 3) 表示：1 去到 2，2 去到 3，3 回到 1，其余的点不动。
+
+52
+00:06:36,289 --> 00:06:45,385
+A cycle can be shorter or longer: (1 2) just swaps two dots, and (1 2 3 4 5) moves every dot one place along.
+轮换可长可短：(1 2) 只交换两个点，(1 2 3 4 5) 则把每个点都向前移一位。
+
+53
+00:06:45,385 --> 00:06:49,862
+Every permutation splits into cycles that share no dots.
+每个置换都能分解成互不相交的轮换。
+
+54
+00:06:50,092 --> 00:06:57,843
+Doing one shuffle after another is again a shuffle. We write gh for: first do h, then g.
+一个置换接着另一个置换，结果还是置换。我们用 gh 表示：先做 h，再做 g。
+
+55
+00:06:57,843 --> 00:07:03,474
+We compose from right to left, like functions. This convention will matter later.
+我们从右往左复合，就像函数一样。这个约定后面会很重要。
+
+56
+00:07:03,704 --> 00:07:11,195
+For example, (2 3)(1 2) means: first swap 1 and 2, then swap 2 and 3.
+例如，(2 3)(1 2) 表示：先交换 1 和 2，再交换 2 和 3。
+
+57
+00:07:11,195 --> 00:07:20,033
+1 goes to 2 and on to 3, 3 goes to 2, and 2 goes to 1: together, the single cycle (1 3 2).
+1 先到 2 再到 3，3 到 2，2 到 1：合起来就是一个轮换 (1 3 2)。
+
+58
+00:07:20,263 --> 00:07:29,787
+The shuffles of n things form the symmetric group, Sₙ. It has n! elements: 120 for five things.
+n 个元素的所有置换组成对称群 Sₙ。它有 n! 个元素：五个元素时是 120 个。
+
+59
+00:07:30,017 --> 00:07:40,261
+Why n!? The first dot has n places to go, the second has n − 1 left, then n − 2, and so on, down to 1.
+为什么是 n!？第一个点有 n 个去处，第二个点还剩 n − 1 个，然后是 n − 2 个，依此类推，直到 1。
+
+60
+00:07:40,491 --> 00:07:46,394
+In general, a group is a set with a way of combining two elements that is associative,
+一般地，群是一个集合，带有一种把两个元素结合起来的运算，这种运算满足结合律，
+
+61
+00:07:46,394 --> 00:07:52,093
+has an identity that does nothing, and gives every element an inverse that undoes it.
+有一个什么都不做的单位元，并且每个元素都有一个能把它抵消的逆元。
+
+62
+00:07:52,323 --> 00:07:57,670
+A group is abelian, or commutative, if gh always equals hg.
+如果 gh 总是等于 hg，就说这个群是阿贝尔群，也叫交换群。
+
+63
+00:07:57,670 --> 00:08:05,733
+Shuffles usually don't commute: swapping 1 and 2, then 2 and 3, differs from doing it the other way round.
+置换通常不可交换：先交换 1 和 2，再交换 2 和 3，与反过来做的结果不同。
+
+64
+00:08:05,963 --> 00:08:14,448
+To measure how far two elements are from commuting, use their commutator, [g, h] = ghg⁻¹h⁻¹.
+为了衡量两个元素离可交换有多远，我们用它们的换位子 [g, h] = ghg⁻¹h⁻¹。
+
+65
+00:08:14,448 --> 00:08:18,992
+It is the identity exactly when g and h commute.
+它恰好在 g 与 h 可交换时等于单位元。
+
+66
+00:08:19,222 --> 00:08:30,356
+For example, with g = (1 2) and h = (2 3), the commutator (1 2)(2 3)(1 2)(2 3) works out to (1 3 2), not the identity.
+例如，取 g = (1 2)，h = (2 3)，换位子 (1 2)(2 3)(1 2)(2 3) 算出来是 (1 3 2)，不是恒等置换。
+
+67
+00:08:30,356 --> 00:08:37,605
+Commutators of overlapping swaps are 3-cycles. 3-cycles will return at the very end.
+有重叠的两个对换的换位子是三轮换。三轮换会在最后再次登场。
+
+68
+00:08:37,835 --> 00:08:42,026
+A subgroup is part of a group that is a group by itself.
+子群是群中自身也构成群的一部分。
+
+69
+00:08:42,026 --> 00:08:50,212
+The even permutations, made from an even number of swaps, form the alternating group Aₙ, with half the elements.
+偶置换，也就是由偶数次对换组成的置换，组成交错群 Aₙ，元素个数是 Sₙ 的一半。
+
+70
+00:08:50,442 --> 00:08:56,685
+Aₙ is a subgroup because parity adds up: even followed by even is even.
+Aₙ 是子群，因为奇偶性可以相加：偶置换接偶置换仍是偶置换。
+
+71
+00:08:56,685 --> 00:09:03,879
+In S₃, A₃ is the identity and the two rotations, (1 2 3) and (1 3 2).
+在 S₃ 中，A₃ 由恒等置换和两个旋转 (1 2 3)、(1 3 2) 组成。
+
+72
+00:09:04,109 --> 00:09:13,015
+A map between groups that respects the combination, f(gh) = f(g)f(h), is a homomorphism.
+保持运算的群之间的映射，即 f(gh) = f(g)f(h)，叫做同态。
+
+73
+00:09:13,015 --> 00:09:16,690
+The elements it sends to the identity form its kernel.
+被它映到单位元的元素组成它的核。
+
+74
+00:09:16,920 --> 00:09:24,915
+A subgroup N is normal if conjugating keeps it inside: gNg⁻¹ = N for every g.
+如果对任意 g 都有 gNg⁻¹ = N，即共轭不会把它带到外面，就说子群 N 是正规子群。
+
+75
+00:09:24,915 --> 00:09:28,563
+The kernel of any homomorphism is normal.
+任何同态的核都是正规子群。
+
+76
+00:09:28,793 --> 00:09:36,245
+In S₃, the rotations A₃ form a normal subgroup. A single swap does not:
+在 S₃ 中，旋转组成的 A₃ 是正规子群。单个对换生成的子群则不是：
+
+77
+00:09:36,245 --> 00:09:44,023
+conjugating (1 2) by (1 3) gives (2 3), which is outside the subgroup {1, (1 2)}.
+用 (1 3) 共轭 (1 2) 得到 (2 3)，它不在子群 {1, (1 2)} 中。
+
+78
+00:09:44,253 --> 00:09:52,493
+When N is normal, its cosets gN can be multiplied: gN · hN = ghN.
+当 N 是正规子群时，它的陪集 gN 可以相乘：gN · hN = ghN。
+
+79
+00:09:52,493 --> 00:09:56,603
+They form a new group, the quotient G/N.
+这些陪集组成一个新的群，即商群 G/N。
+
+80
+00:09:56,833 --> 00:10:02,926
+For S₃ and A₃ there are just two cosets: the rotations and the swaps.
+对 S₃ 和 A₃ 来说只有两个陪集：旋转和对换。
+
+81
+00:10:02,926 --> 00:10:13,245
+Rotation times rotation is a rotation, swap times swap is a rotation, and swap times rotation is a swap: a quotient with two elements.
+旋转乘旋转是旋转，对换乘对换是旋转，对换乘旋转是对换：商群有两个元素。
+
+82
+00:10:13,475 --> 00:10:20,085
+The cosets of a subgroup H never overlap, and each has exactly as many elements as H,
+子群 H 的陪集彼此不相交，每个陪集的元素个数都与 H 相同，
+
+83
+00:10:20,085 --> 00:10:30,934
+so ∣H∣ divides ∣G∣. That is Lagrange's theorem, and it is why G/N has ∣G∣ / ∣N∣ elements.
+所以 ∣H∣ 整除 ∣G∣。这就是拉格朗日定理，也说明了 G/N 有 ∣G∣ / ∣N∣ 个元素。
+
+84
+00:10:31,164 --> 00:10:34,187
+Here is a fact we will use again and again:
+下面这个事实我们会反复用到：
+
+85
+00:10:34,187 --> 00:10:41,367
+the quotient G/N is abelian exactly when N contains every commutator of G.
+商群 G/N 是交换群，当且仅当 N 包含 G 的所有换位子。
+
+86
+00:10:41,597 --> 00:10:52,759
+Proof: gN and hN commute exactly when ghN = hgN, that is, when ghg⁻¹h⁻¹ lies in N.
+证明：gN 与 hN 可交换，当且仅当 ghN = hgN，也就是 ghg⁻¹h⁻¹ 属于 N。
+
+87
+00:10:52,759 --> 00:10:58,091
+So all of them commute exactly when every commutator lies in N.
+所以它们全部可交换，当且仅当所有换位子都属于 N。
+
+88
+00:11:00,921 --> 00:11:06,987
+The second idea is a field: a system of numbers where you can add, subtract, multiply,
+第二个概念是域：一个数的系统，在其中可以做加法、减法、乘法，
+
+89
+00:11:06,987 --> 00:11:12,238
+and divide by anything except zero, with the usual rules of arithmetic.
+以及除以任何非零的数，并且遵守通常的运算规则。
+
+90
+00:11:12,468 --> 00:11:18,412
+The rationals ℚ form a field, and so do the real and complex numbers.
+有理数 ℚ 构成一个域，实数和复数也是。
+
+91
+00:11:18,412 --> 00:11:23,256
+The integers do not: one divided by two is not an integer.
+整数不是：一除以二不是整数。
+
+92
+00:11:23,486 --> 00:11:29,552
+In ℂ, every polynomial factors completely into linear factors.
+在 ℂ 中，每个多项式都能完全分解成一次因式。
+
+93
+00:11:29,552 --> 00:11:36,393
+So all the roots in this film live in one place, and the question is only which fields they belong to.
+所以本片中所有的根都住在同一个地方，问题只是它们属于哪些域。
+
+94
+00:11:36,623 --> 00:11:45,895
+Fields can be built by adjoining. ℚ(√2) is every number a + b√2 with a and b rational.
+域可以通过“添加”来构造。ℚ(√2) 由所有 a + b√2 组成，其中 a、b 是有理数。
+
+95
+00:11:45,895 --> 00:11:51,445
+To divide, multiply top and bottom by a − b√2.
+要做除法，就把分子分母同乘 a − b√2。
+
+96
+00:11:51,675 --> 00:12:03,767
+For instance, 1 / (1 + √2) = (1 − √2) / (1 − 2) = √2 − 1, again of the form a + b√2.
+例如，1 / (1 + √2) = (1 − √2) / (1 − 2) = √2 − 1，仍然是 a + b√2 的形式。
+
+97
+00:12:03,997 --> 00:12:09,479
+If K sits inside a bigger field L, we call L an extension of K.
+如果 K 包含在一个更大的域 L 中，就称 L 是 K 的扩张。
+
+98
+00:12:09,479 --> 00:12:16,537
+Then L is a vector space over K: we can add its elements and multiply them by elements of K.
+此时 L 是 K 上的向量空间：L 的元素可以相加，也可以乘以 K 中的元素。
+
+99
+00:12:16,767 --> 00:12:22,861
+The degree [L : K] is the dimension of that vector space, the size of a basis.
+次数 [L : K] 就是这个向量空间的维数，也就是基的大小。
+
+100
+00:12:22,861 --> 00:12:29,104
+ℚ(√2) has basis 1, √2, so [ℚ(√2) : ℚ] = 2.
+ℚ(√2) 有基 1、√2，所以 [ℚ(√2) : ℚ] = 2。
+
+101
+00:12:29,334 --> 00:12:35,454
+ℂ over ℝ also has degree 2, with basis 1 and i.
+ℂ 在 ℝ 上的次数也是 2，基是 1 和 i。
+
+102
+00:12:35,454 --> 00:12:42,539
+But ℝ over ℚ has infinite degree: no finite list of real numbers spans all of them.
+但 ℝ 在 ℚ 上的次数是无穷：没有有限个实数能张成全体实数。
+
+103
+00:12:42,769 --> 00:12:54,358
+The tower law: if K ⊂ L ⊂ M, then [M : K] = [M : L][L : K].
+塔定律：如果 K ⊂ L ⊂ M，那么 [M : K] = [M : L][L : K]。
+
+104
+00:12:54,588 --> 00:13:02,856
+Proof. Take a basis of L over K, the αᵢ, and a basis of M over L, the βⱼ.
+证明：取 L 在 K 上的一组基 αᵢ，以及 M 在 L 上的一组基 βⱼ。
+
+105
+00:13:02,856 --> 00:13:09,207
+We claim the products αᵢβⱼ form a basis of M over K.
+我们断言，所有乘积 αᵢβⱼ 构成 M 在 K 上的一组基。
+
+106
+00:13:09,437 --> 00:13:14,702
+They span: any element of M is a sum of β's with coefficients in L,
+它们能张成 M：M 中任何元素都是 β 们以 L 中元素为系数的和，
+
+107
+00:13:14,702 --> 00:13:20,605
+and each coefficient is a sum of α's with coefficients in K. Multiply out.
+而每个系数又是 α 们以 K 中元素为系数的和。展开即可。
+
+108
+00:13:20,835 --> 00:13:26,643
+They are independent: if a combination of the products is zero, group it by the β's.
+它们线性无关：如果这些乘积的某个组合等于零，就按 β 分组。
+
+109
+00:13:26,643 --> 00:13:36,011
+The β's are independent over L, so each group is zero; the α's are independent over K, so every coefficient is zero.
+β 们在 L 上线性无关，所以每组都为零；α 们在 K 上线性无关，所以每个系数都为零。
+
+110
+00:13:36,241 --> 00:13:49,196
+Example: ℚ ⊂ ℚ(√2) ⊂ ℚ(√2, √3). Each step has degree 2, since squaring a + b√2 = √3 leads to a contradiction,
+例子：ℚ ⊂ ℚ(√2) ⊂ ℚ(√2, √3)。每一步的次数都是 2，因为由 a + b√2 = √3 两边平方会导出矛盾，
+
+111
+00:13:49,196 --> 00:13:56,988
+so [ℚ(√2, √3) : ℚ] = 2 × 2 = 4, with basis 1, √2, √3, √6.
+所以 [ℚ(√2, √3) : ℚ] = 2 × 2 = 4，一组基是 1、√2、√3、√6。
+
+112
+00:13:57,218 --> 00:14:04,018
+A number α is algebraic over K if it is a root of some polynomial with coefficients in K.
+如果 α 是某个 K 系数多项式的根，就说 α 在 K 上是代数的。
+
+113
+00:14:04,018 --> 00:14:10,220
+Its minimal polynomial is the monic one of smallest degree. It is irreducible.
+它的极小多项式，是以它为根、次数最小的首一多项式。极小多项式是不可约的。
+
+114
+00:14:10,450 --> 00:14:19,125
+It divides every polynomial f with α as a root. Divide with remainder: f = qm + r.
+它整除每个以 α 为根的多项式 f。做带余除法：f = qm + r。
+
+115
+00:14:19,125 --> 00:14:25,150
+Then r(α) = 0, but r has smaller degree than m, so r must be zero.
+于是 r(α) = 0，但 r 的次数比 m 小，所以 r 只能是零。
+
+116
+00:14:25,380 --> 00:14:33,498
+The key computation: if α's minimal polynomial has degree d, then [K(α) : K] = d,
+关键的计算：如果 α 的极小多项式次数为 d，那么 [K(α) : K] = d，
+
+117
+00:14:33,498 --> 00:14:40,013
+with basis 1, α, α², …, α^(d−1).
+一组基是 1、α、α²、…、α^(d−1)。
+
+118
+00:14:40,243 --> 00:14:45,915
+They span, because higher powers of α can be reduced using the minimal polynomial.
+它们能张成，因为 α 的高次幂可以用极小多项式降次。
+
+119
+00:14:45,915 --> 00:14:53,680
+They are independent, because a relation among them would be a polynomial of degree less than d with α as a root.
+它们线性无关，因为它们之间的关系就是一个次数小于 d、以 α 为根的多项式。
+
+120
+00:14:53,910 --> 00:15:02,883
+And these polynomial expressions in α already form a field: if g(α) ≠ 0, then g and m share no factor,
+而且这些关于 α 的多项式表达式本身就构成一个域：如果 g(α) ≠ 0，那么 g 与 m 没有公因式，
+
+121
+00:15:02,883 --> 00:15:11,341
+so ag + bm = 1 for some polynomials a and b, and a(α) is the inverse of g(α).
+于是存在多项式 a、b 使 ag + bm = 1，而 a(α) 就是 g(α) 的逆。
+
+122
+00:15:11,571 --> 00:15:19,037
+Example: √2 + √3 has minimal polynomial x⁴ − 10x² + 1,
+例子：√2 + √3 的极小多项式是 x⁴ − 10x² + 1，
+
+123
+00:15:19,037 --> 00:15:26,394
+so ℚ(√2 + √3) has degree 4, and in fact it equals ℚ(√2, √3).
+所以 ℚ(√2 + √3) 的次数是 4，而且它实际上等于 ℚ(√2, √3)。
+
+124
+00:15:29,224 --> 00:15:36,472
+A polynomial f over K splits in a field L if it factors there completely into linear factors.
+如果 K 上的多项式 f 在域 L 中能完全分解为一次因式，就说 f 在 L 中分裂。
+
+125
+00:15:36,472 --> 00:15:42,212
+The splitting field of f is the field generated over K by all of its roots.
+f 的分裂域，是在 K 上由 f 的全部根生成的域。
+
+126
+00:15:42,442 --> 00:15:56,035
+For example, x³ − 2 has one real root, ∛2, and two complex roots, ∛2·ω and ∛2·ω², where ω is a cube root of one.
+例如，x³ − 2 有一个实根 ∛2，以及两个复根 ∛2·ω 和 ∛2·ω²，其中 ω 是 1 的一个立方根。
+
+127
+00:15:56,035 --> 00:16:01,083
+Its splitting field is ℚ(∛2, ω).
+它的分裂域是 ℚ(∛2, ω)。
+
+128
+00:16:01,313 --> 00:16:09,030
+First lemma: over fields containing the rationals, an irreducible polynomial never has a repeated root.
+第一个引理：在包含有理数的域上，不可约多项式永远没有重根。
+
+129
+00:16:09,260 --> 00:16:14,864
+Proof: a repeated root of f is also a root of its derivative, f′.
+证明：f 的重根也是它的导数 f′ 的根。
+
+130
+00:16:14,864 --> 00:16:27,262
+Since f is irreducible, it is the minimal polynomial of that root, so it would divide f′. But f′ is not zero and has smaller degree. Impossible.
+因为 f 不可约，它就是这个根的极小多项式，所以它会整除 f′。但 f′ 不为零，次数又更小。这不可能。
+
+131
+00:16:27,492 --> 00:16:36,159
+Why care about isomorphisms? Because they are exactly the ways of relabelling a field without changing any of its arithmetic.
+为什么要关心同构？因为同构恰好就是：在不改变任何运算的前提下，给一个域换个标签的方式。
+
+132
+00:16:36,389 --> 00:16:40,744
+Second, the extension lemma, the engine of the whole theory.
+第二个是扩张引理，它是整个理论的引擎。
+
+133
+00:16:40,744 --> 00:16:52,802
+Let φ be an isomorphism from K to a field K′, let L split f over K, and let L′ split the matching polynomial over K′.
+设 φ 是从 K 到域 K′ 的同构，L 是 f 在 K 上的分裂域，L′ 是对应多项式在 K′ 上的分裂域。
+
+134
+00:16:53,032 --> 00:17:02,175
+Then φ extends to an isomorphism from L to L′, in exactly [L : K] different ways.
+那么 φ 可以延拓为从 L 到 L′ 的同构，而且恰好有 [L : K] 种不同的延拓方式。
+
+135
+00:17:02,405 --> 00:17:11,488
+Proof, by induction on the degree. If it is one, L is K and φ itself is the only extension.
+证明：对次数用归纳法。若次数为一，则 L 就是 K，φ 本身是唯一的延拓。
+
+136
+00:17:11,488 --> 00:17:19,728
+Otherwise pick an irreducible factor g of f, of degree d at least two, and a root α of g in L.
+否则取 f 的一个次数 d ≥ 2 的不可约因式 g，以及 g 在 L 中的一个根 α。
+
+137
+00:17:19,958 --> 00:17:24,937
+Any extension must send α to a root of the matching factor g′,
+任何延拓都必须把 α 送到对应因式 g′ 的一个根，
+
+138
+00:17:24,937 --> 00:17:29,998
+and g′ has exactly d different roots in L′, by our first lemma.
+而由第一个引理，g′ 在 L′ 中恰好有 d 个不同的根。
+
+139
+00:17:30,228 --> 00:17:39,215
+For each such root β, exactly one isomorphism from K(α) to K′(β) extends φ and sends α to β:
+对每个这样的根 β，恰好有一个从 K(α) 到 K′(β) 的同构延拓 φ 并把 α 送到 β：
+
+140
+00:17:39,215 --> 00:17:50,499
+both fields have bases 1, α, …, α^(d−1) and 1, β, …, β^(d−1), with the same rules of multiplication.
+两个域分别有基 1、α、…、α^(d−1) 和 1、β、…、β^(d−1)，乘法规则相同。
+
+141
+00:17:50,729 --> 00:18:04,730
+Now L is a splitting field over K(α), of smaller degree, [L : K] / d. By induction, each of the d choices extends in that many ways.
+现在 L 是 K(α) 上的分裂域，次数更小，为 [L : K] / d。由归纳假设，d 种选择中的每一种都有这么多种延拓。
+
+142
+00:18:04,730 --> 00:18:09,845
+In total, d × [L : K] / d = [L : K].
+总共是 d × [L : K] / d = [L : K]。
+
+143
+00:18:10,075 --> 00:18:20,258
+A small example: K = ℚ and L = ℚ(√2), of degree 2. The identity on ℚ extends in exactly two ways:
+小例子：K = ℚ，L = ℚ(√2)，次数为 2。ℚ 上的恒等映射恰好有两种延拓：
+
+144
+00:18:20,258 --> 00:18:25,102
+√2 ↦ √2, and √2 ↦ −√2.
+√2 ↦ √2，以及 √2 ↦ −√2。
+
+145
+00:18:25,332 --> 00:18:31,731
+Taking φ to be the identity shows that a splitting field is unique, up to isomorphism.
+取 φ 为恒等映射，就说明分裂域在同构意义下是唯一的。
+
+146
+00:18:34,561 --> 00:18:42,216
+Now the central object. An automorphism of a field L is an isomorphism from L to itself.
+现在来看核心对象。域 L 的自同构，是从 L 到它自身的同构。
+
+147
+00:18:42,216 --> 00:18:50,076
+The automorphisms of L that fix every element of K form a group: the Galois group, Gal(L/K).
+保持 K 中每个元素不动的 L 的自同构组成一个群：伽罗瓦群 Gal(L/K)。
+
+148
+00:18:50,306 --> 00:18:58,648
+It is a group: composing two automorphisms that fix K gives another one, and the inverse of one fixes K too.
+它确实是一个群：两个保持 K 不动的自同构复合，仍然保持 K 不动；它们的逆也保持 K 不动。
+
+149
+00:18:58,878 --> 00:19:11,765
+The smallest example: ℂ over ℝ. An automorphism fixing ℝ must send i to a square root of −1, so to i or −i.
+最小的例子：ℂ 对 ℝ。保持 ℝ 不动的自同构必须把 i 送到 −1 的一个平方根，即 i 或 −i。
+
+150
+00:19:11,765 --> 00:19:21,160
+That gives two: the identity and complex conjugation. Gal(ℂ/ℝ) has two elements.
+于是有两个：恒等和复共轭。Gal(ℂ/ℝ) 有两个元素。
+
+151
+00:19:21,390 --> 00:19:25,826
+Here is why it matters: these automorphisms shuffle the roots.
+它之所以重要，是因为这些自同构会置换方程的根。
+
+152
+00:19:25,826 --> 00:19:35,438
+If α is a root of a polynomial f with coefficients in K, then for every σ in the group, σ(α) is a root too.
+如果 α 是某个 K 系数多项式 f 的根，那么对群中每个 σ，σ(α) 也是 f 的根。
+
+153
+00:19:35,668 --> 00:19:41,571
+Proof: σ respects addition and multiplication and fixes the coefficients,
+证明：σ 保持加法和乘法，又保持系数不动，
+
+154
+00:19:41,571 --> 00:19:48,765
+so f(σ(α)) = σ(f(α)) = σ(0) = 0.
+所以 f(σ(α)) = σ(f(α)) = σ(0) = 0。
+
+155
+00:19:48,995 --> 00:19:55,061
+And σ is determined by what it does to the roots, because the roots generate L.
+而 σ 由它对根的作用完全决定，因为这些根生成了 L。
+
+156
+00:19:55,061 --> 00:20:02,772
+So if f has n roots, the Galois group is a group of shuffles of those roots: a subgroup of Sₙ.
+所以如果 f 有 n 个根，伽罗瓦群就是这些根的一个置换群：Sₙ 的一个子群。
+
+157
+00:20:03,002 --> 00:20:14,706
+Example one: ℚ(√2, √3). Any automorphism sends √2 to ±√2 and √3 to ±√3.
+例一：ℚ(√2, √3)。任何自同构都把 √2 送到 ±√2，把 √3 送到 ±√3。
+
+158
+00:20:14,706 --> 00:20:24,061
+All four possibilities really are automorphisms: a group of four elements, each of which, done twice, is the identity.
+这四种可能确实都是自同构：一个四元群，其中每个元素做两次都等于恒等。
+
+159
+00:20:24,291 --> 00:20:32,680
+Name them: σ changes the sign of √2, τ changes the sign of √3, and στ changes both.
+给它们命名：σ 改变 √2 的符号，τ 改变 √3 的符号，στ 两者都改变。
+
+160
+00:20:32,680 --> 00:20:39,005
+σ and τ each send √6 to −√6, while στ fixes it.
+σ 和 τ 都把 √6 送到 −√6，而 στ 保持它不动。
+
+161
+00:20:39,235 --> 00:20:45,233
+Example two: the splitting field of x³ − 2 has degree 6 over ℚ:
+例二：x³ − 2 的分裂域在 ℚ 上的次数是 6：
+
+162
+00:20:45,233 --> 00:20:54,805
+∛2 has degree 3, and ω adds degree 2, because ℚ(∛2) is real and ω is not.
+∛2 的次数是 3，ω 再贡献次数 2，因为 ℚ(∛2) 是实数域，而 ω 不是实数。
+
+163
+00:20:55,035 --> 00:21:02,270
+Its Galois group shuffles the three roots, and, as we are about to see, it has exactly six elements.
+它的伽罗瓦群置换这三个根，而且我们马上会看到，它恰好有六个元素。
+
+164
+00:21:02,270 --> 00:21:08,200
+So it is all of S₃: every shuffle of the three roots is a symmetry.
+所以它就是整个 S₃：三个根的每一种置换都是一个对称。
+
+165
+00:21:08,430 --> 00:21:15,393
+For instance, complex conjugation fixes ∛2 and swaps the other two roots.
+例如，复共轭保持 ∛2 不动，交换另外两个根。
+
+166
+00:21:15,393 --> 00:21:25,549
+And the automorphism sending ∛2 to ∛2·ω while fixing ω cycles all three roots.
+而把 ∛2 送到 ∛2·ω、同时保持 ω 不动的自同构，则让三个根轮换。
+
+167
+00:21:25,779 --> 00:21:42,470
+Label the roots 1 = ∛2, 2 = ∛2·ω, 3 = ∛2·ω². Conjugation is the swap (2 3), and the second automorphism is the cycle (1 2 3).
+把根编号：1 = ∛2，2 = ∛2·ω，3 = ∛2·ω²。复共轭是对换 (2 3)，第二个自同构是轮换 (1 2 3)。
+
+168
+00:21:42,470 --> 00:21:46,091
+Together they generate all six permutations.
+它们一起生成全部六个置换。
+
+169
+00:21:46,321 --> 00:21:55,125
+The theorem behind that: for a splitting field L over K, the Galois group has exactly [L : K] elements.
+背后的定理是：若 L 是 K 上的分裂域，那么伽罗瓦群恰好有 [L : K] 个元素。
+
+170
+00:21:55,355 --> 00:22:04,491
+Proof: an automorphism of L fixing K is exactly an isomorphism from L to L extending the identity on K.
+证明：保持 K 不动的 L 的自同构，恰好就是延拓 K 上恒等映射的、从 L 到 L 的同构。
+
+171
+00:22:04,491 --> 00:22:10,639
+By the extension lemma, there are exactly [L : K] of them.
+由扩张引理，它们恰好有 [L : K] 个。
+
+172
+00:22:10,869 --> 00:22:22,934
+Check it on the examples: ℚ(√2, √3) has degree 4 and four automorphisms; ℚ(∛2, ω) has degree 6 and six.
+在例子上验证：ℚ(√2, √3) 次数为 4，有四个自同构；ℚ(∛2, ω) 次数为 6，有六个。
+
+173
+00:22:23,164 --> 00:22:30,473
+So symmetries can be counted by degrees. This is the first half of the bridge between groups and fields.
+所以，对称的个数可以用次数来计算。这是群与域之间那座桥梁的前一半。
+
+174
+00:22:33,303 --> 00:22:40,483
+Now go the other way, from a group to a field. Let G be a finite group of automorphisms of L.
+现在反过来，从群走向域。设 G 是 L 的一个有限自同构群。
+
+175
+00:22:40,483 --> 00:22:48,479
+The fixed field L^G is everything in L that every element of G leaves alone. It is a field.
+不动域 L^G 由 L 中被 G 的每个元素都保持不动的元素组成。它是一个域。
+
+176
+00:22:48,709 --> 00:23:01,724
+It really is a field: if σ fixes x and y, it also fixes x + y, x − y, xy and x/y, because σ respects the arithmetic.
+它确实是一个域：如果 σ 保持 x 和 y 不动，那么它也保持 x + y、x − y、xy 和 x/y 不动，因为 σ 保持运算。
+
+177
+00:23:01,954 --> 00:23:08,258
+Artin's theorem: [L : L^G] = ∣G∣. The degree of L over the fixed field is the number of elements of G.
+阿廷定理：[L : L^G] = ∣G∣。L 在不动域上的次数，等于 G 的元素个数。
+
+178
+00:23:08,488 --> 00:23:24,398
+Example: L = ℂ and G = {identity, complex conjugation}. The fixed field is ℝ, and indeed [ℂ : ℝ] = 2 = ∣G∣.
+例子：L = ℂ，G = {恒等, 复共轭}。不动域是 ℝ，而确实 [ℂ : ℝ] = 2 = ∣G∣。
+
+179
+00:23:24,628 --> 00:23:33,887
+Another: L = ℚ(√2, √3) and G = {identity, σ}, where σ changes the sign of √2.
+再看一个：L = ℚ(√2, √3)，G = {恒等, σ}，其中 σ 改变 √2 的符号。
+
+180
+00:23:33,887 --> 00:23:40,184
+The fixed field is ℚ(√3), and [ℚ(√2, √3) : ℚ(√3)] = 2 = ∣G∣.
+不动域是 ℚ(√3)，而 [ℚ(√2, √3) : ℚ(√3)] = 2 = ∣G∣。
+
+181
+00:23:40,414 --> 00:23:49,931
+First, the degree is at most ∣G∣. Say G has n elements, and take any n + 1 elements x₁, …, xₙ₊₁ of L.
+首先，次数至多为 ∣G∣。设 G 有 n 个元素，任取 L 中 n + 1 个元素 x₁、…、xₙ₊₁。
+
+182
+00:23:49,931 --> 00:23:53,185
+We show they are dependent over the fixed field.
+我们证明它们在不动域上线性相关。
+
+183
+00:23:53,415 --> 00:24:00,827
+Write one equation for each σ in G: Σⱼ σ(xⱼ) cⱼ = 0.
+对 G 中每个 σ 写一个方程：Σⱼ σ(xⱼ) cⱼ = 0。
+
+184
+00:24:00,827 --> 00:24:07,137
+That is n equations in n + 1 unknowns, so there is a nonzero solution in L.
+这是 n 个方程、n + 1 个未知数，所以在 L 中有非零解。
+
+185
+00:24:07,367 --> 00:24:16,878
+Choose a nonzero solution with as few nonzero entries as possible, and scale it so that one entry, c₁, equals 1.
+选一个非零元素个数尽可能少的非零解，并把它缩放，使某个分量 c₁ = 1。
+
+186
+00:24:17,108 --> 00:24:24,437
+Apply any τ in G to all the equations. As σ runs through G, so does τσ,
+把 G 中任意 τ 作用到所有方程上。当 σ 取遍 G 时，τσ 也取遍 G，
+
+187
+00:24:24,437 --> 00:24:30,585
+so the τ(cⱼ) are again a solution, with the same zero pattern and still a 1 in the first place.
+所以 τ(cⱼ) 又是一组解，零的位置相同，第一个分量仍然是 1。
+
+188
+00:24:30,815 --> 00:24:39,871
+Subtract the two solutions: the first entry cancels, so the difference has fewer nonzero entries, and by minimality it is zero.
+把两组解相减：第一个分量抵消了，差的非零分量更少，由极小性它只能为零。
+
+189
+00:24:39,871 --> 00:24:45,828
+So every τ fixes every cⱼ: the c's lie in the fixed field.
+所以每个 τ 都保持每个 cⱼ 不动：c 们都在不动域中。
+
+190
+00:24:46,058 --> 00:24:55,480
+Now take the equation for the identity: Σ xⱼ cⱼ = 0, with the c's in the fixed field and not all zero.
+再看对应恒等元的方程：Σ xⱼ cⱼ = 0，其中 c 们属于不动域且不全为零。
+
+191
+00:24:55,480 --> 00:25:01,234
+So any n + 1 elements are dependent, and the degree is at most n.
+所以任意 n + 1 个元素都线性相关，次数至多为 n。
+
+192
+00:25:01,464 --> 00:25:11,076
+Second, the degree is at least n. This rests on Dedekind's lemma: distinct automorphisms are linearly independent over L.
+其次，次数至少为 n。这依赖于戴德金引理：不同的自同构在 L 上线性无关。
+
+193
+00:25:11,076 --> 00:25:21,626
+No combination a₁σ₁ + … + aₖσₖ with coefficients not all zero sends every element to zero.
+任何系数不全为零的组合 a₁σ₁ + … + aₖσₖ，都不会把每个元素都送到零。
+
+194
+00:25:21,856 --> 00:25:27,977
+Proof of the lemma: take a shortest such combination. All its coefficients are nonzero,
+引理的证明：取一个最短的这样的组合。它的系数全不为零，
+
+195
+00:25:27,977 --> 00:25:34,587
+and since σ₁ and σ₂ differ, some y has σ₁(y) ≠ σ₂(y).
+而因为 σ₁ 与 σ₂ 不同，存在某个 y 使 σ₁(y) ≠ σ₂(y)。
+
+196
+00:25:34,817 --> 00:25:42,676
+Evaluate the combination at yx, and subtract σ₁(y) times the combination at x.
+在 yx 处计算这个组合，再减去 σ₁(y) 乘以它在 x 处的值。
+
+197
+00:25:42,676 --> 00:25:51,460
+The first term cancels and the second does not: a shorter combination that still vanishes everywhere. A contradiction.
+第一项抵消了，第二项没有：得到一个更短、却仍然处处为零的组合。矛盾。
+
+198
+00:25:51,690 --> 00:25:59,455
+Now suppose the degree were r < n, with a basis y₁, …, yᵣ over the fixed field.
+现在假设次数是某个小于 n 的 r，在不动域上有基 y₁、…、yᵣ。
+
+199
+00:25:59,455 --> 00:26:10,073
+The r equations Σ_σ a_σ σ(yᵢ) = 0 have n unknowns, so they have a nonzero solution.
+r 个方程 Σ_σ a_σ σ(yᵢ) = 0 有 n 个未知数，所以有非零解。
+
+200
+00:26:10,303 --> 00:26:16,627
+Every element of L is a combination of the y's with coefficients that every σ leaves alone,
+L 中每个元素都是 y 们的组合，系数被每个 σ 保持不动，
+
+201
+00:26:16,627 --> 00:26:25,832
+so this combination of automorphisms vanishes everywhere, contradicting Dedekind. So [L : L^G] = ∣G∣.
+所以这个自同构的组合处处为零，与戴德金引理矛盾。因此 [L : L^G] = ∣G∣。
+
+202
+00:26:26,062 --> 00:26:32,366
+So the size of a group can be read off as a degree. That is the second half of the bridge.
+所以，群的大小可以读作一个次数。这就是那座桥的后一半。
+
+203
+00:26:35,196 --> 00:26:42,430
+Now the bridge. Let L be the splitting field of a polynomial over K, and G = Gal(L/K).
+现在来看那座桥。设 L 是 K 上某个多项式的分裂域，G = Gal(L/K)。
+
+204
+00:26:42,430 --> 00:26:49,665
+The fundamental theorem says that the subgroups of G and the fields between K and L match up perfectly.
+基本定理说：G 的子群，与介于 K 和 L 之间的域，完美地一一对应。
+
+205
+00:26:49,895 --> 00:27:01,117
+A subgroup H goes to its fixed field, L^H. A field E in between goes to the automorphisms that fix it, Gal(L/E).
+子群 H 对应它的不动域 L^H；中间域 E 对应保持它不动的自同构，即 Gal(L/E)。
+
+206
+00:27:01,347 --> 00:27:10,192
+These two maps are inverse to each other, they reverse inclusion, and [L : L^H] = ∣H∣.
+这两个映射互为逆映射，反转包含关系，并且 [L : L^H] = ∣H∣。
+
+207
+00:27:10,422 --> 00:27:17,955
+In a picture: draw the subgroups of G as a lattice, with G at the top and the identity at the bottom.
+用图来看：把 G 的子群画成格，G 在顶端，恒等子群在底端。
+
+208
+00:27:17,955 --> 00:27:27,147
+Draw the fields between K and L the same way. The correspondence lays one picture, upside down, onto the other.
+把 K 与 L 之间的域也这样画出来。这个对应把一幅图上下颠倒，恰好叠在另一幅图上。
+
+209
+00:27:27,377 --> 00:27:34,978
+Proof. Start with a field E in between. L is still the splitting field of the same polynomial over E,
+证明：先从中间域 E 出发。L 仍然是同一个多项式在 E 上的分裂域，
+
+210
+00:27:34,978 --> 00:27:41,398
+so Gal(L/E) has exactly [L : E] elements.
+所以 Gal(L/E) 恰好有 [L : E] 个元素。
+
+211
+00:27:41,628 --> 00:27:51,077
+Its fixed field contains E, and by Artin, L has degree ∣Gal(L/E)∣ = [L : E] over it.
+它的不动域包含 E，而由阿廷定理，L 在这个不动域上的次数是 ∣Gal(L/E)∣ = [L : E]。
+
+212
+00:27:51,077 --> 00:27:57,143
+A field containing E, with the same degree below L, must be E itself.
+一个包含 E、而且 L 在它上面的次数与在 E 上相同的域，只能是 E 本身。
+
+213
+00:27:57,373 --> 00:28:05,668
+Now start with a subgroup H, with fixed field F. Then Gal(L/F) contains H.
+再从子群 H 出发，设它的不动域为 F。那么 Gal(L/F) 包含 H。
+
+214
+00:28:05,668 --> 00:28:15,783
+By Artin, [L : F] = ∣H∣, and by our counting theorem, Gal(L/F) also has [L : F] elements.
+由阿廷定理，[L : F] = ∣H∣；由前面的计数定理，Gal(L/F) 也恰好有 [L : F] 个元素。
+
+215
+00:28:16,013 --> 00:28:22,731
+Two groups of the same size, one inside the other, are equal. So the maps are inverse to each other.
+大小相同、一个包含另一个的两个群必然相等。所以这两个映射互为逆映射。
+
+216
+00:28:22,731 --> 00:28:26,855
+And bigger groups fix less, so inclusions reverse.
+而越大的群保持不动的东西越少，所以包含关系反转。
+
+217
+00:28:27,085 --> 00:28:36,649
+One consequence: there are only finitely many fields between K and L, because a finite group has only finitely many subgroups.
+一个推论：K 与 L 之间只有有限多个域，因为有限群只有有限多个子群。
+
+218
+00:28:36,879 --> 00:28:45,187
+The second part: E/K is itself a splitting field exactly when Gal(L/E) is a normal subgroup of G,
+第二部分：E/K 本身是分裂域，当且仅当 Gal(L/E) 是 G 的正规子群，
+
+219
+00:28:45,187 --> 00:28:51,362
+and then Gal(E/K) ≅ G / Gal(L/E).
+而此时 Gal(E/K) ≅ G / Gal(L/E)。
+
+220
+00:28:51,592 --> 00:29:02,346
+If E is a splitting field over K, every σ in G sends E to itself, because it sends roots of E's polynomial to roots of that polynomial.
+如果 E 是 K 上的分裂域，G 中每个 σ 都把 E 映到自身，因为它把 E 对应多项式的根送到这个多项式的根。
+
+221
+00:29:02,346 --> 00:29:09,105
+So restricting σ to E gives a homomorphism from G to Gal(E/K).
+于是把 σ 限制到 E 上，就得到一个从 G 到 Gal(E/K) 的同态。
+
+222
+00:29:09,335 --> 00:29:17,236
+Its kernel is the automorphisms that fix E, namely Gal(L/E), so that subgroup is normal.
+它的核就是保持 E 不动的自同构，即 Gal(L/E)，所以这个子群是正规的。
+
+223
+00:29:17,236 --> 00:29:27,826
+And it is onto, because by the extension lemma every automorphism of E extends to L. So Gal(E/K) is the quotient.
+而且这个同态是满的，因为由扩张引理，E 的每个自同构都能延拓到 L。所以 Gal(E/K) 就是商群。
+
+224
+00:29:28,056 --> 00:29:40,400
+Conversely, if H = Gal(L/E) is normal, each σ sends E to the fixed field of σHσ⁻¹, which is H's fixed field, E.
+反过来，如果 H = Gal(L/E) 是正规子群，那么每个 σ 都把 E 送到 σHσ⁻¹ 的不动域，也就是 H 的不动域 E。
+
+225
+00:29:40,400 --> 00:29:53,531
+Then, for α in E, the product of x − σ(α) over all σ has coefficients fixed by G, so in K, and all its roots in E. So E is a splitting field.
+于是对 E 中的 α，所有 x − σ(α) 的乘积的系数被 G 保持不动，因而属于 K，而它的根全在 E 中。所以 E 是分裂域。
+
+226
+00:29:53,761 --> 00:30:01,023
+This is exactly what radicals will need. A tower of fields, each a splitting field over the one below,
+这正是根式所需要的。一座域塔，如果每一层都是下一层上的分裂域，
+
+227
+00:30:01,023 --> 00:30:08,380
+becomes a chain of subgroups, each normal in the one before, whose quotients are the Galois groups of the steps.
+就变成一条子群链，每个子群在前一个中正规，而商群就是各层的伽罗瓦群。
+
+228
+00:30:08,610 --> 00:30:19,255
+See it on x³ − 2. S₃ has six subgroups, and there are six fields between ℚ and ℚ(∛2, ω), matched one to one, upside down.
+在 x³ − 2 上看一看。S₃ 有六个子群，ℚ 与 ℚ(∛2, ω) 之间也恰好有六个域，一一对应，上下颠倒。
+
+229
+00:30:19,255 --> 00:30:31,395
+The normal subgroup A₃ matches ℚ(ω), a splitting field; the three subgroups of order 2 match ℚ(∛2), ℚ(∛2·ω) and ℚ(∛2·ω²), which are not.
+正规子群 A₃ 对应 ℚ(ω)，它是分裂域；三个二阶子群对应 ℚ(∛2)、ℚ(∛2·ω) 和 ℚ(∛2·ω²)，它们都不是。
+
+230
+00:30:31,625 --> 00:30:44,648
+Check the numbers: ℚ(ω) has degree 2 over ℚ, its subgroup A₃ has 3 elements, and [L : ℚ(ω)] = 3 = ∣A₃∣.
+核对一下数字：ℚ(ω) 在 ℚ 上的次数是 2，它对应的子群 A₃ 有 3 个元素，而 [L : ℚ(ω)] = 3 = ∣A₃∣。
+
+231
+00:30:44,648 --> 00:30:53,377
+Each field like ℚ(∛2) has degree 3, its subgroup has 2 elements, and [L : ℚ(∛2)] = 2.
+每个像 ℚ(∛2) 这样的域次数为 3，对应子群有 2 个元素，而 [L : ℚ(∛2)] = 2。
+
+232
+00:30:53,607 --> 00:31:04,000
+And Gal(ℚ(ω)/ℚ), the identity and complex conjugation, is exactly S₃/A₃, a group of two elements.
+而 Gal(ℚ(ω)/ℚ)，即恒等与复共轭，恰好就是 S₃/A₃，一个二元群。
+
+233
+00:31:04,230 --> 00:31:16,614
+Why is ℚ(∛2) not a splitting field? It contains the real root ∛2, but not the two complex roots of x³ − 2.
+为什么 ℚ(∛2) 不是分裂域？它包含实根 ∛2，却不包含 x³ − 2 的两个复根。
+
+234
+00:31:16,614 --> 00:31:25,819
+Matching that, its subgroup, generated by the swap (2 3), is not normal: conjugating by (1 2 3) turns it into (1 3).
+与此对应，它的子群由对换 (2 3) 生成，不是正规子群：用 (1 2 3) 共轭会把它变成 (1 3)。
+
+235
+00:31:29,049 --> 00:31:35,258
+Now we can connect radicals to groups. Two lemmas first, about adjoining roots.
+现在可以把根式和群联系起来了。先证明两个关于添加根的引理。
+
+236
+00:31:35,488 --> 00:31:48,511
+Lemma one: roots of unity. Let ζ be a primitive n-th root of unity: ζⁿ = 1, and its powers give all n of the n-th roots of unity.
+引理一：单位根。设 ζ 是一个 n 次本原单位根：ζⁿ = 1，并且它的各次幂给出全部 n 个 n 次单位根。
+
+237
+00:31:48,511 --> 00:31:54,319
+K(ζ) is the splitting field of xⁿ − 1 over K.
+K(ζ) 是 xⁿ − 1 在 K 上的分裂域。
+
+238
+00:31:54,549 --> 00:32:01,063
+Every automorphism sends ζ to another primitive root, some power ζᵏ.
+每个自同构都把 ζ 送到另一个本原单位根，即某个幂 ζᵏ。
+
+239
+00:32:01,063 --> 00:32:12,456
+Two of them, ζ ↦ ζᵏ and ζ ↦ ζˡ, combine to ζ ↦ ζᵏˡ in either order. So Gal(K(ζ)/K) is abelian.
+两个自同构 ζ ↦ ζᵏ 和 ζ ↦ ζˡ，无论以哪种顺序复合，都得到 ζ ↦ ζᵏˡ。所以 Gal(K(ζ)/K) 是交换群。
+
+240
+00:32:12,686 --> 00:32:22,889
+For example, for the cube roots of unity, the only nontrivial automorphism sends ω to ω², which is complex conjugation.
+例如，对于三次单位根，唯一非平凡的自同构把 ω 送到 ω²，也就是复共轭。
+
+241
+00:32:23,119 --> 00:32:34,103
+Lemma two: adjoining an n-th root when K already contains the n-th roots of unity. Let a be in K, and αⁿ = a.
+引理二：当 K 已经含有 n 次单位根时，添加一个 n 次根。设 a ∈ K，αⁿ = a。
+
+242
+00:32:34,103 --> 00:32:43,662
+The other roots of xⁿ − a are α times powers of ζ, all in K(α), so K(α) is a splitting field.
+xⁿ − a 的其他根是 α 乘以 ζ 的各次幂，全都在 K(α) 中，所以 K(α) 是分裂域。
+
+243
+00:32:43,892 --> 00:32:53,219
+Each automorphism σ sends α to α times a root of unity ζ_σ, which σ itself leaves alone.
+每个自同构 σ 把 α 送到 α 乘以某个单位根 ζ_σ，而 σ 保持这个单位根不动。
+
+244
+00:32:53,219 --> 00:33:06,527
+So στ(α) = α ζ_σ ζ_τ: composing automorphisms multiplies roots of unity. The group is cyclic, and in particular abelian.
+所以 στ(α) = α ζ_σ ζ_τ：自同构的复合就是单位根的相乘。这个群是循环群，当然也是交换群。
+
+245
+00:33:06,757 --> 00:33:13,788
+A new definition. A group G is solvable if there is a chain of subgroups from G down to the identity,
+一个新的定义。如果从群 G 到单位元之间有一串子群，
+
+246
+00:33:13,788 --> 00:33:21,253
+each normal in the one before it, with every quotient abelian. It can be taken apart into commutative layers.
+每一个都是前一个的正规子群，而且每个商群都是交换群，就说 G 是可解群。它可以被拆成一层一层交换的部分。
+
+247
+00:33:21,483 --> 00:33:26,354
+Lemma three: a subgroup H of a solvable group is solvable.
+引理三：可解群的子群 H 也是可解的。
+
+248
+00:33:26,354 --> 00:33:36,279
+Intersect the chain with H: each piece is normal in the one before, and each quotient sits inside an abelian quotient, so it is abelian.
+把那串子群与 H 取交：每一块仍是前一块的正规子群，每个商群都嵌入一个交换商群中，所以也是交换的。
+
+249
+00:33:36,509 --> 00:33:41,013
+Lemma four: a quotient of a solvable group is solvable.
+引理四：可解群的商群也是可解的。
+
+250
+00:33:41,013 --> 00:33:50,082
+Push the chain through the quotient map: images of normal subgroups are normal in the images, and quotients of abelian groups are abelian.
+把那串子群通过商映射推过去：正规子群的像在像中是正规的，而交换群的商群仍是交换群。
+
+251
+00:33:50,312 --> 00:33:57,988
+Now the theorem: if a polynomial f over K is solvable by radicals, then its Galois group is solvable.
+现在是定理：如果 K 上的多项式 f 可以用根式求解，那么它的伽罗瓦群是可解群。
+
+252
+00:33:58,218 --> 00:34:05,167
+Proof. The roots lie at the top of a radical tower. First, make the tower convenient.
+证明：f 的根落在一座根式塔的顶层。先把这座塔整理得方便一些。
+
+253
+00:34:05,167 --> 00:34:14,413
+Let N be the product of all the exponents used, and adjoin a primitive N-th root of unity ζ at the very bottom.
+设 N 是用到的所有根指数的乘积，在最底层先添加一个 N 次本原单位根 ζ。
+
+254
+00:34:14,643 --> 00:34:23,494
+Then, at every step, adjoin not just the chosen root but all its conjugates, the other roots of its minimal polynomial over K.
+然后在每一步，不只添加选定的那个根，而是添加它的所有共轭，也就是它在 K 上极小多项式的其他根。
+
+255
+00:34:23,494 --> 00:34:35,416
+Each conjugate is a root of a conjugate of an element below it, so this is still a radical tower, and its top M is a splitting field over K, containing f's splitting field L.
+每个共轭都是下面某个元素的共轭的根，所以这仍是一座根式塔，而它的顶层 M 是 K 上的分裂域，包含 f 的分裂域 L。
+
+256
+00:34:35,646 --> 00:34:41,781
+Now read the chain of groups off the fundamental theorem, applied to M over each step.
+现在对 M 在每一层上的情形应用基本定理，读出一串群。
+
+257
+00:34:41,781 --> 00:34:55,469
+The first step, adding ζ, has an abelian group, by lemma one. Every later step adds a root of an element below, with the roots of unity already present, so its group is abelian, by lemma two.
+第一步添加 ζ，由引理一，它的群是交换的。之后的每一步都添加下面某个元素的根，而单位根已经在了，所以由引理二，它的群也是交换的。
+
+258
+00:34:55,699 --> 00:35:05,162
+Each step is a splitting field, so the matching subgroups of Gal(M/K) form a chain, each normal in the one before,
+每一步都是分裂域，所以 Gal(M/K) 中对应的子群构成一串，每一个都是前一个的正规子群，
+
+259
+00:35:05,162 --> 00:35:14,027
+with quotients equal to the Galois groups of the steps: all abelian. So Gal(M/K) is solvable.
+而商群就是每一步的伽罗瓦群：全都是交换群。所以 Gal(M/K) 是可解群。
+
+260
+00:35:14,257 --> 00:35:25,962
+Finally, L is a splitting field inside M, so Gal(L/K) is a quotient of Gal(M/K), by the fundamental theorem again.
+最后，L 是 M 中的一个分裂域，所以再次由基本定理，Gal(L/K) 是 Gal(M/K) 的商群。
+
+261
+00:35:25,962 --> 00:35:31,458
+And a quotient of a solvable group is solvable. That proves the theorem.
+而可解群的商群是可解的。定理得证。
+
+262
+00:35:31,688 --> 00:35:44,153
+See the theorem at work on x³ − 2. Its tower is ℚ ⊂ ℚ(ω) ⊂ ℚ(ω, ∛2): first a root of unity, then a cube root.
+在 x³ − 2 上看看这个定理。它的塔是 ℚ ⊂ ℚ(ω) ⊂ ℚ(ω, ∛2)：先添加单位根，再添加立方根。
+
+263
+00:35:44,153 --> 00:35:53,290
+The matching chain of groups is S₃ ⊃ A₃ ⊃ 1, with quotients of sizes two and three, both abelian.
+对应的群链是 S₃ ⊃ A₃ ⊃ 1，商群的大小是二和三，都是交换群。
+
+264
+00:35:56,520 --> 00:36:02,695
+What exactly is the general polynomial? Its coefficients are not numbers but free symbols,
+一般多项式究竟是什么？它的系数不是具体的数，而是自由的符号，
+
+265
+00:36:02,695 --> 00:36:07,321
+so that a formula for it would be a formula for every equation at once.
+所以它的公式，就是对所有方程同时成立的公式。
+
+266
+00:36:07,551 --> 00:36:15,506
+For example, the general quadratic is x² + ax + b with a and b symbols.
+例如，一般二次多项式是 x² + ax + b，其中 a、b 是符号。
+
+267
+00:36:15,506 --> 00:36:28,298
+The quadratic formula, −a/2 ± √(a²/4 − b), is an expression in radicals over the field ℚ(a, b).
+求根公式 −a/2 ± √(a²/4 − b) 就是域 ℚ(a, b) 上的一个根式表达式。
+
+268
+00:36:28,528 --> 00:36:36,483
+Here is the cleanest way to build it. Take n independent variables x₁, …, xₙ, and make them the roots:
+最干净的构造方法是：取 n 个独立的变量 x₁、…、xₙ，让它们作为根：
+
+269
+00:36:36,483 --> 00:36:44,818
+multiply (x − x₁)(x − x₂)…(x − xₙ).
+把 (x − x₁)(x − x₂)…(x − xₙ) 乘出来。
+
+270
+00:36:45,048 --> 00:36:51,318
+Multiplying out, the coefficients are, up to sign, the elementary symmetric polynomials:
+乘出来以后，系数（差一个正负号）就是初等对称多项式：
+
+271
+00:36:51,318 --> 00:37:00,183
+s₁ is the sum of the x's, s₂ the sum of all products of two, and so on, up to sₙ, the product of all of them.
+s₁ 是所有 x 的和，s₂ 是所有两两乘积的和，依此类推，直到 sₙ，即所有 x 的乘积。
+
+272
+00:37:00,413 --> 00:37:12,431
+For two roots, (x − x₁)(x − x₂) = x² − (x₁ + x₂)x + x₁x₂.
+两个根时，(x − x₁)(x − x₂) = x² − (x₁ + x₂)x + x₁x₂。
+
+273
+00:37:12,431 --> 00:37:27,777
+For three, the coefficients are x₁ + x₂ + x₃, then x₁x₂ + x₁x₃ + x₂x₃, then x₁x₂x₃, with alternating signs.
+三个根时，系数依次是 x₁ + x₂ + x₃、x₁x₂ + x₁x₃ + x₂x₃ 和 x₁x₂x₃，符号正负交替。
+
+274
+00:37:28,007 --> 00:37:36,586
+Are these coefficients really as free as independent symbols? Yes: the sᵢ are algebraically independent.
+这些系数真的像独立符号一样自由吗？是的：sᵢ 们是代数无关的。
+
+275
+00:37:36,586 --> 00:37:41,566
+No nonzero polynomial in s₁, …, sₙ equals zero.
+任何非零的 s₁、…、sₙ 的多项式都不等于零。
+
+276
+00:37:41,796 --> 00:37:50,729
+That is not obvious. For example, s₁² − 2s₂ = x₁² + x₂² + … + xₙ², which is not zero.
+这并不显然。例如，s₁² − 2s₂ = x₁² + x₂² + … + xₙ²，它不是零。
+
+277
+00:37:50,729 --> 00:37:55,437
+The claim is that no combination whatsoever collapses to zero.
+命题说的是：任何组合都不会塌缩成零。
+
+278
+00:37:55,667 --> 00:38:04,817
+Proof. Order monomials like words in a dictionary: compare the power of x₁ first, then x₂, and so on.
+证明：像字典里排单词那样给单项式排序：先比 x₁ 的次数，再比 x₂ 的，依此类推。
+
+279
+00:38:04,817 --> 00:38:15,095
+The leading term of s₁ is x₁, of s₂ it is x₁x₂, and of sₖ it is x₁x₂…xₖ.
+s₁ 的首项是 x₁，s₂ 的首项是 x₁x₂，sₖ 的首项是 x₁x₂…xₖ。
+
+280
+00:38:15,325 --> 00:38:22,084
+Leading terms multiply, so the leading monomial of s₁^a₁ s₂^a₂ … sₙ^aₙ
+首项相乘，所以 s₁^a₁ s₂^a₂ … sₙ^aₙ 的首项单项式
+
+281
+00:38:22,084 --> 00:38:31,045
+is x₁^(a₁+…+aₙ) x₂^(a₂+…+aₙ) … xₙ^aₙ.
+是 x₁^(a₁+…+aₙ) x₂^(a₂+…+aₙ) … xₙ^aₙ。
+
+282
+00:38:31,275 --> 00:38:36,757
+Different exponents give different leading monomials; you can read the a's back from them.
+不同的指数给出不同的首项单项式，而且可以从首项反推出各个 a。
+
+283
+00:38:36,757 --> 00:38:45,595
+So in any nonzero polynomial in the s's, the biggest leading monomial cannot cancel. The result is not zero.
+所以在任何非零的 s 的多项式里，最大的那个首项单项式不会被抵消。结果不为零。
+
+284
+00:38:45,825 --> 00:38:57,856
+With three variables, for instance, s₁²s₂ has leading monomial x₁³x₂, while s₁s₃ has x₁²x₂x₃.
+例如三个变量时，s₁²s₂ 的首项单项式是 x₁³x₂，而 s₁s₃ 的是 x₁²x₂x₃。
+
+285
+00:38:57,856 --> 00:39:01,734
+Different leading monomials, so they can never cancel each other.
+首项不同，所以它们永远不会相互抵消。
+
+286
+00:39:01,964 --> 00:39:11,903
+So the field of the coefficients, K = ℚ(s₁, …, sₙ), really is the field of a polynomial with independent symbolic coefficients.
+所以系数生成的域 K = ℚ(s₁, …, sₙ)，确实就是系数为独立符号的多项式的域。
+
+287
+00:39:11,903 --> 00:39:17,765
+And its splitting field is L = ℚ(x₁, …, xₙ).
+而它的分裂域是 L = ℚ(x₁, …, xₙ)。
+
+288
+00:39:17,995 --> 00:39:27,608
+Now the Galois group. Any shuffle of the variables x₁, …, xₙ is an automorphism of L: it just renames them.
+现在看伽罗瓦群。变量 x₁、…、xₙ 的任何置换都是 L 的自同构：它只是给变量换个名字。
+
+289
+00:39:27,608 --> 00:39:36,908
+It fixes every symmetric polynomial, so it fixes K. So all n! shuffles are in the Galois group.
+它保持每个对称多项式不变，所以保持 K 不动。因此全部 n! 个置换都在伽罗瓦群中。
+
+290
+00:39:37,138 --> 00:39:44,644
+On the other hand, the Galois group shuffles n roots, so it cannot have more than n! elements.
+另一方面，伽罗瓦群置换 n 个根，所以它的元素不会超过 n! 个。
+
+291
+00:39:44,644 --> 00:39:51,458
+So the Galois group of the general polynomial of degree n is the whole symmetric group, Sₙ.
+因此，n 次一般多项式的伽罗瓦群就是整个对称群 Sₙ。
+
+292
+00:39:51,688 --> 00:39:58,263
+For n = 5, that is all 120 permutations of the five roots.
+当 n = 5 时，就是五个根的全部 120 个置换。
+
+293
+00:39:58,493 --> 00:40:06,713
+Every possible symmetry of the roots is present. Nothing in the general equation breaks the symmetry between its roots.
+根的每一种可能的对称都在。一般方程中，没有任何东西打破根与根之间的对称。
+
+294
+00:40:09,543 --> 00:40:16,050
+So everything comes down to one question: for which n is Sₙ solvable?
+于是一切归结为一个问题：n 取哪些值时，Sₙ 是可解群？
+
+295
+00:40:16,280 --> 00:40:23,671
+S₂ has two elements and is abelian: the chain S₂ ⊃ 1 already works.
+S₂ 只有两个元素，是交换群：链 S₂ ⊃ 1 就已经满足要求。
+
+296
+00:40:23,901 --> 00:40:31,434
+S₃: the alternating group A₃ has three elements, the rotations of a triangle.
+S₃：交错群 A₃ 有三个元素，就是三角形的旋转。
+
+297
+00:40:31,434 --> 00:40:40,571
+S₃/A₃ has two elements, and A₃ is abelian, so S₃ ⊃ A₃ ⊃ 1 is a solvable chain.
+S₃/A₃ 有两个元素，A₃ 是交换群，所以 S₃ ⊃ A₃ ⊃ 1 是一条可解链。
+
+298
+00:40:40,801 --> 00:40:46,745
+S₄: below A₄ sits V₄, the identity and the three double swaps.
+S₄：在 A₄ 下面是 V₄，由单位元和三个“双对换”组成。
+
+299
+00:40:46,745 --> 00:40:54,945
+S₄/A₄ has two elements, A₄/V₄ has three, and V₄ is abelian. Solvable.
+S₄/A₄ 有两个元素，A₄/V₄ 有三个，V₄ 是交换群。可解。
+
+300
+00:40:55,175 --> 00:41:00,629
+V₄ is normal in S₄ because conjugating a double swap gives a double swap:
+V₄ 在 S₄ 中正规，因为双对换的共轭仍是双对换：
+
+301
+00:41:00,629 --> 00:41:06,057
+conjugation only renames the letters, and the shape of the cycles stays the same.
+共轭只是给字母换名，轮换的形状保持不变。
+
+302
+00:41:06,287 --> 00:41:16,769
+These chains are no coincidence. The quadratic formula has one square root, Cardano's has a square root inside cube roots, Ferrari's has more layers.
+这些链并非巧合。二次公式有一个平方根，卡尔达诺公式在立方根里套着平方根，费拉里公式的层次更多。
+
+303
+00:41:16,769 --> 00:41:24,004
+The layers of radicals mirror the commutative layers of the group: that is the converse direction, which we won't prove.
+根式的层次对应着群的交换层次：这是反方向的结论，这里不加证明。
+
+304
+00:41:24,234 --> 00:41:33,201
+Now five. The key lemma: if n ≥ 5, every 3-cycle is a commutator of two 3-cycles.
+现在来看五。关键引理：当 n ≥ 5 时，每个三轮换都是两个三轮换的换位子。
+
+305
+00:41:33,431 --> 00:41:44,388
+Watch it on five letters, a, b, c, d and e. Take g = (a b d) and h = (a c e).
+在五个字母 a、b、c、d、e 上看。取 g = (a b d)，h = (a c e)。
+
+306
+00:41:44,388 --> 00:41:50,468
+Compute ghg⁻¹h⁻¹, composing from right to left as we agreed.
+按照约定从右往左复合，计算 ghg⁻¹h⁻¹。
+
+307
+00:41:50,698 --> 00:42:02,226
+Follow a: h⁻¹ sends a to e, g⁻¹ leaves e alone, h sends e to a, and g sends a to b. So a goes to b.
+跟踪 a：h⁻¹ 把 a 送到 e，g⁻¹ 不动 e，h 把 e 送回 a，g 把 a 送到 b。所以 a 去到 b。
+
+308
+00:42:02,226 --> 00:42:12,532
+In the same way b goes to c and c goes to a, while d and e stay put. The commutator is (a b c).
+同理，b 去到 c，c 去到 a，而 d 和 e 不动。这个换位子就是 (a b c)。
+
+309
+00:42:12,762 --> 00:42:24,174
+Check b too: h⁻¹ leaves b alone, g⁻¹ sends b to a, h sends a to c, and g leaves c alone. So b goes to c.
+再验证 b：h⁻¹ 保持 b 不动，g⁻¹ 把 b 送到 a，h 把 a 送到 c，g 保持 c 不动。所以 b 到 c。
+
+310
+00:42:24,404 --> 00:42:32,970
+Any 3-cycle can be written this way: call its letters a, b, c, and choose two more letters for d and e.
+任何三轮换都能这样写：把它的三个字母叫做 a、b、c，再另选两个字母作 d 和 e。
+
+311
+00:42:32,970 --> 00:42:39,865
+That needs five different letters. With only four it fails, and indeed S₄ is solvable.
+这需要五个不同的字母。只有四个时就做不到，而 S₄ 也确实是可解的。
+
+312
+00:42:40,095 --> 00:42:49,001
+Why did the order matter? Composed left to right, the same commutator comes out as (a e d), another 3-cycle.
+为什么顺序重要？如果从左往右复合，同一个换位子算出来是 (a e d)，也是一个三轮换。
+
+313
+00:42:49,001 --> 00:42:54,157
+The lemma holds either way, but the letters change, so we keep to one convention.
+引理两种方式下都成立，但字母会变，所以我们坚持同一个约定。
+
+314
+00:42:54,387 --> 00:43:05,460
+For S₅ itself, the chain stops at A₅: the commutators of A₅ give back all of A₅, because the 3-cycles never disappear.
+对 S₅ 本身来说，这条链停在 A₅：A₅ 的换位子又生成整个 A₅，因为三轮换永远不会消失。
+
+315
+00:43:05,690 --> 00:43:15,547
+Now suppose Sₙ, with n ≥ 5, were solvable, with a chain Sₙ = G₀ ⊃ G₁ ⊃ … ⊃ Gₖ = 1,
+现在假设 n ≥ 5 时 Sₙ 是可解的，有一条链 Sₙ = G₀ ⊃ G₁ ⊃ … ⊃ Gₖ = 1，
+
+316
+00:43:15,547 --> 00:43:19,344
+each normal in the one before, with abelian quotients.
+每一个都是前一个的正规子群，商群都是交换群。
+
+317
+00:43:19,574 --> 00:43:33,195
+G₀ contains every 3-cycle. Suppose Gᵢ does. Since Gᵢ/Gᵢ₊₁ is abelian, Gᵢ₊₁ contains every commutator of Gᵢ,
+G₀ 包含所有三轮换。假设 Gᵢ 包含所有三轮换。因为 Gᵢ/Gᵢ₊₁ 是交换群，Gᵢ₊₁ 包含 Gᵢ 的所有换位子，
+
+318
+00:43:33,195 --> 00:43:38,785
+in particular every commutator of two 3-cycles, which is every 3-cycle.
+特别地，包含两个三轮换的所有换位子，也就是所有三轮换。
+
+319
+00:43:39,015 --> 00:43:48,410
+So, step by step, every group in the chain contains every 3-cycle, all the way down. But the last one is just the identity.
+于是一步一步地，链中每个群都包含所有三轮换，一直到最底层。但最后一个群只有单位元。
+
+320
+00:43:48,410 --> 00:43:54,436
+A contradiction: Sₙ is not solvable for any n ≥ 5.
+矛盾：当 n ≥ 5 时，Sₙ 不是可解群。
+
+321
+00:43:54,666 --> 00:43:58,409
+The argument never used the full size of Sₙ.
+这个论证从未用到 Sₙ 的全部大小。
+
+322
+00:43:58,409 --> 00:44:05,141
+Any group of permutations that contains every 3-cycle, such as A₅, is not solvable either.
+任何包含所有三轮换的置换群，例如 A₅，同样不可解。
+
+323
+00:44:08,371 --> 00:44:10,612
+Now put the pieces together.
+现在把所有部分拼起来。
+
+324
+00:44:10,842 --> 00:44:16,664
+Suppose there were a formula in radicals for the roots of the general polynomial of degree n.
+假设 n 次一般多项式的根有一个根式公式。
+
+325
+00:44:16,664 --> 00:44:22,404
+Then the polynomial would be solvable by radicals over the field of its coefficients.
+那么这个多项式在它的系数域上就可以用根式求解。
+
+326
+00:44:22,634 --> 00:44:29,773
+By the radical theorem, its Galois group would be solvable. But its Galois group is all of Sₙ,
+由根式定理，它的伽罗瓦群会是可解群。但它的伽罗瓦群是整个 Sₙ，
+
+327
+00:44:29,773 --> 00:44:37,008
+and for n ≥ 5, Sₙ is not solvable. So there is no such formula.
+而当 n ≥ 5 时，Sₙ 不可解。所以这样的公式不存在。
+
+328
+00:44:37,238 --> 00:44:45,437
+And the same holds in every degree above five: Sₙ contains every 3-cycle as soon as n ≥ 5.
+五次以上的每个次数也是如此：只要 n ≥ 5，Sₙ 就包含所有三轮换。
+
+329
+00:44:45,437 --> 00:44:50,947
+Degree six, seven, or a hundred: no general formula.
+六次、七次，还是一百次：都没有通用公式。
+
+330
+00:44:51,177 --> 00:44:58,425
+Every step of that argument was proved on screen: the tower law, the extension lemma, Artin's theorem,
+这个论证的每一步都在影片中证明过了：塔定律、扩张引理、阿廷定理、
+
+331
+00:44:58,425 --> 00:45:05,741
+the fundamental theorem, the radical theorem, the group of the general polynomial, and the lemma on 3-cycles.
+基本定理、根式定理、一般多项式的伽罗瓦群，以及关于三轮换的引理。
+
+332
+00:45:05,971 --> 00:45:13,953
+That is the theorem of Ruffini and Abel, seen through Galois's eyes. The obstacle is not a lack of cleverness:
+这就是鲁菲尼和阿贝尔的定理，透过伽罗瓦的眼睛来看。障碍不在于不够聪明：
+
+333
+00:45:13,953 --> 00:45:22,261
+the symmetry of five roots cannot be taken apart into commutative layers, and radicals can only ever build commutative layers.
+五个根的对称无法被拆成交换的层，而根式永远只能造出交换的层。
+
+334
+00:45:22,491 --> 00:45:30,174
+Galois proved more: a polynomial is solvable by radicals exactly when its Galois group is solvable.
+伽罗瓦证明了更多：一个多项式能用根式求解，当且仅当它的伽罗瓦群是可解群。
+
+335
+00:45:30,174 --> 00:45:37,599
+We proved the half we needed; the other half is why the formulas for degrees two, three and four exist.
+我们证明了需要的那一半；另一半，正是二次、三次、四次公式存在的原因。
+
+336
+00:45:37,829 --> 00:45:47,048
+So particular quintics can still be solvable. x⁵ − 2 is: its Galois group is a solvable group of order 20.
+所以具体的五次方程仍然可能可解。x⁵ − 2 就是：它的伽罗瓦群是一个 20 阶的可解群。
+
+337
+00:45:47,048 --> 00:45:53,902
+But x⁵ − x − 1 is not: its Galois group is all of S₅.
+但 x⁵ − x − 1 不行：它的伽罗瓦群是整个 S₅。
+
+338
+00:45:54,132 --> 00:46:04,525
+For x⁵ − 2, the roots are the fifth root of 2 times the five fifth roots of unity: a formula in radicals after all.
+对 x⁵ − 2 来说，它的根是 2 的五次方根乘以五个五次单位根：终究是一个根式公式。
+
+339
+00:46:04,755 --> 00:46:12,928
+Galois wrote much of this down in a letter to his friend Auguste Chevalier on the night of the twenty-ninth of May, 1832.
+1832年5月29日夜里，伽罗瓦在给朋友舍瓦利耶的信中写下了其中的许多内容。
+
+340
+00:46:12,928 --> 00:46:18,138
+The next morning he fought a duel. He died the following day, at twenty.
+第二天早晨，他参加了一场决斗。又过了一天，他去世了，年仅二十岁。
+
+341
+00:46:18,368 --> 00:46:25,181
+In the margin of his notes he wrote: there is something to complete in this proof; I have no time.
+他在手稿的空白处写道：这个证明还有需要补全的地方，我没有时间了。
+
+342
+00:46:25,181 --> 00:46:33,068
+It took mathematicians decades to understand what he had found. Today, it is one of the foundations of modern algebra.
+数学家们花了几十年才理解他的发现。今天，它是现代代数的基石之一。
+
+343
+00:46:33,298 --> 00:46:40,574
+Abel, too, died young, of tuberculosis, in 1829, at twenty-six.
+阿贝尔也英年早逝，1829 年死于肺结核，年仅二十六岁。
+
+344
+00:46:40,574 --> 00:46:47,550
+Between them, two young men changed what algebra is about: not formulas, but symmetry.
+这两位年轻人一起改变了代数的主题：不再是公式，而是对称。
+
+345
+00:46:47,780 --> 00:46:52,114
+Five roots, and a symmetry that cannot be broken.
+五个根，和一种无法被拆解的对称。
+
+346
+00:46:57,944 --> 00:47:01,340
+This video was created by Uio and Claude.
+本视频由 Uio 与 Claude 创作。
+
+347
+00:47:01,470 --> 00:47:04,744
+If you enjoyed it, please consider subscribing.
+如果你喜欢这个视频，欢迎订阅。

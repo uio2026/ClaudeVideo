@@ -1,0 +1,1387 @@
+1
+00:00:01,280 --> 00:00:07,679
+Four thousand years ago, scribes in Babylon could already solve quadratic equations.
+
+2
+00:00:07,909 --> 00:00:14,987
+In sixteenth-century Italy, a contest of secrets produced formulas for the cubic and the quartic.
+
+3
+00:00:15,217 --> 00:00:21,922
+Scipione del Ferro found the cubic first and kept it secret. Tartaglia found it again,
+
+4
+00:00:21,922 --> 00:00:29,116
+and Cardano published it in 1545, together with his student Ferrari's solution of the quartic.
+
+5
+00:00:29,346 --> 00:00:35,344
+Then, for almost three hundred years, the greatest mathematicians searched for a formula for the quintic,
+
+6
+00:00:35,344 --> 00:00:39,535
+the equation of degree five, and every attempt failed.
+
+7
+00:00:39,765 --> 00:00:48,997
+In 1799, Paolo Ruffini claimed it was impossible. In 1824, Niels Henrik Abel proved it.
+
+8
+00:00:48,997 --> 00:00:55,525
+And in 1832, Évariste Galois, twenty years old, explained why.
+
+9
+00:00:55,755 --> 00:01:03,724
+Abel's proof was short and dense. Galois found the deeper reason: a symmetry hidden among the roots.
+
+10
+00:01:03,724 --> 00:01:06,312
+That is the path this film follows.
+
+11
+00:01:06,542 --> 00:01:10,149
+This film proves it, completely, step by step:
+
+12
+00:01:10,149 --> 00:01:15,359
+the general polynomial of degree five or more has no solution in radicals.
+
+13
+00:01:15,589 --> 00:01:19,563
+That means there is no formula that builds the roots out of the coefficients
+
+14
+00:01:19,563 --> 00:01:25,099
+using only addition, subtraction, multiplication, division, and roots.
+
+15
+00:01:25,329 --> 00:01:28,379
+It does not mean such equations can't be solved.
+
+16
+00:01:28,379 --> 00:01:38,671
+Every quintic has five roots, computers find them to any precision, and some quintics, like x⁵ = 2, have perfectly good formulas.
+
+17
+00:01:38,901 --> 00:01:44,166
+What fails is one formula that works for every equation of degree five.
+
+18
+00:01:44,166 --> 00:01:50,313
+To see why, we need two ideas, groups and fields, and then one beautiful bridge between them.
+
+19
+00:01:54,143 --> 00:02:08,368
+Start with what works. For ax² + bx + c = 0, the roots are (−b ± √(b² − 4ac)) / 2a.
+
+20
+00:02:08,598 --> 00:02:19,250
+Check it on x² − 5x + 6: the formula gives 2 and 3, and indeed 2 × 3 = 6 and 2 + 3 = 5.
+
+21
+00:02:19,480 --> 00:02:34,907
+Where does it come from? Complete the square: x² + (b/a)x = −c/a becomes (x + b/2a)² = (b² − 4ac) / 4a².
+
+22
+00:02:34,907 --> 00:02:39,588
+Take the square root of both sides, and subtract b/2a.
+
+23
+00:02:39,818 --> 00:02:49,151
+Notice the plus or minus. A square root has two values, and the formula produces both roots at once by taking both.
+
+24
+00:02:49,381 --> 00:02:57,445
+The two roots also obey simple relations: their sum is −b/a and their product is c/a.
+
+25
+00:02:57,445 --> 00:03:04,517
+Relations like these, between the roots and the coefficients, hold in every degree, and they will matter later.
+
+26
+00:03:04,747 --> 00:03:13,985
+For the cubic, first shift x to remove the x² term. That leaves x³ + px + q = 0.
+
+27
+00:03:14,215 --> 00:03:15,254
+Cardano's formula:
+
+28
+00:03:15,254 --> 00:03:23,610
+x is the cube root of −q/2 + √(q²/4 + p³/27),
+
+29
+00:03:23,610 --> 00:03:29,350
+plus the cube root of −q/2 − √(q²/4 + p³/27).
+
+30
+00:03:29,580 --> 00:03:46,645
+Try it on x³ − 6x − 9. The square root is 3.5, so x is ∛8 + ∛1 = 2 + 1 = 3. And 27 − 18 − 9 = 0.
+
+31
+00:03:46,875 --> 00:03:57,262
+Where does Cardano's formula come from? Write x = u + v. Then x³ = u³ + v³ + 3uv(u + v),
+
+32
+00:03:57,262 --> 00:04:09,048
+so if 3uv = −p, the equation becomes u³ + v³ = −q, while u³v³ = −p³/27.
+
+33
+00:04:09,278 --> 00:04:19,257
+So u³ and v³ are the two roots of a quadratic, t² + qt − p³/27 = 0.
+
+34
+00:04:19,257 --> 00:04:29,767
+In our example that is t² − 9t + 8 = 0, with roots 8 and 1: the cube roots 2 and 1 we just added.
+
+35
+00:04:29,997 --> 00:04:35,308
+This time the roots are nested: a square root sits inside a cube root.
+
+36
+00:04:35,538 --> 00:04:42,759
+Notice the pattern: a hard equation is reduced to an easier one, whose roots are then used to build the answer.
+
+37
+00:04:42,759 --> 00:04:49,519
+Galois theory explains exactly why this works up to degree four, and why it must fail at five.
+
+38
+00:04:49,749 --> 00:04:56,494
+For the quartic, Ferrari reduced the problem to a cubic, called the resolvent, and then to two quadratics.
+
+39
+00:04:56,494 --> 00:05:01,487
+His formula has square roots inside cube roots inside square roots.
+
+40
+00:05:01,717 --> 00:05:12,165
+For example, x⁴ − 10x² + 1 has the four roots ±√2 ± √3.
+
+41
+00:05:12,395 --> 00:05:16,844
+All three formulas are built the same way: start from the coefficients,
+
+42
+00:05:16,844 --> 00:05:25,886
+and use only plus, minus, times, divide, and taking roots. Such an expression is called an expression in radicals.
+
+43
+00:05:26,116 --> 00:05:34,342
+Here is the precise version. Let K be the field of everything we can build from the coefficients with the four operations.
+
+44
+00:05:34,342 --> 00:05:40,898
+Adjoin one root of something already in K, then a root of something already built, and so on.
+
+45
+00:05:41,128 --> 00:05:48,512
+This gives a tower of fields, K₀ ⊂ K₁ ⊂ … ⊂ Kᵣ,
+
+46
+00:05:48,512 --> 00:05:56,073
+where each step adds one element α with αⁿ in the step below.
+
+47
+00:05:56,303 --> 00:06:02,383
+An equation is solvable by radicals if all its roots lie at the top of such a tower.
+
+48
+00:06:02,383 --> 00:06:08,884
+We will show that for the general equation of degree five, no tower ever reaches the roots.
+
+49
+00:06:11,714 --> 00:06:17,603
+The first idea is symmetry. Take five dots, labelled one to five.
+
+50
+00:06:17,603 --> 00:06:23,873
+A permutation shuffles them: each dot goes to a dot, and no two go to the same place.
+
+51
+00:06:24,103 --> 00:06:36,059
+We write shuffles as cycles. (1 2 3) means: 1 goes to 2, 2 goes to 3, and 3 goes back to 1. Everything else stays put.
+
+52
+00:06:36,289 --> 00:06:45,385
+A cycle can be shorter or longer: (1 2) just swaps two dots, and (1 2 3 4 5) moves every dot one place along.
+
+53
+00:06:45,385 --> 00:06:49,862
+Every permutation splits into cycles that share no dots.
+
+54
+00:06:50,092 --> 00:06:57,843
+Doing one shuffle after another is again a shuffle. We write gh for: first do h, then g.
+
+55
+00:06:57,843 --> 00:07:03,474
+We compose from right to left, like functions. This convention will matter later.
+
+56
+00:07:03,704 --> 00:07:11,195
+For example, (2 3)(1 2) means: first swap 1 and 2, then swap 2 and 3.
+
+57
+00:07:11,195 --> 00:07:20,033
+1 goes to 2 and on to 3, 3 goes to 2, and 2 goes to 1: together, the single cycle (1 3 2).
+
+58
+00:07:20,263 --> 00:07:29,787
+The shuffles of n things form the symmetric group, Sₙ. It has n! elements: 120 for five things.
+
+59
+00:07:30,017 --> 00:07:40,261
+Why n!? The first dot has n places to go, the second has n − 1 left, then n − 2, and so on, down to 1.
+
+60
+00:07:40,491 --> 00:07:46,394
+In general, a group is a set with a way of combining two elements that is associative,
+
+61
+00:07:46,394 --> 00:07:52,093
+has an identity that does nothing, and gives every element an inverse that undoes it.
+
+62
+00:07:52,323 --> 00:07:57,670
+A group is abelian, or commutative, if gh always equals hg.
+
+63
+00:07:57,670 --> 00:08:05,733
+Shuffles usually don't commute: swapping 1 and 2, then 2 and 3, differs from doing it the other way round.
+
+64
+00:08:05,963 --> 00:08:14,448
+To measure how far two elements are from commuting, use their commutator, [g, h] = ghg⁻¹h⁻¹.
+
+65
+00:08:14,448 --> 00:08:18,992
+It is the identity exactly when g and h commute.
+
+66
+00:08:19,222 --> 00:08:30,356
+For example, with g = (1 2) and h = (2 3), the commutator (1 2)(2 3)(1 2)(2 3) works out to (1 3 2), not the identity.
+
+67
+00:08:30,356 --> 00:08:37,605
+Commutators of overlapping swaps are 3-cycles. 3-cycles will return at the very end.
+
+68
+00:08:37,835 --> 00:08:42,026
+A subgroup is part of a group that is a group by itself.
+
+69
+00:08:42,026 --> 00:08:50,212
+The even permutations, made from an even number of swaps, form the alternating group Aₙ, with half the elements.
+
+70
+00:08:50,442 --> 00:08:56,685
+Aₙ is a subgroup because parity adds up: even followed by even is even.
+
+71
+00:08:56,685 --> 00:09:03,879
+In S₃, A₃ is the identity and the two rotations, (1 2 3) and (1 3 2).
+
+72
+00:09:04,109 --> 00:09:13,015
+A map between groups that respects the combination, f(gh) = f(g)f(h), is a homomorphism.
+
+73
+00:09:13,015 --> 00:09:16,690
+The elements it sends to the identity form its kernel.
+
+74
+00:09:16,920 --> 00:09:24,915
+A subgroup N is normal if conjugating keeps it inside: gNg⁻¹ = N for every g.
+
+75
+00:09:24,915 --> 00:09:28,563
+The kernel of any homomorphism is normal.
+
+76
+00:09:28,793 --> 00:09:36,245
+In S₃, the rotations A₃ form a normal subgroup. A single swap does not:
+
+77
+00:09:36,245 --> 00:09:44,023
+conjugating (1 2) by (1 3) gives (2 3), which is outside the subgroup {1, (1 2)}.
+
+78
+00:09:44,253 --> 00:09:52,493
+When N is normal, its cosets gN can be multiplied: gN · hN = ghN.
+
+79
+00:09:52,493 --> 00:09:56,603
+They form a new group, the quotient G/N.
+
+80
+00:09:56,833 --> 00:10:02,926
+For S₃ and A₃ there are just two cosets: the rotations and the swaps.
+
+81
+00:10:02,926 --> 00:10:13,245
+Rotation times rotation is a rotation, swap times swap is a rotation, and swap times rotation is a swap: a quotient with two elements.
+
+82
+00:10:13,475 --> 00:10:20,085
+The cosets of a subgroup H never overlap, and each has exactly as many elements as H,
+
+83
+00:10:20,085 --> 00:10:30,934
+so ∣H∣ divides ∣G∣. That is Lagrange's theorem, and it is why G/N has ∣G∣ / ∣N∣ elements.
+
+84
+00:10:31,164 --> 00:10:34,187
+Here is a fact we will use again and again:
+
+85
+00:10:34,187 --> 00:10:41,367
+the quotient G/N is abelian exactly when N contains every commutator of G.
+
+86
+00:10:41,597 --> 00:10:52,759
+Proof: gN and hN commute exactly when ghN = hgN, that is, when ghg⁻¹h⁻¹ lies in N.
+
+87
+00:10:52,759 --> 00:10:58,091
+So all of them commute exactly when every commutator lies in N.
+
+88
+00:11:00,921 --> 00:11:06,987
+The second idea is a field: a system of numbers where you can add, subtract, multiply,
+
+89
+00:11:06,987 --> 00:11:12,238
+and divide by anything except zero, with the usual rules of arithmetic.
+
+90
+00:11:12,468 --> 00:11:18,412
+The rationals ℚ form a field, and so do the real and complex numbers.
+
+91
+00:11:18,412 --> 00:11:23,256
+The integers do not: one divided by two is not an integer.
+
+92
+00:11:23,486 --> 00:11:29,552
+In ℂ, every polynomial factors completely into linear factors.
+
+93
+00:11:29,552 --> 00:11:36,393
+So all the roots in this film live in one place, and the question is only which fields they belong to.
+
+94
+00:11:36,623 --> 00:11:45,895
+Fields can be built by adjoining. ℚ(√2) is every number a + b√2 with a and b rational.
+
+95
+00:11:45,895 --> 00:11:51,445
+To divide, multiply top and bottom by a − b√2.
+
+96
+00:11:51,675 --> 00:12:03,767
+For instance, 1 / (1 + √2) = (1 − √2) / (1 − 2) = √2 − 1, again of the form a + b√2.
+
+97
+00:12:03,997 --> 00:12:09,479
+If K sits inside a bigger field L, we call L an extension of K.
+
+98
+00:12:09,479 --> 00:12:16,537
+Then L is a vector space over K: we can add its elements and multiply them by elements of K.
+
+99
+00:12:16,767 --> 00:12:22,861
+The degree [L : K] is the dimension of that vector space, the size of a basis.
+
+100
+00:12:22,861 --> 00:12:29,104
+ℚ(√2) has basis 1, √2, so [ℚ(√2) : ℚ] = 2.
+
+101
+00:12:29,334 --> 00:12:35,454
+ℂ over ℝ also has degree 2, with basis 1 and i.
+
+102
+00:12:35,454 --> 00:12:42,539
+But ℝ over ℚ has infinite degree: no finite list of real numbers spans all of them.
+
+103
+00:12:42,769 --> 00:12:54,358
+The tower law: if K ⊂ L ⊂ M, then [M : K] = [M : L][L : K].
+
+104
+00:12:54,588 --> 00:13:02,856
+Proof. Take a basis of L over K, the αᵢ, and a basis of M over L, the βⱼ.
+
+105
+00:13:02,856 --> 00:13:09,207
+We claim the products αᵢβⱼ form a basis of M over K.
+
+106
+00:13:09,437 --> 00:13:14,702
+They span: any element of M is a sum of β's with coefficients in L,
+
+107
+00:13:14,702 --> 00:13:20,605
+and each coefficient is a sum of α's with coefficients in K. Multiply out.
+
+108
+00:13:20,835 --> 00:13:26,643
+They are independent: if a combination of the products is zero, group it by the β's.
+
+109
+00:13:26,643 --> 00:13:36,011
+The β's are independent over L, so each group is zero; the α's are independent over K, so every coefficient is zero.
+
+110
+00:13:36,241 --> 00:13:49,196
+Example: ℚ ⊂ ℚ(√2) ⊂ ℚ(√2, √3). Each step has degree 2, since squaring a + b√2 = √3 leads to a contradiction,
+
+111
+00:13:49,196 --> 00:13:56,988
+so [ℚ(√2, √3) : ℚ] = 2 × 2 = 4, with basis 1, √2, √3, √6.
+
+112
+00:13:57,218 --> 00:14:04,018
+A number α is algebraic over K if it is a root of some polynomial with coefficients in K.
+
+113
+00:14:04,018 --> 00:14:10,220
+Its minimal polynomial is the monic one of smallest degree. It is irreducible.
+
+114
+00:14:10,450 --> 00:14:19,125
+It divides every polynomial f with α as a root. Divide with remainder: f = qm + r.
+
+115
+00:14:19,125 --> 00:14:25,150
+Then r(α) = 0, but r has smaller degree than m, so r must be zero.
+
+116
+00:14:25,380 --> 00:14:33,498
+The key computation: if α's minimal polynomial has degree d, then [K(α) : K] = d,
+
+117
+00:14:33,498 --> 00:14:40,013
+with basis 1, α, α², …, α^(d−1).
+
+118
+00:14:40,243 --> 00:14:45,915
+They span, because higher powers of α can be reduced using the minimal polynomial.
+
+119
+00:14:45,915 --> 00:14:53,680
+They are independent, because a relation among them would be a polynomial of degree less than d with α as a root.
+
+120
+00:14:53,910 --> 00:15:02,883
+And these polynomial expressions in α already form a field: if g(α) ≠ 0, then g and m share no factor,
+
+121
+00:15:02,883 --> 00:15:11,341
+so ag + bm = 1 for some polynomials a and b, and a(α) is the inverse of g(α).
+
+122
+00:15:11,571 --> 00:15:19,037
+Example: √2 + √3 has minimal polynomial x⁴ − 10x² + 1,
+
+123
+00:15:19,037 --> 00:15:26,394
+so ℚ(√2 + √3) has degree 4, and in fact it equals ℚ(√2, √3).
+
+124
+00:15:29,224 --> 00:15:36,472
+A polynomial f over K splits in a field L if it factors there completely into linear factors.
+
+125
+00:15:36,472 --> 00:15:42,212
+The splitting field of f is the field generated over K by all of its roots.
+
+126
+00:15:42,442 --> 00:15:56,035
+For example, x³ − 2 has one real root, ∛2, and two complex roots, ∛2·ω and ∛2·ω², where ω is a cube root of one.
+
+127
+00:15:56,035 --> 00:16:01,083
+Its splitting field is ℚ(∛2, ω).
+
+128
+00:16:01,313 --> 00:16:09,030
+First lemma: over fields containing the rationals, an irreducible polynomial never has a repeated root.
+
+129
+00:16:09,260 --> 00:16:14,864
+Proof: a repeated root of f is also a root of its derivative, f′.
+
+130
+00:16:14,864 --> 00:16:27,262
+Since f is irreducible, it is the minimal polynomial of that root, so it would divide f′. But f′ is not zero and has smaller degree. Impossible.
+
+131
+00:16:27,492 --> 00:16:36,159
+Why care about isomorphisms? Because they are exactly the ways of relabelling a field without changing any of its arithmetic.
+
+132
+00:16:36,389 --> 00:16:40,744
+Second, the extension lemma, the engine of the whole theory.
+
+133
+00:16:40,744 --> 00:16:52,802
+Let φ be an isomorphism from K to a field K′, let L split f over K, and let L′ split the matching polynomial over K′.
+
+134
+00:16:53,032 --> 00:17:02,175
+Then φ extends to an isomorphism from L to L′, in exactly [L : K] different ways.
+
+135
+00:17:02,405 --> 00:17:11,488
+Proof, by induction on the degree. If it is one, L is K and φ itself is the only extension.
+
+136
+00:17:11,488 --> 00:17:19,728
+Otherwise pick an irreducible factor g of f, of degree d at least two, and a root α of g in L.
+
+137
+00:17:19,958 --> 00:17:24,937
+Any extension must send α to a root of the matching factor g′,
+
+138
+00:17:24,937 --> 00:17:29,998
+and g′ has exactly d different roots in L′, by our first lemma.
+
+139
+00:17:30,228 --> 00:17:39,215
+For each such root β, exactly one isomorphism from K(α) to K′(β) extends φ and sends α to β:
+
+140
+00:17:39,215 --> 00:17:50,499
+both fields have bases 1, α, …, α^(d−1) and 1, β, …, β^(d−1), with the same rules of multiplication.
+
+141
+00:17:50,729 --> 00:18:04,730
+Now L is a splitting field over K(α), of smaller degree, [L : K] / d. By induction, each of the d choices extends in that many ways.
+
+142
+00:18:04,730 --> 00:18:09,845
+In total, d × [L : K] / d = [L : K].
+
+143
+00:18:10,075 --> 00:18:20,258
+A small example: K = ℚ and L = ℚ(√2), of degree 2. The identity on ℚ extends in exactly two ways:
+
+144
+00:18:20,258 --> 00:18:25,102
+√2 ↦ √2, and √2 ↦ −√2.
+
+145
+00:18:25,332 --> 00:18:31,731
+Taking φ to be the identity shows that a splitting field is unique, up to isomorphism.
+
+146
+00:18:34,561 --> 00:18:42,216
+Now the central object. An automorphism of a field L is an isomorphism from L to itself.
+
+147
+00:18:42,216 --> 00:18:50,076
+The automorphisms of L that fix every element of K form a group: the Galois group, Gal(L/K).
+
+148
+00:18:50,306 --> 00:18:58,648
+It is a group: composing two automorphisms that fix K gives another one, and the inverse of one fixes K too.
+
+149
+00:18:58,878 --> 00:19:11,765
+The smallest example: ℂ over ℝ. An automorphism fixing ℝ must send i to a square root of −1, so to i or −i.
+
+150
+00:19:11,765 --> 00:19:21,160
+That gives two: the identity and complex conjugation. Gal(ℂ/ℝ) has two elements.
+
+151
+00:19:21,390 --> 00:19:25,826
+Here is why it matters: these automorphisms shuffle the roots.
+
+152
+00:19:25,826 --> 00:19:35,438
+If α is a root of a polynomial f with coefficients in K, then for every σ in the group, σ(α) is a root too.
+
+153
+00:19:35,668 --> 00:19:41,571
+Proof: σ respects addition and multiplication and fixes the coefficients,
+
+154
+00:19:41,571 --> 00:19:48,765
+so f(σ(α)) = σ(f(α)) = σ(0) = 0.
+
+155
+00:19:48,995 --> 00:19:55,061
+And σ is determined by what it does to the roots, because the roots generate L.
+
+156
+00:19:55,061 --> 00:20:02,772
+So if f has n roots, the Galois group is a group of shuffles of those roots: a subgroup of Sₙ.
+
+157
+00:20:03,002 --> 00:20:14,706
+Example one: ℚ(√2, √3). Any automorphism sends √2 to ±√2 and √3 to ±√3.
+
+158
+00:20:14,706 --> 00:20:24,061
+All four possibilities really are automorphisms: a group of four elements, each of which, done twice, is the identity.
+
+159
+00:20:24,291 --> 00:20:32,680
+Name them: σ changes the sign of √2, τ changes the sign of √3, and στ changes both.
+
+160
+00:20:32,680 --> 00:20:39,005
+σ and τ each send √6 to −√6, while στ fixes it.
+
+161
+00:20:39,235 --> 00:20:45,233
+Example two: the splitting field of x³ − 2 has degree 6 over ℚ:
+
+162
+00:20:45,233 --> 00:20:54,805
+∛2 has degree 3, and ω adds degree 2, because ℚ(∛2) is real and ω is not.
+
+163
+00:20:55,035 --> 00:21:02,270
+Its Galois group shuffles the three roots, and, as we are about to see, it has exactly six elements.
+
+164
+00:21:02,270 --> 00:21:08,200
+So it is all of S₃: every shuffle of the three roots is a symmetry.
+
+165
+00:21:08,430 --> 00:21:15,393
+For instance, complex conjugation fixes ∛2 and swaps the other two roots.
+
+166
+00:21:15,393 --> 00:21:25,549
+And the automorphism sending ∛2 to ∛2·ω while fixing ω cycles all three roots.
+
+167
+00:21:25,779 --> 00:21:42,470
+Label the roots 1 = ∛2, 2 = ∛2·ω, 3 = ∛2·ω². Conjugation is the swap (2 3), and the second automorphism is the cycle (1 2 3).
+
+168
+00:21:42,470 --> 00:21:46,091
+Together they generate all six permutations.
+
+169
+00:21:46,321 --> 00:21:55,125
+The theorem behind that: for a splitting field L over K, the Galois group has exactly [L : K] elements.
+
+170
+00:21:55,355 --> 00:22:04,491
+Proof: an automorphism of L fixing K is exactly an isomorphism from L to L extending the identity on K.
+
+171
+00:22:04,491 --> 00:22:10,639
+By the extension lemma, there are exactly [L : K] of them.
+
+172
+00:22:10,869 --> 00:22:22,934
+Check it on the examples: ℚ(√2, √3) has degree 4 and four automorphisms; ℚ(∛2, ω) has degree 6 and six.
+
+173
+00:22:23,164 --> 00:22:30,473
+So symmetries can be counted by degrees. This is the first half of the bridge between groups and fields.
+
+174
+00:22:33,303 --> 00:22:40,483
+Now go the other way, from a group to a field. Let G be a finite group of automorphisms of L.
+
+175
+00:22:40,483 --> 00:22:48,479
+The fixed field L^G is everything in L that every element of G leaves alone. It is a field.
+
+176
+00:22:48,709 --> 00:23:01,724
+It really is a field: if σ fixes x and y, it also fixes x + y, x − y, xy and x/y, because σ respects the arithmetic.
+
+177
+00:23:01,954 --> 00:23:08,258
+Artin's theorem: [L : L^G] = ∣G∣. The degree of L over the fixed field is the number of elements of G.
+
+178
+00:23:08,488 --> 00:23:24,398
+Example: L = ℂ and G = {identity, complex conjugation}. The fixed field is ℝ, and indeed [ℂ : ℝ] = 2 = ∣G∣.
+
+179
+00:23:24,628 --> 00:23:33,887
+Another: L = ℚ(√2, √3) and G = {identity, σ}, where σ changes the sign of √2.
+
+180
+00:23:33,887 --> 00:23:40,184
+The fixed field is ℚ(√3), and [ℚ(√2, √3) : ℚ(√3)] = 2 = ∣G∣.
+
+181
+00:23:40,414 --> 00:23:49,931
+First, the degree is at most ∣G∣. Say G has n elements, and take any n + 1 elements x₁, …, xₙ₊₁ of L.
+
+182
+00:23:49,931 --> 00:23:53,185
+We show they are dependent over the fixed field.
+
+183
+00:23:53,415 --> 00:24:00,827
+Write one equation for each σ in G: Σⱼ σ(xⱼ) cⱼ = 0.
+
+184
+00:24:00,827 --> 00:24:07,137
+That is n equations in n + 1 unknowns, so there is a nonzero solution in L.
+
+185
+00:24:07,367 --> 00:24:16,878
+Choose a nonzero solution with as few nonzero entries as possible, and scale it so that one entry, c₁, equals 1.
+
+186
+00:24:17,108 --> 00:24:24,437
+Apply any τ in G to all the equations. As σ runs through G, so does τσ,
+
+187
+00:24:24,437 --> 00:24:30,585
+so the τ(cⱼ) are again a solution, with the same zero pattern and still a 1 in the first place.
+
+188
+00:24:30,815 --> 00:24:39,871
+Subtract the two solutions: the first entry cancels, so the difference has fewer nonzero entries, and by minimality it is zero.
+
+189
+00:24:39,871 --> 00:24:45,828
+So every τ fixes every cⱼ: the c's lie in the fixed field.
+
+190
+00:24:46,058 --> 00:24:55,480
+Now take the equation for the identity: Σ xⱼ cⱼ = 0, with the c's in the fixed field and not all zero.
+
+191
+00:24:55,480 --> 00:25:01,234
+So any n + 1 elements are dependent, and the degree is at most n.
+
+192
+00:25:01,464 --> 00:25:11,076
+Second, the degree is at least n. This rests on Dedekind's lemma: distinct automorphisms are linearly independent over L.
+
+193
+00:25:11,076 --> 00:25:21,626
+No combination a₁σ₁ + … + aₖσₖ with coefficients not all zero sends every element to zero.
+
+194
+00:25:21,856 --> 00:25:27,977
+Proof of the lemma: take a shortest such combination. All its coefficients are nonzero,
+
+195
+00:25:27,977 --> 00:25:34,587
+and since σ₁ and σ₂ differ, some y has σ₁(y) ≠ σ₂(y).
+
+196
+00:25:34,817 --> 00:25:42,676
+Evaluate the combination at yx, and subtract σ₁(y) times the combination at x.
+
+197
+00:25:42,676 --> 00:25:51,460
+The first term cancels and the second does not: a shorter combination that still vanishes everywhere. A contradiction.
+
+198
+00:25:51,690 --> 00:25:59,455
+Now suppose the degree were r < n, with a basis y₁, …, yᵣ over the fixed field.
+
+199
+00:25:59,455 --> 00:26:10,073
+The r equations Σ_σ a_σ σ(yᵢ) = 0 have n unknowns, so they have a nonzero solution.
+
+200
+00:26:10,303 --> 00:26:16,627
+Every element of L is a combination of the y's with coefficients that every σ leaves alone,
+
+201
+00:26:16,627 --> 00:26:25,832
+so this combination of automorphisms vanishes everywhere, contradicting Dedekind. So [L : L^G] = ∣G∣.
+
+202
+00:26:26,062 --> 00:26:32,366
+So the size of a group can be read off as a degree. That is the second half of the bridge.
+
+203
+00:26:35,196 --> 00:26:42,430
+Now the bridge. Let L be the splitting field of a polynomial over K, and G = Gal(L/K).
+
+204
+00:26:42,430 --> 00:26:49,665
+The fundamental theorem says that the subgroups of G and the fields between K and L match up perfectly.
+
+205
+00:26:49,895 --> 00:27:01,117
+A subgroup H goes to its fixed field, L^H. A field E in between goes to the automorphisms that fix it, Gal(L/E).
+
+206
+00:27:01,347 --> 00:27:10,192
+These two maps are inverse to each other, they reverse inclusion, and [L : L^H] = ∣H∣.
+
+207
+00:27:10,422 --> 00:27:17,955
+In a picture: draw the subgroups of G as a lattice, with G at the top and the identity at the bottom.
+
+208
+00:27:17,955 --> 00:27:27,147
+Draw the fields between K and L the same way. The correspondence lays one picture, upside down, onto the other.
+
+209
+00:27:27,377 --> 00:27:34,978
+Proof. Start with a field E in between. L is still the splitting field of the same polynomial over E,
+
+210
+00:27:34,978 --> 00:27:41,398
+so Gal(L/E) has exactly [L : E] elements.
+
+211
+00:27:41,628 --> 00:27:51,077
+Its fixed field contains E, and by Artin, L has degree ∣Gal(L/E)∣ = [L : E] over it.
+
+212
+00:27:51,077 --> 00:27:57,143
+A field containing E, with the same degree below L, must be E itself.
+
+213
+00:27:57,373 --> 00:28:05,668
+Now start with a subgroup H, with fixed field F. Then Gal(L/F) contains H.
+
+214
+00:28:05,668 --> 00:28:15,783
+By Artin, [L : F] = ∣H∣, and by our counting theorem, Gal(L/F) also has [L : F] elements.
+
+215
+00:28:16,013 --> 00:28:22,731
+Two groups of the same size, one inside the other, are equal. So the maps are inverse to each other.
+
+216
+00:28:22,731 --> 00:28:26,855
+And bigger groups fix less, so inclusions reverse.
+
+217
+00:28:27,085 --> 00:28:36,649
+One consequence: there are only finitely many fields between K and L, because a finite group has only finitely many subgroups.
+
+218
+00:28:36,879 --> 00:28:45,187
+The second part: E/K is itself a splitting field exactly when Gal(L/E) is a normal subgroup of G,
+
+219
+00:28:45,187 --> 00:28:51,362
+and then Gal(E/K) ≅ G / Gal(L/E).
+
+220
+00:28:51,592 --> 00:29:02,346
+If E is a splitting field over K, every σ in G sends E to itself, because it sends roots of E's polynomial to roots of that polynomial.
+
+221
+00:29:02,346 --> 00:29:09,105
+So restricting σ to E gives a homomorphism from G to Gal(E/K).
+
+222
+00:29:09,335 --> 00:29:17,236
+Its kernel is the automorphisms that fix E, namely Gal(L/E), so that subgroup is normal.
+
+223
+00:29:17,236 --> 00:29:27,826
+And it is onto, because by the extension lemma every automorphism of E extends to L. So Gal(E/K) is the quotient.
+
+224
+00:29:28,056 --> 00:29:40,400
+Conversely, if H = Gal(L/E) is normal, each σ sends E to the fixed field of σHσ⁻¹, which is H's fixed field, E.
+
+225
+00:29:40,400 --> 00:29:53,531
+Then, for α in E, the product of x − σ(α) over all σ has coefficients fixed by G, so in K, and all its roots in E. So E is a splitting field.
+
+226
+00:29:53,761 --> 00:30:01,023
+This is exactly what radicals will need. A tower of fields, each a splitting field over the one below,
+
+227
+00:30:01,023 --> 00:30:08,380
+becomes a chain of subgroups, each normal in the one before, whose quotients are the Galois groups of the steps.
+
+228
+00:30:08,610 --> 00:30:19,255
+See it on x³ − 2. S₃ has six subgroups, and there are six fields between ℚ and ℚ(∛2, ω), matched one to one, upside down.
+
+229
+00:30:19,255 --> 00:30:31,395
+The normal subgroup A₃ matches ℚ(ω), a splitting field; the three subgroups of order 2 match ℚ(∛2), ℚ(∛2·ω) and ℚ(∛2·ω²), which are not.
+
+230
+00:30:31,625 --> 00:30:44,648
+Check the numbers: ℚ(ω) has degree 2 over ℚ, its subgroup A₃ has 3 elements, and [L : ℚ(ω)] = 3 = ∣A₃∣.
+
+231
+00:30:44,648 --> 00:30:53,377
+Each field like ℚ(∛2) has degree 3, its subgroup has 2 elements, and [L : ℚ(∛2)] = 2.
+
+232
+00:30:53,607 --> 00:31:04,000
+And Gal(ℚ(ω)/ℚ), the identity and complex conjugation, is exactly S₃/A₃, a group of two elements.
+
+233
+00:31:04,230 --> 00:31:16,614
+Why is ℚ(∛2) not a splitting field? It contains the real root ∛2, but not the two complex roots of x³ − 2.
+
+234
+00:31:16,614 --> 00:31:25,819
+Matching that, its subgroup, generated by the swap (2 3), is not normal: conjugating by (1 2 3) turns it into (1 3).
+
+235
+00:31:29,049 --> 00:31:35,258
+Now we can connect radicals to groups. Two lemmas first, about adjoining roots.
+
+236
+00:31:35,488 --> 00:31:48,511
+Lemma one: roots of unity. Let ζ be a primitive n-th root of unity: ζⁿ = 1, and its powers give all n of the n-th roots of unity.
+
+237
+00:31:48,511 --> 00:31:54,319
+K(ζ) is the splitting field of xⁿ − 1 over K.
+
+238
+00:31:54,549 --> 00:32:01,063
+Every automorphism sends ζ to another primitive root, some power ζᵏ.
+
+239
+00:32:01,063 --> 00:32:12,456
+Two of them, ζ ↦ ζᵏ and ζ ↦ ζˡ, combine to ζ ↦ ζᵏˡ in either order. So Gal(K(ζ)/K) is abelian.
+
+240
+00:32:12,686 --> 00:32:22,889
+For example, for the cube roots of unity, the only nontrivial automorphism sends ω to ω², which is complex conjugation.
+
+241
+00:32:23,119 --> 00:32:34,103
+Lemma two: adjoining an n-th root when K already contains the n-th roots of unity. Let a be in K, and αⁿ = a.
+
+242
+00:32:34,103 --> 00:32:43,662
+The other roots of xⁿ − a are α times powers of ζ, all in K(α), so K(α) is a splitting field.
+
+243
+00:32:43,892 --> 00:32:53,219
+Each automorphism σ sends α to α times a root of unity ζ_σ, which σ itself leaves alone.
+
+244
+00:32:53,219 --> 00:33:06,527
+So στ(α) = α ζ_σ ζ_τ: composing automorphisms multiplies roots of unity. The group is cyclic, and in particular abelian.
+
+245
+00:33:06,757 --> 00:33:13,788
+A new definition. A group G is solvable if there is a chain of subgroups from G down to the identity,
+
+246
+00:33:13,788 --> 00:33:21,253
+each normal in the one before it, with every quotient abelian. It can be taken apart into commutative layers.
+
+247
+00:33:21,483 --> 00:33:26,354
+Lemma three: a subgroup H of a solvable group is solvable.
+
+248
+00:33:26,354 --> 00:33:36,279
+Intersect the chain with H: each piece is normal in the one before, and each quotient sits inside an abelian quotient, so it is abelian.
+
+249
+00:33:36,509 --> 00:33:41,013
+Lemma four: a quotient of a solvable group is solvable.
+
+250
+00:33:41,013 --> 00:33:50,082
+Push the chain through the quotient map: images of normal subgroups are normal in the images, and quotients of abelian groups are abelian.
+
+251
+00:33:50,312 --> 00:33:57,988
+Now the theorem: if a polynomial f over K is solvable by radicals, then its Galois group is solvable.
+
+252
+00:33:58,218 --> 00:34:05,167
+Proof. The roots lie at the top of a radical tower. First, make the tower convenient.
+
+253
+00:34:05,167 --> 00:34:14,413
+Let N be the product of all the exponents used, and adjoin a primitive N-th root of unity ζ at the very bottom.
+
+254
+00:34:14,643 --> 00:34:23,494
+Then, at every step, adjoin not just the chosen root but all its conjugates, the other roots of its minimal polynomial over K.
+
+255
+00:34:23,494 --> 00:34:35,416
+Each conjugate is a root of a conjugate of an element below it, so this is still a radical tower, and its top M is a splitting field over K, containing f's splitting field L.
+
+256
+00:34:35,646 --> 00:34:41,781
+Now read the chain of groups off the fundamental theorem, applied to M over each step.
+
+257
+00:34:41,781 --> 00:34:55,469
+The first step, adding ζ, has an abelian group, by lemma one. Every later step adds a root of an element below, with the roots of unity already present, so its group is abelian, by lemma two.
+
+258
+00:34:55,699 --> 00:35:05,162
+Each step is a splitting field, so the matching subgroups of Gal(M/K) form a chain, each normal in the one before,
+
+259
+00:35:05,162 --> 00:35:14,027
+with quotients equal to the Galois groups of the steps: all abelian. So Gal(M/K) is solvable.
+
+260
+00:35:14,257 --> 00:35:25,962
+Finally, L is a splitting field inside M, so Gal(L/K) is a quotient of Gal(M/K), by the fundamental theorem again.
+
+261
+00:35:25,962 --> 00:35:31,458
+And a quotient of a solvable group is solvable. That proves the theorem.
+
+262
+00:35:31,688 --> 00:35:44,153
+See the theorem at work on x³ − 2. Its tower is ℚ ⊂ ℚ(ω) ⊂ ℚ(ω, ∛2): first a root of unity, then a cube root.
+
+263
+00:35:44,153 --> 00:35:53,290
+The matching chain of groups is S₃ ⊃ A₃ ⊃ 1, with quotients of sizes two and three, both abelian.
+
+264
+00:35:56,520 --> 00:36:02,695
+What exactly is the general polynomial? Its coefficients are not numbers but free symbols,
+
+265
+00:36:02,695 --> 00:36:07,321
+so that a formula for it would be a formula for every equation at once.
+
+266
+00:36:07,551 --> 00:36:15,506
+For example, the general quadratic is x² + ax + b with a and b symbols.
+
+267
+00:36:15,506 --> 00:36:28,298
+The quadratic formula, −a/2 ± √(a²/4 − b), is an expression in radicals over the field ℚ(a, b).
+
+268
+00:36:28,528 --> 00:36:36,483
+Here is the cleanest way to build it. Take n independent variables x₁, …, xₙ, and make them the roots:
+
+269
+00:36:36,483 --> 00:36:44,818
+multiply (x − x₁)(x − x₂)…(x − xₙ).
+
+270
+00:36:45,048 --> 00:36:51,318
+Multiplying out, the coefficients are, up to sign, the elementary symmetric polynomials:
+
+271
+00:36:51,318 --> 00:37:00,183
+s₁ is the sum of the x's, s₂ the sum of all products of two, and so on, up to sₙ, the product of all of them.
+
+272
+00:37:00,413 --> 00:37:12,431
+For two roots, (x − x₁)(x − x₂) = x² − (x₁ + x₂)x + x₁x₂.
+
+273
+00:37:12,431 --> 00:37:27,777
+For three, the coefficients are x₁ + x₂ + x₃, then x₁x₂ + x₁x₃ + x₂x₃, then x₁x₂x₃, with alternating signs.
+
+274
+00:37:28,007 --> 00:37:36,586
+Are these coefficients really as free as independent symbols? Yes: the sᵢ are algebraically independent.
+
+275
+00:37:36,586 --> 00:37:41,566
+No nonzero polynomial in s₁, …, sₙ equals zero.
+
+276
+00:37:41,796 --> 00:37:50,729
+That is not obvious. For example, s₁² − 2s₂ = x₁² + x₂² + … + xₙ², which is not zero.
+
+277
+00:37:50,729 --> 00:37:55,437
+The claim is that no combination whatsoever collapses to zero.
+
+278
+00:37:55,667 --> 00:38:04,817
+Proof. Order monomials like words in a dictionary: compare the power of x₁ first, then x₂, and so on.
+
+279
+00:38:04,817 --> 00:38:15,095
+The leading term of s₁ is x₁, of s₂ it is x₁x₂, and of sₖ it is x₁x₂…xₖ.
+
+280
+00:38:15,325 --> 00:38:22,084
+Leading terms multiply, so the leading monomial of s₁^a₁ s₂^a₂ … sₙ^aₙ
+
+281
+00:38:22,084 --> 00:38:31,045
+is x₁^(a₁+…+aₙ) x₂^(a₂+…+aₙ) … xₙ^aₙ.
+
+282
+00:38:31,275 --> 00:38:36,757
+Different exponents give different leading monomials; you can read the a's back from them.
+
+283
+00:38:36,757 --> 00:38:45,595
+So in any nonzero polynomial in the s's, the biggest leading monomial cannot cancel. The result is not zero.
+
+284
+00:38:45,825 --> 00:38:57,856
+With three variables, for instance, s₁²s₂ has leading monomial x₁³x₂, while s₁s₃ has x₁²x₂x₃.
+
+285
+00:38:57,856 --> 00:39:01,734
+Different leading monomials, so they can never cancel each other.
+
+286
+00:39:01,964 --> 00:39:11,903
+So the field of the coefficients, K = ℚ(s₁, …, sₙ), really is the field of a polynomial with independent symbolic coefficients.
+
+287
+00:39:11,903 --> 00:39:17,765
+And its splitting field is L = ℚ(x₁, …, xₙ).
+
+288
+00:39:17,995 --> 00:39:27,608
+Now the Galois group. Any shuffle of the variables x₁, …, xₙ is an automorphism of L: it just renames them.
+
+289
+00:39:27,608 --> 00:39:36,908
+It fixes every symmetric polynomial, so it fixes K. So all n! shuffles are in the Galois group.
+
+290
+00:39:37,138 --> 00:39:44,644
+On the other hand, the Galois group shuffles n roots, so it cannot have more than n! elements.
+
+291
+00:39:44,644 --> 00:39:51,458
+So the Galois group of the general polynomial of degree n is the whole symmetric group, Sₙ.
+
+292
+00:39:51,688 --> 00:39:58,263
+For n = 5, that is all 120 permutations of the five roots.
+
+293
+00:39:58,493 --> 00:40:06,713
+Every possible symmetry of the roots is present. Nothing in the general equation breaks the symmetry between its roots.
+
+294
+00:40:09,543 --> 00:40:16,050
+So everything comes down to one question: for which n is Sₙ solvable?
+
+295
+00:40:16,280 --> 00:40:23,671
+S₂ has two elements and is abelian: the chain S₂ ⊃ 1 already works.
+
+296
+00:40:23,901 --> 00:40:31,434
+S₃: the alternating group A₃ has three elements, the rotations of a triangle.
+
+297
+00:40:31,434 --> 00:40:40,571
+S₃/A₃ has two elements, and A₃ is abelian, so S₃ ⊃ A₃ ⊃ 1 is a solvable chain.
+
+298
+00:40:40,801 --> 00:40:46,745
+S₄: below A₄ sits V₄, the identity and the three double swaps.
+
+299
+00:40:46,745 --> 00:40:54,945
+S₄/A₄ has two elements, A₄/V₄ has three, and V₄ is abelian. Solvable.
+
+300
+00:40:55,175 --> 00:41:00,629
+V₄ is normal in S₄ because conjugating a double swap gives a double swap:
+
+301
+00:41:00,629 --> 00:41:06,057
+conjugation only renames the letters, and the shape of the cycles stays the same.
+
+302
+00:41:06,287 --> 00:41:16,769
+These chains are no coincidence. The quadratic formula has one square root, Cardano's has a square root inside cube roots, Ferrari's has more layers.
+
+303
+00:41:16,769 --> 00:41:24,004
+The layers of radicals mirror the commutative layers of the group: that is the converse direction, which we won't prove.
+
+304
+00:41:24,234 --> 00:41:33,201
+Now five. The key lemma: if n ≥ 5, every 3-cycle is a commutator of two 3-cycles.
+
+305
+00:41:33,431 --> 00:41:44,388
+Watch it on five letters, a, b, c, d and e. Take g = (a b d) and h = (a c e).
+
+306
+00:41:44,388 --> 00:41:50,468
+Compute ghg⁻¹h⁻¹, composing from right to left as we agreed.
+
+307
+00:41:50,698 --> 00:42:02,226
+Follow a: h⁻¹ sends a to e, g⁻¹ leaves e alone, h sends e to a, and g sends a to b. So a goes to b.
+
+308
+00:42:02,226 --> 00:42:12,532
+In the same way b goes to c and c goes to a, while d and e stay put. The commutator is (a b c).
+
+309
+00:42:12,762 --> 00:42:24,174
+Check b too: h⁻¹ leaves b alone, g⁻¹ sends b to a, h sends a to c, and g leaves c alone. So b goes to c.
+
+310
+00:42:24,404 --> 00:42:32,970
+Any 3-cycle can be written this way: call its letters a, b, c, and choose two more letters for d and e.
+
+311
+00:42:32,970 --> 00:42:39,865
+That needs five different letters. With only four it fails, and indeed S₄ is solvable.
+
+312
+00:42:40,095 --> 00:42:49,001
+Why did the order matter? Composed left to right, the same commutator comes out as (a e d), another 3-cycle.
+
+313
+00:42:49,001 --> 00:42:54,157
+The lemma holds either way, but the letters change, so we keep to one convention.
+
+314
+00:42:54,387 --> 00:43:05,460
+For S₅ itself, the chain stops at A₅: the commutators of A₅ give back all of A₅, because the 3-cycles never disappear.
+
+315
+00:43:05,690 --> 00:43:15,547
+Now suppose Sₙ, with n ≥ 5, were solvable, with a chain Sₙ = G₀ ⊃ G₁ ⊃ … ⊃ Gₖ = 1,
+
+316
+00:43:15,547 --> 00:43:19,344
+each normal in the one before, with abelian quotients.
+
+317
+00:43:19,574 --> 00:43:33,195
+G₀ contains every 3-cycle. Suppose Gᵢ does. Since Gᵢ/Gᵢ₊₁ is abelian, Gᵢ₊₁ contains every commutator of Gᵢ,
+
+318
+00:43:33,195 --> 00:43:38,785
+in particular every commutator of two 3-cycles, which is every 3-cycle.
+
+319
+00:43:39,015 --> 00:43:48,410
+So, step by step, every group in the chain contains every 3-cycle, all the way down. But the last one is just the identity.
+
+320
+00:43:48,410 --> 00:43:54,436
+A contradiction: Sₙ is not solvable for any n ≥ 5.
+
+321
+00:43:54,666 --> 00:43:58,409
+The argument never used the full size of Sₙ.
+
+322
+00:43:58,409 --> 00:44:05,141
+Any group of permutations that contains every 3-cycle, such as A₅, is not solvable either.
+
+323
+00:44:08,371 --> 00:44:10,612
+Now put the pieces together.
+
+324
+00:44:10,842 --> 00:44:16,664
+Suppose there were a formula in radicals for the roots of the general polynomial of degree n.
+
+325
+00:44:16,664 --> 00:44:22,404
+Then the polynomial would be solvable by radicals over the field of its coefficients.
+
+326
+00:44:22,634 --> 00:44:29,773
+By the radical theorem, its Galois group would be solvable. But its Galois group is all of Sₙ,
+
+327
+00:44:29,773 --> 00:44:37,008
+and for n ≥ 5, Sₙ is not solvable. So there is no such formula.
+
+328
+00:44:37,238 --> 00:44:45,437
+And the same holds in every degree above five: Sₙ contains every 3-cycle as soon as n ≥ 5.
+
+329
+00:44:45,437 --> 00:44:50,947
+Degree six, seven, or a hundred: no general formula.
+
+330
+00:44:51,177 --> 00:44:58,425
+Every step of that argument was proved on screen: the tower law, the extension lemma, Artin's theorem,
+
+331
+00:44:58,425 --> 00:45:05,741
+the fundamental theorem, the radical theorem, the group of the general polynomial, and the lemma on 3-cycles.
+
+332
+00:45:05,971 --> 00:45:13,953
+That is the theorem of Ruffini and Abel, seen through Galois's eyes. The obstacle is not a lack of cleverness:
+
+333
+00:45:13,953 --> 00:45:22,261
+the symmetry of five roots cannot be taken apart into commutative layers, and radicals can only ever build commutative layers.
+
+334
+00:45:22,491 --> 00:45:30,174
+Galois proved more: a polynomial is solvable by radicals exactly when its Galois group is solvable.
+
+335
+00:45:30,174 --> 00:45:37,599
+We proved the half we needed; the other half is why the formulas for degrees two, three and four exist.
+
+336
+00:45:37,829 --> 00:45:47,048
+So particular quintics can still be solvable. x⁵ − 2 is: its Galois group is a solvable group of order 20.
+
+337
+00:45:47,048 --> 00:45:53,902
+But x⁵ − x − 1 is not: its Galois group is all of S₅.
+
+338
+00:45:54,132 --> 00:46:04,525
+For x⁵ − 2, the roots are the fifth root of 2 times the five fifth roots of unity: a formula in radicals after all.
+
+339
+00:46:04,755 --> 00:46:12,928
+Galois wrote much of this down in a letter to his friend Auguste Chevalier on the night of the twenty-ninth of May, 1832.
+
+340
+00:46:12,928 --> 00:46:18,138
+The next morning he fought a duel. He died the following day, at twenty.
+
+341
+00:46:18,368 --> 00:46:25,181
+In the margin of his notes he wrote: there is something to complete in this proof; I have no time.
+
+342
+00:46:25,181 --> 00:46:33,068
+It took mathematicians decades to understand what he had found. Today, it is one of the foundations of modern algebra.
+
+343
+00:46:33,298 --> 00:46:40,574
+Abel, too, died young, of tuberculosis, in 1829, at twenty-six.
+
+344
+00:46:40,574 --> 00:46:47,550
+Between them, two young men changed what algebra is about: not formulas, but symmetry.
+
+345
+00:46:47,780 --> 00:46:52,114
+Five roots, and a symmetry that cannot be broken.
+
+346
+00:46:57,944 --> 00:47:01,340
+This video was created by Uio and Claude.
+
+347
+00:47:01,470 --> 00:47:04,744
+If you enjoyed it, please consider subscribing.

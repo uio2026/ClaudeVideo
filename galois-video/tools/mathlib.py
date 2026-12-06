@@ -91,6 +91,11 @@ def q2q3_is_automorphism(g, trials=200, seed=1):
     return q2q3_apply(g, (Q(5), 0, 0, 0)) == (Q(5), 0, 0, 0)        # fixes Q
 
 
+def q2q3_fixed(g):
+    """Which basis coordinates (1, √2, √3, √6) the automorphism g leaves unchanged: 1 = fixed."""
+    return tuple(1 if c == 1 else 0 for c in q2q3_apply(g, (1, 1, 1, 1)))
+
+
 def q2q3_compose(g, h):
     return (g[0] * h[0], g[1] * h[1])
 
@@ -102,6 +107,17 @@ def cube_root_two_splitting_degree():
     omega = cmath.exp(2j * math.pi / 3)
     d2 = 2 if abs(omega.imag) > 1e-9 and abs(omega ** 2 + omega + 1) < 1e-12 else None
     return d1 * d2
+
+
+def cube_root_two_automorphisms():
+    """The permutations of the roots r0 = ∛2, r1 = ∛2ω, r2 = ∛2ω² made by complex conjugation and by
+    ∛2 -> ∛2ω, ω -> ω (evaluated numerically on a + b∛2 + ... expressions via the roots themselves)."""
+    c, w = 2 ** (1 / 3), cmath.exp(2j * math.pi / 3)
+    roots = [c, c * w, c * w * w]
+    find = lambda z: next(i for i, r in enumerate(roots) if abs(r - z) < 1e-9)
+    conj = tuple(find(r.conjugate()) for r in roots)
+    rot = tuple(find((c * w) * w ** k) for k in range(3))     # ∛2 ω^k -> (∛2 ω) ω^k
+    return {'conjugation': conj, 'rotation': rot}
 
 
 # ---------------------------------------------------------------- permutations (p[i] = image of i), composed right to left
@@ -116,8 +132,26 @@ def inverse(p):
     return tuple(r)
 
 
-def commutator(g, h):
-    return compose(compose(compose(g, h), inverse(g)), inverse(h))
+def commutator(g, h, ltr=False):
+    """[g, h] = g h g^-1 h^-1, composed right to left (or, with ltr, left to right)."""
+    c = (lambda p, q: compose(q, p)) if ltr else compose
+    return c(c(c(g, h), inverse(g)), inverse(h))
+
+
+def conjugate(g, x):
+    return compose(compose(g, x), inverse(g))
+
+
+def quotient_table(G, N):
+    """Multiplication table of G/N on coset indices (the coset of the identity is 0)."""
+    cosets = []
+    for g in sorted(G):
+        if not any(g in C for C in cosets):
+            cosets.append({compose(g, n) for n in N})
+    e = tuple(range(len(next(iter(G)))))
+    cosets.sort(key=lambda C: e not in C)
+    idx = lambda g: next(i for i, C in enumerate(cosets) if g in C)
+    return {(i, j): idx(compose(next(iter(A)), next(iter(B)))) for i, A in enumerate(cosets) for j, B in enumerate(cosets)}
 
 
 def cycle(n, *c):
@@ -183,6 +217,28 @@ def _poly_mul(A, B):
 
 def elementary(n, k):
     return {tuple(1 if i in S else 0 for i in range(n)): 1 for S in itertools.combinations(range(n), k)}
+
+
+def _poly_power(n, a):
+    P = {tuple([0] * n): 1}
+    for k, ak in enumerate(a, start=1):
+        for _ in range(ak):
+            P = _poly_mul(P, elementary(n, k))
+    return P
+
+
+def leading_monomial(n, a):
+    """Lexicographically largest monomial of s1^a1 ... sn^an."""
+    return max(_poly_power(n, a))
+
+
+def power_sum_identity(n):
+    """s1^2 - 2 s2 == x1^2 + ... + xn^2."""
+    P = _poly_power(n, (2,) + (0,) * (n - 1))
+    for e, c in elementary(n, 2).items():
+        P[e] = P.get(e, 0) - 2 * c
+    P = {e: c for e, c in P.items() if c}
+    return P == {tuple(2 if i == j else 0 for i in range(n)): 1 for j in range(n)}
 
 
 def leading_monomials_distinct(n, maxdeg):
