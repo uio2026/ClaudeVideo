@@ -4,13 +4,13 @@
 
 .EXAMPLE
   ./build.ps1                      # everything, in order  -> out/the_long_fire.mp4
-  ./build.ps1 -Step music          # one step only (assets, tts, music, mix, render, mux)
+  ./build.ps1 -Step music          # one step only (assets, tts, music, mix, render, mux, cover)
   ./build.ps1 -From music          # this step and every step after it
   ./build.ps1 -Workers 4           # fewer render workers on a smaller machine
 #>
 param(
-  [ValidateSet('assets', 'tts', 'music', 'mix', 'render', 'mux')] [string]$Step,
-  [ValidateSet('assets', 'tts', 'music', 'mix', 'render', 'mux')] [string]$From,
+  [ValidateSet('assets', 'tts', 'music', 'mix', 'render', 'mux', 'cover')] [string]$Step,
+  [ValidateSet('assets', 'tts', 'music', 'mix', 'render', 'mux', 'cover')] [string]$From,
   [int]$Workers = 6
 )
 $ErrorActionPreference = 'Stop'
@@ -23,6 +23,7 @@ $steps = [ordered]@{
   mix    = { python tools/mix.py }                                  # voice + score -> build/mix.wav, build/preview_mix.m4a
   render = { node tools/render.mjs video --workers $Workers }       # every frame through headless Chrome -> build/video.mp4
   mux    = { python tools/mix.py --mux }                            # picture + sound -> out/the_long_fire.mp4
+  cover  = { node tools/render.mjs cover }                          # one frame + the title from web/cover.html -> out/cover.png, out/cover.jpg
 }
 
 foreach ($tool in 'python', 'node', 'ffmpeg') {

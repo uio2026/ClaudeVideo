@@ -16,6 +16,7 @@ The narration's word timings drive everything. Each visual event is cued to the 
 | File | What it is |
 |---|---|
 | `out/the_beauty_of_abstract_algebra.mp4` | 1920×1080, 30 fps, H.264 High (BT.709), AAC 256 kbps stereo, −16 LUFS / −1.5 dBTP |
+| `out/cover.png`, `out/cover.jpg` | Cover image: one frame of the film with the bilingual title from `web/cover.html`; 1920×1080 PNG and a 1280×720 JPEG for upload sites |
 | `out/subtitles_bilingual.srt` | English and Chinese in each cue |
 | `out/subtitles_en.srt`, `out/subtitles_zh.srt` | One language each |
 
@@ -123,6 +124,9 @@ node tools/render.mjs video --workers 6
 ```powershell
 python tools/mix.py --mux
 ```
+```powershell
+node tools/render.mjs cover
+```
 
 On Windows, if a Python script fails to print non-ASCII text, set `$env:PYTHONIOENCODING = "utf-8"` first.
 
@@ -139,6 +143,7 @@ The renderer tries Chrome's OpenGL backend first, then falls back to Direct3D 11
 | Visuals in `web/` | `render.mjs video` → `mix.py --mux` |
 | The score (`tools/music.py`) | `music.py` → `mix.py --mux` |
 | Voice processing or music level (`tools/mix.py`) | `mix.py --mux` |
+| The cover (`web/cover.html`) | `render.mjs cover` |
 
 ## Editing the script
 

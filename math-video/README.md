@@ -14,6 +14,7 @@ The video is not hand-animated. The narration's word timings drive everything: e
 | File | What it is |
 |---|---|
 | `out/math_beauty_promo.mp4` | 1920×1080 at 30 fps, H.264 High (BT.709, TV range), AAC 256 kbps stereo, −16 LUFS / −1.5 dBTP |
+| `out/cover.png`, `out/cover.jpg` | Cover image: one frame of the film with the bilingual title from `web/cover.html`; 1920×1080 PNG and a 1280×720 JPEG for upload sites |
 | `out/subtitles_en.srt` | English subtitles (also burned in) |
 | `out/subtitles_zh.srt` | Chinese subtitles (also burned in) |
 
@@ -97,6 +98,9 @@ node tools/render.mjs video --workers 5
 ```powershell
 python tools/mix.py --mux
 ```
+```powershell
+node tools/render.mjs cover
+```
 
 The TTS step only requests lines whose text has changed. The music takes about 30 seconds to generate. The full render, about 8,400 frames, takes about 4 minutes with 5 workers on the machine it was built on. On Windows, if a Python script fails to print non-ASCII text, set `$env:PYTHONIOENCODING = "utf-8"` first.
 
@@ -109,6 +113,7 @@ The TTS step only requests lines whose text has changed. The music takes about 3
 | Visuals in `web/` | `render.mjs video` → `mix.py --mux` |
 | The score (`tools/music.py`) | `music.py` → `mix.py --mux` |
 | Voice processing or music level (`tools/mix.py`) | `mix.py --mux` |
+| The cover (`web/cover.html`) | `render.mjs cover` |
 
 ## Editing the script
 

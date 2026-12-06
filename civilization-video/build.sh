@@ -1,13 +1,13 @@
 #!/usr/bin/env sh
 # Builds "The Long Fire" from source.
 #   ./build.sh                 everything, in order  -> out/the_long_fire.mp4
-#   ./build.sh music           one step only (assets, tts, music, mix, render, mux)
+#   ./build.sh music           one step only (assets, tts, music, mix, render, mux, cover)
 #   ./build.sh --from music    this step and every step after it
 #   WORKERS=4 ./build.sh       fewer render workers on a smaller machine
 set -e
 cd "$(dirname "$0")"
 WORKERS="${WORKERS:-6}"
-STEPS="assets tts music mix render mux"
+STEPS="assets tts music mix render mux cover"
 
 run_step() {
   echo "== $1"
@@ -18,6 +18,7 @@ run_step() {
     mix)    python tools/mix.py ;;
     render) node tools/render.mjs video --workers "$WORKERS" ;;
     mux)    python tools/mix.py --mux ;;
+    cover)  node tools/render.mjs cover ;;
     *) echo "unknown step: $1 (use one of: $STEPS)"; exit 1 ;;
   esac
 }
