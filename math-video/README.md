@@ -1,6 +1,6 @@
 # The Beauty of Mathematics · 数学之美
 
-A 4 min 41 s promotional film about the beauty of mathematics. It moves through history, from a notched bone 20,000 years ago to a machine-checked proof in 2026, and from counting up to modern frontiers. It closes with the mathematics that runs everyday life.
+A 4 min 50 s promotional film about the beauty of mathematics. It moves through history, from a notched bone 20,000 years ago to a machine-checked proof in 2026, and from counting up to modern frontiers. It closes with the mathematics that runs everyday life.
 
 * **Narration**: a neural female voice (Microsoft *Ava*, `en-US-AvaMultilingualNeural`, through [edge-tts](https://github.com/rany2/edge-tts)).
 * **Subtitles**: English and Chinese, burned into the picture and also exported as `.srt` files.
@@ -33,6 +33,7 @@ The video is not hand-animated. The narration's word timings drive everything: e
 | 3:09 | VIII · Frontiers 前沿 | Fermat → Wiles (1994), Poincaré → Perelman (2003), the Riemann Hypothesis → Alpöge (2026) |
 | 3:44 | IX · Mathematics at Work 数学在身边 | GPS and relativity, RSA with real primes, MP3/JPEG/MRI, Maxwell's equations, gradient descent |
 | 4:19 | Closing | A golden-spiral timeline from 20,000 BCE to today, then the title |
+| 4:41 | End card | Created by Uio and Claude over a slowly turning golden spiral, and an invitation to subscribe |
 
 > **About the Riemann Hypothesis segment.** On 20 November 2026, Levent Alpöge announced a proof of the Riemann Hypothesis and its generalization to Dirichlet L-functions. He developed it with AI assistance and formalized it in the Lean proof assistant (about 17 million lines). The Lean FRO and the Mathlib Initiative confirmed the formalization on 21 November 2026. The narration therefore says he *"announced a proof, checked line by line by machine"*. At the time of writing, no peer-reviewed paper or natural-language proof had been published.
 

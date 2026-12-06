@@ -14,8 +14,8 @@ There is no video editor and no timeline to drag clips around in. Uio chooses th
 
 | Film | Subject | Length | Folder |
 |---|---|---|---|
-| **The Beauty of Mathematics** · 数学之美 | the history of mathematics, from counting to today | 4:41 | [`math-video`](math-video/) |
-| **The Beauty of Abstract Algebra** · 抽象代数之美 | symmetry and group theory | 7:04 | [`algebra-video`](algebra-video/) |
+| **The Beauty of Mathematics** · 数学之美 | the history of mathematics, from counting to today | 4:50 | [`math-video`](math-video/) |
+| **The Beauty of Abstract Algebra** · 抽象代数之美 | symmetry and group theory | 7:14 | [`algebra-video`](algebra-video/) |
 | **From Stardust to Thought** · 从星尘到思想 | how the universe came to understand itself | 6:36 | [`stardust-video`](stardust-video/) |
 | **Forty Thousand Years of Looking** · 四万年的凝视 | a brief history of art | 10:49 | [`art-video`](art-video/) |
 | **The Long Fire** · 薪火 | the history of civilization, and where it might go | 12:07 | [`civilization-video`](civilization-video/) |

@@ -38,6 +38,7 @@ The video is a build product and is not committed (see `.gitignore`). The subtit
 | 5:13 | IX · The Monster 魔群 | 60 = 2·2·3·5 beside S₄ = ℤ₂·ℤ₃·ℤ₂·ℤ₂. Fifty years of pages. The periodic table of finite simple groups (18 families, 26 sporadics). The Monster's order digit by digit and its factorization. 196,883 over a projection of the E₈ root system. McKay's 196884 = 1 + 196883, and monstrous moonshine. |
 | 6:06 | X · Keeping Secrets 守护秘密 | The chord-and-tangent law on y² = x³ − x + 1. The same curve over 𝔽₉₇ (98 points), with repeated addition hopping around. A QR code scratched and repaired by Reed–Solomon codes. |
 | 6:37 | Closing | The Cayley graph of D₄ surrounded by the story's motifs, then a 12-fold kaleidoscope, its mirror lines (D₁₂), and the title. |
+| 7:04 | End card | Created by Uio and Claude over the dimmed kaleidoscope, and an invitation to subscribe |
 
 ### Accuracy notes
 
