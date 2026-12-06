@@ -433,6 +433,22 @@
           "zh": "也许，下一章，就由你来书写。"
         }
       ]
+    },
+    {
+      "id": "end",
+      "pre": 0.4,
+      "post": 3.2,
+      "lines": [
+        {
+          "en": "This video was created by Uio and Claude.",
+          "zh": "本视频由 Uio 与 Claude 创作。",
+          "gap": 0.7
+        },
+        {
+          "en": "If you enjoyed it, please consider subscribing.",
+          "zh": "如果你喜欢这个视频，欢迎订阅。"
+        }
+      ]
     }
   ]
 }

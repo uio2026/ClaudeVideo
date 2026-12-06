@@ -65,7 +65,7 @@ def word_time(scene_id, line_idx, word):
 
 # ---------------------------------------------------------------- tempo grid
 TITLE_HIT = word_time("intro", 2, "mathematics")
-outro = scenes[-1]
+outro = next(s for s in scenes if s["id"] == "outro")   # the end card comes after it
 FINAL_HIT = outro["lines"][-1]["end"] + 0.9
 TARGET_BPM = 112.0
 BARS = int(round((FINAL_HIT - TITLE_HIT) / (4 * 60.0 / TARGET_BPM)))
@@ -105,6 +105,8 @@ ENERGY = {"intro": 0.62, "counting": 0.55, "greek": 0.62, "east": 0.6, "calculus
 bar_chord, last_sid, first_b = {}, None, 0
 for b in range(B0, BARS + 4):
     sid = scene_at(TITLE_HIT + (b + 0.5) * BAR)["id"]
+    if sid == "end":                                    # bars after the final hit (set to "D" below)
+        sid = "outro"
     if sid != last_sid:
         last_sid, first_b = sid, b
     bar_chord[b] = PROG[sid][((b - first_b) // 2) % 4]
@@ -132,6 +134,8 @@ def energy_at(t):
 # chapter changes: crash + stinger on the first beat after each scene starts, drums breathe before it
 CHANGES = []
 for sc in scenes[1:]:
+    if sc["id"] == "end":                               # the end card sits under the final hit's ring-out
+        continue
     kc = int(np.ceil((sc["start"] - 0.15 - TITLE_HIT) / BEAT)) * 4
     CHANGES.append((kc, sc["id"]))
 DROPS = set()
@@ -349,6 +353,18 @@ while b <= BARS:
             add(padbus, t, sig, 0.6 * side, 0.0075 * (0.7 + 0.5 * e))
     b += span
 
+# a soft D-major bed under the end card ("created by Uio and Claude"), fading in as the final hit rings away
+end_sc = next((s for s in scenes if s["id"] == "end"), None)
+if end_sc:
+    t = end_sc["start"] - 1.5
+    n = int((DUR - t) * SR)
+    tt = np.arange(n) / SR
+    env = np.minimum(1, tt / 2.5) ** 2
+    for m in CH["D"][1]:
+        for side in (-1, 1):
+            sig = osc(mtof(m) * 2 ** (side * 0.08 / 12), n, rng.random(), vib=0.5) * env
+            add(padbus, t, sig, 0.6 * side, 0.0075 * 1.2)
+
 kick_imp = np.zeros(N)
 for t in kick_times:
     i = int(t * SR)
@@ -440,8 +456,8 @@ mix *= duck
 # fades, soft clip, normalise to -1 dBFS
 fi = int(0.8 * SR)
 mix[:, :fi] *= np.linspace(0, 1, fi) ** 2
-fo = int(3.0 * SR)
-mix[:, -fo:] *= np.linspace(1, 0, fo) ** 2
+ts = np.arange(mix.shape[1]) / SR                     # fade out with the picture at the very end
+mix *= np.clip((VDUR - 0.2 - ts) / 3.0, 0, 1) ** 2
 mix = np.tanh(mix * 1.1) / 1.1
 mix *= 0.89 / np.max(np.abs(mix))
 

@@ -1,4 +1,4 @@
-/* Scenes 3: logic, frontiers, world, outro */
+/* Scenes 3: logic, frontiers, world, outro, end card */
 'use strict';
 const MONO = 'Consolas, "Cascadia Mono", monospace';
 
@@ -788,3 +788,56 @@ SCENES.outro = (() => {
     },
   };
 })();
+
+// ================================================================== END CARD
+// "This video was created by Uio and Claude. If you enjoyed it, please consider subscribing."
+// A faint golden spiral keeps turning behind the credit and a subscribe button.
+SCENES.end = {
+  draw(ctx, S) {
+    const t = S.t, L = (i, w) => S.w(i, w);
+    const tUio = L(0, 'uio'), tClaude = L(0, 'claude');
+    const tEnj = L(1, 'enjoyed'), tSub = L(1, 'subscribing');
+    const out = 1 - S.p(S.dur - 1.6, S.dur);                         // everything dims in the last moments
+    // the golden spiral, as a trail of glowing points
+    const rot = t * 0.05, sa = S.o(0, 1.2) * out;
+    for (let k = 0; k < 150; k++) {
+      const th = -1.2 + k * 0.105, r = 46 * Math.exp(0.15 * th);
+      const x = 960 + r * Math.cos(th + rot), y = 470 + r * Math.sin(th + rot) * 0.86;
+      const tw = 0.55 + 0.45 * Math.sin(t * 1.6 + k * 0.7);
+      ctx.save(); ctx.globalAlpha = sa * 0.28 * tw; ctx.fillStyle = k % 9 === 0 ? C.cyan : C.gold;
+      ctx.beginPath(); ctx.arc(x, y, 1.6 + k / 90, 0, TAU); ctx.fill(); ctx.restore();
+    }
+    halo(ctx, 960, 440, 620, '#ffd58a', 0.16 * sa);
+    // created by Uio & Claude
+    text(ctx, 'CREATED BY · 创作', 960, 330, { size: 20, font: F.sans, weight: 600, color: C.gold, alpha: S.o(0.1, 0.9) * out, ls: 6 });
+    const nf = { size: 92, font: F.serif, weight: 500 }, af = { size: 62, font: F.serif, italic: true };
+    const w1 = measure(ctx, 'Uio', nf), w2 = measure(ctx, ' & ', af), w3 = measure(ctx, 'Claude', nf);
+    const x0 = 960 - (w1 + w2 + w3) / 2;
+    text(ctx, 'Uio', x0, 420, { ...nf, align: 'left', color: '#fff6dc', alpha: S.o(tUio - 0.3, tUio + 0.4) * out, glow: 22, glowColor: C.gold });
+    text(ctx, '&', x0 + w1 + w2 / 2, 424, { ...af, color: C.gold2, alpha: S.o(tUio, tClaude) * out });
+    text(ctx, 'Claude', x0 + w1 + w2, 420, { ...nf, align: 'left', color: '#fff6dc', alpha: S.o(tClaude - 0.3, tClaude + 0.4) * out, glow: 22, glowColor: C.gold });
+    text(ctx, '由 Uio 与 Claude 创作', 960, 500, { size: 26, font: F.zhSerif, color: C.gold2, alpha: S.o(tClaude, tClaude + 0.6) * out });
+    // subscribe button, pressed on "subscribing"
+    const sA = S.o(tEnj - 0.3, tEnj + 0.4) * out;
+    if (sA > 0) {
+      const bw = 470, bh = 84, bx = 960 - bw / 2, by = 620;
+      const press = S.p(tSub - 0.1, tSub + 0.15) * (1 - S.p(tSub + 0.15, tSub + 0.45));
+      const on = S.o(tSub, tSub + 0.3);
+      ctx.save(); ctx.globalAlpha = sA;
+      ctx.translate(960, by + bh / 2); ctx.scale(1 - 0.05 * press, 1 - 0.05 * press); ctx.translate(-960, -(by + bh / 2));
+      ctx.shadowColor = C.gold; ctx.shadowBlur = 30 + 30 * on;
+      const g = ctx.createLinearGradient(bx, by, bx + bw, by + bh);
+      g.addColorStop(0, mixHex('#1c2550', '#f4c76b', on)); g.addColorStop(1, mixHex('#141b3d', '#e89a3c', on));
+      ctx.fillStyle = g; ctx.beginPath(); ctx.roundRect(bx, by, bw, bh, bh / 2); ctx.fill();
+      ctx.shadowBlur = 0; ctx.strokeStyle = 'rgba(255,223,158,0.75)'; ctx.lineWidth = 1.5; ctx.beginPath(); ctx.roundRect(bx, by, bw, bh, bh / 2); ctx.stroke();
+      ctx.restore();
+      // a little bell that rings when the button is pressed
+      const bxl = bx + 58, byl = by + bh / 2, ring = Math.sin(t * 18) * 0.25 * on * Math.exp(-Math.max(0, t - tSub) * 1.5);
+      ctx.save(); ctx.globalAlpha = sA; ctx.translate(bxl, byl - 4); ctx.rotate(ring);
+      ctx.fillStyle = '#fff6dc'; ctx.beginPath(); ctx.moveTo(-14, 10); ctx.quadraticCurveTo(-14, -16, 0, -16); ctx.quadraticCurveTo(14, -16, 14, 10); ctx.lineTo(18, 14); ctx.lineTo(-18, 14); ctx.closePath(); ctx.fill();
+      ctx.beginPath(); ctx.arc(0, 18, 4, 0, TAU); ctx.fill(); ctx.restore();
+      text(ctx, on > 0.5 ? 'Subscribed · 已订阅' : 'Subscribe · 订阅', 960 + 28, by + bh / 2 + 1, { size: 32, font: F.sans, weight: 600, color: on > 0.5 ? '#1a1206' : '#fff6dc', alpha: sA });
+      text(ctx, 'Thank you for watching · 感谢观看', 960, 790, { size: 22, font: F.sans, weight: 300, color: 'rgba(230,236,255,0.75)', alpha: S.o(tSub + 0.4, tSub + 1.2) * out, ls: 1 });
+    }
+  },
+};
