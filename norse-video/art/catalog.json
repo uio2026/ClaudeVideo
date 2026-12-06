@@ -1,0 +1,1840 @@
+{
+ "_note": "Pictures shown in the film. `file` is the Wikimedia Commons file name; `dl` the width requested from Commons (0 = original). `beats` are the story moments each picture covers; `died` is the artist's death year (null for anonymous or medieval work). No old illustration of Naglfar was found, so the ship beat uses a Gotland picture stone with a ship. Credits and licences are filled in by tools/fetch_art.py from Commons metadata.",
+ "works": [
+  {
+   "id": "volva",
+   "file": "Odin og Völven by Frølich.jpg",
+   "dl": 0,
+   "beats": [
+    "seeress"
+   ],
+   "died": 1908,
+   "title": {
+    "en": "Odin and the Seeress",
+    "zh": "奥丁与女先知"
+   },
+   "artist": {
+    "en": "Lorenz Frølich",
+    "zh": "洛伦茨·弗勒利希"
+   },
+   "date": {
+    "en": "1895",
+    "zh": "1895 年"
+   },
+   "medium": {
+    "en": "Drawing",
+    "zh": "素描"
+   },
+   "place": {
+    "en": "Wikimedia Commons",
+    "zh": "维基共享资源"
+   }
+  },
+  {
+   "id": "volva2",
+   "file": "Völva, Odin, Sleipnir and Helhound by Frølich.jpg",
+   "dl": 0,
+   "beats": [
+    "seeress",
+    "baldr-dreams"
+   ],
+   "died": 1908,
+   "title": {
+    "en": "Odin Wakes the Seeress",
+    "zh": "奥丁唤醒女先知"
+   },
+   "artist": {
+    "en": "Lorenz Frølich",
+    "zh": "洛伦茨·弗勒利希"
+   },
+   "date": {
+    "en": "1895",
+    "zh": "1895 年"
+   },
+   "medium": {
+    "en": "Drawing",
+    "zh": "素描"
+   },
+   "place": {
+    "en": "Wikimedia Commons",
+    "zh": "维基共享资源"
+   }
+  },
+  {
+   "id": "wildhunt",
+   "file": "Arbo The-Wild-Hunt-of-Odin.jpg",
+   "dl": 3600,
+   "beats": [],
+   "died": 1892,
+   "title": {
+    "en": "The Wild Hunt of Odin",
+    "zh": "奥丁的狂猎"
+   },
+   "artist": {
+    "en": "Peter Nicolai Arbo",
+    "zh": "彼得·尼古拉·阿尔博"
+   },
+   "date": {
+    "en": "1868",
+    "zh": "1868 年"
+   },
+   "medium": {
+    "en": "Oil on canvas",
+    "zh": "布面油画"
+   },
+   "place": {
+    "en": "Wikimedia Commons",
+    "zh": "维基共享资源"
+   }
+  },
+  {
+   "id": "eismeer",
+   "file": "Caspar David Friedrich – Das Eismeer.jpg",
+   "dl": 0,
+   "beats": [
+    "void",
+    "fimbulwinter"
+   ],
+   "died": 1840,
+   "title": {
+    "en": "The Sea of Ice",
+    "zh": "冰海"
+   },
+   "artist": {
+    "en": "Caspar David Friedrich",
+    "zh": "卡斯帕·大卫·弗里德里希"
+   },
+   "date": {
+    "en": "1823–24",
+    "zh": "1823—1824 年"
+   },
+   "medium": {
+    "en": "Oil on canvas",
+    "zh": "布面油画"
+   },
+   "place": {
+    "en": "Wikimedia Commons",
+    "zh": "维基共享资源"
+   }
+  },
+  {
+   "id": "surtfire",
+   "file": "The giant with the flaming sword by Dollman.jpg",
+   "dl": 0,
+   "beats": [
+    "void",
+    "surtr"
+   ],
+   "died": 1934,
+   "title": {
+    "en": "The Giant with the Flaming Sword",
+    "zh": "持火焰之剑的巨人"
+   },
+   "artist": {
+    "en": "John Charles Dollman",
+    "zh": "约翰·查尔斯·多尔曼"
+   },
+   "date": {
+    "en": "1909",
+    "zh": "1909 年"
+   },
+   "medium": {
+    "en": "Illustration",
+    "zh": "插画"
+   },
+   "place": {
+    "en": "Wikimedia Commons",
+    "zh": "维基共享资源"
+   }
+  },
+  {
+   "id": "ymir",
+   "file": "Nicolai Abildgaard, Ymer dier koen Ødhumbla, KMS3397, Statens Museum for Kunst.jpg",
+   "dl": 3200,
+   "beats": [
+    "ymir",
+    "auðumbla"
+   ],
+   "died": 1809,
+   "title": {
+    "en": "Ymir Suckles the Cow Auðumbla",
+    "zh": "尤弥尔吮吸母牛欧德姆布拉的乳汁"
+   },
+   "artist": {
+    "en": "Nicolai Abildgaard",
+    "zh": "尼古拉·阿比尔高"
+   },
+   "date": {
+    "en": "c. 1777",
+    "zh": "约 1777 年"
+   },
+   "medium": {
+    "en": "Oil on canvas",
+    "zh": "布面油画"
+   },
+   "place": {
+    "en": "Wikimedia Commons",
+    "zh": "维基共享资源"
+   }
+  },
+  {
+   "id": "ymirkill",
+   "file": "Ymir gets killed by Froelich.jpg",
+   "dl": 0,
+   "beats": [
+    "worldmaking"
+   ],
+   "died": 1908,
+   "title": {
+    "en": "The Death of Ymir",
+    "zh": "尤弥尔之死"
+   },
+   "artist": {
+    "en": "Lorenz Frølich",
+    "zh": "洛伦茨·弗勒利希"
+   },
+   "date": {
+    "en": "1895",
+    "zh": "1895 年"
+   },
+   "medium": {
+    "en": "Drawing",
+    "zh": "素描"
+   },
+   "place": {
+    "en": "Wikimedia Commons",
+    "zh": "维基共享资源"
+   }
+  },
+  {
+   "id": "askembla",
+   "file": "Odin, Lodur, Hoenir skabe Ask og Embla by Frølich.jpg",
+   "dl": 0,
+   "beats": [
+    "askembla"
+   ],
+   "died": 1908,
+   "title": {
+    "en": "Odin and His Brothers Make Ask and Embla",
+    "zh": "奥丁兄弟创造阿斯克与恩布拉"
+   },
+   "artist": {
+    "en": "Lorenz Frølich",
+    "zh": "洛伦茨·弗勒利希"
+   },
+   "date": {
+    "en": "1895",
+    "zh": "1895 年"
+   },
+   "medium": {
+    "en": "Drawing",
+    "zh": "素描"
+   },
+   "place": {
+    "en": "Wikimedia Commons",
+    "zh": "维基共享资源"
+   }
+  },
+  {
+   "id": "ygg_heine",
+   "file": "The Ash Yggdrasil by Friedrich Wilhelm Heine.jpg",
+   "dl": 0,
+   "beats": [
+    "yggdrasil"
+   ],
+   "died": 1921,
+   "title": {
+    "en": "The Ash Yggdrasil",
+    "zh": "梣树世界树"
+   },
+   "artist": {
+    "en": "Friedrich Wilhelm Heine",
+    "zh": "弗里德里希·威廉·海涅"
+   },
+   "date": {
+    "en": "1886",
+    "zh": "1886 年"
+   },
+   "medium": {
+    "en": "Illustration",
+    "zh": "插画"
+   },
+   "place": {
+    "en": "Wikimedia Commons",
+    "zh": "维基共享资源"
+   }
+  },
+  {
+   "id": "ygg_bagge",
+   "file": "Oluf Olufsen Bagge - Yggdrasil, The Mundane Tree 1847 - full page.jpg",
+   "dl": 0,
+   "beats": [
+    "yggdrasil",
+    "worldtree-creatures"
+   ],
+   "died": 1836,
+   "title": {
+    "en": "Yggdrasil, the Mundane Tree",
+    "zh": "世界树"
+   },
+   "artist": {
+    "en": "Oluf Olufsen Bagge",
+    "zh": "奥卢夫·奥卢夫森·巴格"
+   },
+   "date": {
+    "en": "1847",
+    "zh": "1847 年"
+   },
+   "medium": {
+    "en": "Engraving",
+    "zh": "版画"
+   },
+   "place": {
+    "en": "Wikimedia Commons",
+    "zh": "维基共享资源"
+   }
+  },
+  {
+   "id": "ygg_colling",
+   "file": "The Tree of Yggdrasil.jpg",
+   "dl": 0,
+   "beats": [
+    "manuscript"
+   ],
+   "died": 1932,
+   "title": {
+    "en": "The Elder Edda, title page",
+    "zh": "《老埃达》扉页"
+   },
+   "artist": {
+    "en": "W. G. Collingwood",
+    "zh": "W. G. 柯林伍德"
+   },
+   "date": {
+    "en": "1908",
+    "zh": "1908 年"
+   },
+   "medium": {
+    "en": "Illustration",
+    "zh": "插画"
+   },
+   "place": {
+    "en": "Wikimedia Commons",
+    "zh": "维基共享资源"
+   }
+  },
+  {
+   "id": "ygg_ms",
+   "file": "AM 738 4to Yggdrasill.png",
+   "dl": 0,
+   "beats": [
+    "yggdrasil",
+    "manuscript"
+   ],
+   "died": null,
+   "title": {
+    "en": "Yggdrasil",
+    "zh": "世界树"
+   },
+   "artist": {
+    "en": "Icelandic scribe, AM 738 4to",
+    "zh": "冰岛抄写员（AM 738 4to 手稿）"
+   },
+   "date": {
+    "en": "1680",
+    "zh": "1680 年"
+   },
+   "medium": {
+    "en": "Manuscript drawing",
+    "zh": "手稿插图"
+   },
+   "place": {
+    "en": "Wikimedia Commons",
+    "zh": "维基共享资源"
+   }
+  },
+  {
+   "id": "ratatoskr",
+   "file": "AM 738 4to Ratatoskr.png",
+   "dl": 0,
+   "beats": [
+    "worldtree-creatures"
+   ],
+   "died": null,
+   "title": {
+    "en": "Ratatoskr",
+    "zh": "拉塔托斯克"
+   },
+   "artist": {
+    "en": "Icelandic scribe, AM 738 4to",
+    "zh": "冰岛抄写员（AM 738 4to 手稿）"
+   },
+   "date": {
+    "en": "1680",
+    "zh": "1680 年"
+   },
+   "medium": {
+    "en": "Manuscript drawing",
+    "zh": "手稿插图"
+   },
+   "place": {
+    "en": "Wikimedia Commons",
+    "zh": "维基共享资源"
+   }
+  },
+  {
+   "id": "norns",
+   "file": "Three Norns by Frølich.jpg",
+   "dl": 0,
+   "beats": [
+    "norns"
+   ],
+   "died": 1908,
+   "title": {
+    "en": "The Three Norns",
+    "zh": "三位诺伦女神"
+   },
+   "artist": {
+    "en": "Lorenz Frølich",
+    "zh": "洛伦茨·弗勒利希"
+   },
+   "date": {
+    "en": "1895",
+    "zh": "1895 年"
+   },
+   "medium": {
+    "en": "Drawing",
+    "zh": "素描"
+   },
+   "place": {
+    "en": "Wikimedia Commons",
+    "zh": "维基共享资源"
+   }
+  },
+  {
+   "id": "mimir",
+   "file": "Odin am Brunnen der Weisheit.jpg",
+   "dl": 0,
+   "beats": [
+    "mimir"
+   ],
+   "died": 1926,
+   "title": {
+    "en": "Odin at the Well of Wisdom",
+    "zh": "奥丁在智慧之泉"
+   },
+   "artist": {
+    "en": "Robert Engels",
+    "zh": "罗伯特·恩格尔斯"
+   },
+   "date": {
+    "en": "1903",
+    "zh": "1903 年"
+   },
+   "medium": {
+    "en": "Illustration",
+    "zh": "插画"
+   },
+   "place": {
+    "en": "Wikimedia Commons",
+    "zh": "维基共享资源"
+   }
+  },
+  {
+   "id": "hanged",
+   "file": "The Sacrifice of Odin by Frølich.jpg",
+   "dl": 0,
+   "beats": [
+    "odin-hanged"
+   ],
+   "died": 1908,
+   "title": {
+    "en": "The Sacrifice of Odin",
+    "zh": "奥丁的献祭"
+   },
+   "artist": {
+    "en": "Lorenz Frølich",
+    "zh": "洛伦茨·弗勒利希"
+   },
+   "date": {
+    "en": "1895",
+    "zh": "1895 年"
+   },
+   "medium": {
+    "en": "Drawing",
+    "zh": "素描"
+   },
+   "place": {
+    "en": "Wikimedia Commons",
+    "zh": "维基共享资源"
+   }
+  },
+  {
+   "id": "odin_ravens",
+   "file": "Odin (Manual of Mythology).jpg",
+   "dl": 0,
+   "beats": [
+    "ravens"
+   ],
+   "died": 1911,
+   "title": {
+    "en": "Odin with His Ravens and Wolves",
+    "zh": "奥丁与他的渡鸦和狼"
+   },
+   "artist": {
+    "en": "Ludwig Pietsch",
+    "zh": "路德维希·皮奇"
+   },
+   "date": {
+    "en": "1874",
+    "zh": "1874 年"
+   },
+   "medium": {
+    "en": "Illustration",
+    "zh": "插画"
+   },
+   "place": {
+    "en": "Wikimedia Commons",
+    "zh": "维基共享资源"
+   }
+  },
+  {
+   "id": "odin_gehrts",
+   "file": "Odhin.png",
+   "dl": 2400,
+   "beats": [
+    "ravens"
+   ],
+   "died": 1921,
+   "title": {
+    "en": "Odin",
+    "zh": "奥丁"
+   },
+   "artist": {
+    "en": "Johannes Gehrts",
+    "zh": "约翰内斯·格尔茨"
+   },
+   "date": {
+    "en": "1888",
+    "zh": "1888 年"
+   },
+   "medium": {
+    "en": "Illustration",
+    "zh": "插画"
+   },
+   "place": {
+    "en": "Wikimedia Commons",
+    "zh": "维基共享资源"
+   }
+  },
+  {
+   "id": "sif",
+   "file": "Sif by Dollman.jpg",
+   "dl": 0,
+   "beats": [
+    "sif"
+   ],
+   "died": 1934,
+   "title": {
+    "en": "Sif",
+    "zh": "希芙"
+   },
+   "artist": {
+    "en": "John Charles Dollman",
+    "zh": "约翰·查尔斯·多尔曼"
+   },
+   "date": {
+    "en": "1909",
+    "zh": "1909 年"
+   },
+   "medium": {
+    "en": "Illustration",
+    "zh": "插画"
+   },
+   "place": {
+    "en": "Wikimedia Commons",
+    "zh": "维基共享资源"
+   }
+  },
+  {
+   "id": "sifloki",
+   "file": "How loki wrought mischief in Asgard by Willy Pogany.png",
+   "dl": 0,
+   "beats": [
+    "sif"
+   ],
+   "died": 1955,
+   "title": {
+    "en": "How Loki Wrought Mischief in Asgard",
+    "zh": "洛基在阿斯加德惹祸"
+   },
+   "artist": {
+    "en": "Willy Pogany",
+    "zh": "威利·波加尼"
+   },
+   "date": {
+    "en": "1920",
+    "zh": "1920 年"
+   },
+   "medium": {
+    "en": "Illustration",
+    "zh": "插画"
+   },
+   "place": {
+    "en": "Wikimedia Commons",
+    "zh": "维基共享资源"
+   }
+  },
+  {
+   "id": "gifts",
+   "file": "The third gift — an enormous hammer by Elmer Boyd Smith.jpg",
+   "dl": 0,
+   "beats": [
+    "dwarves-gifts"
+   ],
+   "died": 1943,
+   "title": {
+    "en": "The Third Gift: an Enormous Hammer",
+    "zh": "第三件礼物：一把巨锤"
+   },
+   "artist": {
+    "en": "Elmer Boyd Smith",
+    "zh": "埃尔默·博伊德·史密斯"
+   },
+   "date": {
+    "en": "1902",
+    "zh": "1902 年"
+   },
+   "medium": {
+    "en": "Illustration",
+    "zh": "插画"
+   },
+   "place": {
+    "en": "Wikimedia Commons",
+    "zh": "维基共享资源"
+   }
+  },
+  {
+   "id": "loki_children",
+   "file": "Loki's children by Frølich.jpg",
+   "dl": 0,
+   "beats": [
+    "loki-children"
+   ],
+   "died": 1908,
+   "title": {
+    "en": "Loki's Children",
+    "zh": "洛基的孩子们"
+   },
+   "artist": {
+    "en": "Lorenz Frølich",
+    "zh": "洛伦茨·弗勒利希"
+   },
+   "date": {
+    "en": "1906",
+    "zh": "1906 年"
+   },
+   "medium": {
+    "en": "Drawing",
+    "zh": "素描"
+   },
+   "place": {
+    "en": "Wikimedia Commons",
+    "zh": "维基共享资源"
+   }
+  },
+  {
+   "id": "lokis_brood",
+   "file": "Lokis Gezücht.jpg",
+   "dl": 0,
+   "beats": [
+    "loki-children"
+   ],
+   "died": 1922,
+   "title": {
+    "en": "Loki's Brood",
+    "zh": "洛基的子嗣"
+   },
+   "artist": {
+    "en": "Emil Doepler",
+    "zh": "埃米尔·德普勒"
+   },
+   "date": {
+    "en": "c. 1905",
+    "zh": "约 1905 年"
+   },
+   "medium": {
+    "en": "Illustration",
+    "zh": "插画"
+   },
+   "place": {
+    "en": "Wikimedia Commons",
+    "zh": "维基共享资源"
+   }
+  },
+  {
+   "id": "serpent_fuseli",
+   "file": "Johann Heinrich Fussli-Tor and Jormundgandr.jpg",
+   "dl": 0,
+   "beats": [
+    "loki-children"
+   ],
+   "died": 1825,
+   "title": {
+    "en": "Thor Battering the Midgard Serpent",
+    "zh": "托尔痛击尘世巨蟒"
+   },
+   "artist": {
+    "en": "Henry Fuseli",
+    "zh": "亨利·富泽利"
+   },
+   "date": {
+    "en": "1790",
+    "zh": "1790 年"
+   },
+   "medium": {
+    "en": "Oil on canvas",
+    "zh": "布面油画"
+   },
+   "place": {
+    "en": "Wikimedia Commons",
+    "zh": "维基共享资源"
+   }
+  },
+  {
+   "id": "thor_gehrts",
+   "file": "Johannes Gehrts - Thor, der Donnergott.jpg",
+   "dl": 3000,
+   "beats": [
+    "thor-hammer"
+   ],
+   "died": 1921,
+   "title": {
+    "en": "Thor, the God of Thunder",
+    "zh": "雷神托尔"
+   },
+   "artist": {
+    "en": "Johannes Gehrts",
+    "zh": "约翰内斯·格尔茨"
+   },
+   "date": {
+    "en": "1890",
+    "zh": "1890 年"
+   },
+   "medium": {
+    "en": "Illustration",
+    "zh": "插画"
+   },
+   "place": {
+    "en": "Wikimedia Commons",
+    "zh": "维基共享资源"
+   }
+  },
+  {
+   "id": "thor_winge",
+   "file": "Thor's Battle Against the Jötnar (1872) by Mårten Eskil Winge.jpg",
+   "dl": 3000,
+   "beats": [
+    "thor-hammer"
+   ],
+   "died": 1896,
+   "title": {
+    "en": "Thor's Fight with the Giants",
+    "zh": "托尔大战巨人"
+   },
+   "artist": {
+    "en": "Mårten Eskil Winge",
+    "zh": "莫滕·埃斯基尔·温格"
+   },
+   "date": {
+    "en": "1872",
+    "zh": "1872 年"
+   },
+   "medium": {
+    "en": "Oil on canvas",
+    "zh": "布面油画"
+   },
+   "place": {
+    "en": "Wikimedia Commons",
+    "zh": "维基共享资源"
+   }
+  },
+  {
+   "id": "fenrir_hardy",
+   "file": "Fenrir binded.png",
+   "dl": 0,
+   "beats": [
+    "fenrir-chains"
+   ],
+   "died": 1937,
+   "title": {
+    "en": "Fenrir Bound",
+    "zh": "被缚的芬里尔"
+   },
+   "artist": {
+    "en": "Dorothy Hardy",
+    "zh": "多萝西·哈迪"
+   },
+   "date": {
+    "en": "1909",
+    "zh": "1909 年"
+   },
+   "medium": {
+    "en": "Illustration",
+    "zh": "插画"
+   },
+   "place": {
+    "en": "Wikimedia Commons",
+    "zh": "维基共享资源"
+   }
+  },
+  {
+   "id": "fenrir_wright",
+   "file": "The binding of Fenrir by George Wright.jpg",
+   "dl": 0,
+   "beats": [
+    "fenrir-chains"
+   ],
+   "died": 1951,
+   "title": {
+    "en": "The Binding of Fenrir",
+    "zh": "束缚芬里尔"
+   },
+   "artist": {
+    "en": "George Wright",
+    "zh": "乔治·赖特"
+   },
+   "date": {
+    "en": "1908",
+    "zh": "1908 年"
+   },
+   "medium": {
+    "en": "Illustration",
+    "zh": "插画"
+   },
+   "place": {
+    "en": "Wikimedia Commons",
+    "zh": "维基共享资源"
+   }
+  },
+  {
+   "id": "tyr_bauer",
+   "file": "Tyr and Fenrir-John Bauer.jpg",
+   "dl": 0,
+   "beats": [
+    "tyr-hand"
+   ],
+   "died": 1918,
+   "title": {
+    "en": "Tyr and Fenrir",
+    "zh": "提尔与芬里尔"
+   },
+   "artist": {
+    "en": "John Bauer",
+    "zh": "约翰·鲍尔"
+   },
+   "date": {
+    "en": "1911",
+    "zh": "1911 年"
+   },
+   "medium": {
+    "en": "Illustration",
+    "zh": "插画"
+   },
+   "place": {
+    "en": "Wikimedia Commons",
+    "zh": "维基共享资源"
+   }
+  },
+  {
+   "id": "tyr_huard",
+   "file": "Tyr feeding Fenrir.jpg",
+   "dl": 0,
+   "beats": [
+    "tyr-hand"
+   ],
+   "died": 1874,
+   "title": {
+    "en": "Tyr Feeds Fenrir",
+    "zh": "提尔喂养芬里尔"
+   },
+   "artist": {
+    "en": "Louis Huard",
+    "zh": "路易·于阿尔"
+   },
+   "date": {
+    "en": "1891",
+    "zh": "1891 年"
+   },
+   "medium": {
+    "en": "Illustration",
+    "zh": "插画"
+   },
+   "place": {
+    "en": "Wikimedia Commons",
+    "zh": "维基共享资源"
+   }
+  },
+  {
+   "id": "tyr_ms",
+   "file": "SÁM 66, 78v, Fenrir and Týr.jpg",
+   "dl": 0,
+   "beats": [
+    "tyr-hand",
+    "manuscript"
+   ],
+   "died": null,
+   "title": {
+    "en": "Fenrir and Týr",
+    "zh": "芬里尔与提尔"
+   },
+   "artist": {
+    "en": "Jakob Sigurðsson, SÁM 66",
+    "zh": "雅各布·西于尔德松（SÁM 66 手稿）"
+   },
+   "date": {
+    "en": "1765–66",
+    "zh": "1765—1766 年"
+   },
+   "medium": {
+    "en": "Manuscript drawing",
+    "zh": "手稿插图"
+   },
+   "place": {
+    "en": "Wikimedia Commons",
+    "zh": "维基共享资源"
+   }
+  },
+  {
+   "id": "thrym_wake",
+   "file": "Hammar-hämtningen I. Thors uppvaknande - Mårten Eskil Winge.jpg",
+   "dl": 2400,
+   "beats": [
+    "thrym-bride"
+   ],
+   "died": 1896,
+   "title": {
+    "en": "The Fetching of the Hammer I: Thor Wakes",
+    "zh": "取回神锤（一）：托尔醒来"
+   },
+   "artist": {
+    "en": "Mårten Eskil Winge",
+    "zh": "莫滕·埃斯基尔·温格"
+   },
+   "date": {
+    "en": "1865",
+    "zh": "1865 年"
+   },
+   "medium": {
+    "en": "Drawing",
+    "zh": "素描"
+   },
+   "place": {
+    "en": "Wikimedia Commons",
+    "zh": "维基共享资源"
+   }
+  },
+  {
+   "id": "thrym_dress",
+   "file": "Hammar-hämtningen II. Thor klädes till brud.jpg",
+   "dl": 2400,
+   "beats": [
+    "thrym-bride"
+   ],
+   "died": 1896,
+   "title": {
+    "en": "The Fetching of the Hammer II: Thor Dressed as a Bride",
+    "zh": "取回神锤（二）：托尔扮成新娘"
+   },
+   "artist": {
+    "en": "Mårten Eskil Winge",
+    "zh": "莫滕·埃斯基尔·温格"
+   },
+   "date": {
+    "en": "1865",
+    "zh": "1865 年"
+   },
+   "medium": {
+    "en": "Drawing",
+    "zh": "素描"
+   },
+   "place": {
+    "en": "Wikimedia Commons",
+    "zh": "维基共享资源"
+   }
+  },
+  {
+   "id": "thrym_back",
+   "file": "Hammar-hämtningen III. Thor återfår hammaren.jpg",
+   "dl": 2400,
+   "beats": [
+    "thrym-bride"
+   ],
+   "died": 1896,
+   "title": {
+    "en": "The Fetching of the Hammer III: Thor Takes Back the Hammer",
+    "zh": "取回神锤（三）：托尔夺回神锤"
+   },
+   "artist": {
+    "en": "Mårten Eskil Winge",
+    "zh": "莫滕·埃斯基尔·温格"
+   },
+   "date": {
+    "en": "1865",
+    "zh": "1865 年"
+   },
+   "medium": {
+    "en": "Drawing",
+    "zh": "素描"
+   },
+   "place": {
+    "en": "Wikimedia Commons",
+    "zh": "维基共享资源"
+   }
+  },
+  {
+   "id": "thrym_feast",
+   "file": "Thrym's Wedding-feast.jpg",
+   "dl": 0,
+   "beats": [
+    "thrym-bride"
+   ],
+   "died": 1932,
+   "title": {
+    "en": "Thrym's Wedding Feast",
+    "zh": "索列姆的婚宴"
+   },
+   "artist": {
+    "en": "W. G. Collingwood",
+    "zh": "W. G. 柯林伍德"
+   },
+   "date": {
+    "en": "1908",
+    "zh": "1908 年"
+   },
+   "medium": {
+    "en": "Illustration",
+    "zh": "插画"
+   },
+   "place": {
+    "en": "Wikimedia Commons",
+    "zh": "维基共享资源"
+   }
+  },
+  {
+   "id": "loki_flight",
+   "file": "Loki's flight to Jötunheim.jpg",
+   "dl": 0,
+   "beats": [
+    "thrym-bride"
+   ],
+   "died": 1932,
+   "title": {
+    "en": "Loki's Flight to Jötunheim",
+    "zh": "洛基飞往约顿海姆"
+   },
+   "artist": {
+    "en": "W. G. Collingwood",
+    "zh": "W. G. 柯林伍德"
+   },
+   "date": {
+    "en": "1908",
+    "zh": "1908 年"
+   },
+   "medium": {
+    "en": "Illustration",
+    "zh": "插画"
+   },
+   "place": {
+    "en": "Wikimedia Commons",
+    "zh": "维基共享资源"
+   }
+  },
+  {
+   "id": "baldr",
+   "file": "Baldur (Walhall).png",
+   "dl": 2400,
+   "beats": [
+    "baldr-dreams"
+   ],
+   "died": 1921,
+   "title": {
+    "en": "Baldr",
+    "zh": "巴德尔"
+   },
+   "artist": {
+    "en": "Johannes Gehrts",
+    "zh": "约翰内斯·格尔茨"
+   },
+   "date": {
+    "en": "1888",
+    "zh": "1888 年"
+   },
+   "medium": {
+    "en": "Illustration",
+    "zh": "插画"
+   },
+   "place": {
+    "en": "Wikimedia Commons",
+    "zh": "维基共享资源"
+   }
+  },
+  {
+   "id": "frigg",
+   "file": "Frigg by Doepler.jpg",
+   "dl": 0,
+   "beats": [
+    "baldr-dreams"
+   ],
+   "died": 1905,
+   "title": {
+    "en": "Frigg",
+    "zh": "弗丽嘉"
+   },
+   "artist": {
+    "en": "Carl Emil Doepler",
+    "zh": "卡尔·埃米尔·德普勒"
+   },
+   "date": {
+    "en": "1882",
+    "zh": "1882 年"
+   },
+   "medium": {
+    "en": "Illustration",
+    "zh": "插画"
+   },
+   "place": {
+    "en": "Wikimedia Commons",
+    "zh": "维基共享资源"
+   }
+  },
+  {
+   "id": "baldr_death",
+   "file": "The Death of Baldr by Collingwood.jpg",
+   "dl": 0,
+   "beats": [
+    "baldr-death"
+   ],
+   "died": 1932,
+   "title": {
+    "en": "The Death of Baldr",
+    "zh": "巴德尔之死"
+   },
+   "artist": {
+    "en": "W. G. Collingwood",
+    "zh": "W. G. 柯林伍德"
+   },
+   "date": {
+    "en": "1908",
+    "zh": "1908 年"
+   },
+   "medium": {
+    "en": "Illustration",
+    "zh": "插画"
+   },
+   "place": {
+    "en": "Wikimedia Commons",
+    "zh": "维基共享资源"
+   }
+  },
+  {
+   "id": "baldr_death2",
+   "file": "Baldr's Death by Frølich.jpg",
+   "dl": 0,
+   "beats": [
+    "baldr-death"
+   ],
+   "died": 1908,
+   "title": {
+    "en": "Baldr's Death",
+    "zh": "巴德尔之死"
+   },
+   "artist": {
+    "en": "Lorenz Frølich",
+    "zh": "洛伦茨·弗勒利希"
+   },
+   "date": {
+    "en": "1895",
+    "zh": "1895 年"
+   },
+   "medium": {
+    "en": "Drawing",
+    "zh": "素描"
+   },
+   "place": {
+    "en": "Wikimedia Commons",
+    "zh": "维基共享资源"
+   }
+  },
+  {
+   "id": "baldr_dead",
+   "file": "Baldr dead by Eckersberg.jpg",
+   "dl": 0,
+   "beats": [
+    "baldr-death"
+   ],
+   "died": 1853,
+   "title": {
+    "en": "The Dead Baldr",
+    "zh": "死去的巴德尔"
+   },
+   "artist": {
+    "en": "C. W. Eckersberg",
+    "zh": "C. W. 埃克斯贝尔"
+   },
+   "date": {
+    "en": "1817",
+    "zh": "1817 年"
+   },
+   "medium": {
+    "en": "Oil on canvas",
+    "zh": "布面油画"
+   },
+   "place": {
+    "en": "Wikimedia Commons",
+    "zh": "维基共享资源"
+   }
+  },
+  {
+   "id": "odin_words",
+   "file": "Odin's last words to Baldr.jpg",
+   "dl": 0,
+   "beats": [
+    "baldr-funeral"
+   ],
+   "died": 1932,
+   "title": {
+    "en": "Odin's Last Words to Baldr",
+    "zh": "奥丁对巴德尔的最后低语"
+   },
+   "artist": {
+    "en": "W. G. Collingwood",
+    "zh": "W. G. 柯林伍德"
+   },
+   "date": {
+    "en": "1908",
+    "zh": "1908 年"
+   },
+   "medium": {
+    "en": "Illustration",
+    "zh": "插画"
+   },
+   "place": {
+    "en": "Wikimedia Commons",
+    "zh": "维基共享资源"
+   }
+  },
+  {
+   "id": "funeral",
+   "file": "Balders Bålfærd (17005-1).jpg",
+   "dl": 4000,
+   "beats": [
+    "baldr-funeral"
+   ],
+   "died": 1945,
+   "title": {
+    "en": "Baldr's Funeral Pyre",
+    "zh": "巴德尔的火葬船"
+   },
+   "artist": {
+    "en": "Louis Moe",
+    "zh": "路易·莫"
+   },
+   "date": {
+    "en": "c. 1900",
+    "zh": "约 1900 年"
+   },
+   "medium": {
+    "en": "Drawing",
+    "zh": "素描"
+   },
+   "place": {
+    "en": "Wikimedia Commons",
+    "zh": "维基共享资源"
+   }
+  },
+  {
+   "id": "hermod",
+   "file": "Hermod before Hela.jpg",
+   "dl": 0,
+   "beats": [
+    "hermod-hel"
+   ],
+   "died": 1934,
+   "title": {
+    "en": "Hermod before Hel",
+    "zh": "赫尔莫德在赫尔面前"
+   },
+   "artist": {
+    "en": "John Charles Dollman",
+    "zh": "约翰·查尔斯·多尔曼"
+   },
+   "date": {
+    "en": "1909",
+    "zh": "1909 年"
+   },
+   "medium": {
+    "en": "Illustration",
+    "zh": "插画"
+   },
+   "place": {
+    "en": "Wikimedia Commons",
+    "zh": "维基共享资源"
+   }
+  },
+  {
+   "id": "sleipnir_stone",
+   "file": "Tjängvide bildsten - Historiska museet - 108203 HST - 14081.jpg",
+   "dl": 0,
+   "beats": [
+    "hermod-hel"
+   ],
+   "died": null,
+   "title": {
+    "en": "The Tjängvide Picture Stone",
+    "zh": "谢恩维德图像石"
+   },
+   "artist": {
+    "en": "Unknown Gotland carver",
+    "zh": "哥特兰岛无名石刻匠"
+   },
+   "date": {
+    "en": "8th–9th century",
+    "zh": "8—9 世纪"
+   },
+   "medium": {
+    "en": "Carved and painted limestone",
+    "zh": "彩绘石灰岩浮雕"
+   },
+   "place": {
+    "en": "Wikimedia Commons",
+    "zh": "维基共享资源"
+   }
+  },
+  {
+   "id": "loki_salmon",
+   "file": "Loki as a salmon.jpg",
+   "dl": 0,
+   "beats": [
+    "loki-net"
+   ],
+   "died": null,
+   "title": {
+    "en": "Loki as a Salmon",
+    "zh": "化身鲑鱼的洛基"
+   },
+   "artist": {
+    "en": "Unknown illustrator",
+    "zh": "佚名插画家"
+   },
+   "date": {
+    "en": "1901",
+    "zh": "1901 年"
+   },
+   "medium": {
+    "en": "Illustration",
+    "zh": "插画"
+   },
+   "place": {
+    "en": "Wikimedia Commons",
+    "zh": "维基共享资源"
+   }
+  },
+  {
+   "id": "sigyn_winge",
+   "file": "Loke and Sigyn (Mårten Winge) - Nationalmuseum - 18041.tif",
+   "dl": 2600,
+   "beats": [
+    "loki-bound"
+   ],
+   "died": 1896,
+   "title": {
+    "en": "Loki and Sigyn",
+    "zh": "洛基与西格恩"
+   },
+   "artist": {
+    "en": "Mårten Eskil Winge",
+    "zh": "莫滕·埃斯基尔·温格"
+   },
+   "date": {
+    "en": "1863",
+    "zh": "1863 年"
+   },
+   "medium": {
+    "en": "Oil on canvas",
+    "zh": "布面油画"
+   },
+   "place": {
+    "en": "Wikimedia Commons",
+    "zh": "维基共享资源"
+   }
+  },
+  {
+   "id": "sigyn_eck",
+   "file": "Eckersberg, CW - Loke og Sigyn - 1810.jpg",
+   "dl": 0,
+   "beats": [
+    "loki-bound"
+   ],
+   "died": 1853,
+   "title": {
+    "en": "Loki and Sigyn",
+    "zh": "洛基与西格恩"
+   },
+   "artist": {
+    "en": "C. W. Eckersberg",
+    "zh": "C. W. 埃克斯贝尔"
+   },
+   "date": {
+    "en": "1810",
+    "zh": "1810 年"
+   },
+   "medium": {
+    "en": "Oil on canvas",
+    "zh": "布面油画"
+   },
+   "place": {
+    "en": "Wikimedia Commons",
+    "zh": "维基共享资源"
+   }
+  },
+  {
+   "id": "battlemen",
+   "file": "Sigrid af Forselles - The Battle of Men, Motif from Edda, Ragnarök.jpg",
+   "dl": 0,
+   "beats": [
+    "fimbulwinter"
+   ],
+   "died": 1935,
+   "title": {
+    "en": "The Battle of Men (Ragnarök)",
+    "zh": "人类之战（诸神黄昏）"
+   },
+   "artist": {
+    "en": "Sigrid af Forselles",
+    "zh": "西格丽德·阿夫·福塞勒斯"
+   },
+   "date": {
+    "en": "1887–1903",
+    "zh": "1887—1903 年"
+   },
+   "medium": {
+    "en": "Relief",
+    "zh": "浮雕"
+   },
+   "place": {
+    "en": "Wikimedia Commons",
+    "zh": "维基共享资源"
+   }
+  },
+  {
+   "id": "wolves",
+   "file": "The Wolves Pursuing Sol and Mani.jpg",
+   "dl": 0,
+   "beats": [
+    "wolves-sun"
+   ],
+   "died": 1934,
+   "title": {
+    "en": "The Wolves Pursuing Sol and Máni",
+    "zh": "追逐日月的群狼"
+   },
+   "artist": {
+    "en": "John Charles Dollman",
+    "zh": "约翰·查尔斯·多尔曼"
+   },
+   "date": {
+    "en": "1909",
+    "zh": "1909 年"
+   },
+   "medium": {
+    "en": "Illustration",
+    "zh": "插画"
+   },
+   "place": {
+    "en": "Wikimedia Commons",
+    "zh": "维基共享资源"
+   }
+  },
+  {
+   "id": "heimdall",
+   "file": "Heimdall an der Himmelsbrücke by E. Doepler.jpg",
+   "dl": 0,
+   "beats": [
+    "heimdall-horn"
+   ],
+   "died": 1922,
+   "title": {
+    "en": "Heimdall at the Rainbow Bridge",
+    "zh": "彩虹桥边的海姆达尔"
+   },
+   "artist": {
+    "en": "Emil Doepler",
+    "zh": "埃米尔·德普勒"
+   },
+   "date": {
+    "en": "c. 1905",
+    "zh": "约 1905 年"
+   },
+   "medium": {
+    "en": "Illustration",
+    "zh": "插画"
+   },
+   "place": {
+    "en": "Wikimedia Commons",
+    "zh": "维基共享资源"
+   }
+  },
+  {
+   "id": "heimdall_ms",
+   "file": "SÁM 66, 80r, Heimdallr.jpg",
+   "dl": 0,
+   "beats": [
+    "heimdall-horn",
+    "manuscript"
+   ],
+   "died": null,
+   "title": {
+    "en": "Heimdallr",
+    "zh": "海姆达尔"
+   },
+   "artist": {
+    "en": "Jakob Sigurðsson, SÁM 66",
+    "zh": "雅各布·西于尔德松（SÁM 66 手稿）"
+   },
+   "date": {
+    "en": "1765–66",
+    "zh": "1765—1766 年"
+   },
+   "medium": {
+    "en": "Manuscript drawing",
+    "zh": "手稿插图"
+   },
+   "place": {
+    "en": "Wikimedia Commons",
+    "zh": "维基共享资源"
+   }
+  },
+  {
+   "id": "ship_stone",
+   "file": "Bildsten med skepp 800-1099 Tjängvide, Gotland.jpg",
+   "dl": 0,
+   "beats": [
+    "naglfar"
+   ],
+   "died": null,
+   "title": {
+    "en": "Picture Stone with a Ship",
+    "zh": "刻有船只的图像石"
+   },
+   "artist": {
+    "en": "Unknown Gotland carver",
+    "zh": "哥特兰岛无名石刻匠"
+   },
+   "date": {
+    "en": "800–1099",
+    "zh": "800—1099 年"
+   },
+   "medium": {
+    "en": "Carved limestone",
+    "zh": "石灰岩浮雕"
+   },
+   "place": {
+    "en": "Wikimedia Commons",
+    "zh": "维基共享资源"
+   }
+  },
+  {
+   "id": "lastfight",
+   "file": "Der letzte Kampf.png",
+   "dl": 0,
+   "beats": [
+    "odin-fenrir",
+    "thor-serpent"
+   ],
+   "died": 1921,
+   "title": {
+    "en": "The Last Battle",
+    "zh": "最后之战"
+   },
+   "artist": {
+    "en": "Johannes Gehrts",
+    "zh": "约翰内斯·格尔茨"
+   },
+   "date": {
+    "en": "1888",
+    "zh": "1888 年"
+   },
+   "medium": {
+    "en": "Illustration",
+    "zh": "插画"
+   },
+   "place": {
+    "en": "Wikimedia Commons",
+    "zh": "维基共享资源"
+   }
+  },
+  {
+   "id": "odin_fenrir",
+   "file": "Odin und Fenriswolf Freyr und Surt.jpg",
+   "dl": 0,
+   "beats": [
+    "odin-fenrir",
+    "surtr"
+   ],
+   "died": 1922,
+   "title": {
+    "en": "Odin and Fenrir, Freyr and Surtr",
+    "zh": "奥丁与芬里尔，弗雷与苏尔特尔"
+   },
+   "artist": {
+    "en": "Emil Doepler",
+    "zh": "埃米尔·德普勒"
+   },
+   "date": {
+    "en": "c. 1905",
+    "zh": "约 1905 年"
+   },
+   "medium": {
+    "en": "Illustration",
+    "zh": "插画"
+   },
+   "place": {
+    "en": "Wikimedia Commons",
+    "zh": "维基共享资源"
+   }
+  },
+  {
+   "id": "ragnarok",
+   "file": "Ragnarök by Collingwood.jpg",
+   "dl": 0,
+   "beats": [
+    "odin-fenrir"
+   ],
+   "died": 1932,
+   "title": {
+    "en": "Ragnarök",
+    "zh": "诸神黄昏"
+   },
+   "artist": {
+    "en": "W. G. Collingwood",
+    "zh": "W. G. 柯林伍德"
+   },
+   "date": {
+    "en": "1908",
+    "zh": "1908 年"
+   },
+   "medium": {
+    "en": "Illustration",
+    "zh": "插画"
+   },
+   "place": {
+    "en": "Wikimedia Commons",
+    "zh": "维基共享资源"
+   }
+  },
+  {
+   "id": "vidar",
+   "file": "Vidar by Collingwood.jpg",
+   "dl": 0,
+   "beats": [
+    "vidar"
+   ],
+   "died": 1932,
+   "title": {
+    "en": "Víðarr",
+    "zh": "维达"
+   },
+   "artist": {
+    "en": "W. G. Collingwood",
+    "zh": "W. G. 柯林伍德"
+   },
+   "date": {
+    "en": "1908",
+    "zh": "1908 年"
+   },
+   "medium": {
+    "en": "Illustration",
+    "zh": "插画"
+   },
+   "place": {
+    "en": "Wikimedia Commons",
+    "zh": "维基共享资源"
+   }
+  },
+  {
+   "id": "gosforth",
+   "file": "Gosforth Cross Víðarr.jpg",
+   "dl": 0,
+   "beats": [
+    "vidar"
+   ],
+   "died": null,
+   "title": {
+    "en": "The Gosforth Cross: Víðarr and the Wolf",
+    "zh": "高斯福斯十字架：维达与巨狼"
+   },
+   "artist": {
+    "en": "Unknown Anglo-Scandinavian carver",
+    "zh": "盎格鲁-斯堪的纳维亚无名石刻匠"
+   },
+   "date": {
+    "en": "c. 920–950",
+    "zh": "约 920—950 年"
+   },
+   "medium": {
+    "en": "Carved sandstone",
+    "zh": "砂岩雕刻"
+   },
+   "place": {
+    "en": "Wikimedia Commons",
+    "zh": "维基共享资源"
+   }
+  },
+  {
+   "id": "surtr",
+   "file": "Surtur mit dem Flammenschwerte.jpg",
+   "dl": 0,
+   "beats": [
+    "surtr"
+   ],
+   "died": 1921,
+   "title": {
+    "en": "Surtr with the Flaming Sword",
+    "zh": "持火焰之剑的苏尔特尔"
+   },
+   "artist": {
+    "en": "Friedrich Wilhelm Heine",
+    "zh": "弗里德里希·威廉·海涅"
+   },
+   "date": {
+    "en": "1882",
+    "zh": "1882 年"
+   },
+   "medium": {
+    "en": "Illustration",
+    "zh": "插画"
+   },
+   "place": {
+    "en": "Wikimedia Commons",
+    "zh": "维基共享资源"
+   }
+  },
+  {
+   "id": "after",
+   "file": "After Ragnarök by Doepler.jpg",
+   "dl": 0,
+   "beats": [
+    "rising"
+   ],
+   "died": 1922,
+   "title": {
+    "en": "After Ragnarök",
+    "zh": "诸神黄昏之后"
+   },
+   "artist": {
+    "en": "Emil Doepler",
+    "zh": "埃米尔·德普勒"
+   },
+   "date": {
+    "en": "c. 1905",
+    "zh": "约 1905 年"
+   },
+   "medium": {
+    "en": "Illustration",
+    "zh": "插画"
+   },
+   "place": {
+    "en": "Wikimedia Commons",
+    "zh": "维基共享资源"
+   }
+  },
+  {
+   "id": "lif",
+   "file": "Líf and Lífthrasir by Lorenz Frølich.jpg",
+   "dl": 0,
+   "beats": [
+    "rising"
+   ],
+   "died": 1908,
+   "title": {
+    "en": "Líf and Lífþrasir",
+    "zh": "利夫与利夫斯拉西尔"
+   },
+   "artist": {
+    "en": "Lorenz Frølich",
+    "zh": "洛伦茨·弗勒利希"
+   },
+   "date": {
+    "en": "1895",
+    "zh": "1895 年"
+   },
+   "medium": {
+    "en": "Drawing",
+    "zh": "素描"
+   },
+   "place": {
+    "en": "Wikimedia Commons",
+    "zh": "维基共享资源"
+   }
+  },
+  {
+   "id": "codex",
+   "file": "Codex Regius of Eddaic Poems.jpg",
+   "dl": 0,
+   "beats": [
+    "manuscript"
+   ],
+   "died": null,
+   "title": {
+    "en": "The Codex Regius",
+    "zh": "皇家手稿"
+   },
+   "artist": {
+    "en": "Unknown Icelandic scribe",
+    "zh": "冰岛无名抄写员"
+   },
+   "date": {
+    "en": "c. 1270",
+    "zh": "约 1270 年"
+   },
+   "medium": {
+    "en": "Vellum manuscript",
+    "zh": "羊皮纸手稿"
+   },
+   "place": {
+    "en": "Wikimedia Commons",
+    "zh": "维基共享资源"
+   }
+  },
+  {
+   "id": "edda",
+   "file": "Edda.jpg",
+   "dl": 0,
+   "beats": [
+    "manuscript"
+   ],
+   "died": null,
+   "title": {
+    "en": "An Illustrated Edda Manuscript",
+    "zh": "一部插图版《埃达》手稿"
+   },
+   "artist": {
+    "en": "Unknown Icelandic scribe",
+    "zh": "冰岛无名抄写员"
+   },
+   "date": {
+    "en": "18th century",
+    "zh": "18 世纪"
+   },
+   "medium": {
+    "en": "Manuscript",
+    "zh": "手稿"
+   },
+   "place": {
+    "en": "Wikimedia Commons",
+    "zh": "维基共享资源"
+   }
+  }
+ ]
+}
