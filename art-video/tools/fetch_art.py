@@ -197,8 +197,8 @@ with open(os.path.join(ROOT, "web", "art.js"), "w", encoding="utf-8") as f:
 
 rows = ["# Picture credits", "",
         "Every artwork in the film is a public-domain work. Photographs and scans come from Wikimedia Commons;",
-        "their authors and licences are listed below. In the film, each picture's credit is shown in the top-right corner
-while it is on screen, and the photographers of the CC-licensed photos are also named on the end card.", "",
+        "their authors and licences are listed below. In the film, each picture's credit is shown in the top-right corner\n"
+        "while it is on screen, and the photographers of the CC-licensed photos are also named on the end card.", "",
         "| Work | Artist | Image author | Licence | Source |", "|---|---|---|---|---|"]
 for w in works:
     c = credits[w["id"]]
