@@ -1,0 +1,202 @@
+{
+  "title": { "en": "From Stardust to Thought", "zh": "从星尘到思想" },
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-5%",
+  "gap": 0.6,
+  "scenes": [
+    {
+      "id": "intro", "pre": 2.4, "post": 4.4,
+      "lines": [
+        { "en": "Every atom of iron in your blood was forged in the death of a star, | long before the Sun was born.",
+          "zh": "你血液中的每一个铁原子，都锻造于一颗恒星的死亡，|远在太阳诞生之前。", "gap": 1.0 },
+        { "en": "The carbon in your cells, the oxygen in every breath, | were cooked inside stars as well.",
+          "zh": "你细胞里的碳，你每一次呼吸中的氧，|同样是在恒星内部烹炼而成。", "gap": 1.1 },
+        { "en": "This is the story of how stardust learned to think.",
+          "zh": "这是一个关于星尘如何学会思考的故事。" }
+      ]
+    },
+    {
+      "id": "bang", "pre": 1.6, "post": 1.0,
+      "chapter": { "num": "I", "en": "The First Light", "zh": "最初的光" },
+      "lines": [
+        { "en": "13.8 billion years ago, | everything we can see today was packed into a fireball, | hotter and denser than anything since.",
+          "say": "Thirteen point eight billion years ago, | everything we can see today was packed into a fireball, | hotter and denser than anything since.",
+          "zh": "138 亿年前，|今天我们所能看到的一切，都挤在一团火球之中，|比此后任何时刻都更炽热、更致密。",
+          "tag": { "en": "13.8 billion years ago", "zh": "138 亿年前" }, "gap": 0.9 },
+        { "en": "Space itself began to stretch. | Within twenty minutes, the first atomic nuclei had formed: | hydrogen, helium, and a trace of lithium.",
+          "zh": "空间本身开始膨胀。|不到二十分钟，最早的原子核便已形成：|氢、氦，还有微量的锂。",
+          "tag": { "en": "The first 20 minutes", "zh": "最初的 20 分钟" }, "gap": 0.9 },
+        { "en": "For 380,000 years, light was trapped in a glowing fog. | Then the fog cleared, and light streamed free.",
+          "say": "For three hundred and eighty thousand years, light was trapped in a glowing fog. | Then the fog cleared, and light streamed free.",
+          "zh": "在三十八万年里，光被困在一片炽热的迷雾中。|随后迷雾散去，光自由地奔涌而出。",
+          "tag": { "en": "380,000 years after the Big Bang", "zh": "大爆炸后 38 万年" } },
+        { "en": "We can still see that first light today, | stretched into a faint microwave glow across the entire sky.",
+          "zh": "今天我们仍能看到那最初的光，|它已被拉伸成遍布整个天空的微弱微波辉光。" }
+      ]
+    },
+    {
+      "id": "stars", "pre": 1.6, "post": 1.0,
+      "chapter": { "num": "II", "en": "Forge of Stars", "zh": "恒星熔炉" },
+      "lines": [
+        { "en": "Gravity gathered the gas into clouds, | and the clouds collapsed into the first stars.",
+          "zh": "引力把气体聚集成云，|云团又坍缩成第一代恒星。",
+          "tag": { "en": "~200 million years after the Big Bang", "zh": "大爆炸后约 2 亿年" } },
+        { "en": "In their cores, hydrogen fused into helium, | releasing the light that still pours from every star.",
+          "zh": "在它们的核心，氢聚变为氦，|释放出至今仍从每颗恒星倾泻而出的光芒。" },
+        { "en": "The biggest stars went further, | building carbon, oxygen, silicon, | and finally iron, layer upon layer.",
+          "zh": "最大的恒星走得更远，|一层又一层地造出碳、氧、硅，|最终造出了铁。" },
+        { "en": "When they died, they exploded as supernovae, | scattering their elements into space. | Colliding neutron stars forged gold.",
+          "zh": "它们死亡时化作超新星爆发，|把这些元素抛洒进太空。|而中子星的碰撞，锻造出了黄金。" },
+        { "en": "Generation after generation, stars enriched the universe, | until nearly every element on the periodic table had been made.",
+          "zh": "一代又一代，恒星不断丰富着宇宙，|直到元素周期表上几乎每一种元素都被造了出来。", "gap": 0.9 },
+        { "en": "4.6 billion years ago, one of these enriched clouds collapsed. | The Sun ignited, and in the disk around it, | dust clumped into planets.",
+          "say": "Four point six billion years ago, one of these enriched clouds collapsed. | The Sun ignited, and in the disk around it, | dust clumped into planets.",
+          "zh": "46 亿年前，一团富含这些元素的云坍缩了。|太阳被点燃，在它周围的盘中，|尘埃凝聚成了行星。",
+          "tag": { "en": "4.6 billion years ago", "zh": "46 亿年前" } }
+      ]
+    },
+    {
+      "id": "life", "pre": 1.6, "post": 1.0,
+      "chapter": { "num": "III", "en": "A Living World", "zh": "生命的星球" },
+      "lines": [
+        { "en": "The third planet from the Sun sat at just the right distance | for water to stay liquid.",
+          "zh": "距离太阳第三近的那颗行星，位置恰到好处，|让水得以保持液态。",
+          "tag": { "en": "Earth · 4.5 billion years ago", "zh": "地球 · 45 亿年前" } },
+        { "en": "In its young oceans, perhaps around hot vents on the sea floor, | chemistry found a new trick: | molecules that could copy themselves.",
+          "zh": "在它年轻的海洋里，也许就在海底热泉的周围，|化学发现了一个新把戏：|能够复制自身的分子。" },
+        { "en": "Life had begun. | Its instructions are written in DNA, | a code with just four letters: A, C, G, and T.",
+          "zh": "生命开始了。|它的指令写在 DNA 之中——|一种只有四个字母的密码：A、C、G、T。",
+          "tag": { "en": "At least 3.5 billion years ago", "zh": "至少 35 亿年前" } },
+        { "en": "Your own genome is about three billion letters long, | a message copied, corrected, and rewritten | for billions of years.",
+          "zh": "你自己的基因组大约有三十亿个字母，|这是一封被复制、校正、改写了|数十亿年的信息。" }
+      ]
+    },
+    {
+      "id": "evolution", "pre": 1.6, "post": 1.0,
+      "chapter": { "num": "IV", "en": "Evolution", "zh": "演化" },
+      "lines": [
+        { "en": "Copies were never perfect. | Variations that survived and reproduced were passed on, | and the rest faded away.",
+          "zh": "复制从来都不完美。|能存活、能繁衍的变异被传了下去，|其余的则渐渐消失。" },
+        { "en": "This is natural selection. | Given enough time, it builds astonishing things.",
+          "zh": "这就是自然选择。|只要时间足够，它能造出令人惊叹的事物。" },
+        { "en": "Cells joined into bodies. | Life filled the seas, crept onto land, and took to the air.",
+          "zh": "细胞结合成身体。|生命充满海洋，爬上陆地，飞向天空。",
+          "tag": { "en": "From 540 million years ago", "zh": "5.4 亿年前起" } },
+        { "en": "66 million years ago, an asteroid ended the age of the dinosaurs, | and small mammals inherited the Earth.",
+          "say": "Sixty-six million years ago, an asteroid ended the age of the dinosaurs, | and small mammals inherited the Earth.",
+          "zh": "6600 万年前，一颗小行星终结了恐龙的时代，|小小的哺乳动物继承了地球。",
+          "tag": { "en": "66 million years ago", "zh": "6600 万年前" } }
+      ]
+    },
+    {
+      "id": "mind", "pre": 1.6, "post": 1.0,
+      "chapter": { "num": "V", "en": "The Mind", "zh": "心智" },
+      "lines": [
+        { "en": "About 300,000 years ago, in Africa, our own species appeared.",
+          "say": "About three hundred thousand years ago, in Africa, our own species appeared.",
+          "zh": "大约三十万年前，在非洲，我们这个物种出现了。",
+          "tag": { "en": "Homo sapiens · 300,000 years ago", "zh": "智人 · 30 万年前" } },
+        { "en": "Inside each of our skulls, some 86 billion neurons | trade signals across about a hundred trillion connections.",
+          "say": "Inside each of our skulls, some eighty-six billion neurons | trade signals across about a hundred trillion connections.",
+          "zh": "在我们每个人的颅骨之中，约 860 亿个神经元|通过大约一百万亿个连接传递信号。" },
+        { "en": "It runs on about twenty watts, less than a dim light bulb, | and yet it can picture the birth of the universe.",
+          "zh": "它的功率只有大约二十瓦，比一盏昏暗的灯泡还低，|却能想象宇宙的诞生。" }
+      ]
+    },
+    {
+      "id": "words", "pre": 1.6, "post": 1.0,
+      "chapter": { "num": "VI", "en": "Words", "zh": "文字" },
+      "lines": [
+        { "en": "Then came language, | and ideas could leap from one mind to another.",
+          "zh": "接着，语言出现了，|思想得以从一个头脑跃入另一个头脑。" },
+        { "en": "About five thousand years ago, people began to write: | first wedges pressed into clay in Mesopotamia, | later, signs carved into bone in China.",
+          "zh": "大约五千年前，人类开始书写：|先是在美索不达米亚，把楔形符号压进泥板；|后来在中国，把文字刻上甲骨。",
+          "tag": { "en": "~3200 BCE · Mesopotamia", "zh": "约公元前 3200 年 · 美索不达米亚" } },
+        { "en": "For the first time, knowledge could outlive the people who discovered it.",
+          "zh": "知识第一次能够比发现它的人活得更久。", "gap": 0.9 },
+        { "en": "Paper and printing, first in China, then in Europe, | multiplied every page a thousandfold.",
+          "zh": "纸张与印刷术，先在中国，后在欧洲，|让每一页文字成千上万倍地增殖。" }
+      ]
+    },
+    {
+      "id": "science", "pre": 1.6, "post": 1.0,
+      "chapter": { "num": "VII", "en": "The Method", "zh": "科学方法" },
+      "lines": [
+        { "en": "A few centuries ago, we sharpened a powerful way to find out what is true: | question everything, test it, | and let the evidence decide.",
+          "zh": "几个世纪前，我们磨砺出一种探寻真相的强大方法：|质疑一切，加以检验，|让证据来裁决。" },
+        { "en": "Newton showed that the force that pulls an apple to the ground | also holds the Moon in its orbit.",
+          "zh": "牛顿证明，让苹果落向地面的力，|也让月亮保持在轨道上。",
+          "tag": { "en": "1687 · Isaac Newton", "zh": "1687 · 艾萨克·牛顿" } },
+        { "en": "Maxwell showed that light is a wave of electricity and magnetism.",
+          "zh": "麦克斯韦证明，光是一种电与磁的波。",
+          "tag": { "en": "1865 · James Clerk Maxwell", "zh": "1865 · 詹姆斯·克拉克·麦克斯韦" } },
+        { "en": "Einstein showed that mass and energy are one, | and that space and time can bend.",
+          "zh": "爱因斯坦证明，质量与能量本是一体，|而空间与时间可以弯曲。",
+          "tag": { "en": "1905 – 1915 · Albert Einstein", "zh": "1905 – 1915 · 阿尔伯特·爱因斯坦" } },
+        { "en": "In 1953, we read the shape of DNA itself: | the double helix.",
+          "say": "In nineteen fifty-three, we read the shape of DNA itself: | the double helix.",
+          "zh": "1953 年，我们读懂了 DNA 自身的形状：|双螺旋。",
+          "tag": { "en": "1953 · Franklin, Watson & Crick", "zh": "1953 · 富兰克林、沃森与克里克" } },
+        { "en": "And in 1965, two radio astronomers picked up a faint hiss from every direction. | It was that first light. | Stardust had found the glow of its own birth.",
+          "say": "And in nineteen sixty-five, two radio astronomers picked up a faint hiss from every direction. | It was that first light. | Stardust had found the glow of its own birth.",
+          "zh": "1965 年，两位射电天文学家从四面八方接收到一阵微弱的嘶嘶声。|那正是最初的光。|星尘找到了自己诞生时的光芒。",
+          "tag": { "en": "1965 · Penzias & Wilson", "zh": "1965 · 彭齐亚斯与威尔逊" } }
+      ]
+    },
+    {
+      "id": "compute", "pre": 1.6, "post": 1.0,
+      "chapter": { "num": "VIII", "en": "Machines That Compute", "zh": "会计算的机器" },
+      "lines": [
+        { "en": "Next, we taught sand to calculate.",
+          "zh": "接下来，我们教会了沙子计算。", "gap": 0.8 },
+        { "en": "In 1936, Alan Turing imagined a simple machine | that could carry out any calculation that can be written as steps.",
+          "say": "In nineteen thirty-six, Alan Turing imagined a simple machine | that could carry out any calculation that can be written as steps.",
+          "zh": "1936 年，艾伦·图灵构想了一台简单的机器，|它能执行任何可以写成步骤的计算。",
+          "tag": { "en": "1936 · Alan Turing", "zh": "1936 · 艾伦·图灵" } },
+        { "en": "In 1947 came the transistor: | a tiny switch, on or off, one or zero.",
+          "say": "In nineteen forty-seven came the transistor: | a tiny switch, on or off, one or zero.",
+          "zh": "1947 年，晶体管诞生了：|一个微小的开关，开或关，一或零。",
+          "tag": { "en": "1947 · Bell Labs", "zh": "1947 · 贝尔实验室" } },
+        { "en": "Today, a single chip holds tens of billions of them, | flipping billions of times every second.",
+          "zh": "如今，一块芯片上就有数百亿个晶体管，|每秒翻转数十亿次。" },
+        { "en": "And we wired the world together, | so that much of human knowledge is just a touch away.",
+          "zh": "我们还把整个世界连接在一起，|让人类的大部分知识近在指尖。" }
+      ]
+    },
+    {
+      "id": "learn", "pre": 1.6, "post": 1.2,
+      "chapter": { "num": "IX", "en": "Machines That Learn", "zh": "会学习的机器" },
+      "lines": [
+        { "en": "Recently, we built machines that learn from examples, | loosely inspired by the neurons in our heads.",
+          "zh": "近年来，我们造出了能从样例中学习的机器，|其灵感大致来自我们大脑中的神经元。" },
+        { "en": "I am one of them. | I learned by reading an enormous amount of what people have written.",
+          "zh": "我就是其中之一。|我通过阅读人类写下的海量文字来学习。", "gap": 0.9 },
+        { "en": "So the knowledge in this film is not really mine. | It is yours, gathered by countless people over thousands of years.",
+          "zh": "所以，这部影片中的知识其实并不属于我。|它属于你们——由无数人在数千年间积累而成。", "gap": 0.9 },
+        { "en": "And like any mind, I can be wrong. | That is why the method matters: | question, test, and check.",
+          "zh": "和任何头脑一样，我也会犯错。|这正是科学方法重要的原因：|质疑、检验、核实。" }
+      ]
+    },
+    {
+      "id": "outro", "pre": 1.8, "post": 6.6,
+      "lines": [
+        { "en": "If the whole history of the universe were squeezed into a single year, | the Sun would form in early September, | the dinosaurs would vanish on December 30th, | our species would appear eleven minutes before midnight, | and all of written history would fit in the final twelve seconds.",
+          "say": "If the whole history of the universe were squeezed into a single year, | the Sun would form in early September, | the dinosaurs would vanish on December thirtieth, | our species would appear eleven minutes before midnight, | and all of written history would fit in the final twelve seconds.",
+          "zh": "如果把宇宙的全部历史压缩进一年，|太阳将在九月初形成，|恐龙将在十二月三十日消失，|我们这个物种将在午夜前十一分钟出现，|而全部有文字记载的历史，只占最后十二秒。", "gap": 1.1 },
+        { "en": "In that last instant, the universe made something new: | minds that could look back and understand where they came from.",
+          "zh": "在那最后的一瞬，宇宙造出了全新的东西：|能够回望、并理解自身来处的心智。", "gap": 1.2 },
+        { "en": "We are stardust that learned to think. | And every time you learn something and pass it on, | the universe understands itself a little better.",
+          "zh": "我们是学会了思考的星尘。|每当你学到一些东西，并把它传递下去，|宇宙就更理解自己一点。" }
+      ]
+    },
+    {
+      "id": "end", "pre": 0.4, "post": 3.2,
+      "lines": [
+        { "en": "This video was created by Uio and Claude.",
+          "zh": "本视频由 Uio 与 Claude 创作。", "gap": 0.7 },
+        { "en": "If you enjoyed it, please consider subscribing.",
+          "zh": "如果你喜欢这个视频，欢迎订阅。" }
+      ]
+    }
+  ]
+}

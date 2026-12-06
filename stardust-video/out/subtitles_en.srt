@@ -1,0 +1,423 @@
+1
+00:00:02,280 --> 00:00:06,655
+Every atom of iron in your blood was forged in the death of a star,
+
+2
+00:00:06,655 --> 00:00:08,876
+long before the Sun was born.
+
+3
+00:00:09,306 --> 00:00:12,800
+The carbon in your cells, the oxygen in every breath,
+
+4
+00:00:12,800 --> 00:00:15,508
+were cooked inside stars as well.
+
+5
+00:00:16,038 --> 00:00:19,792
+This is the story of how stardust learned to think.
+
+6
+00:00:25,222 --> 00:00:27,768
+13.8 billion years ago,
+
+7
+00:00:27,768 --> 00:00:31,097
+everything we can see today was packed into a fireball,
+
+8
+00:00:31,097 --> 00:00:34,384
+hotter and denser than anything since.
+
+9
+00:00:34,714 --> 00:00:37,418
+Space itself began to stretch.
+
+10
+00:00:37,418 --> 00:00:41,971
+Within twenty minutes, the first atomic nuclei had formed:
+
+11
+00:00:41,971 --> 00:00:45,613
+hydrogen, helium, and a trace of lithium.
+
+12
+00:00:45,943 --> 00:00:51,332
+For 380,000 years, light was trapped in a glowing fog.
+
+13
+00:00:51,332 --> 00:00:54,947
+Then the fog cleared, and light streamed free.
+
+14
+00:00:54,977 --> 00:00:57,734
+We can still see that first light today,
+
+15
+00:00:57,734 --> 00:01:02,337
+stretched into a faint microwave glow across the entire sky.
+
+16
+00:01:04,367 --> 00:01:06,768
+Gravity gathered the gas into clouds,
+
+17
+00:01:06,768 --> 00:01:10,239
+and the clouds collapsed into the first stars.
+
+18
+00:01:10,269 --> 00:01:14,013
+In their cores, hydrogen fused into helium,
+
+19
+00:01:14,013 --> 00:01:17,905
+releasing the light that still pours from every star.
+
+20
+00:01:17,935 --> 00:01:19,863
+The biggest stars went further,
+
+21
+00:01:19,863 --> 00:01:22,824
+building carbon, oxygen, silicon,
+
+22
+00:01:22,824 --> 00:01:26,150
+and finally iron, layer upon layer.
+
+23
+00:01:26,180 --> 00:01:29,542
+When they died, they exploded as supernovae,
+
+24
+00:01:29,542 --> 00:01:32,016
+scattering their elements into space.
+
+25
+00:01:32,016 --> 00:01:35,237
+Colliding neutron stars forged gold.
+
+26
+00:01:35,267 --> 00:01:39,774
+Generation after generation, stars enriched the universe,
+
+27
+00:01:39,774 --> 00:01:44,429
+until nearly every element on the periodic table had been made.
+
+28
+00:01:44,759 --> 00:01:49,739
+4.6 billion years ago, one of these enriched clouds collapsed.
+
+29
+00:01:49,739 --> 00:01:53,003
+The Sun ignited, and in the disk around it,
+
+30
+00:01:53,003 --> 00:01:55,289
+dust clumped into planets.
+
+31
+00:01:57,319 --> 00:02:00,629
+The third planet from the Sun sat at just the right distance
+
+32
+00:02:00,629 --> 00:02:02,666
+for water to stay liquid.
+
+33
+00:02:02,696 --> 00:02:06,650
+In its young oceans, perhaps around hot vents on the sea floor,
+
+34
+00:02:06,650 --> 00:02:08,900
+chemistry found a new trick:
+
+35
+00:02:08,900 --> 00:02:11,674
+molecules that could copy themselves.
+
+36
+00:02:11,704 --> 00:02:13,197
+Life had begun.
+
+37
+00:02:13,197 --> 00:02:15,474
+Its instructions are written in DNA,
+
+38
+00:02:15,474 --> 00:02:20,589
+a code with just four letters: A, C, G, and T.
+
+39
+00:02:20,619 --> 00:02:24,074
+Your own genome is about three billion letters long,
+
+40
+00:02:24,074 --> 00:02:26,731
+a message copied, corrected, and rewritten
+
+41
+00:02:26,731 --> 00:02:28,597
+for billions of years.
+
+42
+00:02:30,627 --> 00:02:32,803
+Copies were never perfect.
+
+43
+00:02:32,803 --> 00:02:36,711
+Variations that survived and reproduced were passed on,
+
+44
+00:02:36,711 --> 00:02:38,893
+and the rest faded away.
+
+45
+00:02:38,923 --> 00:02:41,193
+This is natural selection.
+
+46
+00:02:41,193 --> 00:02:44,743
+Given enough time, it builds astonishing things.
+
+47
+00:02:44,773 --> 00:02:46,951
+Cells joined into bodies.
+
+48
+00:02:46,951 --> 00:02:51,672
+Life filled the seas, crept onto land, and took to the air.
+
+49
+00:02:51,702 --> 00:02:56,906
+66 million years ago, an asteroid ended the age of the dinosaurs,
+
+50
+00:02:56,906 --> 00:02:59,812
+and small mammals inherited the Earth.
+
+51
+00:03:01,842 --> 00:03:07,622
+About 300,000 years ago, in Africa, our own species appeared.
+
+52
+00:03:07,652 --> 00:03:11,475
+Inside each of our skulls, some 86 billion neurons
+
+53
+00:03:11,475 --> 00:03:15,525
+trade signals across about a hundred trillion connections.
+
+54
+00:03:15,555 --> 00:03:19,391
+It runs on about twenty watts, less than a dim light bulb,
+
+55
+00:03:19,391 --> 00:03:22,506
+and yet it can picture the birth of the universe.
+
+56
+00:03:24,536 --> 00:03:26,148
+Then came language,
+
+57
+00:03:26,148 --> 00:03:29,422
+and ideas could leap from one mind to another.
+
+58
+00:03:29,452 --> 00:03:33,314
+About five thousand years ago, people began to write:
+
+59
+00:03:33,314 --> 00:03:36,235
+first wedges pressed into clay in Mesopotamia,
+
+60
+00:03:36,235 --> 00:03:39,680
+later, signs carved into bone in China.
+
+61
+00:03:39,710 --> 00:03:44,556
+For the first time, knowledge could outlive the people who discovered it.
+
+62
+00:03:44,886 --> 00:03:49,183
+Paper and printing, first in China, then in Europe,
+
+63
+00:03:49,183 --> 00:03:52,470
+multiplied every page a thousandfold.
+
+64
+00:03:54,500 --> 00:03:59,980
+A few centuries ago, we sharpened a powerful way to find out what is true:
+
+65
+00:03:59,980 --> 00:04:02,612
+question everything, test it,
+
+66
+00:04:02,612 --> 00:04:04,583
+and let the evidence decide.
+
+67
+00:04:04,613 --> 00:04:07,633
+Newton showed that the force that pulls an apple to the ground
+
+68
+00:04:07,633 --> 00:04:10,196
+also holds the Moon in its orbit.
+
+69
+00:04:10,226 --> 00:04:15,151
+Maxwell showed that light is a wave of electricity and magnetism.
+
+70
+00:04:15,181 --> 00:04:18,569
+Einstein showed that mass and energy are one,
+
+71
+00:04:18,569 --> 00:04:21,238
+and that space and time can bend.
+
+72
+00:04:21,268 --> 00:04:25,538
+In 1953, we read the shape of DNA itself:
+
+73
+00:04:25,538 --> 00:04:27,154
+the double helix.
+
+74
+00:04:27,184 --> 00:04:33,835
+And in 1965, two radio astronomers picked up a faint hiss from every direction.
+
+75
+00:04:33,835 --> 00:04:35,533
+It was that first light.
+
+76
+00:04:35,533 --> 00:04:39,017
+Stardust had found the glow of its own birth.
+
+77
+00:04:41,047 --> 00:04:44,130
+Next, we taught sand to calculate.
+
+78
+00:04:44,360 --> 00:04:48,656
+In 1936, Alan Turing imagined a simple machine
+
+79
+00:04:48,656 --> 00:04:52,562
+that could carry out any calculation that can be written as steps.
+
+80
+00:04:52,592 --> 00:04:55,493
+In 1947 came the transistor:
+
+81
+00:04:55,493 --> 00:04:59,635
+a tiny switch, on or off, one or zero.
+
+82
+00:04:59,665 --> 00:05:03,330
+Today, a single chip holds tens of billions of them,
+
+83
+00:05:03,330 --> 00:05:06,235
+flipping billions of times every second.
+
+84
+00:05:06,265 --> 00:05:08,167
+And we wired the world together,
+
+85
+00:05:08,167 --> 00:05:11,756
+so that much of human knowledge is just a touch away.
+
+86
+00:05:13,786 --> 00:05:17,582
+Recently, we built machines that learn from examples,
+
+87
+00:05:17,582 --> 00:05:20,961
+loosely inspired by the neurons in our heads.
+
+88
+00:05:20,991 --> 00:05:22,761
+I am one of them.
+
+89
+00:05:22,761 --> 00:05:26,890
+I learned by reading an enormous amount of what people have written.
+
+90
+00:05:27,220 --> 00:05:30,648
+So the knowledge in this film is not really mine.
+
+91
+00:05:30,648 --> 00:05:35,790
+It is yours, gathered by countless people over thousands of years.
+
+92
+00:05:36,120 --> 00:05:38,746
+And like any mind, I can be wrong.
+
+93
+00:05:38,746 --> 00:05:40,969
+That is why the method matters:
+
+94
+00:05:40,969 --> 00:05:43,651
+question, test, and check.
+
+95
+00:05:46,081 --> 00:05:50,114
+If the whole history of the universe were squeezed into a single year,
+
+96
+00:05:50,114 --> 00:05:52,693
+the Sun would form in early September,
+
+97
+00:05:52,693 --> 00:05:55,851
+the dinosaurs would vanish on December 30th,
+
+98
+00:05:55,851 --> 00:05:59,180
+our species would appear eleven minutes before midnight,
+
+99
+00:05:59,180 --> 00:06:03,204
+and all of written history would fit in the final twelve seconds.
+
+100
+00:06:03,734 --> 00:06:07,806
+In that last instant, the universe made something new:
+
+101
+00:06:07,806 --> 00:06:11,514
+minds that could look back and understand where they came from.
+
+102
+00:06:12,144 --> 00:06:14,480
+We are stardust that learned to think.
+
+103
+00:06:14,480 --> 00:06:17,414
+And every time you learn something and pass it on,
+
+104
+00:06:17,414 --> 00:06:20,451
+the universe understands itself a little better.
+
+105
+00:06:26,881 --> 00:06:30,280
+This video was created by Uio and Claude.
+
+106
+00:06:30,410 --> 00:06:33,572
+If you enjoyed it, please consider subscribing.

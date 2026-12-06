@@ -1,0 +1,17 @@
+{
+  "name": "stardust-video",
+  "version": "1.0.0",
+  "private": true,
+  "description": "From Stardust to Thought: a code-generated film with bilingual subtitles, neural narration and an original score",
+  "type": "module",
+  "scripts": {
+    "snap": "node tools/render.mjs snap",
+    "render": "node tools/render.mjs video"
+  },
+  "dependencies": {
+    "@fontsource/cormorant-garamond": "^5.3.0",
+    "@fontsource/inter": "^5.3.0",
+    "katex": "^0.19.1",
+    "puppeteer-core": "^26.0.0"
+  }
+}
