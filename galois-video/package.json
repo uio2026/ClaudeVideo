@@ -1,0 +1,18 @@
+{
+  "name": "why-no-quintic-formula",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Why There Is No Quintic Formula: a code-generated film proving, with Galois theory, that the general quintic has no solution in radicals; bilingual subtitles, neural narration and an original score",
+  "license": "MIT",
+  "scripts": {
+    "verify": "python tools/verify.py",
+    "snap": "node tools/render.mjs snap",
+    "render": "node tools/render.mjs video"
+  },
+  "dependencies": {
+    "@fontsource/cormorant-garamond": "^5.3.0",
+    "@fontsource/inter": "^5.3.0",
+    "katex": "^0.19.1",
+    "puppeteer-core": "^26.0.0"
+  }
+}

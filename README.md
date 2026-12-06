@@ -19,6 +19,7 @@ There is no video editor and no timeline to drag clips around in. Uio chooses th
 | **Forty Thousand Years of Looking** · 四万年的凝视 | a brief history of art | 10:49 | [`art-video`](art-video/) |
 | **The Long Fire** · 薪火 | the history of civilization, and where it might go | 12:07 | [`civilization-video`](civilization-video/) |
 | **Turn by Turn** · 一步一转 | a tutorial: solving the 3×3 cube, the Pyraminx and the Megaminx | 11:54 | [`puzzle-video`](puzzle-video/) |
+| **Why There Is No Quintic Formula** · 为什么没有五次方程求根公式 | a complete proof, with Galois theory, that the general quintic has no solution in radicals | 47:07 | [`galois-video`](galois-video/) |
 
 ### The Beauty of Mathematics · 数学之美
 
@@ -43,6 +44,10 @@ The human story from the first campfires in Africa to the forces that will shape
 ### Turn by Turn · 一步一转
 
 A tutorial rather than a documentary: it teaches you to solve the 3×3 cube, the Pyraminx and the Megaminx with beginner layer-by-layer methods, following one real solve of each puzzle step by step, with every move named on screen as the narrator says it. A small puzzle engine builds each puzzle from geometry, simulates every turn and draws every frame, and every algorithm and stage in the film was checked in that simulator before it was rendered. Along the way it shows how much the three puzzles share: the Megaminx is solved with the cube's own moves.
+
+### Why There Is No Quintic Formula · 为什么没有五次方程求根公式
+
+The longest and most rigorous film here: a complete proof, step by step, that the general polynomial of degree five or more has no solution in radicals. It starts from the formulas that do exist, for degrees two, three and four, worked on real examples. It then builds Galois theory from the ground up and proves every step on screen: the tower law, the extension lemma, Artin's theorem, the fundamental theorem of Galois theory, the radical theorem, the Galois group of the general polynomial, and the lemma that every 3-cycle is a commutator of 3-cycles. A proof map in the corner lights up each result as its proof ends, and a separate script checks every computed claim before the film is built.
 
 ## How a film is made
 
@@ -124,7 +129,7 @@ Ask Claude for a film about a subject. [`CLAUDE.md`](CLAUDE.md) lists what every
 
 ## Credits
 
-Created by Uio and Claude. The mathematics, algebra, stardust and puzzle films are generated entirely by code. The art and civilization films also use artworks, photographs and data from public sources such as Wikimedia Commons, credited on screen and in [`art-video/CREDITS.md`](art-video/CREDITS.md) and [`civilization-video/CREDITS.md`](civilization-video/CREDITS.md).
+Created by Uio and Claude. The mathematics, algebra, stardust, puzzle and quintic films are generated entirely by code. The art and civilization films also use artworks, photographs and data from public sources such as Wikimedia Commons, credited on screen and in [`art-video/CREDITS.md`](art-video/CREDITS.md) and [`civilization-video/CREDITS.md`](civilization-video/CREDITS.md).
 
 ## License
 
