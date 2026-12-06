@@ -1,0 +1,7 @@
+# Applies to every video project in this repository.
+# Text files are stored with LF line endings; media is never treated as text.
+* text=auto eol=lf
+*.mp4 binary
+*.wav binary
+*.jpg binary
+*.png binary

@@ -1,18 +1,13 @@
-# Shared rules for every video project in this repository.
-# Each video folder may add its own .gitignore on top of these.
+# Rules for every video project in this repository.
+# Patterns without a slash (or with only a trailing one) match in every video folder.
 
-# dependencies
+# dependencies (one node_modules shared by all videos)
 node_modules/
 
 # generated intermediates (rebuild with each video's tools/ scripts)
 build/
 
-# rendered deliverables: large binaries, rebuilt from source
-out/*.mp4
-out/*.m4a
-out/*.wav
-
-# binary media anywhere in the tree
+# binary media anywhere in the tree, including each video's rendered out/*.mp4, *.m4a and *.wav
 *.mp4
 *.mov
 *.mkv
