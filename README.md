@@ -8,7 +8,6 @@ There is no video editor and no timeline to drag clips around in. Uio chooses th
 * **bilingual subtitles** in English and Chinese, burned into the picture and also saved as `.srt` files
 * an **original score**, synthesized sample by sample in Python, with no samples or recordings
 * a **cover image** drawn from a frame of the film
-* the same closing lines: *This video was created by Uio and Claude. If you enjoyed it, please consider subscribing.*
 
 ## The films
 
