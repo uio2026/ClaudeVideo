@@ -165,4 +165,4 @@ clean.ps1, clean.sh     remove the last build's outputs
 * **Data**: Natural Earth (public domain), NOAA Global Monitoring Laboratory (Mauna Loa CO₂), and the sources in the accuracy notes.
 * **Narration**: Microsoft's neural voice *Ava*, via edge-tts.
 * **Fonts**: Cinzel, Cormorant Garamond and Inter (SIL Open Font License, via Fontsource); STKaiti, Noto Sans/Serif SC and Palatino Linotype from the system.
-* The code in this repository was written for this film. The score and all generated visuals are original.
+* The code in this repository was written for this film. The score and all generated visuals are original. **Licence**: code under the [MIT License](../LICENSE); the film and its original content under [CC BY-NC 4.0](../LICENSE-CONTENT.md). The pictures listed in [CREDITS.md](CREDITS.md) keep their own licences.

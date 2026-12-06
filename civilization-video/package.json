@@ -3,6 +3,7 @@
   "version": "1.0.0",
   "private": true,
   "description": "The Long Fire: a code-generated film about the history of human civilization and its possible futures, with bilingual subtitles, neural narration and an original score",
+  "license": "MIT",
   "type": "module",
   "scripts": {
     "snap": "node tools/render.mjs snap",

@@ -228,3 +228,7 @@ out/                 deliverables
 ---
 
 This video was created by Uio and Claude.
+
+## License
+
+Created by Uio and Claude. The code is under the [MIT License](../LICENSE); the film, its narration, subtitles and music are under [CC BY-NC 4.0](../LICENSE-CONTENT.md). Fonts and the narration voice keep their own licenses (see [LICENSE-CONTENT.md](../LICENSE-CONTENT.md)).

@@ -3,6 +3,7 @@
   "version": "1.0.0",
   "private": true,
   "description": "The Beauty of Abstract Algebra: a code-generated film with bilingual subtitles, neural narration and an original score",
+  "license": "MIT",
   "type": "module",
   "scripts": {
     "snap": "node tools/render.mjs snap",

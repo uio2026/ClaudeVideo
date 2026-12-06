@@ -156,4 +156,4 @@ web/main.js          compositor and preview player
 * The **artworks** are in the public domain. Most reproductions are public domain or CC0. A few photographs are under Creative Commons licences (CC BY / CC BY-SA): the Cueva de las Manos (Maxima20; Hiroki Ogawa), the Terracotta Army (shankar s.) and *The Starry Night* (Ismoon). Each is credited on screen while it is shown, and every picture's author, licence and source page are listed in [CREDITS.md](CREDITS.md).
 * **Narration** is Microsoft's neural voice *Ava*, via edge-tts.
 * **Fonts**: Cormorant Garamond and Inter (SIL Open Font License, via Fontsource), Noto Sans/Serif SC, STKaiti.
-* The code in this repository was written for this film. The score and all generated visuals are original.
+* The code in this repository was written for this film. The score and all generated visuals are original. **Licence**: code under the [MIT License](../LICENSE); the film and its original content under [CC BY-NC 4.0](../LICENSE-CONTENT.md). The pictures listed in [CREDITS.md](CREDITS.md) keep their own licences.

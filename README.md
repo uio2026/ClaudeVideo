@@ -121,3 +121,9 @@ Ask Claude for a film about a subject. [`CLAUDE.md`](CLAUDE.md) lists what every
 ## Credits
 
 Created by Uio and Claude. The mathematics, algebra and stardust films are generated entirely by code. The art and civilization films also use artworks, photographs and data from public sources such as Wikimedia Commons, credited on screen and in [`art-video/CREDITS.md`](art-video/CREDITS.md) and [`civilization-video/CREDITS.md`](civilization-video/CREDITS.md).
+
+## License
+
+* **Code** (everything that is a program: `tools/`, `web/`, the build scripts): [MIT License](LICENSE).
+* **Films and content** (the rendered films, covers, narration scripts, subtitles and music): [CC BY-NC 4.0](LICENSE-CONTENT.md). Share and adapt them with credit to "Uio and Claude", but not commercially.
+* **Third-party material** (the artworks, photographs and data in the art and civilization films, the fonts, the narration voice) keeps its own license; see [LICENSE-CONTENT.md](LICENSE-CONTENT.md) and each film's `CREDITS.md`.

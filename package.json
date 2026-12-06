@@ -3,6 +3,7 @@
   "version": "1.0.0",
   "private": true,
   "description": "Code-generated films by Uio and Claude. Every video shares this folder's single node_modules.",
+  "license": "MIT",
   "workspaces": [
     "algebra-video",
     "art-video",

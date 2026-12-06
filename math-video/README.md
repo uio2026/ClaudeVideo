@@ -189,3 +189,7 @@ out/                   final deliverables
 * **Rendering is deterministic.** Each frame depends only on its time, so chunks can render in parallel and any frame can be re-rendered exactly.
 * **Colour.** Chrome captures frames as full-range JPEG. The encoder converts them to BT.709 TV range and writes the colour tags into the H.264 bitstream, so players and video sites display them correctly.
 * **Voice licensing.** The narration uses Microsoft's online neural text-to-speech through `edge-tts`. Review Microsoft's terms before distributing the video commercially. The music and visuals are original to this project.
+
+## License
+
+Created by Uio and Claude. The code is under the [MIT License](../LICENSE); the film, its narration, subtitles and music are under [CC BY-NC 4.0](../LICENSE-CONTENT.md). Fonts and the narration voice keep their own licenses (see [LICENSE-CONTENT.md](../LICENSE-CONTENT.md)).
