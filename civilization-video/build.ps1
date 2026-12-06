@@ -46,8 +46,13 @@ try {
   foreach ($name in $run) {
     Write-Host "== $name" -ForegroundColor Cyan
     $s = Get-Date
+    # A step fails on its exit code only. Windows PowerShell 5.1 would otherwise stop on any line a tool
+    # writes to stderr (a progress note or warning) whenever the output is redirected.
+    $ErrorActionPreference = 'Continue'
     & $steps[$name]
-    if ($LASTEXITCODE) { throw "step '$name' failed (exit code $LASTEXITCODE)" }
+    $code = $LASTEXITCODE
+    $ErrorActionPreference = 'Stop'
+    if ($code) { throw "step '$name' failed (exit code $code)" }
     Write-Host ("   {0} done in {1:n1} min" -f $name, ((Get-Date) - $s).TotalMinutes)
   }
   Write-Host ("== finished in {0:n1} min" -f ((Get-Date) - $t0).TotalMinutes) -ForegroundColor Green
