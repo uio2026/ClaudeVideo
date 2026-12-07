@@ -38,3 +38,6 @@ __pycache__/
 
 # reference papers for upcoming films: kept locally, not redistributed
 papers/
+
+# audio provided for music videos: kept locally, never committed
+music/
