@@ -15,7 +15,7 @@ SR = 22050
 HOP = 512
 NFFT = 1024
 FPS = SR / HOP
-TARGET = dict(I=-16.0, TP=-1.5, LRA=11.0)   # same loudness target as norse-video/tools/mix.py
+TARGET = dict(I=-16.0, TP=-1.5)             # same targets as norse-video/tools/mix.py
 TAIL = 6.0                                  # seconds of picture after the last note
 UNIT_BEATS = 8
 MIN_OPENING = 6.0                           # the opening portrait must stay up at least this long
@@ -125,6 +125,8 @@ def main():
     tl_dir = args.out or os.path.join(ROOT, 'web')
     b_dir = args.out or os.path.join(ROOT, 'build')
 
+    meas_i, meas_tp = measure(audio_path)
+    gain_db = min(TARGET['I'] - meas_i, TARGET['TP'] - meas_tp)
     y = decode(audio_path)
     dur_file = probe_duration(audio_path)
     dur_dec = len(y) / SR
@@ -191,28 +193,33 @@ def main():
         fh.write('window.TIMELINE = ' + json.dumps(tl, ensure_ascii=False) + ';\n')
     with open(os.path.join(b_dir, 'analysis.json'), 'w', encoding='utf-8') as fh:
         json.dump(dict(bpm=tl['bpm'], intro_end=intro_end, fade_start_detected=fade_t, body_median_db=body_med,
-                       phase=int(phase), decoded_duration=dur_dec, file_duration=dur_file,
+                       phase=int(phase), measured_lufs=meas_i, measured_true_peak=meas_tp, gain_db=gain_db, decoded_duration=dur_dec, file_duration=dur_file,
                        units=len(units), holds=hold), fh, indent=1)
 
-    level(audio_path, tl['duration'], b_dir)
+    level(audio_path, gain_db, tl['duration'], b_dir)
     print(f'{tl["bpm"]} BPM, {len(beats)} beats, opening {tl["opening"][1]:.2f} s, fade {fade_start:.2f}-{end_note:.2f} s, '
           f'{len(units)} half-phrases, duration {tl["duration"]} s')
     for s in slots:
         print(f'  {s["id"]:10s} {s["t0"]:7.2f} {s["t1"]:7.2f}  {s["t1"] - s["t0"]:5.2f} s')
 
 
-def level(src, dur, b_dir):
-    """Two-pass loudnorm of the whole recording to 48 kHz stereo, padded with silence to the film's length."""
-    pad = f'apad,atrim=0:{dur:.3f}'
-    pre = f'aformat=sample_fmts=fltp:channel_layouts=stereo,{pad}'
-    ln = f"loudnorm=I={TARGET['I']}:TP={TARGET['TP']}:LRA={TARGET['LRA']}"
-    r = run(['ffmpeg', '-hide_banner', '-nostats', '-i', src, '-af', f'{pre},{ln}:print_format=json', '-f', 'null', '-'])
+def measure(src):
+    """Integrated loudness and true peak of the recording (ffmpeg loudnorm, measuring only)."""
+    r = run(['ffmpeg', '-hide_banner', '-nostats', '-i', src, '-af',
+             'aformat=channel_layouts=stereo,loudnorm=print_format=json', '-f', 'null', '-'])
     m = json.loads(re.findall(r'\{[^{}]*"input_i"[^{}]*\}', r.stderr)[-1])
-    ln2 = (f"{ln}:measured_I={m['input_i']}:measured_TP={m['input_tp']}:measured_LRA={m['input_lra']}:"
-           f"measured_thresh={m['input_thresh']}:offset={m['target_offset']}:linear=true,aresample=48000")
+    i, tp = float(m['input_i']), float(m['input_tp'])
+    if not np.isfinite(i) or not np.isfinite(tp):
+        sys.exit(f'the recording is silent (measured loudness {m["input_i"]}): {src}')
+    return i, tp
+
+
+def level(src, gain_db, dur, b_dir):
+    """One static gain (loudness target, limited by the peak ceiling) so the performance is never altered;
+    48 kHz stereo, padded with silence to the film's length."""
+    af = f'aformat=channel_layouts=stereo,volume={gain_db:.3f}dB,aresample=48000,apad,atrim=0:{dur:.3f}'
     wav = os.path.join(b_dir, 'audio.wav')
-    run(['ffmpeg', '-y', '-hide_banner', '-v', 'error', '-i', src, '-af', f'{pre},{ln2}',
-         '-ar', '48000', '-c:a', 'pcm_s24le', wav])
+    run(['ffmpeg', '-y', '-hide_banner', '-v', 'error', '-i', src, '-af', af, '-ar', '48000', '-c:a', 'pcm_s24le', wav])
     run(['ffmpeg', '-y', '-hide_banner', '-v', 'error', '-i', wav, '-c:a', 'aac', '-b:a', '192k',
          os.path.join(b_dir, 'preview_mix.m4a')])
 
