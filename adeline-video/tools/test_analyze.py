@@ -94,6 +94,27 @@ def tempo_case(bpm, dur):
         check(f'{bpm} BPM / {dur} s: check_timeline accepts', c.returncode == 0, c.stdout + c.stderr)
 
 
+def outcome_case(bpm, dur, want_fail=None):
+    """A recording the film may not fit.  It must either give a timeline check_timeline accepts, on the true
+    tempo, or exit 1 with a message (no traceback) that contains want_fail."""
+    with tempfile.TemporaryDirectory() as tmp:
+        wav = os.path.join(tmp, 't.wav')
+        synth(wav, bpm, dur)
+        out = os.path.join(tmp, 'o')
+        r = run('analyze.py', '--audio', wav, '--out', out)
+        msg = r.stdout + r.stderr
+        name = f'{bpm} BPM / {dur} s'
+        if r.returncode == 0:
+            tl = load(os.path.join(out, 'timeline.js'))
+            check(f'{name}: a timeline only on the true tempo (not a 3:2 grid)', abs(tl['bpm'] - bpm) <= 1, tl['bpm'])
+            c = run('check_timeline.py', os.path.join(out, 'timeline.js'))
+            check(f'{name}: check_timeline accepts', c.returncode == 0, c.stdout + c.stderr)
+        else:
+            ok = r.returncode == 1 and 'Traceback' not in msg and (want_fail is None or want_fail in msg)
+            check(f'{name}: exits 1 with a clear message' + (f' about {want_fail!r}' if want_fail else ''), ok, msg)
+            check(f'{name}: writes no timeline on failure', not os.path.exists(os.path.join(out, 'timeline.js')))
+
+
 def check(name, ok, detail=''):
     print(('ok   ' if ok else 'FAIL ') + name + (f'  {detail}' if detail and not ok else ''))
     if not ok:
@@ -130,6 +151,11 @@ with tempfile.TemporaryDirectory() as tmp:
 
 tempo_case(56.0, 150.0)
 tempo_case(78.0, 125.0)   # 86 BPM cannot work: 8 beats last 5.6 s, under the 6 s minimum slot
+tempo_case(65.0, 185.0)   # a longer recording: the surplus half-phrases go to earlier paintings
+tempo_case(74.0, 170.0)   # the last painting's budget counts the fade after its half-phrases (20 s at most)
+outcome_case(84.0, 150.0, '6 s')            # 8 beats last 5.7 s; must not lock onto 56 BPM (3:2)
+outcome_case(80.0, 160.0)                   # 8 beats last just 6 s: fits, or fails cleanly
+outcome_case(65.0, 260.0, 'too long')       # more half-phrases than 14 paintings can hold
 
 with tempfile.TemporaryDirectory() as tmp:
     sil = os.path.join(tmp, 'silent.wav')

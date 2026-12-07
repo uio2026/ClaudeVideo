@@ -25,11 +25,17 @@ def probe_duration(path):
 
 
 def problems_of(path):
-    probs = []
     try:
         tl = load_js(path)
     except (OSError, ValueError) as e:
         return [f'cannot read {path}: {e}'], None
+    return problems(tl, os.path.abspath(path) == os.path.abspath(DEFAULT)), tl
+
+
+def problems(tl, committed=False):
+    """The film's rules for one timeline (a dict).  committed: it is web/timeline.js, so it must name audio.json's file.
+    analyze.py calls this on its result before writing it."""
+    probs = []
     with open(os.path.join(ROOT, 'art', 'catalog.json'), encoding='utf-8') as f:
         order = [w['id'] for w in json.load(f)['works']]
     with open(os.path.join(ROOT, 'audio.json'), encoding='utf-8') as f:
@@ -51,7 +57,7 @@ def problems_of(path):
                     probs.append(f'audio duration {d:.2f} s differs from timeline audio.duration {a.get("duration")}')
             except (ValueError, OSError) as e:
                 probs.append(f'cannot probe {full}: {e}')
-        if os.path.abspath(path) == os.path.abspath(DEFAULT) and af != audio_json['file']:
+        if committed and af != audio_json['file']:
             probs.append(f'audio.file {af!r} differs from audio.json file {audio_json["file"]!r}')
 
     bpm = tl.get('bpm', 0)
@@ -80,7 +86,7 @@ def problems_of(path):
     gap = tl.get('duration', 0) - end_note
     if abs(gap - 6.0) > 0.5:
         probs.append(f'duration - end_note = {gap:.2f} (need 6.0 +- 0.5)')
-    return probs, tl
+    return probs
 
 
 def main():

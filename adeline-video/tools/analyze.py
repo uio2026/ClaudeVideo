@@ -5,12 +5,15 @@
 Reads audio.json (the recording) and art/catalog.json (the paintings, `hold` = preferred half-phrases).
 Writes web/timeline.js (committed) and build/analysis.json, build/audio.wav (levelled, 48 kHz stereo),
 build/preview_mix.m4a.  --audio overrides the recording; --out puts every output in DIR (for tests).
+The result is checked with check_timeline.py's rules before anything is written; a recording the film
+cannot fit exits 1 with a message that names the broken rule.
 """
 import argparse, json, os, re, subprocess, sys
 import numpy as np
 
 sys.stdout.reconfigure(encoding='utf-8')
-ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+HERE = os.path.dirname(os.path.abspath(__file__))
+ROOT = os.path.dirname(HERE)
 SR = 22050
 HOP = 512
 NFFT = 1024
@@ -19,6 +22,8 @@ TARGET = dict(I=-16.0, TP=-1.5)             # same targets as norse-video/tools/
 TAIL = 6.0                                  # seconds of picture after the last note
 UNIT_BEATS = 8
 MIN_OPENING = 6.0                           # the opening portrait must stay up at least this long
+MIN_SLOT, MAX_SLOT = 6.0, 20.0              # every painting's slot, as check_timeline.py requires
+COMPARABLE = 0.8                            # 3:2 check: the faster grid wins if its mean flux is at least this share
 END_GATE_DB = 35.0                          # last note = last 0.1 s within this many dB of the body median
 
 
@@ -78,6 +83,21 @@ def peak_near(f, t, win=0.06):
     return float(np.clip((k + off) / FPS, t - win, t + win))
 
 
+def refine(f, dur, bpm0):
+    """Refine tempo and beat phase together within 3% of bpm0: maximise flux summed over the beat grid.
+    Returns (mean flux per grid point, bpm, phase)."""
+    best = (-1, bpm0, 0.0, 1)
+    for bpm in np.arange(bpm0 * 0.97, bpm0 * 1.03, 0.02):
+        P = 60 / bpm
+        for ph in np.arange(0, P, 0.01):
+            tt = ph + P * np.arange(int((dur - ph) / P))
+            s = interp(f, tt).sum()
+            if s > best[0]:
+                best = (s, bpm, ph, len(tt))
+    s, bpm, ph, n = best
+    return s / max(n, 1), bpm, ph
+
+
 def track_beats(f, dur):
     # tempo: autocorrelation of the flux, 50-90 BPM
     x = f - f.mean()
@@ -88,16 +108,13 @@ def track_beats(f, dur):
     d = a - 2 * b + c
     lag = k + (0.5 * (a - c) / d if d < 0 else 0.0)
     bpm0 = 60 * FPS / lag
-    # refine tempo and beat phase together: maximise flux summed over the beat grid
-    best = (-1, bpm0, 0.0)
-    for bpm in np.arange(bpm0 * 0.97, bpm0 * 1.03, 0.02):
-        P = 60 / bpm
-        for ph in np.arange(0, P, 0.01):
-            tt = ph + P * np.arange(int((dur - ph) / P))
-            s = interp(f, tt).sum()
-            if s > best[0]:
-                best = (s, bpm, ph)
-    _, bpm, ph = best
+    mean, bpm, ph = refine(f, dur, bpm0)
+    # the autocorrelation can lock onto 2/3 of the tempo (a beat and a half): if 1.5x is a possible tempo too,
+    # keep the faster grid when its beats are about as strong (a true slow grid scores far higher per point)
+    if 50 <= 1.5 * bpm <= 90:
+        mean_f, bpm_f, ph_f = refine(f, dur, 1.5 * bpm)
+        if mean_f >= COMPARABLE * mean:
+            bpm, ph = bpm_f, ph_f
     P = 60 / bpm
     grid = ph + P * np.arange(int((dur - ph) / P))
     beats = np.array([peak_near(f, g) for g in grid])
@@ -148,6 +165,9 @@ def main():
 
     f = spectral_flux(y)
     bpm, beats = track_beats(f, end_note)
+    if UNIT_BEATS * 60 / bpm < MIN_SLOT:
+        sys.exit(f'the recording is too fast for this film: at {bpm:.2f} BPM, {UNIT_BEATS} beats (a half-phrase, the '
+                 f'shortest slot) last {np.floor(UNIT_BEATS * 6000 / bpm) / 100:.2f} s, under the {MIN_SLOT:g} s a painting needs')
     beat_flux = interp(f, beats)
 
     # 8-beat units: phase chosen so unit boundaries sit where the flux is lowest
@@ -155,24 +175,45 @@ def main():
     idx = np.arange(len(beats))
     phase = min(range(UNIT_BEATS), key=lambda p: beat_flux[inbody & (idx % UNIT_BEATS == p)].mean())
     bounds = [i for i in idx if i % UNIT_BEATS == phase]
-    first = next(i for i in bounds if beats[i] >= max(intro_end, MIN_OPENING))
-    opening_end = float(beats[first])
+    starts = [i for i in bounds if beats[i] >= max(intro_end, MIN_OPENING)]
+    if not starts:
+        sys.exit(f'no half-phrase starts after the opening ({max(intro_end, MIN_OPENING):.1f} s): the recording is too short')
+    first = starts[0]
     later = [i for i in bounds if i > first and beats[i] <= end_note]
-    nearest = min(later, key=lambda i: abs(beats[i] - fade_t))
+    if not later:
+        sys.exit(f'no half-phrase after the opening (from {beats[first]:.1f} s to the last note at {end_note:.1f} s): '
+                 f'the recording is too short')
+    # the body ends at the unit boundary nearest the detected fade; the last painting then holds at least one
+    # half-phrase plus the whole fade after it, which must fit in MAX_SLOT
+    fits = [i for i in later if end_note - beats[i - UNIT_BEATS] <= MAX_SLOT]
+    if not fits:
+        sys.exit(f'the ending is too long: from the last half-phrase boundary at {beats[later[-1]]:.1f} s the music '
+                 f'sounds until {end_note:.1f} s, more than the last painting\'s {MAX_SLOT:g} s can hold')
+    nearest = min(fits, key=lambda i: abs(beats[i] - fade_t))
     n_units = (nearest - first) // UNIT_BEATS
     unit_idx = [first + UNIT_BEATS * j for j in range(n_units + 1)]
     units = [[round(float(beats[a]), 3), round(float(beats[b]), 3)] for a, b in zip(unit_idx[:-1], unit_idx[1:])]
     fade_start = units[-1][1]
 
-    # slots: opening portrait, then each painting `hold` half-phrases, trimmed or extended to fill the body
+    # slots: opening portrait, then each painting `hold` half-phrases, trimmed or extended to fill the body.
+    # The last painting also holds the fade (fade_start to end_note), so its budget is hold x unit + fade <= MAX_SLOT.
     rest = works[1:]
-    if n_units < len(rest):
-        sys.exit(f'the body has only {n_units} half-phrases for {len(rest)} paintings')
-    hold = [min(2, max(1, int(w['hold']))) for w in rest]
+    n = len(rest)
+    if n_units < n:
+        sys.exit(f'the recording is too short for this film: its body has {n_units} half-phrases '
+                 f'({UNIT_BEATS} beats each) for {n} paintings, which need at least one each')
+    fade_len = end_note - fade_start
+    last_max = 2 if units[-1][1] - units[-2][0] + fade_len <= MAX_SLOT else 1
+    top = [2] * (n - 1) + [last_max]
+    if n_units > sum(top):
+        sys.exit(f'the recording is too long for this film: its body has {n_units} half-phrases ({UNIT_BEATS} beats '
+                 f'each), but {n} paintings x 2 half-phrases hold at most {sum(top)} (the last painting holds '
+                 f'{last_max} and the {fade_len:.1f} s fade, within {MAX_SLOT:g} s)')
+    hold = [min(t, max(1, int(w['hold']))) for w, t in zip(rest, top)]
     while sum(hold) > n_units:                     # trim, from the last two-unit entry
         hold[max(i for i, h in enumerate(hold) if h > 1)] -= 1
-    while sum(hold) < n_units:                     # extend, from the first entry still at one unit
-        hold[min(i for i, h in enumerate(hold) if h < 2)] += 1
+    while sum(hold) < n_units:                     # extend (the surplus), from the first entry below its top
+        hold[min(i for i, h in enumerate(hold) if h < top[i])] += 1
     slots = [dict(id=works[0]['id'], t0=0.0, t1=units[0][0])]
     u = 0
     for w, h in zip(rest, hold):
@@ -186,6 +227,14 @@ def main():
               audio=dict(file=audio_file, duration=round(dur_file, 2)),
               credits=dict(performer=aj['performer'], composer=aj['composer'], year=aj['year']),
               scenes=[dict(id='mv', start=0, end=round(end_note + TAIL, 2), lines=[])])
+
+    # check the result against the film's rules before writing anything
+    sys.path.insert(0, HERE)
+    from check_timeline import problems
+    probs = problems(tl)
+    if probs:
+        sys.exit('the recording does not fit the film; the timeline would break these rules:\n'
+                 + '\n'.join(' - ' + p for p in probs))
 
     os.makedirs(tl_dir, exist_ok=True)
     os.makedirs(b_dir, exist_ok=True)
