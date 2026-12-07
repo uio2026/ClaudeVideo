@@ -1,4 +1,4 @@
-"""Original score for "Turn by Turn", synthesized sample by sample (no samples or recordings).
+"""Original score for "Rubik's Cube Solving Tutorial", synthesized sample by sample (no samples or recordings).
 
 A warm 90 BPM groove in D major: electric-piano arpeggios, a soft pad, a round bass and light drums.
 It follows build/timeline.json: every chapter starts on a bar line with its own chord progression,

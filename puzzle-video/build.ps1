@@ -1,10 +1,10 @@
 <#
 .SYNOPSIS
-  Builds "Turn by Turn" from source: checked example solves, narration, score, mix, picture, final film.
+  Builds "Rubik's Cube Solving Tutorial" from source: checked example solves, narration, score, mix, picture, final film.
   Runs in Windows PowerShell 5.1 and in PowerShell 7 (pwsh) on Windows, macOS and Linux.
 
 .EXAMPLE
-  ./build.ps1                      # everything, in order  -> out/turn_by_turn.mp4
+  ./build.ps1                      # everything, in order  -> out/rubiks_cube_solving_tutorial.mp4
   ./build.ps1 -Step music          # one step only (solve, tts, music, mix, render, mux, cover)
   ./build.ps1 -From music          # this step and every step after it
   ./build.ps1 -Workers 4           # fewer render workers on a smaller machine
@@ -27,7 +27,7 @@ try {
     music  = { & $py tools/music.py }                                # the score, following the timeline -> build/music.wav
     mix    = { & $py tools/mix.py }                                  # voice + score -> build/mix.wav, build/preview_mix.m4a
     render = { node tools/render.mjs video --workers $Workers }      # every frame through headless Chrome -> build/video.mp4
-    mux    = { & $py tools/mix.py --mux }                            # picture + sound -> out/turn_by_turn.mp4
+    mux    = { & $py tools/mix.py --mux }                            # picture + sound -> out/rubiks_cube_solving_tutorial.mp4
     cover  = { node tools/render.mjs cover }                         # one frame + the title from web/cover.html -> out/cover.png, out/cover.jpg
   }
 
@@ -56,5 +56,5 @@ try {
     Write-Host ("   {0} done in {1:n1} min" -f $name, ((Get-Date) - $s).TotalMinutes)
   }
   Write-Host ("== finished in {0:n1} min" -f ((Get-Date) - $t0).TotalMinutes) -ForegroundColor Green
-  if (Test-Path out/turn_by_turn.mp4) { Write-Host "-> $(Resolve-Path out/turn_by_turn.mp4)" }
+  if (Test-Path out/rubiks_cube_solving_tutorial.mp4) { Write-Host "-> $(Resolve-Path out/rubiks_cube_solving_tutorial.mp4)" }
 } finally { Pop-Location }

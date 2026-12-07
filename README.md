@@ -19,7 +19,7 @@ There is no video editor and no timeline to drag clips around in. Uio chooses th
 | **From Stardust to Thought** · 从星尘到思想 | how the universe came to understand itself | 6:36 | [`stardust-video`](stardust-video/) |
 | **Forty Thousand Years of Looking** · 四万年的凝视 | a brief history of art | 10:49 | [`art-video`](art-video/) |
 | **The Long Fire** · 薪火 | the history of civilization, and where it might go | 12:07 | [`civilization-video`](civilization-video/) |
-| **Turn by Turn** · 一步一转 | a tutorial: solving the 3×3 cube, the Pyraminx and the Megaminx | 11:54 | [`puzzle-video`](puzzle-video/) |
+| **Rubik's Cube Solving Tutorial** · 魔方复原教程 | a tutorial: solving the 3×3 cube, the Pyraminx and the Megaminx | 11:54 | [`puzzle-video`](puzzle-video/) |
 | **Why There Is No Quintic Formula** · 为什么没有五次方程求根公式 | a complete proof, with Galois theory, that the general quintic has no solution in radicals | 47:07 | [`galois-video`](galois-video/) |
 | **Twilight of the Gods** · 诸神的黄昏 | the Norse myths, retold as one story through real art | 20:25 | [`norse-video`](norse-video/) |
 | **Attention Is All You Need, Explained** · 《Attention Is All You Need》详解 | the Transformer paper, layer by layer, for engineers | 25:39 | [`attention-video`](attention-video/) |
@@ -45,7 +45,7 @@ A history of art from the hand stencils of the Cueva de las Manos to Pollock and
 
 The human story from the first campfires in Africa to the forces that will shape the next century, framed by Zhuangzi's line about the fire that passes on when the wood is used up (指穷于为薪，火传也，不知其尽也). The fire becomes knowledge, writing, the lights of a planet at night, and finally the question of what we do with it next. Animated maps, data charts and photographs carry it through eight chapters.
 
-### Turn by Turn · 一步一转
+### Rubik's Cube Solving Tutorial · 魔方复原教程
 
 A tutorial rather than a documentary: it teaches you to solve the 3×3 cube, the Pyraminx and the Megaminx with beginner layer-by-layer methods, following one real solve of each puzzle step by step, with every move named on screen as the narrator says it. A small puzzle engine builds each puzzle from geometry, simulates every turn and draws every frame, and every algorithm and stage in the film was checked in that simulator before it was rendered. Along the way it shows how much the three puzzles share: the Megaminx is solved with the cube's own moves.
 

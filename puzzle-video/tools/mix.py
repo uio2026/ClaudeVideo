@@ -1,7 +1,7 @@
 """Mix narration and score, normalise loudness, and mux with the rendered picture.
 
     python tools/mix.py          -> build/mix.wav, build/preview_mix.m4a (for the live preview page)
-    python tools/mix.py --mux    -> also out/turn_by_turn.mp4 (needs build/video.mp4)
+    python tools/mix.py --mux    -> also out/rubiks_cube_solving_tutorial.mp4 (needs build/video.mp4)
 
 The score is set 10 LU below the voice (it already ducks a further 5.5 dB while she speaks),
 gently shaped (less boom, a little air), then the mix is normalised in two passes to
@@ -71,11 +71,11 @@ print('final:', ' | '.join(re.sub(r'\s+', ' ', l).strip() for l in summ.splitlin
 
 if '--mux' in sys.argv:
     os.makedirs(O(), exist_ok=True)
-    out = O('turn_by_turn.mp4')
+    out = O('rubiks_cube_solving_tutorial.mp4')
     run(['ffmpeg', '-y', '-hide_banner', '-v', 'error', '-i', B('video.mp4'), '-i', B('mix.wav'),
          '-map', '0:v:0', '-map', '1:a:0', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '256k', '-ar', '48000',
          '-shortest', '-movflags', '+faststart',
-         '-metadata', 'title=Turn by Turn · 一步一转',
+         '-metadata', 'title=Rubik\'s Cube Solving Tutorial · 魔方复原教程',
          '-metadata', 'comment=Narration: neural TTS. Music and visuals generated in code.',
          '-metadata:s:a:0', 'language=eng', out])
     print('->', out)

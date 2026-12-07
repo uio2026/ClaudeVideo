@@ -61,7 +61,7 @@ const VIDEOS = {
     ],
   },
   'puzzle-video': {
-    title: 'Turn by Turn', what: 'checked example solves, narration, score, mix, picture, final film', film: 'turn_by_turn.mp4', workers: 6, keep: ['tts'],
+    title: 'Rubik\'s Cube Solving Tutorial', what: 'checked example solves, narration, score, mix, picture, final film', film: 'rubiks_cube_solving_tutorial.mp4', workers: 6, keep: ['tts'],
     keepNote: 'build/tts (narration, cached by text)',
     steps: [
       ['solve', 'node', 'tools/solve.mjs', 'the three example solves, checked stage by stage -> web/solves.js'],
@@ -69,7 +69,7 @@ const VIDEOS = {
       ['music', 'py', 'tools/music.py', 'the score, following the timeline -> build/music.wav'],
       ['mix', 'py', 'tools/mix.py', 'voice + score -> build/mix.wav, build/preview_mix.m4a'],
       ['render', 'node', 'tools/render.mjs video --workers $W', 'every frame through headless Chrome -> build/video.mp4'],
-      ['mux', 'py', 'tools/mix.py --mux', 'picture + sound -> out/turn_by_turn.mp4'],
+      ['mux', 'py', 'tools/mix.py --mux', 'picture + sound -> out/rubiks_cube_solving_tutorial.mp4'],
       ['cover', 'node', 'tools/render.mjs cover', 'one frame + the title from web/cover.html -> out/cover.png, out/cover.jpg'],
     ],
   },

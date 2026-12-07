@@ -20,7 +20,7 @@ try {
     # keep build/tts (narration, cached by text) so a rebuild is quick
     Get-ChildItem build | Where-Object { $_.Name -notin @('tts') } | ForEach-Object { Remove-Path $_.FullName }
   }
-  Remove-Path out/turn_by_turn.mp4
+  Remove-Path out/rubiks_cube_solving_tutorial.mp4
   Remove-Path out/cover.png
   Remove-Path out/cover.jpg
   Write-Host 'clean.'

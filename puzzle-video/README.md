@@ -1,4 +1,4 @@
-# Turn by Turn · 一步一转
+# Rubik's Cube Solving Tutorial · 魔方复原教程
 
 *Solve the Cube, the Pyraminx and the Megaminx · 学会三阶魔方、金字塔魔方与五魔方*
 
@@ -17,7 +17,7 @@ Everything is made by code in this folder:
 
 | File | What it is |
 |---|---|
-| `out/turn_by_turn.mp4` | 1920×1080, 30 fps, H.264 High (BT.709), AAC 256 kbps stereo, −16 LUFS / −1.5 dBTP, 11:54 |
+| `out/rubiks_cube_solving_tutorial.mp4` | 1920×1080, 30 fps, H.264 High (BT.709), AAC 256 kbps stereo, −16 LUFS / −1.5 dBTP, 11:54 |
 | `out/cover.png`, `out/cover.jpg` | Cover image: one frame of the film with the bilingual title from `web/cover.html`; 1920×1080 PNG and a 1280×720 JPEG for upload sites |
 | `out/subtitles_en.srt`, `out/subtitles_zh.srt`, `out/subtitles_bilingual.srt` | Subtitles |
 
@@ -71,7 +71,7 @@ script.json ──tts.py──► narration + word timings ──► web/timelin
 web/puzzle.js + web/stage.js + web/scenes*.js ◄───────────┘   (turns start on the spoken move letters)
         │ render.mjs: headless Chrome, frame by frame
         ▼
-   build/video.mp4 ──mix.py --mux──► out/turn_by_turn.mp4
+   build/video.mp4 ──mix.py --mux──► out/rubiks_cube_solving_tutorial.mp4
 ```
 
 * `web/puzzle.js` is shared by the browser and Node. Turns are permutations of sticker positions, derived from the geometry, so the solvers and the picture can never disagree.
@@ -95,7 +95,7 @@ web/puzzle.js + web/stage.js + web/scenes*.js ◄──────────�
 ./build.ps1
 ```
 
-On Linux or macOS: `./build.sh` (or `pwsh ./build.ps1`). The film is written to `out/turn_by_turn.mp4`, and the cover to `out/cover.png` and `out/cover.jpg`. To start again from nothing, run `./clean.ps1` (or `./clean.sh`) first; add `-All` (`--all`) to also discard the cached narration.
+On Linux or macOS: `./build.sh` (or `pwsh ./build.ps1`). The film is written to `out/rubiks_cube_solving_tutorial.mp4`, and the cover to `out/cover.png` and `out/cover.jpg`. To start again from nothing, run `./clean.ps1` (or `./clean.sh`) first; add `-All` (`--all`) to also discard the cached narration.
 
 ### Step by step
 

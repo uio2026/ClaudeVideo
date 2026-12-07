@@ -140,10 +140,10 @@ SCENES.intro = (() => {
       // title
       const ta = S_.o(tTitle, tTitle + 1.4);
       if (ta > 0) {
-        const ty = 190;
-        text(ctx, 'TURN BY TURN', 960, ty, { size: 96, font: F.serif, weight: 500, color: '#fff8e8', ls: 18 * (0.6 + 0.4 * ta), alpha: ta, glow: 30, glowColor: C.gold });
-        text(ctx, '一 步 一 转', 960, ty + 88, { size: 44, font: F.zhSerif, weight: 500, color: C.gold2, alpha: S_.o(tTitle + 0.4, tTitle + 1.6), ls: 6 });
-        text(ctx, 'Solve the Cube, the Pyraminx and the Megaminx  ·  学会三阶魔方、金字塔魔方与五魔方', 960, ty + 150, { size: 22, font: F.sans, weight: 300, color: 'rgba(240,238,255,0.8)', alpha: S_.o(tTitle + 0.8, tTitle + 2.0), ls: 0.6 });
+        const ty = 164;
+        text(ctx, 'RUBIK\'S CUBE SOLVING TUTORIAL', 960, ty, { size: 58, font: F.serif, weight: 500, color: '#fff8e8', ls: 6 * (0.6 + 0.4 * ta), alpha: ta, glow: 30, glowColor: C.gold });
+        text(ctx, '魔 方 复 原 教 程', 960, ty + 72, { size: 40, font: F.zhSerif, weight: 500, color: C.gold2, alpha: S_.o(tTitle + 0.4, tTitle + 1.6), ls: 4 });
+        text(ctx, 'Solve the Cube, the Pyraminx and the Megaminx  ·  学会三阶魔方、金字塔魔方与五魔方', 960, ty + 132, { size: 22, font: F.sans, weight: 300, color: 'rgba(240,238,255,0.8)', alpha: S_.o(tTitle + 0.8, tTitle + 2.0), ls: 0.6 });
       }
     },
   };

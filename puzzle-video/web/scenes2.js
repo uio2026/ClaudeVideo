@@ -211,8 +211,8 @@ SCENES.outro = (() => {
       PUZ.draw(ctx, MEG, PUZ.solved(MEG), { cam: CAM.mega(0.4 * Math.sin(t * 0.3 + 2), 0.1), cx: 1440, cy: y, scale: 196, alpha: a(2) });
       const ta = S.o(T.e(2) + 0.3, T.e(2) + 1.5) * S.fade(0, T.dur - 0.4, 0.5);
       if (ta > 0) {
-        text(ctx, 'TURN BY TURN', 960, 196, { size: 78, font: F.serif, weight: 500, color: '#fff8e8', ls: 16, alpha: ta, glow: 26, glowColor: C.gold });
-        text(ctx, '一 步 一 转', 960, 270, { size: 36, font: F.zhSerif, weight: 500, color: C.gold2, alpha: ta, ls: 6 });
+        text(ctx, 'RUBIK\'S CUBE SOLVING TUTORIAL', 960, 196, { size: 50, font: F.serif, weight: 500, color: '#fff8e8', ls: 5, alpha: ta, glow: 26, glowColor: C.gold });
+        text(ctx, '魔 方 复 原 教 程', 960, 260, { size: 34, font: F.zhSerif, weight: 500, color: C.gold2, alpha: ta, ls: 4 });
       }
       const ka = S.fade(T.s(0) + 0.3, T.e(1) + 0.4, 0.6);
       if (ka > 0) {

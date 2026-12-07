@@ -1,6 +1,6 @@
 #!/usr/bin/env sh
-# Builds "Turn by Turn" from source (Linux, macOS, or Git Bash on Windows).
-#   ./build.sh                 everything, in order  -> out/turn_by_turn.mp4
+# Builds "Rubik's Cube Solving Tutorial" from source (Linux, macOS, or Git Bash on Windows).
+#   ./build.sh                 everything, in order  -> out/rubiks_cube_solving_tutorial.mp4
 #   ./build.sh music           one step only (solve, tts, music, mix, render, mux, cover)
 #   ./build.sh --from music    this step and every step after it
 #   WORKERS=4 ./build.sh       fewer render workers on a smaller machine
@@ -41,4 +41,4 @@ elif [ -n "$1" ]; then
 else
   for s in $STEPS; do run_step "$s"; done
 fi
-[ -f out/turn_by_turn.mp4 ] && echo "-> out/turn_by_turn.mp4"
+[ -f out/rubiks_cube_solving_tutorial.mp4 ] && echo "-> out/rubiks_cube_solving_tutorial.mp4"

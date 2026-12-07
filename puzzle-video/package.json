@@ -1,8 +1,8 @@
 {
-  "name": "turn-by-turn",
+  "name": "rubiks-cube-solving-tutorial",
   "version": "1.0.0",
   "private": true,
-  "description": "Turn by Turn: a code-generated tutorial film on solving the 3x3 cube, the Pyraminx and the Megaminx, with bilingual subtitles, neural narration and an original score",
+  "description": "Rubik's Cube Solving Tutorial: a code-generated tutorial film on solving the 3x3 cube, the Pyraminx and the Megaminx, with bilingual subtitles, neural narration and an original score",
   "license": "MIT",
   "scripts": {
     "solve": "node tools/solve.mjs",
