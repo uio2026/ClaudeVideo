@@ -1,0 +1,9 @@
+{
+  "name": "ai-video-tools-guide",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A code-generated explainer comparing AI video tools, cost, quality, and code-only workflows.",
+  "dependencies": {
+    "puppeteer-core": "^26.0.0"
+  }
+}

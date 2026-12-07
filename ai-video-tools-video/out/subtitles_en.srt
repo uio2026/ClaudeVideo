@@ -1,0 +1,251 @@
+1
+00:00:01,100 --> 00:00:08,076
+An AI video is not one magic prompt. It's a sequence of shots, choices and edits.
+
+2
+00:00:08,076 --> 00:00:14,737
+In this guide, we'll compare the major tools by style, control, cost and practical quality.
+
+3
+00:00:14,737 --> 00:00:22,871
+Then we'll build a short video step by step, including a path that uses code for every frame instead of an AI video generator.
+
+4
+00:00:22,871 --> 00:00:31,624
+Prices change often. The figures here are US-dollar examples checked on December seventh, twenty twenty-six, before tax.
+
+5
+00:00:36,974 --> 00:00:43,779
+First, prompt-to-video: describe a shot and let the model invent the motion, lighting and setting.
+
+6
+00:00:43,779 --> 00:00:54,295
+Second, image-to-video: make or choose a still image, then ask a video model to animate it. A reference image can help lock the subject and look.
+
+7
+00:00:54,295 --> 00:01:03,929
+You can create that reference in an image tool such as ChatGPT, then bring it into Flow, Runway, Kling, Pika, Firefly or Luma.
+
+8
+00:01:03,929 --> 00:01:16,076
+Third, code-only animation: draw the scenes with HTML, canvas, SVG or a 3D engine, then render them as a video. No AI video model is needed.
+
+9
+00:01:16,076 --> 00:01:24,960
+A hybrid film combines them: code for diagrams and titles, generated clips for atmosphere, and an editor to assemble the story.
+
+10
+00:01:30,010 --> 00:01:38,973
+Google Flow with Veo is aimed at cinematic clips and scenes. Its quality depends on the selected model, plan and credit setting.
+
+11
+00:01:38,973 --> 00:01:47,331
+Runway is a creative platform with generation and editing controls. It suits people who want to shape a shot and keep refining it.
+
+12
+00:01:47,331 --> 00:01:57,702
+Kling is known for lively motion and image-to-video work. It can be a useful pick for people, movement and action, but you still need to inspect every take.
+
+13
+00:01:57,702 --> 00:02:08,376
+Adobe Firefly puts video generation beside Adobe's editing tools and partner models. It can fit a workflow already using Premiere or Creative Cloud.
+
+14
+00:02:08,376 --> 00:02:19,352
+Pika is an approachable place to try short clips, effects and different models. Its free plan has no monthly credits, so check the credit cost before generating.
+
+15
+00:02:19,352 --> 00:02:28,026
+Luma combines its Ray models with other video models and editing tools. The price and result depend on which model you choose.
+
+16
+00:02:28,026 --> 00:02:39,239
+One familiar name is no longer in this shortlist: OpenAI discontinued the Sora app and web experience in April, then its API in September twenty twenty-six.
+
+17
+00:02:44,389 --> 00:02:54,642
+Google Flow gives everyone fifty credits a day. Google AI Pro is nineteen ninety-nine a month in the US and adds one thousand monthly Flow credits.
+
+18
+00:02:54,642 --> 00:03:05,592
+A current Veo three point one Lite generation uses ten credits for a four, six or eight second, seven-twenty-pixel clip. The available models can change.
+
+19
+00:03:05,592 --> 00:03:19,831
+Adobe Firefly Standard is nine ninety-nine monthly for two thousand credits, listed as up to twenty five-second videos. Pro is nineteen ninety-nine for four thousand credits and up to forty such clips.
+
+20
+00:03:19,831 --> 00:03:34,084
+Runway Standard is fifteen dollars monthly for six hundred twenty-five credits. Pro is thirty-five dollars for two thousand two hundred fifty. A five-second Gen four point five clip uses sixty credits.
+
+21
+00:03:34,084 --> 00:03:44,376
+Kling Standard currently shows eight dollars eighty at renewal, with six hundred sixty monthly credits. The first-month offer can be lower and may change.
+
+22
+00:03:44,376 --> 00:03:58,326
+Pika Starter is ten dollars for six hundred credits. Its H three Flex five-second clip costs ten credits, while other models can cost much more. Free starts with no monthly credits.
+
+23
+00:03:58,326 --> 00:04:07,776
+Luma Plus starts at thirty dollars monthly. Ray three point fourteen costs one hundred credits for a five-second seven-twenty-pixel clip.
+
+24
+00:04:07,776 --> 00:04:18,358
+Code-only rendering has no per-clip video-model charge. It costs development time, and possibly separate voice, music, hosting or compute fees.
+
+25
+00:04:18,358 --> 00:04:29,979
+Credits are not interchangeable. A subscription price is not the cost of one finished shot: retries, upscaling and failed generations can all use more credits.
+
+26
+00:04:35,429 --> 00:04:44,550
+There is no permanent winner for quality. A beautiful single shot can still fail to keep the same face, object or lighting in the next shot.
+
+27
+00:04:44,550 --> 00:04:51,908
+For cinematic realism, start by comparing Veo, Runway, Kling and Luma on the exact scene you need.
+
+28
+00:04:51,908 --> 00:04:59,766
+For a designed ad or a polished edit, compare Firefly and Runway's editing workflow as well as the raw video.
+
+29
+00:04:59,766 --> 00:05:11,124
+For fast social experiments and transformations, try Pika. For diagrams, labels, maps and exact timing, code often gives the cleanest result.
+
+30
+00:05:11,124 --> 00:05:23,179
+Treat these as starting points, not scores. Test the same prompt, aspect ratio and duration, then compare motion, prompt accuracy, continuity and editability.
+
+31
+00:05:28,529 --> 00:05:34,453
+Choose prompt-to-video when you want to explore an idea quickly and don't have a reference frame yet.
+
+32
+00:05:34,453 --> 00:05:44,903
+Choose image-to-video when the opening frame, subject design or visual style matters. Use one clean reference for each shot, and keep prompts focused on motion.
+
+33
+00:05:44,903 --> 00:05:55,498
+Choose code-only animation when the video teaches, explains or visualizes information with text, charts, formulas, maps or precise diagrams.
+
+34
+00:05:55,498 --> 00:06:03,251
+Choose a hybrid when a few cinematic shots add emotion, but the explanation still needs clear titles and diagrams.
+
+35
+00:06:08,201 --> 00:06:16,033
+Before opening a generator, write one sentence for the audience, one takeaway, the video length and the screen shape.
+
+36
+00:06:16,033 --> 00:06:25,601
+Then choose a style: live-action cinema, hand-drawn animation, paper collage, miniature set, product studio or clean motion graphics.
+
+37
+00:06:25,601 --> 00:06:34,906
+Keep the style decision separate from the subject. The same idea can be realistic, illustrated or built entirely from shapes and type.
+
+38
+00:06:39,356 --> 00:06:47,451
+Turn the brief into six to ten short shots. Give each shot one subject, one action and one camera idea.
+
+39
+00:06:47,451 --> 00:06:58,862
+For example: a paper robot wakes on a desk, turns toward a window, and sees a city made of folded paper. One action per clip is easier to direct.
+
+40
+00:06:58,862 --> 00:07:07,444
+Plan the first and last frame of important shots. Use a reference image when you need the same character, product or palette to return.
+
+41
+00:07:07,444 --> 00:07:16,539
+Do not ask a video model to draw exact subtitles, prices or tiny labels. Add readable text later in the editor or in code.
+
+42
+00:07:21,289 --> 00:07:31,160
+A useful prompt names the subject, action, place, camera, lighting, style and sound. End with a short list of things to avoid.
+
+43
+00:07:31,160 --> 00:07:45,649
+Here is one: a folded-paper robot opens one eye on a wooden desk. Slow push-in, morning window light, miniature stop-motion, crisp paper texture. No captions, no extra limbs.
+
+44
+00:07:45,649 --> 00:07:55,704
+Keep each prompt focused. If the result misses, change one instruction at a time: the action, camera or style—not all three together.
+
+45
+00:08:00,454 --> 00:08:07,797
+Start with the lowest-cost draft setting that can answer your question. You are checking the idea, not making the final shot yet.
+
+46
+00:08:07,797 --> 00:08:18,879
+Generate two or three options. Keep the one with the clearest action and strongest first frame, then use image references or extend tools only when they help.
+
+47
+00:08:18,879 --> 00:08:27,461
+Upgrade a selected shot only after its composition works. A high-resolution retry of a weak idea is still a weak idea.
+
+48
+00:08:27,461 --> 00:08:35,727
+Track the credits each version uses. Count the cost of the usable shot, including failed takes and final-quality passes.
+
+49
+00:08:40,777 --> 00:08:53,530
+For a code-only video, ask an AI coding agent to build scenes from a script and a timeline. HTML and canvas are enough for titles, charts, diagrams and illustrated motion.
+
+50
+00:08:53,530 --> 00:09:02,059
+Step one: write the narration and subtitles, then store every scene, line and start time in structured data.
+
+51
+00:09:02,059 --> 00:09:11,746
+Step two: draw each frame from that timeline. Use SVG or canvas for shapes, and HTML for panels and text.
+
+52
+00:09:11,746 --> 00:09:21,880
+Step three: generate a voice track, align it to the timeline, and create subtitle files. Add an original music track underneath.
+
+53
+00:09:21,880 --> 00:09:32,343
+Step four: render frames in a browser, encode them with FFmpeg, and mux in the audio. Then inspect the opening, scene changes and ending.
+
+54
+00:09:32,343 --> 00:09:44,227
+This takes more setup than typing one prompt, but it gives precise text, repeatable timing and a consistent visual system. It is especially strong for explainers and tutorials.
+
+55
+00:09:49,377 --> 00:09:57,577
+Put the shots in story order. Trim the start and end of each clip, and leave enough time for the audience to understand the action.
+
+56
+00:09:57,577 --> 00:10:07,395
+Add narration, music, subtitles and titles in an editor. Keep the music below the voice and let each scene change support the explanation.
+
+57
+00:10:07,395 --> 00:10:18,674
+Use code for exact diagrams and clean typography, generated video for expressive motion, and ordinary footage when the real world matters more than a synthetic look.
+
+58
+00:10:23,324 --> 00:10:35,103
+Watch every shot at full size. Look for faces or hands changing, objects bending, flickering backgrounds, broken text and motion that does not match the prompt.
+
+59
+00:10:35,103 --> 00:10:43,106
+Check that narration matches the picture, subtitles stay on screen long enough, and speech remains clear over the music.
+
+60
+00:10:43,106 --> 00:10:53,464
+Export a short test first. Confirm the frame shape, resolution, sound and captions on a phone and a larger screen before rendering the full film.
+
+61
+00:10:58,214 --> 00:11:06,111
+Choose a generator for motion and atmosphere, code for exact information and timing, and a hybrid when you need both.
+
+62
+00:11:06,111 --> 00:11:14,495
+Start with a free or low-cost draft, compare the same shot across tools, and spend credits only after you know what the shot needs.
+
+63
+00:11:14,495 --> 00:11:21,116
+This video was created by Uio and Codex. If you enjoyed it, please consider subscribing.

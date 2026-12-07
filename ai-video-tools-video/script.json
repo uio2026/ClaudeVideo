@@ -1,0 +1,156 @@
+{
+  "title": { "en": "AI Video Tools, Compared", "zh": "AI 视频工具对比" },
+  "subtitle": { "en": "Styles, cost and a step-by-step guide", "zh": "风格、成本与分步指南" },
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-5%",
+  "gap": 0.45,
+  "scenes": [
+    {
+      "id": "intro", "pre": 1.2, "post": 4.8,
+      "chapter": { "num": "01", "en": "Choose your way to make it", "zh": "选择创作方式" },
+      "lines": [
+        { "en": "An AI video is not one magic prompt. It's a sequence of shots, choices and edits.", "zh": "AI 视频不是一个神奇提示词就能完成的。它由一连串镜头、选择和剪辑组成。" },
+        { "en": "In this guide, we'll compare the major tools by style, control, cost and practical quality.", "zh": "本指南将从风格、控制力、成本和实际画质，比较主流工具。" },
+        { "en": "Then we'll build a short video step by step, including a path that uses code for every frame instead of an AI video generator.", "zh": "接着，我们会一步一步制作一段短片，也会讲解不用 AI 视频生成器、而是用代码绘制每一帧的方法。" },
+        { "en": "Prices change often. The figures here are US-dollar examples checked on December seventh, twenty twenty-six, before tax.", "zh": "价格经常变化。这里的美元价格示例于二零二六年十二月七日核对，未含税费。" }
+      ]
+    },
+    {
+      "id": "three_paths", "pre": 1.0, "post": 4.4,
+      "chapter": { "num": "02", "en": "Three production paths", "zh": "三种制作路径" },
+      "lines": [
+        { "en": "First, prompt-to-video: describe a shot and let the model invent the motion, lighting and setting.", "zh": "第一种是文字生成视频：描述一个镜头，让模型生成动作、光线和场景。" },
+        { "en": "Second, image-to-video: make or choose a still image, then ask a video model to animate it. A reference image can help lock the subject and look.", "zh": "第二种是图像生成视频：先制作或挑选一张静帧，再让视频模型为它添加动作。参考图有助于固定主体和视觉风格。" },
+        { "en": "You can create that reference in an image tool such as ChatGPT, then bring it into Flow, Runway, Kling, Pika, Firefly or Luma.", "zh": "你可以先用 ChatGPT 等图像工具制作参考图，再导入 Flow、Runway、Kling、Pika、Firefly 或 Luma。" },
+        { "en": "Third, code-only animation: draw the scenes with HTML, canvas, SVG or a 3D engine, then render them as a video. No AI video model is needed.", "zh": "第三种是纯代码动画：用 HTML、Canvas、SVG 或三维引擎绘制场景，再渲染成视频。不需要 AI 视频模型。" },
+        { "en": "A hybrid film combines them: code for diagrams and titles, generated clips for atmosphere, and an editor to assemble the story.", "zh": "混合制作则把它们结合起来：用代码制作图表和标题，用生成片段营造氛围，再用剪辑工具串起故事。" }
+      ]
+    },
+    {
+      "id": "tool_map", "pre": 1.1, "post": 4.6,
+      "chapter": { "num": "03", "en": "What each tool is for", "zh": "各工具适合做什么" },
+      "lines": [
+        { "en": "Google Flow with Veo is aimed at cinematic clips and scenes. Its quality depends on the selected model, plan and credit setting.", "zh": "Google Flow 搭配 Veo，适合制作电影感片段和场景。画面效果取决于所选模型、套餐和积分设置。" },
+        { "en": "Runway is a creative platform with generation and editing controls. It suits people who want to shape a shot and keep refining it.", "zh": "Runway 是带有生成和编辑控制的创作平台，适合想要塑造镜头并持续打磨的人。" },
+        { "en": "Kling is known for lively motion and image-to-video work. It can be a useful pick for people, movement and action, but you still need to inspect every take.", "zh": "Kling 以动态表现和图生视频见长。它适合人物、运动和动作场面，但每一版仍需仔细检查。" },
+        { "en": "Adobe Firefly puts video generation beside Adobe's editing tools and partner models. It can fit a workflow already using Premiere or Creative Cloud.", "zh": "Adobe Firefly 把视频生成、Adobe 编辑工具和合作模型放在一起，适合已经使用 Premiere 或 Creative Cloud 的流程。" },
+        { "en": "Pika is an approachable place to try short clips, effects and different models. Its free plan has no monthly credits, so check the credit cost before generating.", "zh": "Pika 适合入门尝试短片、特效和不同模型。免费套餐没有每月积分，生成前要先查看积分费用。" },
+        { "en": "Luma combines its Ray models with other video models and editing tools. The price and result depend on which model you choose.", "zh": "Luma 将自家的 Ray 模型、其他视频模型和编辑工具整合在一起。价格和效果取决于你选用的模型。" },
+        { "en": "One familiar name is no longer in this shortlist: OpenAI discontinued the Sora app and web experience in April, then its API in September twenty twenty-six.", "zh": "一个熟悉的名字已经不在本次清单中：OpenAI 于二零二六年四月停止 Sora 应用和网页服务，并于九月停止其 API。" }
+      ]
+    },
+    {
+      "id": "prices", "pre": 1.0, "post": 5.0,
+      "chapter": { "num": "04", "en": "Read the credits, not just the price", "zh": "看清积分，不只看月费" },
+      "lines": [
+        { "en": "Google Flow gives everyone fifty credits a day. Google AI Pro is nineteen ninety-nine a month in the US and adds one thousand monthly Flow credits.", "zh": "Google Flow 每天提供五十积分。美国地区的 Google AI Pro 月费为十九点九九美元，并额外提供一千个每月 Flow 积分。" },
+        { "en": "A current Veo three point one Lite generation uses ten credits for a four, six or eight second, seven-twenty-pixel clip. The available models can change.", "zh": "目前，生成一段四、六或八秒、七百二十像素的 Veo 3.1 Lite 视频需十个积分。可用模型可能会变化。" },
+        { "en": "Adobe Firefly Standard is nine ninety-nine monthly for two thousand credits, listed as up to twenty five-second videos. Pro is nineteen ninety-nine for four thousand credits and up to forty such clips.", "zh": "Adobe Firefly Standard 月费九点九九美元，含两千积分，官方列出最多可生成二十段五秒视频。Pro 月费十九点九九美元，含四千积分，最多四十段。" },
+        { "en": "Runway Standard is fifteen dollars monthly for six hundred twenty-five credits. Pro is thirty-five dollars for two thousand two hundred fifty. A five-second Gen four point five clip uses sixty credits.", "zh": "Runway Standard 月费十五美元，含六百二十五积分；Pro 月费三十五美元，含两千二百五十积分。五秒的 Gen-4.5 片段需六十积分。" },
+        { "en": "Kling Standard currently shows eight dollars eighty at renewal, with six hundred sixty monthly credits. The first-month offer can be lower and may change.", "zh": "Kling Standard 目前显示续订价为八点八美元，含六百六十个每月积分。首月优惠价可能更低，而且随时会变。" },
+        { "en": "Pika Starter is ten dollars for six hundred credits. Its H three Flex five-second clip costs ten credits, while other models can cost much more. Free starts with no monthly credits.", "zh": "Pika Starter 月费十美元，含六百积分。H3 Flex 五秒片段需十积分，其他模型可能贵得多。免费版没有每月积分。" },
+        { "en": "Luma Plus starts at thirty dollars monthly. Ray three point fourteen costs one hundred credits for a five-second seven-twenty-pixel clip.", "zh": "Luma Plus 月费从三十美元起。Ray 3.14 制作五秒、七百二十像素的片段需一百积分。" },
+        { "en": "Code-only rendering has no per-clip video-model charge. It costs development time, and possibly separate voice, music, hosting or compute fees.", "zh": "纯代码渲染不收视频模型的逐片段费用，但要投入开发时间，也可能产生配音、音乐、托管或算力费用。" },
+        { "en": "Credits are not interchangeable. A subscription price is not the cost of one finished shot: retries, upscaling and failed generations can all use more credits.", "zh": "不同平台的积分不能互换。月费也不等于单个成片镜头的成本：重试、放大和失败生成都可能消耗积分。" }
+      ]
+    },
+    {
+      "id": "quality", "pre": 0.9, "post": 4.8,
+      "chapter": { "num": "05", "en": "Quality is task-specific", "zh": "画质取决于任务" },
+      "lines": [
+        { "en": "There is no permanent winner for quality. A beautiful single shot can still fail to keep the same face, object or lighting in the next shot.", "zh": "画质没有永远的第一名。单个镜头可以很漂亮，但下一个镜头未必能保持相同的人脸、物体或光线。" },
+        { "en": "For cinematic realism, start by comparing Veo, Runway, Kling and Luma on the exact scene you need.", "zh": "如果要做电影感写实场景，可以先用同一个场景测试 Veo、Runway、Kling 和 Luma。" },
+        { "en": "For a designed ad or a polished edit, compare Firefly and Runway's editing workflow as well as the raw video.", "zh": "如果要制作设计感广告或精致剪辑，除了原始视频，也要比较 Firefly 和 Runway 的编辑流程。" },
+        { "en": "For fast social experiments and transformations, try Pika. For diagrams, labels, maps and exact timing, code often gives the cleanest result.", "zh": "社交短片和特效实验可以试试 Pika。图表、标签、地图和精确时序通常用代码做得更清晰。" },
+        { "en": "Treat these as starting points, not scores. Test the same prompt, aspect ratio and duration, then compare motion, prompt accuracy, continuity and editability.", "zh": "把这些建议当作起点，而不是排名。用同一提示词、画幅和时长进行测试，再比较动作、提示词准确度、连贯性和可编辑性。" }
+      ]
+    },
+    {
+      "id": "choose", "pre": 1.0, "post": 4.4,
+      "chapter": { "num": "06", "en": "Pick the path before the tool", "zh": "先选路径，再选工具" },
+      "lines": [
+        { "en": "Choose prompt-to-video when you want to explore an idea quickly and don't have a reference frame yet.", "zh": "还没有参考画面、想快速探索想法时，选择文字生成视频。" },
+        { "en": "Choose image-to-video when the opening frame, subject design or visual style matters. Use one clean reference for each shot, and keep prompts focused on motion.", "zh": "如果开场画面、主体设计或视觉风格很重要，就选择图生视频。每个镜头使用一张清晰参考图，提示词重点描述动作。" },
+        { "en": "Choose code-only animation when the video teaches, explains or visualizes information with text, charts, formulas, maps or precise diagrams.", "zh": "当视频需要通过文字、图表、公式、地图或精确示意图来教学和解释时，选择纯代码动画。" },
+        { "en": "Choose a hybrid when a few cinematic shots add emotion, but the explanation still needs clear titles and diagrams.", "zh": "如果少量电影感镜头能增加情绪，而讲解仍需要清晰标题和图表，就选择混合制作。" }
+      ]
+    },
+    {
+      "id": "guide_brief", "pre": 1.0, "post": 4.0,
+      "chapter": { "num": "07", "en": "Step one: write a small brief", "zh": "第一步：写一份简短提纲" },
+      "lines": [
+        { "en": "Before opening a generator, write one sentence for the audience, one takeaway, the video length and the screen shape.", "zh": "打开生成器前，先写明目标观众、一个核心结论、视频时长和画面比例。" },
+        { "en": "Then choose a style: live-action cinema, hand-drawn animation, paper collage, miniature set, product studio or clean motion graphics.", "zh": "接着选一种风格：电影实拍感、手绘动画、纸艺拼贴、微缩布景、产品摄影棚或简洁动态图形。" },
+        { "en": "Keep the style decision separate from the subject. The same idea can be realistic, illustrated or built entirely from shapes and type.", "zh": "把风格选择和主题分开。同一个想法可以做成写实、插画，或完全由图形与文字构成。" }
+      ]
+    },
+    {
+      "id": "guide_storyboard", "pre": 0.9, "post": 4.2,
+      "chapter": { "num": "08", "en": "Step two: make a shot list", "zh": "第二步：制作镜头清单" },
+      "lines": [
+        { "en": "Turn the brief into six to ten short shots. Give each shot one subject, one action and one camera idea.", "zh": "把提纲拆成六到十个短镜头。每个镜头只安排一个主体、一个动作和一种摄影机运动。" },
+        { "en": "For example: a paper robot wakes on a desk, turns toward a window, and sees a city made of folded paper. One action per clip is easier to direct.", "zh": "例如：一只纸机器人在桌上醒来，转向窗户，看见一座折纸城市。每段只安排一个动作，更容易控制。" },
+        { "en": "Plan the first and last frame of important shots. Use a reference image when you need the same character, product or palette to return.", "zh": "为重要镜头规划首帧和尾帧。如果需要同一角色、产品或色调再次出现，就准备参考图。" },
+        { "en": "Do not ask a video model to draw exact subtitles, prices or tiny labels. Add readable text later in the editor or in code.", "zh": "不要让视频模型直接绘制精确字幕、价格或小标签。之后在剪辑软件或代码里添加清晰文字。" }
+      ]
+    },
+    {
+      "id": "guide_prompt", "pre": 1.0, "post": 4.2,
+      "chapter": { "num": "09", "en": "Step three: prompt one shot", "zh": "第三步：为单个镜头写提示词" },
+      "lines": [
+        { "en": "A useful prompt names the subject, action, place, camera, lighting, style and sound. End with a short list of things to avoid.", "zh": "实用提示词应写出主体、动作、地点、摄影机、光线、风格和声音。最后简短列出需要避免的内容。" },
+        { "en": "Here is one: a folded-paper robot opens one eye on a wooden desk. Slow push-in, morning window light, miniature stop-motion, crisp paper texture. No captions, no extra limbs.", "zh": "例如：一只折纸机器人在木桌上睁开一只眼。镜头缓慢推进，晨光从窗户照入，微缩定格动画，纸张纹理清晰。不要字幕，不要多余的肢体。" },
+        { "en": "Keep each prompt focused. If the result misses, change one instruction at a time: the action, camera or style—not all three together.", "zh": "每条提示词都要聚焦。结果不理想时，一次只调整一项：动作、摄影机或风格，不要同时改三项。" }
+      ]
+    },
+    {
+      "id": "guide_generate", "pre": 1.0, "post": 4.5,
+      "chapter": { "num": "10", "en": "Step four: draft, compare, keep", "zh": "第四步：先试做，再挑选" },
+      "lines": [
+        { "en": "Start with the lowest-cost draft setting that can answer your question. You are checking the idea, not making the final shot yet.", "zh": "先用能回答问题的最低成本草稿设置。此时要验证想法，还不是制作最终镜头。" },
+        { "en": "Generate two or three options. Keep the one with the clearest action and strongest first frame, then use image references or extend tools only when they help.", "zh": "生成两到三版。选动作最清楚、首帧最有力的一版，只有在确实有帮助时才使用参考图或延长工具。" },
+        { "en": "Upgrade a selected shot only after its composition works. A high-resolution retry of a weak idea is still a weak idea.", "zh": "构图确定之后，再升级选中的镜头。把不成熟的想法重新做成高分辨率，仍然是不成熟的想法。" },
+        { "en": "Track the credits each version uses. Count the cost of the usable shot, including failed takes and final-quality passes.", "zh": "记录每一版消耗的积分。计算可用镜头的成本时，也要算上失败版本和最终画质版本。" }
+      ]
+    },
+    {
+      "id": "code_steps", "pre": 1.0, "post": 4.6,
+      "chapter": { "num": "11", "en": "The code-only workflow", "zh": "纯代码制作流程" },
+      "lines": [
+        { "en": "For a code-only video, ask an AI coding agent to build scenes from a script and a timeline. HTML and canvas are enough for titles, charts, diagrams and illustrated motion.", "zh": "纯代码视频可以让 AI 编程助手根据脚本和时间轴制作场景。HTML 和 Canvas 足以呈现标题、图表、示意图和插画动画。" },
+        { "en": "Step one: write the narration and subtitles, then store every scene, line and start time in structured data.", "zh": "第一步：写好旁白和字幕，再用结构化数据记录每个场景、台词和开始时间。" },
+        { "en": "Step two: draw each frame from that timeline. Use SVG or canvas for shapes, and HTML for panels and text.", "zh": "第二步：按照时间轴绘制每一帧。图形用 SVG 或 Canvas，信息卡片和文字用 HTML。" },
+        { "en": "Step three: generate a voice track, align it to the timeline, and create subtitle files. Add an original music track underneath.", "zh": "第三步：生成配音，与时间轴同步，并导出字幕文件。再铺上原创配乐。" },
+        { "en": "Step four: render frames in a browser, encode them with FFmpeg, and mux in the audio. Then inspect the opening, scene changes and ending.", "zh": "第四步：在浏览器中渲染画面，用 FFmpeg 编码，再合入音频。最后检查片头、场景切换和结尾。" },
+        { "en": "This takes more setup than typing one prompt, but it gives precise text, repeatable timing and a consistent visual system. It is especially strong for explainers and tutorials.", "zh": "这比输入一条提示词需要更多准备，但能精准控制文字、重复复现时序，并保持统一视觉系统，尤其适合科普和教程。" }
+      ]
+    },
+    {
+      "id": "edit", "pre": 1.0, "post": 4.2,
+      "chapter": { "num": "12", "en": "Step five: edit the story", "zh": "第五步：剪辑成完整故事" },
+      "lines": [
+        { "en": "Put the shots in story order. Trim the start and end of each clip, and leave enough time for the audience to understand the action.", "zh": "按故事顺序排列镜头。剪掉每段多余的开头和结尾，并留出足够时间让观众看懂动作。" },
+        { "en": "Add narration, music, subtitles and titles in an editor. Keep the music below the voice and let each scene change support the explanation.", "zh": "在剪辑软件里加入旁白、音乐、字幕和标题。音乐音量要低于人声，并让每次场景切换都服务于讲解。" },
+        { "en": "Use code for exact diagrams and clean typography, generated video for expressive motion, and ordinary footage when the real world matters more than a synthetic look.", "zh": "精确图表和清晰排版用代码，表现力强的动作镜头用生成视频；如果真实感比合成效果更重要，就使用实拍素材。" }
+      ]
+    },
+    {
+      "id": "quality_check", "pre": 0.9, "post": 4.2,
+      "chapter": { "num": "13", "en": "Step six: inspect before export", "zh": "第六步：导出前检查" },
+      "lines": [
+        { "en": "Watch every shot at full size. Look for faces or hands changing, objects bending, flickering backgrounds, broken text and motion that does not match the prompt.", "zh": "全尺寸检查每个镜头。留意人脸或手部变化、物体扭曲、背景闪烁、文字损坏，以及与提示词不符的动作。" },
+        { "en": "Check that narration matches the picture, subtitles stay on screen long enough, and speech remains clear over the music.", "zh": "检查旁白是否与画面同步、字幕停留时间是否足够，以及音乐上方的人声是否清楚。" },
+        { "en": "Export a short test first. Confirm the frame shape, resolution, sound and captions on a phone and a larger screen before rendering the full film.", "zh": "先导出一段短测试。正式渲染整部影片前，在手机和大屏幕上确认画幅、分辨率、声音和字幕。" }
+      ]
+    },
+    {
+      "id": "wrap", "pre": 1.0, "post": 4.0,
+      "chapter": { "num": "14", "en": "A simple decision rule", "zh": "一个简单的选择方法" },
+      "lines": [
+        { "en": "Choose a generator for motion and atmosphere, code for exact information and timing, and a hybrid when you need both.", "zh": "需要动作和氛围时选视频生成器，需要精确信息和时序时选代码，两者都需要时就混合制作。" },
+        { "en": "Start with a free or low-cost draft, compare the same shot across tools, and spend credits only after you know what the shot needs.", "zh": "先用免费或低成本方式打草稿，再用同一个镜头比较不同工具，确认需求后再花积分。" },
+        { "en": "This video was created by Uio and Codex. If you enjoyed it, please consider subscribing.", "zh": "本视频由 Uio 与 Codex 创作。如果你喜欢这个视频，欢迎订阅。" }
+      ]
+    }
+  ]
+}
