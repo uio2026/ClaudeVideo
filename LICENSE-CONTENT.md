@@ -42,3 +42,6 @@ Some material in the films belongs to others and keeps its own license:
   License (via Fontsource), and the Chinese system fonts under their vendors' terms.
 * **The narration voice** is Microsoft's neural voice *Ava*, generated through edge-tts. Microsoft's terms for
   that service apply to the voice itself.
+* **The music of *Ballade pour Adeline*** (`adeline-video`): the composition by Paul de Senneville (1976) and
+  any recording of it are not covered by this license and are not in this repository. Whoever builds the film
+  supplies the recording, and is responsible for having the right to use it and to publish the film.

@@ -67,7 +67,7 @@ A music video with no narration and no subtitles. A piano recording of *Ballade 
 
 ## How a film is made
 
-Every film uses the same pipeline:
+Every film uses the same pipeline. The Adeline music video differs in one step: its timeline comes from the beats and phrases of its piano recording, found by `tools/analyze.py`, instead of from a narration.
 
 ```
 script.json ──tts──► narration + word timings ──► timeline ──► music, fitted to the timeline
@@ -141,7 +141,7 @@ Rendered films, covers and other media are not stored in git. They are rebuilt f
 
 ## Making the next film
 
-Ask Claude for a film about a subject. [`CLAUDE.md`](CLAUDE.md) lists what every film gets: a git-managed project, bilingual subtitles, a female narrator (unless Uio asks for another voice, as for the Attention film), original music, a cover, build and clean scripts for Windows, macOS and Linux, a README, the closing lines, and a short summary added to the list above.
+Ask Claude for a film about a subject. [`CLAUDE.md`](CLAUDE.md) lists what a film gets. Every film has a git-managed project, a cover, build and clean scripts for Windows, macOS and Linux, a README, the closing lines, and a short summary added to the list above. A film that needs explaining also gets bilingual subtitles, a female narrator (unless Uio asks for another voice, as for the Attention film) and original music; a music video like Adeline is instead cut to a recording the builder supplies.
 
 ## Credits
 
@@ -151,4 +151,4 @@ Created by Uio and Claude. The mathematics, algebra, stardust, puzzle and quinti
 
 * **Code** (everything that is a program: `tools/`, `web/`, the build scripts): [MIT License](LICENSE).
 * **Films and content** (the rendered films, covers, narration scripts, subtitles and music): [CC BY-NC 4.0](LICENSE-CONTENT.md). Share and adapt them with credit to "Uio and Claude", but not commercially.
-* **Third-party material** (the artworks, photographs and data in the art, civilization, Norse and Adeline films, the fonts, the narration voice) keeps its own license; see [LICENSE-CONTENT.md](LICENSE-CONTENT.md) and each film's `CREDITS.md`.
+* **Third-party material** (the artworks, photographs and data in the art, civilization, Norse and Adeline films; the Adeline film's music, *Ballade pour Adeline* by Paul de Senneville, which is not in this repository; the fonts; the narration voice) keeps its own license; see [LICENSE-CONTENT.md](LICENSE-CONTENT.md) and each film's `CREDITS.md`.

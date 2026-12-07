@@ -1,5 +1,8 @@
 <!-- Cover title layer, drawn over one frame of the film by `node tools/render.mjs cover`.
-     data-time picks the frame: Julie Daydreaming (1894), after its caption has faded and before the next dissolve. -->
+     data-time picks the frame: Julie Daydreaming (1894), whose slot in web/timeline.js runs 122.83-130.21 s.
+     129.5 s is after its caption has faded (about 129.3 s) and as the 1.8 s dissolve to the next painting begins
+     (at 129.31 s, so the next painting is barely there). The slot's midpoint would still show the caption.
+     render.mjs reads only a number here, so set it again if the timeline changes. -->
 <div id="cover" data-time="129.5">
 <style>
   #cover { position: fixed; inset: 0; width: 1920px; height: 1080px; z-index: 50; pointer-events: none; }

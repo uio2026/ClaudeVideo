@@ -2,7 +2,7 @@
 
 *Julie Manet grows up through her mother's paintings · 朱莉·马奈在母亲的画笔下长大*
 
-A 2:49 music video with no narration and no subtitles. A piano recording of *Ballade pour Adeline* plays while Julie Manet grows from a toddler with her nurse to a girl of sixteen. Every picture is a public-domain painting of her: by her mother, Berthe Morisot, and once by Renoir. The film opens on Édouard Manet's 1872 portrait of Berthe Morisot, her mother, before the first picture of Julie. A caption gives each painting's year and Julie's age (the year minus 1879, since she was born in November 1878). Morisot died in 1895, and the film ends there, with Julie at sixteen.
+A 2:49 music video with no narration and no subtitles. A piano recording of *Ballade pour Adeline* plays while Julie Manet grows from a toddler with her nurse to a girl of sixteen. Every picture is a public-domain painting. The film opens on Édouard Manet's 1872 portrait of Julie's mother, Berthe Morisot, and the 14 pictures that follow are of Julie: twelve by Morisot and two by Renoir (1887 and 1894). A caption gives each painting's year and Julie's age (the year minus 1879, since she was born in November 1878). Morisot died in 1895, and the film ends there, with Julie at sixteen.
 
 Everything is made by code in this folder. Because the recording is analysed rather than typed in, every cut and every camera move lands on its beat.
 
@@ -49,7 +49,7 @@ In film order. Julie's age is the painting's year minus 1879.
 {"file": "../music/josepmonter-ballade-pour-adeline-835.mp3", "duration": 163.76, "performer": "Josep Monter", "composer": "Paul de Senneville", "year": 1976}
 ```
 
-The build was made with a recording by Josep Monter (MP3, 44.1 kHz stereo, 2:44). To use another recording, put it in `music/`, point `file` at it, and run the `analyze` step again. The timeline is computed from the audio, so the film follows whatever you name. Change `performer` to match; the credits on screen come from it.
+The build was made with a recording by Josep Monter (MP3, 44.1 kHz stereo, 2:44). To use another recording, put it in `music/`, point `file` at it, and run the `analyze` step again. The timeline is computed from the audio, so the film follows whatever you name. If the film cannot fit a recording (too long or too short for 14 paintings of one or two half-phrases each, or so fast that 8 beats last under 6 s), the step stops and says which rule it breaks. Change `performer` to match; the credits on screen come from it.
 
 **Rights.** The composition, *Ballade pour Adeline* by Paul de Senneville (1976), is under copyright, and so is any recording of it. The recording is supplied by the builder and is never part of this repository. The builder is responsible for having the right to use it and to publish the film. The paintings are in the public domain, and the code and the film's own content are under the licences below, but neither covers the music.
 
@@ -59,7 +59,7 @@ The build was made with a recording by Josep Monter (MP3, 44.1 kHz stereo, 2:44)
 * **Node.js 18+**. `npm install` adds `puppeteer-core` and the Cormorant Garamond and Inter fonts. Packages go into the one `node_modules` folder shared by all films (in the parent folder), whether you run `npm install` here or there.
 * **Google Chrome** (or Chromium). `render.mjs` looks in the usual install location on Windows, macOS and Linux; set `CHROME_PATH` if yours is somewhere else.
 * **ffmpeg and ffprobe** on `PATH`
-* **Noto Serif SC** and **Noto Sans SC** installed as system fonts for the Chinese text on the cover and the end card
+* **Noto Serif SC** and **Noto Sans SC** installed as system fonts for all the Chinese text: the title, the captions, the epilogue, the credits, the end card and the cover
 * **An internet connection, for the fetch step only.** The pictures are downloaded once and cached in `build/art_src`.
 * **The recording**, in `music/` (see above).
 
