@@ -28,7 +28,7 @@
       }
     });
     BG.finish(ctx, T);
-    const k = Math.max(1 - sstep(0.0, 2.2, T), sstep(DUR - 2.2, DUR - 0.1, T));
+    const k = Math.max(1 - sstep(0.0, 2.2, T), sstep(DUR - 1.3, DUR - 0.1, T));
     if (k > 0) { ctx.save(); ctx.globalAlpha = k; ctx.fillStyle = '#1a130e'; ctx.fillRect(0, 0, W, H); ctx.restore(); }
   }
 

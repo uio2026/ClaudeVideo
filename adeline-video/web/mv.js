@@ -2,12 +2,13 @@
    One shot per slot of TIMELINE (film order = catalog order); slow cross-dissolves centred on the slot boundaries,
    which lie on beats; one continuous camera move per painting whose travel and easing follow the phrase's loudness;
    the title over the opening portrait of Berthe Morisot, a year-and-age caption on every painting of Julie,
-   a one-line epilogue over the last painting as the music fades, and the end card after the last note. */
+   a one-line epilogue over the last painting as the music fades, and the end card as the last note dies away. */
 'use strict';
 (function () {
   const TL = TIMELINE, SL = TL.slots, N = SL.length, BEATS = TL.beats;
   const OPEN = TL.opening, FADE = TL.fade, END = TL.end_note;
-  const XF_SOFT = 2.5, XF = 1.8, XF_END = 1.4;      // dissolves: opening and fade / body / into the end card
+  const XF_SOFT = 2.5, XF = 1.8, XF_END = 1.0;      // dissolves: opening and fade / body / into the end card
+  const CARD = END - 2.0;                            // the end card comes in during the last note's decay, to be read for 5 s
   const BORN = 1879;                                  // Julie was born in November 1878: a painting of year Y shows her at Y - 1879
   const EPI = Math.max(FADE[0], SL[N - 1].t0);        // the epilogue sits over the last painting, never over the one before it
 
@@ -135,21 +136,21 @@
     for (const [str, o] of segs) { text(ctx, str, x, y, { ...o, align: 'left', base: 'alphabetic', alpha }); x += measure(ctx, str, o); }
   }
   function endCard(ctx, t) {
-    const c = TL.credits, P = painters(), s = t - END;
-    const f = (d, k = 0.9) => sstep(d, d + k, s);
+    const c = TL.credits, P = painters(), s = t - CARD;
+    const f = (d, k = 0.8) => sstep(d, d + k, s);   // every line has arrived 0.5 s after the dissolve ends
     BG.wall(ctx);
     const dim = 'rgba(247,240,226,0.62)';
     centred(ctx, [['Ballade pour Adeline', { size: 34, italic: true, weight: 400, color: dim, ls: 1.5 }], ['  ·  ', { size: 34, weight: 400, color: dim }],
-      ['水边的阿狄丽娜', { size: 28, font: F.zhKai, color: 'rgba(236,213,156,0.7)', ls: 4 }]], 244, f(0.2));
-    hairline(ctx, W / 2, 276, 380 * eio((s - 0.3) / 1.4), f(0.3));
+      ['水边的阿狄丽娜', { size: 28, font: F.zhKai, color: 'rgba(236,213,156,0.7)', ls: 4 }]], 244, f(0.05));
+    hairline(ctx, W / 2, 276, 380 * eio((s - 0.1) / 1.2), f(0.1));
     const comp = ZH_NAMES[c.composer] || c.composer;
-    text(ctx, `Piano  ${c.performer}     ·     Music  ${c.composer}, ${c.year}`, W / 2, 330, { size: 24, font: F.sans, weight: 400, color: 'rgba(247,240,226,0.82)', ls: 0.6, alpha: f(0.35) });
-    text(ctx, `钢琴：${c.performer}　·　作曲：${comp}（${c.year} 年）`, W / 2, 368, { size: 20, font: F.zhSans, color: 'rgba(236,213,156,0.78)', ls: 1, alpha: f(0.45) });
-    text(ctx, 'This video was created by Uio and Claude', W / 2, 486, { size: 54, weight: 500, color: C.ivory, alpha: f(0.5) });
-    text(ctx, '本视频由 Uio 与 Claude 创作', W / 2, 552, { size: 30, font: F.zhKai, color: C.goldL, ls: 4, alpha: f(0.65) });
-    text(ctx, 'If you enjoyed it, please consider subscribing', W / 2, 646, { size: 42, italic: true, color: C.ivory, alpha: f(0.8) });
-    text(ctx, '如果你喜欢这个视频，欢迎订阅', W / 2, 700, { size: 28, font: F.zhKai, color: C.goldL, ls: 4, alpha: f(0.95) });
-    const ca = f(1.1) * 0.9;
+    text(ctx, `Piano  ${c.performer}     ·     Music  ${c.composer}, ${c.year}`, W / 2, 330, { size: 24, font: F.sans, weight: 400, color: 'rgba(247,240,226,0.82)', ls: 0.6, alpha: f(0.15) });
+    text(ctx, `钢琴：${c.performer}　·　作曲：${comp}（${c.year} 年）`, W / 2, 368, { size: 20, font: F.zhSans, color: 'rgba(236,213,156,0.78)', ls: 1, alpha: f(0.2) });
+    text(ctx, 'This video was created by Uio and Claude', W / 2, 486, { size: 54, weight: 500, color: C.ivory, alpha: f(0.25) });
+    text(ctx, '本视频由 Uio 与 Claude 创作', W / 2, 552, { size: 30, font: F.zhKai, color: C.goldL, ls: 4, alpha: f(0.35) });
+    text(ctx, 'If you enjoyed it, please consider subscribing', W / 2, 646, { size: 42, italic: true, color: C.ivory, alpha: f(0.45) });
+    text(ctx, '如果你喜欢这个视频，欢迎订阅', W / 2, 700, { size: 28, font: F.zhKai, color: C.goldL, ls: 4, alpha: f(0.55) });
+    const ca = f(0.7) * 0.9;
     text(ctx, `Paintings by ${P.en}   ·   ${P.src.join('  ·  ')}`, W / 2, 806, { size: 18, font: F.sans, weight: 400, color: 'rgba(247,240,226,0.62)', ls: 0.4, alpha: ca });
     const srcZh = P.src.map(x => x.replace('Wikimedia Commons', '维基共享资源').replace('Public domain', '公有领域')).join('　·　');
     text(ctx, `绘画：${P.zh}　·　${srcZh}`, W / 2, 838, { size: 16, font: F.zhSans, color: 'rgba(236,213,156,0.58)', ls: 0.5, alpha: ca });
@@ -174,7 +175,7 @@
   const shots = SL.map((s, i) => {
     const id = s.id, A = ART[id], last = i === N - 1;
     const t0 = i ? s.t0 - xfIn[i] / 2 : 0;
-    const vb = last ? END + XF_END : s.t1 + xfIn[i + 1] / 2;          // the last moment this picture is on screen
+    const vb = last ? CARD + XF_END : s.t1 + xfIn[i + 1] / 2;          // the last moment this picture is on screen
     const keys = camKeys(A.move, t0, vb, slotQ[i]);
     // caption: in over the first beat after the dissolve, out a beat before the next one (and by beat 9 of a long slot)
     const b0 = beatIdx(s.t0), b1 = beatIdx(s.t1);
@@ -196,7 +197,7 @@
     }
     return { art: id, t0, xf: xfIn[i] || XF_SOFT, keys, bg: false, draw: (ctx, t, a) => composite(ctx, a, c => paint(c, t)) };
   });
-  shots.push({ t0: END, xf: XF_END, bg: false, draw: (ctx, t, a) => composite(ctx, a, c => endCard(c, t)) });
+  shots.push({ t0: CARD, xf: XF_END, bg: false, draw: (ctx, t, a) => composite(ctx, a, c => endCard(c, t)) });
 
   SCENES.mv = { draw(ctx, S) { runShots(ctx, S, shots); } };
   window.MV = { shots, slotDb, slotQ, xfIn, EPI, TT, ET };   // for inspection
