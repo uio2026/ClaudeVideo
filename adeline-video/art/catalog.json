@@ -1,0 +1,635 @@
+{
+ "_note": "Pictures shown in the film, in film order. `file` is the Wikimedia Commons file name; `dl` the width requested from Commons (0 = original). `year` is the painting's year and Julie's age is year - 1879; `julie` says the picture shows Julie Manet (the first picture shows her mother instead, `sitter`); `hold` is the preferred number of half-phrases on screen; `move` is the camera from/to as (u, v) = image point at the frame centre, z = zoom (1 just covers the frame), at most 1.45 x the picture's pixels. Credits and licences are filled in by tools/fetch_art.py from Commons metadata.",
+ "works": [
+  {
+   "id": "mother",
+   "file": "Edouard Manet - Berthe Morisot With a Bouquet of Violets - Google Art Project.jpg",
+   "dl": 2400,
+   "died": 1883,
+   "year": 1872,
+   "julie": false,
+   "hold": 1,
+   "sitter": "Berthe Morisot",
+   "title": {
+    "en": "Berthe Morisot with a Bouquet of Violets",
+    "zh": "手持紫罗兰花束的贝尔特·莫里索"
+   },
+   "artist": {
+    "en": "Édouard Manet",
+    "zh": "爱德华·马奈"
+   },
+   "date": {
+    "en": "1872",
+    "zh": "1872 年"
+   },
+   "medium": {
+    "en": "Oil on canvas",
+    "zh": "布面油画"
+   },
+   "place": {
+    "en": "Wikimedia Commons",
+    "zh": "维基共享资源"
+   },
+   "move": {
+    "from": {
+     "u": 0.5,
+     "v": 0.5,
+     "z": 0.393
+    },
+    "to": {
+     "u": 0.39,
+     "v": 0.43,
+     "z": 0.745
+    }
+   }
+  },
+  {
+   "id": "nurse",
+   "file": "Morisot - julie-manet-and-her-nurse.jpg",
+   "dl": 0,
+   "died": 1895,
+   "year": 1880,
+   "julie": true,
+   "hold": 1,
+   "sitter": "Julie Manet",
+   "title": {
+    "en": "Julie Manet and her Nurse",
+    "zh": "朱莉·马奈与保姆"
+   },
+   "artist": {
+    "en": "Berthe Morisot",
+    "zh": "贝尔特·莫里索"
+   },
+   "date": {
+    "en": "1880",
+    "zh": "1880 年"
+   },
+   "medium": {
+    "en": "Oil on canvas",
+    "zh": "布面油画"
+   },
+   "place": {
+    "en": "Wikimedia Commons",
+    "zh": "维基共享资源"
+   },
+   "move": {
+    "from": {
+     "u": 0.5,
+     "v": 0.5,
+     "z": 0.433
+    },
+    "to": {
+     "u": 0.39,
+     "v": 0.47,
+     "z": 0.604
+    }
+   }
+  },
+  {
+   "id": "garden",
+   "file": "Eugene Manet and His Daughter in the Garden 1883 Berthe Morisot.jpg",
+   "dl": 0,
+   "died": 1895,
+   "year": 1883,
+   "julie": true,
+   "hold": 2,
+   "sitter": "Julie Manet",
+   "title": {
+    "en": "Eugène Manet and his Daughter in the Garden",
+    "zh": "欧仁·马奈与女儿在花园里"
+   },
+   "artist": {
+    "en": "Berthe Morisot",
+    "zh": "贝尔特·莫里索"
+   },
+   "date": {
+    "en": "1883",
+    "zh": "1883 年"
+   },
+   "medium": {
+    "en": "Oil on canvas",
+    "zh": "布面油画"
+   },
+   "place": {
+    "en": "Wikimedia Commons",
+    "zh": "维基共享资源"
+   },
+   "move": {
+    "from": {
+     "u": 0.65,
+     "v": 0.3,
+     "z": 0.689
+    },
+    "to": {
+     "u": 0.24,
+     "v": 0.35,
+     "z": 0.803
+    }
+   }
+  },
+  {
+   "id": "doll",
+   "file": "Berthe Morisot - Jeune fille à la poupée.jpg",
+   "dl": 0,
+   "died": 1895,
+   "year": 1884,
+   "julie": true,
+   "hold": 2,
+   "sitter": "Julie Manet",
+   "title": {
+    "en": "Julie with her Doll",
+    "zh": "朱莉与她的玩偶"
+   },
+   "artist": {
+    "en": "Berthe Morisot",
+    "zh": "贝尔特·莫里索"
+   },
+   "date": {
+    "en": "1884",
+    "zh": "1884 年"
+   },
+   "medium": {
+    "en": "Oil on canvas",
+    "zh": "布面油画"
+   },
+   "place": {
+    "en": "Wikimedia Commons",
+    "zh": "维基共享资源"
+   },
+   "move": {
+    "from": {
+     "u": 0.3,
+     "v": 0.45,
+     "z": 1.118
+    },
+    "to": {
+     "u": 0.54,
+     "v": 0.21,
+     "z": 1.316
+    }
+   }
+  },
+  {
+   "id": "cat",
+   "file": "Auguste Renoir - Julie Manet - Google Art Project.jpg",
+   "dl": 2400,
+   "died": 1919,
+   "year": 1887,
+   "julie": true,
+   "hold": 2,
+   "sitter": "Julie Manet",
+   "title": {
+    "en": "Julie Manet with Cat",
+    "zh": "朱莉·马奈与猫"
+   },
+   "artist": {
+    "en": "Pierre-Auguste Renoir",
+    "zh": "皮埃尔-奥古斯特·雷诺阿"
+   },
+   "date": {
+    "en": "1887",
+    "zh": "1887 年"
+   },
+   "medium": {
+    "en": "Oil on canvas",
+    "zh": "布面油画"
+   },
+   "place": {
+    "en": "Wikimedia Commons",
+    "zh": "维基共享资源"
+   },
+   "move": {
+    "from": {
+     "u": 0.5,
+     "v": 0.5,
+     "z": 0.437
+    },
+    "to": {
+     "u": 0.44,
+     "v": 0.24,
+     "z": 1.013
+    }
+   }
+  },
+  {
+   "id": "listening",
+   "file": "Morisot - julie-listening.jpg",
+   "dl": 0,
+   "died": 1895,
+   "year": 1888,
+   "julie": true,
+   "hold": 1,
+   "sitter": "Julie Manet",
+   "title": {
+    "en": "Julie Listening",
+    "zh": "倾听的朱莉"
+   },
+   "artist": {
+    "en": "Berthe Morisot",
+    "zh": "贝尔特·莫里索"
+   },
+   "date": {
+    "en": "1888",
+    "zh": "1888 年"
+   },
+   "medium": {
+    "en": "Oil on canvas",
+    "zh": "布面油画"
+   },
+   "place": {
+    "en": "Wikimedia Commons",
+    "zh": "维基共享资源"
+   },
+   "move": {
+    "from": {
+     "u": 0.5,
+     "v": 0.5,
+     "z": 0.412
+    },
+    "to": {
+     "u": 0.56,
+     "v": 0.26,
+     "z": 0.456
+    }
+   }
+  },
+  {
+   "id": "reading",
+   "file": "Morisot - julie-manet-reading-in-a-chaise-lounge.jpg",
+   "dl": 0,
+   "died": 1895,
+   "year": 1890,
+   "julie": true,
+   "hold": 1,
+   "sitter": "Julie Manet",
+   "title": {
+    "en": "Julie Manet Reading in a Chaise Longue",
+    "zh": "躺椅上读书的朱莉·马奈"
+   },
+   "artist": {
+    "en": "Berthe Morisot",
+    "zh": "贝尔特·莫里索"
+   },
+   "date": {
+    "en": "1890",
+    "zh": "1890 年"
+   },
+   "medium": {
+    "en": "Oil on canvas",
+    "zh": "布面油画"
+   },
+   "place": {
+    "en": "Wikimedia Commons",
+    "zh": "维基共享资源"
+   },
+   "move": {
+    "from": {
+     "u": 0.5,
+     "v": 0.5,
+     "z": 0.677
+    },
+    "to": {
+     "u": 0.34,
+     "v": 0.27,
+     "z": 0.779
+    }
+   }
+  },
+  {
+   "id": "table",
+   "file": "Berthe Morisot - Julie at the Table.jpg",
+   "dl": 0,
+   "died": 1895,
+   "year": 1891,
+   "julie": true,
+   "hold": 1,
+   "sitter": "Julie Manet",
+   "title": {
+    "en": "Julie at the Table",
+    "zh": "餐桌旁的朱莉"
+   },
+   "artist": {
+    "en": "Berthe Morisot",
+    "zh": "贝尔特·莫里索"
+   },
+   "date": {
+    "en": "1891",
+    "zh": "1891 年"
+   },
+   "medium": {
+    "en": "Oil on canvas",
+    "zh": "布面油画"
+   },
+   "place": {
+    "en": "Wikimedia Commons",
+    "zh": "维基共享资源"
+   },
+   "move": {
+    "from": {
+     "u": 0.5,
+     "v": 0.5,
+     "z": 0.439
+    },
+    "to": {
+     "u": 0.48,
+     "v": 0.28,
+     "z": 0.738
+    }
+   }
+  },
+  {
+   "id": "cherry",
+   "file": "Morisot - the-cherry-tree-study.jpg",
+   "dl": 0,
+   "died": 1895,
+   "year": 1891,
+   "julie": true,
+   "hold": 1,
+   "sitter": "Julie Manet",
+   "title": {
+    "en": "The Cherry Tree (study)",
+    "zh": "樱桃树（习作）"
+   },
+   "artist": {
+    "en": "Berthe Morisot",
+    "zh": "贝尔特·莫里索"
+   },
+   "date": {
+    "en": "1891",
+    "zh": "1891 年"
+   },
+   "medium": {
+    "en": "Oil on canvas",
+    "zh": "布面油画"
+   },
+   "place": {
+    "en": "Wikimedia Commons",
+    "zh": "维基共享资源"
+   },
+   "move": {
+    "from": {
+     "u": 0.5,
+     "v": 0.5,
+     "z": 0.342
+    },
+    "to": {
+     "u": 0.61,
+     "v": 0.23,
+     "z": 0.487
+    }
+   }
+  },
+  {
+   "id": "straw",
+   "file": "Morisot - julie-manet-with-a-straw-hat-1892.jpg",
+   "dl": 0,
+   "died": 1895,
+   "year": 1892,
+   "julie": true,
+   "hold": 1,
+   "sitter": "Julie Manet",
+   "title": {
+    "en": "Julie Manet with a Straw Hat",
+    "zh": "戴草帽的朱莉·马奈"
+   },
+   "artist": {
+    "en": "Berthe Morisot",
+    "zh": "贝尔特·莫里索"
+   },
+   "date": {
+    "en": "1892",
+    "zh": "1892 年"
+   },
+   "medium": {
+    "en": "Oil on canvas",
+    "zh": "布面油画"
+   },
+   "place": {
+    "en": "Wikimedia Commons",
+    "zh": "维基共享资源"
+   },
+   "move": {
+    "from": {
+     "u": 0.5,
+     "v": 0.5,
+     "z": 0.421
+    },
+    "to": {
+     "u": 0.39,
+     "v": 0.34,
+     "z": 0.595
+    }
+   }
+  },
+  {
+   "id": "violin",
+   "file": "Morisot - julie-playing-a-violin.jpg",
+   "dl": 0,
+   "died": 1895,
+   "year": 1893,
+   "julie": true,
+   "hold": 2,
+   "sitter": "Julie Manet",
+   "title": {
+    "en": "Julie Playing the Violin",
+    "zh": "拉小提琴的朱莉"
+   },
+   "artist": {
+    "en": "Berthe Morisot",
+    "zh": "贝尔特·莫里索"
+   },
+   "date": {
+    "en": "1893",
+    "zh": "1893 年"
+   },
+   "medium": {
+    "en": "Oil on canvas",
+    "zh": "布面油画"
+   },
+   "place": {
+    "en": "Wikimedia Commons",
+    "zh": "维基共享资源"
+   },
+   "move": {
+    "from": {
+     "u": 0.46,
+     "v": 0.8,
+     "z": 0.578
+    },
+    "to": {
+     "u": 0.44,
+     "v": 0.1,
+     "z": 0.643
+    }
+   }
+  },
+  {
+   "id": "greyhound",
+   "file": "Berthe Morisot - Julie Manet et sa levrette Laërte - Musée Marmottan-Monet.jpg",
+   "dl": 0,
+   "died": 1895,
+   "year": 1893,
+   "julie": true,
+   "hold": 1,
+   "sitter": "Julie Manet",
+   "title": {
+    "en": "Julie Manet and her Greyhound Laërte",
+    "zh": "朱莉·马奈与她的灵缇犬拉埃尔特"
+   },
+   "artist": {
+    "en": "Berthe Morisot",
+    "zh": "贝尔特·莫里索"
+   },
+   "date": {
+    "en": "1893",
+    "zh": "1893 年"
+   },
+   "medium": {
+    "en": "Oil on canvas",
+    "zh": "布面油画"
+   },
+   "place": {
+    "en": "Wikimedia Commons",
+    "zh": "维基共享资源"
+   },
+   "move": {
+    "from": {
+     "u": 0.45,
+     "v": 0.7,
+     "z": 0.943
+    },
+    "to": {
+     "u": 0.67,
+     "v": 0.13,
+     "z": 1.11
+    }
+   }
+  },
+  {
+   "id": "daydream",
+   "file": "Julie rêveuse, par Berthe Morisot.jpg",
+   "dl": 2400,
+   "died": 1895,
+   "year": 1894,
+   "julie": true,
+   "hold": 1,
+   "sitter": "Julie Manet",
+   "title": {
+    "en": "Julie Daydreaming",
+    "zh": "梦想中的朱莉"
+   },
+   "artist": {
+    "en": "Berthe Morisot",
+    "zh": "贝尔特·莫里索"
+   },
+   "date": {
+    "en": "1894",
+    "zh": "1894 年"
+   },
+   "medium": {
+    "en": "Oil on canvas",
+    "zh": "布面油画"
+   },
+   "place": {
+    "en": "Wikimedia Commons",
+    "zh": "维基共享资源"
+   },
+   "move": {
+    "from": {
+     "u": 0.5,
+     "v": 0.5,
+     "z": 0.431
+    },
+    "to": {
+     "u": 0.44,
+     "v": 0.3,
+     "z": 1.0
+    }
+   }
+  },
+  {
+   "id": "renoir",
+   "file": "Berthe Morisot and her daughter Julie Manet 1894.jpg",
+   "dl": 0,
+   "died": 1919,
+   "year": 1894,
+   "julie": true,
+   "hold": 2,
+   "sitter": "Julie Manet",
+   "title": {
+    "en": "Berthe Morisot and her Daughter Julie Manet",
+    "zh": "贝尔特·莫里索与女儿朱莉·马奈"
+   },
+   "artist": {
+    "en": "Pierre-Auguste Renoir",
+    "zh": "皮埃尔-奥古斯特·雷诺阿"
+   },
+   "date": {
+    "en": "1894",
+    "zh": "1894 年"
+   },
+   "medium": {
+    "en": "Oil on canvas",
+    "zh": "布面油画"
+   },
+   "place": {
+    "en": "Wikimedia Commons",
+    "zh": "维基共享资源"
+   },
+   "move": {
+    "from": {
+     "u": 0.82,
+     "v": 0.37,
+     "z": 0.634
+    },
+    "to": {
+     "u": 0.49,
+     "v": 0.2,
+     "z": 0.746
+    }
+   }
+  },
+  {
+   "id": "liberty",
+   "file": "Berthe Morisot - Julie Manet au chapeau Liberty.jpg",
+   "dl": 2400,
+   "died": 1895,
+   "year": 1895,
+   "julie": true,
+   "hold": 2,
+   "sitter": "Julie Manet",
+   "title": {
+    "en": "Julie Manet in a Liberty Hat",
+    "zh": "戴利伯蒂帽的朱莉·马奈"
+   },
+   "artist": {
+    "en": "Berthe Morisot",
+    "zh": "贝尔特·莫里索"
+   },
+   "date": {
+    "en": "1895",
+    "zh": "1895 年"
+   },
+   "medium": {
+    "en": "Oil on canvas",
+    "zh": "布面油画"
+   },
+   "place": {
+    "en": "Wikimedia Commons",
+    "zh": "维基共享资源"
+   },
+   "move": {
+    "from": {
+     "u": 0.5,
+     "v": 0.5,
+     "z": 0.39
+    },
+    "to": {
+     "u": 0.55,
+     "v": 0.34,
+     "z": 0.905
+    }
+   }
+  }
+ ]
+}
