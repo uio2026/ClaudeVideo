@@ -74,8 +74,8 @@ def peak_near(f, t, win=0.06):
     k = k0 + int(np.argmax(f[k0:k1 + 1]))
     a, b, c = f[k - 1], f[k], f[k + 1]
     d = a - 2 * b + c
-    off = 0.5 * (a - c) / d if d < 0 else 0.0
-    return (k + off) / FPS
+    off = float(np.clip(0.5 * (a - c) / d, -0.5, 0.5)) if d < 0 else 0.0
+    return float(np.clip((k + off) / FPS, t - win, t + win))
 
 
 def track_beats(f, dur):
