@@ -5,6 +5,7 @@ These rules apply to every AI coding tool used here (Claude Code, Codex and othe
 ## When creating a video
 - Create a new folder in this repository, named `<topic>-video`.
 - Aim for the highest quality: 1080p, narration in sync with the picture, no text cut off, and check rendered frames before saying it is done.
+- When the AI agent can generate images, create original images for scenes that would benefit from them and use them in the video; not every scene needs one.
 - Generate two covers in the video folder: horizontal `cover.png` (1920×1080) and vertical `cover-vertical.png` (1080×1920).
 - Write clean and build scripts for Windows (`.ps1`) and macOS/Linux (`.sh`): `clean` deletes the previous build output; `build` builds the whole video from code.
 - Write a README.md in the video folder: introduce the video, list the prerequisites, and explain how to build it with one command and step by step.
