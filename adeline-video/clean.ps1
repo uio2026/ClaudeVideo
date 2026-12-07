@@ -1,7 +1,7 @@
 <#
 .SYNOPSIS
   Removes the files the last build produced, so the next build starts fresh.
-  The subtitles in out/ and web/timeline.js are kept: they are committed to the repository.
+  web/timeline.js is kept: it is committed to the repository.
 
 .EXAMPLE
   ./clean.ps1        # remove build outputs, the final film and the cover; keep build/art_src (the downloaded pictures)

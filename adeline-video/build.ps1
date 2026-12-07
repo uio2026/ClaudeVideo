@@ -5,8 +5,8 @@
 
 .EXAMPLE
   ./build.ps1                      # everything, in order  -> out/ballade_pour_adeline.mp4
-  ./build.ps1 -Step music          # one step only (fetch, analyze, render, mux, cover)
-  ./build.ps1 -From music          # this step and every step after it
+  ./build.ps1 -Step analyze        # one step only (fetch, analyze, render, mux, cover)
+  ./build.ps1 -From analyze        # this step and every step after it
   ./build.ps1 -Workers 4           # fewer render workers on a smaller machine
 #>
 param(
@@ -23,7 +23,7 @@ try {
 
   $steps = [ordered]@{
     fetch  = { & $py tools/fetch_art.py }                            # pictures from Wikimedia Commons, checked -> build/art, web/art.js, CREDITS.md
-    analyze = { & $py tools/analyze.py }                              # beats, phrases and a slot per painting from the recording; the levelled audio -> web/timeline.js, build/audio.wav, build/preview_mix.m4a
+    analyze = { & $py tools/analyze.py; if ($LASTEXITCODE) { return }; & $py tools/check_timeline.py } # beats, phrases and a slot per painting from the recording, checked; the levelled audio -> web/timeline.js, build/audio.wav, build/preview_mix.m4a
     render = { node tools/render.mjs video --workers $Workers }      # every frame through headless Chrome -> build/video.mp4
     mux    = { & $py tools/mux.py }                                  # picture + the recording -> out/ballade_pour_adeline.mp4
     cover  = { node tools/render.mjs cover }                         # one frame + the title from web/cover.html -> out/cover.png, out/cover.jpg

@@ -1,5 +1,5 @@
 #!/usr/bin/env sh
-# Removes the files the last build produced (the committed subtitles in out/ are kept).
+# Removes the files the last build produced (the committed web/timeline.js is kept).
 #   ./clean.sh         remove build outputs, the final film and the cover; keep build/art_src (the downloaded pictures)
 #   ./clean.sh --all   remove the whole build/ folder too
 set -e

@@ -1,8 +1,8 @@
 #!/usr/bin/env sh
 # Builds "Ballade pour Adeline" from source (Linux, macOS, or Git Bash on Windows).
 #   ./build.sh                 everything, in order  -> out/ballade_pour_adeline.mp4
-#   ./build.sh music           one step only (fetch, analyze, render, mux, cover)
-#   ./build.sh --from music    this step and every step after it
+#   ./build.sh analyze         one step only (fetch, analyze, render, mux, cover)
+#   ./build.sh --from analyze  this step and every step after it
 #   WORKERS=4 ./build.sh       fewer render workers on a smaller machine
 set -e
 cd "$(dirname "$0")"
@@ -17,7 +17,7 @@ run_step() {
   echo "== $1"
   case "$1" in
     fetch)  "$PY" tools/fetch_art.py ;;
-    analyze) "$PY" tools/analyze.py ;;
+    analyze) "$PY" tools/analyze.py && "$PY" tools/check_timeline.py ;;
     render) node tools/render.mjs video --workers "$WORKERS" ;;
     mux)    "$PY" tools/mux.py ;;
     cover)  node tools/render.mjs cover ;;
