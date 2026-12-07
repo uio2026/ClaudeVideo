@@ -2,12 +2,13 @@
 
 Short documentary films made by **Uio and Claude**, where every film is generated from code that Claude writes.
 
-There is no video editor and no timeline to drag clips around in. Uio chooses the subject and directs; Claude writes the script, the animation, the narration pipeline, the subtitles, the music and the build scripts. Running the build turns that code into a finished 1080p film with:
+There is no video editor and no timeline to drag clips around in. Uio chooses the subject and directs; Claude writes the script, the animation, the narration pipeline, the subtitles, the music and the build scripts. Running the build turns that code into a finished 1080p film. Most of the films have:
 
 * a **neural narrator**, through [edge-tts](https://github.com/rany2/edge-tts): a female voice (Microsoft *Ava*) by default, and a male voice (Microsoft *Andrew*) for the *Attention Is All You Need* film, at Uio's request
 * **bilingual subtitles** in English and Chinese, burned into the picture and also saved as `.srt` files
 * an **original score**, synthesized sample by sample in Python, with no samples or recordings
-* a **cover image** drawn from a frame of the film
+
+*Ballade pour Adeline* is a music video and is the exception: it has no narration and no subtitles (the piano recording carries it, with short bilingual captions), and no original score. Every film has a **cover image** drawn from a frame of the film.
 
 ## The films
 
@@ -22,6 +23,7 @@ There is no video editor and no timeline to drag clips around in. Uio chooses th
 | **Why There Is No Quintic Formula** · 为什么没有五次方程求根公式 | a complete proof, with Galois theory, that the general quintic has no solution in radicals | 47:07 | [`galois-video`](galois-video/) |
 | **Twilight of the Gods** · 诸神的黄昏 | the Norse myths, retold as one story through real art | 20:25 | [`norse-video`](norse-video/) |
 | **Attention Is All You Need, Explained** · 《Attention Is All You Need》详解 | the Transformer paper, layer by layer, for engineers | 25:39 | [`attention-video`](attention-video/) |
+| **Ballade pour Adeline** · 水边的阿狄丽娜 | a music video: Julie Manet grows up through her mother Berthe Morisot's paintings | 2:49 | [`adeline-video`](adeline-video/) |
 
 ### The Beauty of Mathematics · 数学之美
 
@@ -58,6 +60,10 @@ The Norse myths told as one story, from the void of Ginnungagap and the giant Ym
 ### Attention Is All You Need, Explained · 《Attention Is All You Need》详解
 
 The 2017 paper behind today's language models, taken apart for engineers. The film follows the shape of every tensor, from tokens and the embedding table to the next-token probabilities. It works scaled dot-product attention out on screen with real numbers, on the sentence "the cat sat down" and its German translation, then repeats it with the decoder's mask and as cross-attention. Then come multi-head attention, the feed-forward layer, residual connections, positional encoding, the training recipe, and the paper's own tables and attention pictures, and it ends with what came after: GPT, BERT and the Vision Transformer. The paper's Figure 1, redrawn, is the film's map. Every number is checked: facts against the paper's own text, and computed numbers by recomputing them. Unlike the other films, it is narrated by a male voice.
+
+### Ballade pour Adeline · 水边的阿狄丽娜
+
+A music video with no narration and no subtitles. A piano recording of *Ballade pour Adeline* plays while Julie Manet grows up on screen, from a toddler with her nurse in 1880 to a girl of sixteen in 1895, the year her mother died. The film opens on Manet's portrait of Berthe Morisot, then shows 14 public-domain paintings of Julie, nearly all by Morisot herself, each with its year and Julie's age. The code finds the beats and phrases in the recording, so every dissolve and camera move lands on the music. The recording is not in this repository: the composition and any recording of it are under copyright, so you supply your own in the git-ignored `music/` folder, and you are responsible for having the right to use and publish it. See the film's README.
 
 ## How a film is made
 
@@ -139,10 +145,10 @@ Ask Claude for a film about a subject. [`CLAUDE.md`](CLAUDE.md) lists what every
 
 ## Credits
 
-Created by Uio and Claude. The mathematics, algebra, stardust, puzzle and quintic films are generated entirely by code. The art, civilization and Norse films also use artworks, photographs and data from public sources such as Wikimedia Commons, credited on screen and in [`art-video/CREDITS.md`](art-video/CREDITS.md), [`civilization-video/CREDITS.md`](civilization-video/CREDITS.md) and [`norse-video/CREDITS.md`](norse-video/CREDITS.md). The Attention film shows figures and tables from the paper it explains (Vaswani et al., 2017), credited on screen and reproduced with Google's permission for scholarly use; the paper itself is not in this repository.
+Created by Uio and Claude. The mathematics, algebra, stardust, puzzle and quintic films are generated entirely by code. The art, civilization, Norse and Adeline films also use artworks, photographs and data from public sources such as Wikimedia Commons, credited on screen and in [`art-video/CREDITS.md`](art-video/CREDITS.md), [`civilization-video/CREDITS.md`](civilization-video/CREDITS.md), [`norse-video/CREDITS.md`](norse-video/CREDITS.md) and [`adeline-video/CREDITS.md`](adeline-video/CREDITS.md). The Attention film shows figures and tables from the paper it explains (Vaswani et al., 2017), credited on screen and reproduced with Google's permission for scholarly use; the paper itself is not in this repository. The music of the Adeline film, *Ballade pour Adeline* by Paul de Senneville (1976), is under copyright and is not in this repository; the builder supplies a recording of it.
 
 ## License
 
 * **Code** (everything that is a program: `tools/`, `web/`, the build scripts): [MIT License](LICENSE).
 * **Films and content** (the rendered films, covers, narration scripts, subtitles and music): [CC BY-NC 4.0](LICENSE-CONTENT.md). Share and adapt them with credit to "Uio and Claude", but not commercially.
-* **Third-party material** (the artworks, photographs and data in the art, civilization and Norse films, the fonts, the narration voice) keeps its own license; see [LICENSE-CONTENT.md](LICENSE-CONTENT.md) and each film's `CREDITS.md`.
+* **Third-party material** (the artworks, photographs and data in the art, civilization, Norse and Adeline films, the fonts, the narration voice) keeps its own license; see [LICENSE-CONTENT.md](LICENSE-CONTENT.md) and each film's `CREDITS.md`.
