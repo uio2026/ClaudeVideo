@@ -143,6 +143,8 @@ Rendered films, covers and other media are not stored in git. They are rebuilt f
 
 Ask Claude for a film about a subject. [`CLAUDE.md`](CLAUDE.md) lists what a film gets. Every film has a git-managed project, a cover, build and clean scripts for Windows, macOS and Linux, a README, the closing lines, and a short summary added to the list above. A film that needs explaining also gets bilingual subtitles, a female narrator (unless Uio asks for another voice, as for the Attention film) and original music; a music video like Adeline is instead cut to a recording the builder supplies.
 
+Each film's `build` and `clean` scripts are generated, not written by hand: add the film's entry (its steps, output file and what `clean` keeps) to [`tools/gen-scripts.mjs`](tools/gen-scripts.mjs), then run `node tools/gen-scripts.mjs . <name>-video` from this folder.
+
 ## Credits
 
 Created by Uio and Claude. The mathematics, algebra, stardust, puzzle and quintic films are generated entirely by code. The art, civilization, Norse and Adeline films also use artworks, photographs and data from public sources such as Wikimedia Commons, credited on screen and in [`art-video/CREDITS.md`](art-video/CREDITS.md), [`civilization-video/CREDITS.md`](civilization-video/CREDITS.md), [`norse-video/CREDITS.md`](norse-video/CREDITS.md) and [`adeline-video/CREDITS.md`](adeline-video/CREDITS.md). The Attention film shows figures and tables from the paper it explains (Vaswani et al., 2017), credited on screen and reproduced with Google's permission for scholarly use; the paper itself is not in this repository. The music of the Adeline film, *Ballade pour Adeline* by Paul de Senneville (1976), is under copyright and is not in this repository; the builder supplies a recording of it.
