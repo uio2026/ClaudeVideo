@@ -1,0 +1,17 @@
+{
+  "name": "adeline-video",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Ballade pour Adeline: Julie Manet grows up through her mother Berthe Morisot's paintings, set to a piano recording, rendered from code",
+  "license": "MIT",
+  "scripts": {
+    "fetch": "python tools/fetch_art.py",
+    "snap": "node tools/render.mjs snap",
+    "render": "node tools/render.mjs video"
+  },
+  "dependencies": {
+    "@fontsource/cormorant-garamond": "^5.3.0",
+    "@fontsource/inter": "^5.3.0",
+    "puppeteer-core": "^26.0.0"
+  }
+}

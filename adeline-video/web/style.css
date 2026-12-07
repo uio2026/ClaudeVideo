@@ -1,0 +1,13 @@
+html, body { margin: 0; padding: 0; background: #000; overflow: hidden; }
+#stage {
+  position: absolute; left: 0; top: 0; width: 1920px; height: 1080px;
+  transform-origin: 0 0; overflow: hidden; background: #3a3028;
+}
+#stage canvas { position: absolute; left: 0; top: 0; }
+#controls {
+  position: fixed; left: 0; right: 0; bottom: 0; height: 44px; display: flex; gap: 12px; align-items: center;
+  padding: 0 16px; background: rgba(20,16,12,0.9); font: 14px Inter, sans-serif; color: #dcd2c0;
+}
+#controls button { background: #2e261c; color: #fff; border: 1px solid #6b5636; border-radius: 6px; padding: 6px 14px; cursor: pointer; }
+#controls input { flex: 1; }
+body.render #controls { display: none; }
