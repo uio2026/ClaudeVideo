@@ -66,6 +66,10 @@ for i, w in enumerate(works):
 art_js = open(os.path.join(ROOT, "web", "art.js"), encoding="utf-8").read()
 ART = json.loads(art_js[art_js.index("{"): art_js.rindex("}") + 1])
 for w in works:
+    for k in ("move", "year", "julie", "hold", "sitter"):
+        if ART[w["id"]].get(k) != w.get(k):
+            fail(f"{w['id']}: web/art.js is stale: '{k}' differs from art/catalog.json (run tools/fetch_art.py --prep)")
+for w in works:
     if re.match(r"cc by", credits[w["id"]]["license"], re.I) and "unknown" in ART[w["id"]]["credit"].lower():
         fail(f"{w['id']}: {credits[w['id']]['license']} needs an attribution, but the credit reads '{ART[w['id']]['credit']}'")
 print(f"art ok: {len(works)} works, {works[1]['year']}-{works[-1]['year']}")
