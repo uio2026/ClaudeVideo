@@ -10,6 +10,7 @@ These rules apply to every AI coding tool used here (Claude Code, Codex and othe
 - Write clean and build scripts for Windows (`.ps1`) and macOS/Linux (`.sh`): `clean` deletes the previous build output; `build` builds the whole video from code.
 - Write a README.md in the video folder: introduce the video, list the prerequisites, and explain how to build it with one command and step by step.
 - Add a short summary of the video to the README.md at the repository root (not the video folder).
+- Add a row for the video to the "Videos in this repository" table below.
 
 ## When the video needs explanation (documentaries, tutorials, explainers; not music videos — ask me if unsure)
 - Narrate with text-to-speech and add subtitles, following the Language rules below.
@@ -22,6 +23,23 @@ These rules apply to every AI coding tool used here (Claude Code, Codex and othe
 - When I name a language for a video (e.g. "Chinese only", "Japanese only"): narration, subtitles, on-screen text, covers and the ending sentences all in that language, with a native-sounding female TTS voice by default.
 - For a language I may not read: also write a `translation.md` in the video folder with the script in English and Chinese side by side, so I can check what is said.
 - Use fonts that display the chosen language correctly; check rendered frames for missing characters.
+
+## Videos in this repository
+Keep each video true to its goal and language when rebuilding or editing it.
+
+| Folder | Video | Main goal: what it is made for | Narration | Subtitles |
+|---|---|---|---|---|
+| `math-video` | The Beauty of Mathematics · 数学之美 | A short, upbeat promotional film that makes viewers feel the beauty of mathematics, from a notched bone to a machine-checked proof and the maths of everyday life | English, female voice | English-Chinese |
+| `algebra-video` | The Beauty of Abstract Algebra · 抽象代数之美 | Show a general audience the idea of symmetry and groups, and where it leads: Galois, crystals, physics, the Rubik's cube, cryptography | English, female voice | English-Chinese |
+| `stardust-video` | From Stardust to Thought · 从星尘到思想 | Tell, in one thread, how the universe came to understand itself, from the Big Bang to machines that learn; narrated by Claude as co-author | English, female voice | English-Chinese |
+| `art-video` | Forty Thousand Years of Looking · 四万年的凝视 | A brief history of art through the question each age asked, with Claude's own views on art | English, female voice | English-Chinese |
+| `civilization-video` | The Long Fire · 薪火 | The human story from the first campfires to the forces shaping the next century, framed by Zhuangzi's image of the fire passed on | English, female voice | English-Chinese |
+| `puzzle-video` | Rubik's Cube Solving Tutorial · 魔方复原教程 | Teach beginners to solve the 3×3 cube, the Pyraminx and the Megaminx, with one real solve of each shown move by move | English, female voice | English-Chinese |
+| `galois-video` | Why There Is No Quintic Formula · 为什么没有五次方程求根公式 | A complete, step-by-step proof with Galois theory that the general quintic cannot be solved by radicals, assuming only school algebra | English, female voice | English-Chinese |
+| `norse-video` | Twilight of the Gods · 诸神的黄昏 | Retell the Norse myths as one story, from creation to Ragnarök, through real public-domain art | English, female voice | English-Chinese |
+| `attention-video` | Attention Is All You Need, Explained · 《Attention Is All You Need》详解 | Explain the Transformer paper to engineers, block by block, with every tensor shape and attention worked out with real numbers | English, male voice (by request) | English-Chinese |
+| `adeline-video` | Ballade pour Adeline · 水边的阿狄丽娜 | A music video: Julie Manet grows up through her mother Berthe Morisot's paintings, cut to the beat of a piano recording | None (music only) | Short English-Chinese captions |
+| `ai-video-tools-video` | AI Video Tools, Compared · AI 视频工具对比 | A practical guide to choosing AI video tools (Flow/Veo, Runway, Kling, Firefly, Pika, Luma): styles, cost and a step-by-step workflow | English, female voice | English-Chinese |
 
 ## Git
 - Work on my personal branch. Push only when I ask: merge into main locally, then `git push origin main`. Never push other branches.

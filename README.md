@@ -12,18 +12,19 @@ There is no video editor and no timeline to drag clips around in. Uio chooses th
 
 ## The films
 
-| Film | Subject | Length | Folder |
-|---|---|---|---|
-| **The Beauty of Mathematics** · 数学之美 | the history of mathematics, from counting to today | 4:50 | [`math-video`](math-video/) |
-| **The Beauty of Abstract Algebra** · 抽象代数之美 | symmetry and group theory | 7:14 | [`algebra-video`](algebra-video/) |
-| **From Stardust to Thought** · 从星尘到思想 | how the universe came to understand itself | 6:36 | [`stardust-video`](stardust-video/) |
-| **Forty Thousand Years of Looking** · 四万年的凝视 | a brief history of art | 10:49 | [`art-video`](art-video/) |
-| **The Long Fire** · 薪火 | the history of civilization, and where it might go | 12:07 | [`civilization-video`](civilization-video/) |
-| **Rubik's Cube Solving Tutorial** · 魔方复原教程 | a tutorial: solving the 3×3 cube, the Pyraminx and the Megaminx | 11:54 | [`puzzle-video`](puzzle-video/) |
-| **Why There Is No Quintic Formula** · 为什么没有五次方程求根公式 | a complete proof, with Galois theory, that the general quintic has no solution in radicals | 47:07 | [`galois-video`](galois-video/) |
-| **Twilight of the Gods** · 诸神的黄昏 | the Norse myths, retold as one story through real art | 20:25 | [`norse-video`](norse-video/) |
-| **Attention Is All You Need, Explained** · 《Attention Is All You Need》详解 | the Transformer paper, layer by layer, for engineers | 25:39 | [`attention-video`](attention-video/) |
-| **Ballade pour Adeline** · 水边的阿狄丽娜 | a music video: Julie Manet grows up through her mother Berthe Morisot's paintings | 2:49 | [`adeline-video`](adeline-video/) |
+| Film | Subject | Length | Folder | Made with |
+|---|---|---|---|---|
+| **The Beauty of Mathematics** · 数学之美 | the history of mathematics, from counting to today | 4:50 | [`math-video`](math-video/) | Claude Code · Claude Opus 5.5 |
+| **The Beauty of Abstract Algebra** · 抽象代数之美 | symmetry and group theory | 7:14 | [`algebra-video`](algebra-video/) | Claude Code · Claude Opus 5.5 |
+| **From Stardust to Thought** · 从星尘到思想 | how the universe came to understand itself | 6:36 | [`stardust-video`](stardust-video/) | Claude Code · Claude Opus 5.5 |
+| **Forty Thousand Years of Looking** · 四万年的凝视 | a brief history of art | 10:49 | [`art-video`](art-video/) | Claude Code · Claude Opus 5.5 |
+| **The Long Fire** · 薪火 | the history of civilization, and where it might go | 12:07 | [`civilization-video`](civilization-video/) | Claude Code · Claude Opus 5.5 |
+| **Rubik's Cube Solving Tutorial** · 魔方复原教程 | a tutorial: solving the 3×3 cube, the Pyraminx and the Megaminx | 11:54 | [`puzzle-video`](puzzle-video/) | Claude Code · Claude Opus 5.5 |
+| **Why There Is No Quintic Formula** · 为什么没有五次方程求根公式 | a complete proof, with Galois theory, that the general quintic has no solution in radicals | 47:07 | [`galois-video`](galois-video/) | Claude Code · Claude Opus 5.5 |
+| **Twilight of the Gods** · 诸神的黄昏 | the Norse myths, retold as one story through real art | 20:25 | [`norse-video`](norse-video/) | Claude Code · Claude Opus 5.5 |
+| **Attention Is All You Need, Explained** · 《Attention Is All You Need》详解 | the Transformer paper, layer by layer, for engineers | 25:39 | [`attention-video`](attention-video/) | Claude Code · Claude Opus 5.5 |
+| **Ballade pour Adeline** · 水边的阿狄丽娜 | a music video: Julie Manet grows up through her mother Berthe Morisot's paintings | 2:49 | [`adeline-video`](adeline-video/) | Claude Code · Claude Opus 5.5 |
+| **AI Video Tools, Compared** · AI 视频工具对比 | a practical guide to choosing and using AI video tools | 11:25 | [`ai-video-tools-video`](ai-video-tools-video/) | Codex · gpt-6-luna |
 
 ### AI Video Tools, Compared · AI 视频工具对比
 
