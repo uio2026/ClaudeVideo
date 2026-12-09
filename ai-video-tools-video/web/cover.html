@@ -2,17 +2,48 @@
 <html lang="en">
 <meta charset="utf-8">
 <style>
-*{box-sizing:border-box}html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#080d1b;color:#f5f2ec;font-family:Arial,"Microsoft YaHei",sans-serif}
-.cover{width:100vw;height:100vh;position:relative;display:flex;flex-direction:column;justify-content:center;align-items:center;overflow:hidden;background:radial-gradient(ellipse at 50% 45%,#1a3153 0,#0c1429 48%,#080d1b 100%)}
-.glow{position:absolute;width:60vw;height:60vw;border-radius:50%;background:radial-gradient(circle,#27c2b8 0,transparent 68%);opacity:.12;left:42%;top:4%}
-.eyebrow{font-size:clamp(18px,1.5vw,30px);letter-spacing:.3em;text-transform:uppercase;color:#68e0d0;margin-bottom:3vh}
-h1{position:relative;text-align:center;font-size:clamp(54px,8vw,154px);line-height:.98;letter-spacing:-.04em;margin:0 5vw 2vh;font-weight:800;max-width:1700px}
-.zh{font-size:clamp(26px,3vw,58px);color:#ffd487;letter-spacing:.15em;margin-bottom:3vh}
-.cards{display:flex;gap:1.5vw;position:relative;margin:1vh 3vw}
-.card{width:20vw;height:20vh;min-height:120px;border:1px solid #ffffff32;border-radius:22px;background:linear-gradient(145deg,#122641,#13172b);display:flex;align-items:center;justify-content:center;font-size:clamp(18px,2vw,38px);font-weight:700;box-shadow:0 20px 70px #0008}
-.card:nth-child(2){background:linear-gradient(145deg,#3f2760,#142a44)}.card:nth-child(3){background:linear-gradient(145deg,#8c4d34,#17263d)}.card:nth-child(4){background:linear-gradient(145deg,#15504d,#14243a)}
-.footer{position:absolute;bottom:4vh;font-size:clamp(16px,1.4vw,28px);color:#b8c5d8;letter-spacing:.12em}
-@media(max-aspect-ratio:4/5){.cover{justify-content:flex-start;padding-top:6vh}.eyebrow{font-size:2.5vw;margin-bottom:2vh}h1{font-size:8vw;line-height:.96;margin:0 5vw 3vh}.zh{font-size:4vw;margin-bottom:3vh}.cards{display:grid;grid-template-columns:1fr 1fr;gap:1.5vh 2vw;width:84vw;margin:0}.card{width:100%;height:13vh;min-height:0;font-size:4vw}.footer{bottom:4vh;font-size:3.5vw}}
+*{box-sizing:border-box}
+html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#08111f;color:#f7f3ed;font-family:Inter,"Segoe UI",Arial,"Microsoft YaHei",sans-serif}
+.poster{position:relative;width:100vw;height:100vh;overflow:hidden;background:radial-gradient(ellipse at 74% 42%,#245277 0,#11203a 45%,#08111f 100%)}
+.art{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 44%;filter:saturate(1.12) contrast(1.04)}
+.veil{position:absolute;inset:0;background:linear-gradient(90deg,#06101ff0 0%,#06101fc9 34%,#06101f40 68%,#06101f12 100%),linear-gradient(0deg,#06101fa8,transparent 42%)}
+.beam{position:absolute;width:72vw;height:72vw;left:46%;top:-23%;border:1px solid #ffd16e66;border-radius:50%;box-shadow:0 0 110px #52ead422,inset 0 0 110px #ff8b7515}
+.copy{position:absolute;left:8%;top:17%;width:66%;max-width:1260px}
+.eyebrow{display:flex;align-items:center;gap:18px;color:#52ead4;font-size:clamp(16px,1.45vw,28px);font-weight:800;letter-spacing:.22em;text-transform:uppercase}
+.eyebrow:before{content:"";width:46px;height:3px;background:#ffd16e}
+h1{font-size:clamp(64px,8.7vw,166px);line-height:.88;letter-spacing:-.055em;margin:3vh 0 2.5vh;font-weight:850}
+.zh{font-size:clamp(26px,3vw,56px);color:#ffd16e;letter-spacing:.06em;font-weight:700}
+.tag{margin-top:3.4vh;color:#e4edf6;font-size:clamp(17px,1.7vw,32px);font-weight:550;letter-spacing:.025em}
+.steps{display:flex;align-items:center;gap:16px;margin-top:5vh;font-size:clamp(12px,1.05vw,20px);font-weight:800;letter-spacing:.16em;color:#dce5ef}
+.step{padding:14px 18px;border:1px solid #ffffff54;border-radius:12px;background:#091425a8;backdrop-filter:blur(8px)}
+.chev{color:#ffd16e;font-size:24px}
+.footer{position:absolute;left:8%;bottom:5%;font-size:clamp(14px,1.25vw,24px);color:#bfccdc;letter-spacing:.14em}
+@media(max-aspect-ratio:4/5){
+  .art{object-position:62% center;filter:saturate(1.16) contrast(1.05)}
+  .veil{background:linear-gradient(180deg,#06101fdd 0%,#06101f95 37%,#06101f22 70%,#06101fae 100%)}
+  .beam{width:110vw;height:110vw;left:8%;top:32%}
+  .copy{left:7%;top:9%;width:87%}
+  .eyebrow{font-size:3vw;gap:12px}
+  .eyebrow:before{width:26px;height:2px}
+  h1{font-size:10vw;line-height:.9;margin:2.5vh 0 2vh}
+  .zh{font-size:5vw}
+  .tag{font-size:3.6vw;margin-top:2vh;max-width:80%}
+  .steps{gap:1.5vw;margin-top:3vh;flex-wrap:wrap;font-size:2.4vw}
+  .step{padding:1.5vh 2vw}
+  .chev{font-size:3vw}
+  .footer{left:7%;bottom:3%;font-size:3.2vw}
+}
 </style>
-<div class="cover"><div class="glow"></div><div class="eyebrow">AI VIDEO FIELD GUIDE · 2026</div><h1>AI VIDEO<br>TOOLS, COMPARED</h1><div class="zh">风格 · 成本 · 实用流程</div><div class="cards"><div class="card">PROMPT</div><div class="card">IMAGE</div><div class="card">CODE</div><div class="card">EDIT</div></div><div class="footer">Uio &amp; Codex</div></div>
+<div class="poster">
+  <img class="art" src="__ART_DATA_URI__" alt="">
+  <div class="veil"></div><div class="beam"></div>
+  <div class="copy">
+    <div class="eyebrow">A creator's field guide · 2026</div>
+    <h1>AI VIDEO<br>TOOLS</h1>
+    <div class="zh">AI 视频创作指南</div>
+    <div class="tag">Choose a workflow. Direct each shot. Make it count.</div>
+    <div class="steps"><span class="step">PLAN</span><span class="chev">→</span><span class="step">GENERATE</span><span class="chev">→</span><span class="step">EDIT</span></div>
+  </div>
+  <div class="footer">Uio &amp; Codex</div>
+</div>
 </html>

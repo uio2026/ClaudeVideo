@@ -1,21 +1,20 @@
 # Sources and credits
 
-Tool features, plan prices and credit examples were checked on **December 7, 2026**. Prices are published US-dollar examples before tax; offers, regional pricing, model access and credit rules can change. The quality notes in the video are practical workflow guidance, not a controlled head-to-head benchmark.
+Product access, model details and credit examples shown in the film were checked on **December 9, 2026**. Rates can change without notice; the video presents dated examples, not a ranking or a spending recommendation. Check the model and generation settings shown in the provider interface before starting a project.
 
-## Official product and pricing sources
+## Official product and cost sources
 
-- Google Flow credits, current free and paid allowances, and Veo 3.1 Lite costs: [Google Flow Help](https://support.google.com/flow/answer/16526234)
-- Google AI Pro US price and included Flow credits: [Google AI plans](https://one.google.com/intl/en/about/google-ai-plans/?gl=US&hl=en)
-- Google Veo and Flow capabilities: [Google DeepMind Veo](https://deepmind.google/models/veo/)
-- Adobe Firefly Standard and Pro prices, credits and video-generation estimates: [Adobe Firefly plans](https://www.adobe.com/products/firefly/plans.html)
-- Runway current plans and credits: [Runway plans](https://app.runwayml.com/) and [credit guide](https://help.runwayml.com/hc/en-us/articles/15124877443219-How-do-credits-work)
-- Kling monthly renewal prices, credits and approximate 720p clip counts: [Kling video credit-cost guide](https://kling.ai/blog/kling-video-3-0-credit-cost-guide)
-- Pika plans, credits and per-model costs: [Pika pricing](https://pika.art/pricing)
-- Luma plan prices and per-generation credit costs: [Luma pricing](https://lumalabs.ai/pricing)
-- OpenAI Sora availability note: [Sora discontinuation FAQ](https://openai.com/sora/)
+- Google Flow daily and plan credits; Veo 3.1 Lite and other model generation rates: [Google Flow credits and costs](https://support.google.com/flow/answer/16526234)
+- Runway plan credit allotments and Gen-4.5 rate (12 credits per generated second): [Runway credit guide](https://help.runwayml.com/hc/en-us/articles/15124877443219-How-do-credits-work)
+- Kling credit-cost factors for model, duration, resolution, audio and multi-shot options: [Kling VIDEO 3.0 credit guide](https://kling.ai/blog/kling-video-3-0-credit-cost-guide)
+- Pika plan details and its current Seedance 2.5 example (about 116 credits for a 5-second 720p clip): [Pika pricing](https://pika.art/pricing)
+- Luma model and resolution-specific rates, including Ray 3.2's 720p base rate and its no-keyframe surcharge: [Luma plans and generation costs](https://lumalabs.ai/pricing)
+- Adobe model access and image/video editing workflows: [Adobe Firefly plans](https://www.adobe.com/products/firefly/plans.html)
+- Sora availability dates: [OpenAI Sora discontinuation FAQ](https://help.openai.com/en/articles/20001152-what-to-know-about-the-sora-discontinuation)
 
-## Visuals, narration and music
+## Images, narration and music
 
-- The video graphics, diagrams, cards and cover designs are original code-rendered assets. No third-party images or logos are used.
-- Narration uses Microsoft Ava through `edge-tts`.
-- Background music is synthesized in `tools/music.py` for this video.
+- Three original paper-robot scene illustrations were generated for this video with OpenAI ImageGen through Codex. They are visual examples, not footage produced by the video platforms being compared. The PNG files are local build assets and are excluded from Git; the canvas provides a simple fallback illustration if the PNGs are absent.
+- The comparison graphics, motion diagrams, captions, cover design and animation are original code-rendered work.
+- Narration uses Microsoft Ava through edge-tts.
+- Background music is composed in tools/music.py for this video. No third-party music or sound recording is used.
