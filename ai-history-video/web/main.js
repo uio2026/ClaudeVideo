@@ -63,19 +63,11 @@ function drawShotTitle(shot,p){
   if(shot.title)text(shot.title,112,278,43,C.ink,850,'left',1680);
   ctx.restore();
 }
-function drawInterlude(scene,t){
-  const p=scene?clamp((t-scene.start)/Math.max(.01,scene.end-scene.start)):0;
-  const labels=['QUESTION','EXPERIMENT','NEW LIMIT','NEW IDEA'];
-  const y=555,x0=300,gap=440;
-  for(let i=0;i<labels.length;i++){
-    const x=x0+i*gap,c=[C.gold,C.aqua,C.pink,C.violet][i],phase=(t*48+i*170)%(gap*3);
-    if(i<3)drawLine(x+70,y,x+gap-70,y,'#ffffff35',3);
-    glow(x,y,92,c,.2);ctx.beginPath();ctx.arc(x,y,28+3*Math.sin(t*2+i),0,Math.PI*2);ctx.fillStyle=c;ctx.fill();
-    text(labels[i],x,y+84,16,C.ink,750,'center');
-    if(phase<gap*3){const q=phase/(gap*3),px=x0+q*(gap*3);glow(px,y,32,C.ink,.42);}
-  }
-  if(scene&&scene.chapter)text(scene.chapter.en.toUpperCase(),W/2,380,27,C.aqua,850,'center');
-  text('THE STORY MOVES FORWARD',W/2,812,19,C.muted,700,'center');
+function interludeProgress(scene,t){
+  const lines=scene.lines||[];let previous=null,next=null;
+  for(const item of lines){if(t>=item.end)previous=item;if(t<item.start){next=item;break;}}
+  const start=previous?previous.end:scene.start,end=next?next.start:scene.end;
+  return clamp((t-start)/Math.max(.01,end-start));
 }
 function activeCue(line,t){return(line.chunks||[]).findIndex(c=>t>=c.s&&t<c.e);}
 function drawSubtitle(t,line){
@@ -86,18 +78,23 @@ function drawSubtitle(t,line){
 }
 function renderFrame(t){
   const scene=TL.scenes.find(s=>t>=s.start&&t<s.end)||TL.scenes[TL.scenes.length-1];
-  const line=(scene.lines||[]).find(v=>t>=v.start&&t<v.end)||null;
+  const activeLine=(scene.lines||[]).find(v=>t>=v.start&&t<v.end)||null;
+  const previousLine=[...(scene.lines||[])].reverse().find(v=>v.end<=t)||null;
+  const heldLine=!activeLine&&previousLine&&t-previousLine.end<.6?previousLine:null;
+  const line=activeLine||heldLine;
   const shot=line&&window.STORYBOARD[line.shot];
-  const p=line?clamp((t-line.start)/Math.max(.01,line.end-line.start)):0;
-  drawBackground(shot,t,p,scene);drawHeader(scene,t,line?line.n:null);
+  const p=activeLine?clamp((t-line.start)/Math.max(.01,line.end-line.start)):heldLine?1:interludeProgress(scene,t);
+  const transition=window.CHAPTER_INTERLUDES&&window.CHAPTER_INTERLUDES[scene.id];
+  const backdrop=shot||(transition?{plate:transition.plate,accent:transition.accent}:null);
+  drawBackground(backdrop,t,p,scene);drawHeader(scene,t,activeLine?activeLine.n:null);
   if(line&&shot){
     drawShotTitle(shot,p);
     window.drawStoryVisual(shot,{ctx,t,p,step:Math.max(0,activeCue(line,t)),chunkCount:(line.chunks||[]).length,line,scene},{W,H,C,clamp,ease,mix,rr,drawLine,text,pill,glow,DATA});
     const transition=1-ease(p*10);if(transition>.01){ctx.save();ctx.globalAlpha=transition*.18;const x=clamp(p*7)*W;drawLine(x,160,x+90,H-110,shot.accent,7);ctx.restore();}
   }else{
-    drawInterlude(scene,t);subBox.style.opacity='0';
+    window.drawChapterInterlude(scene,{ctx,t,p,W,H,C},{clamp,ease,mix,rr,drawLine,text,pill,glow});subBox.style.opacity='0';
   }
-  drawSubtitle(t,line);
+  drawSubtitle(t,activeLine);
 }
 
 window.DURATION=TL.duration;

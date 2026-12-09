@@ -1,6 +1,6 @@
 # Storyboard and visual pacing reference
 
-The film treats each narrated statement as its own visual beat. `script.json` assigns each statement a `shot` ID; `web/storyboard.js` gives that shot its art direction, and `web/visuals.js` renders the corresponding animation. Subtitle phrase cues remain synchronized inside each shot. Chapter interludes keep moving while narration pauses.
+The film treats each narrated statement as its own visual beat. `script.json` assigns each statement a `shot` ID; `web/storyboard.js` gives that shot its art direction, and `web/visuals.js` renders the corresponding animation. Subtitle phrase cues remain synchronized inside each shot. Short pauses carry the preceding shot's motion; longer chapter pauses get their own transition artwork in `web/interludes.js`.
 
 Generated scene plates establish a historical place and period. Camera drift, layered motion, animated diagrams and data graphics then change with the spoken idea. The lower part of the frame stays visually quiet for subtitles. Quantitative charts use cited values; illustrative timelines and comparisons are labeled as qualitative.
 
@@ -51,5 +51,21 @@ Generated scene plates establish a historical place and period. Camera drift, la
 - Give every spoken statement or short beat a shot ID in the script and a visual treatment in the storyboard map.
 - Tie the shot’s most important movement to its narration or subtitle cue. Ambient motion should support that action, not substitute for it.
 - Change composition, scale, image crop or diagram between adjacent statements so the film does not linger on one unchanged scene.
+- Give each chapter transition a visual tied to its period or idea. Avoid repeating one generic row of labeled dots between statements or chapters.
 - Use generated art for scenes that benefit from texture and place; use Canvas for precise diagrams, timelines, charts and repeatable animation.
 - Preserve a subtitle-safe area and check frames from the rendered video at scene changes, chart reveals and closing cards.
+
+## Chapter transitions
+
+Pauses shorter than 0.6 seconds keep the previous shot moving. Longer pauses use a transition built for that part of the story instead of repeating a generic title card:
+
+| Section | Transition image |
+|---|---|
+| Opening | A clockwork gear feeds a strip of binary into a computer display. |
+| The dream becomes a question | A machine-era question mark forms between an automaton and a test panel. |
+| A field gets a name | The Dartmouth proposal resolves into the letters AI. |
+| The winters of overconfidence | A clearly illustrative expectation-versus-capacity chart falls into an AI winter. |
+| Teach the rules, then learn from examples | A branching rule diagram gives way to sample cards. |
+| Data changes the scale | Data bars flow through a compute block into a learned feature grid. |
+| From recognition to generation | A written prompt becomes a small generated landscape. |
+| Closing | A continuous path circles forward across the screen. |
