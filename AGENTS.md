@@ -2,43 +2,49 @@
 
 These rules apply to every AI coding tool used here (Claude Code, Codex and others).
 
+## Creative freedom and artistic direction
+Prioritize storytelling, visual quality, originality and emotional impact. Choose the style, technology and narrative structure that best serve each film. Experiment with new approaches and avoid repeating templates across projects.
+
+Treat creative conventions as defaults. A film may be wordless, hold a still composition for dramatic effect or use typography designed for its world. Follow the user's explicit brief and keep the security, licensing, quality checks and Git rules below.
+
 ## Open source
 This is a public, open-source repository on GitHub: everything committed can be seen and reused by anyone.
 - Code (`tools/`, `web/`, build scripts) is under the MIT License (`LICENSE`); films and their content (covers, scripts, subtitles, music) are under CC BY-NC 4.0 (`LICENSE-CONTENT.md`).
 - Never commit secrets, API keys, tokens, passwords or personal information (emails, local paths, account details).
-- Commit only material we may share: our own work, or third-party material whose licence allows it, credited in the video's CREDITS.md. Binary media (videos, audio and images, covers included) and build output stay out of Git (see `.gitignore`); they are rebuilt from the code.
-- Every video must build from this repository with free, publicly available tools, as described in its README.
+- Commit only our own shareable work or third-party material whose licence allows redistribution. Credit third-party assets in the video's `CREDITS.md` and record their sources and licences.
+- Keep binary media, covers and build output out of Git. Preserve unique assets separately and document how to obtain or supply them, including expected filenames and locations. Share assets only where their licences permit it.
+- Prefer free, publicly available tools. Commercial tools and services are also options when appropriate. Document any paid dependencies, access requirements and available alternatives in the video's README.
 
 ## When creating a video
 - Create a new folder in this repository, named `<topic>-video`.
-- Aim for the highest quality: 1080p, narration in sync with the picture, no text cut off, and check rendered frames before saying it is done.
-- Keep visuals moving with the narration: give each spoken statement or short beat a matching scene or animation, and time visual changes to the ideas being spoken.
-- Avoid long stretches of narration over a completely static background; use purposeful motion, evolving compositions, or timed cutaways to maintain visual interest.
-- When image generation is available, create original images for scenes that benefit from them and include those generated images in the rendered video. Use code-rendered visuals for the other scenes.
+- Deliver at least 1080p and prefer native 4K when practical. Inspect rendered frames for clipping and visual defects, and check narration and caption timing when present.
+- Plan visual changes around the story and spoken ideas. Use movement, cuts and stillness deliberately. Avoid long static passages that lose the viewer's attention, repetitive sweeps and idle wobbling of text or panels.
+- Combine original generated images, footage, illustration, 3D animation, code and editing tools as the film requires. Use image generation where it improves a scene.
 - Generate two covers in the video folder: horizontal `cover.png` (1920×1080) and vertical `cover-vertical.png` (1080×1920).
-- Write clean and build scripts for Windows (`.ps1`) and macOS/Linux (`.sh`): `clean` deletes the previous build output; `build` builds the whole video from code.
-- Write a README.md in the video folder: introduce the video, list the prerequisites, and explain how to build it with one command and step by step.
+- Provide clean and build scripts for Windows (`.ps1`) and macOS/Linux (`.sh`) where supported. Automate repeatable steps and keep separately stored source assets safe during cleanup.
+- Introduce the film in its README. List prerequisites, supported platforms, external assets and manual production steps. Include a one-command build where possible and step-by-step instructions for recreating the final export.
 - Add a short summary of the video to the README.md at the repository root (not the video folder).
 - Add a row for the video, with the next sequence number, to the "Videos in this repository" table below and to the film table in the root README.md.
 - Use the table's Status column to track each video: set it to `Not started` while the video is planned, `In progress` once creation begins, and `Finished` after the video is built and its rendered frames have been checked.
 
-## When the video needs explanation (documentaries, tutorials, explainers; not music videos — ask me if unsure)
-- Narrate with text-to-speech and add subtitles, following the Language rules below.
-- Compose original background music in code.
-- Images may be downloaded when needed, only public domain or Creative Commons; record credits in the video's CREDITS.md.
-- End the video with these two sentences, spoken and subtitled: "This video was created by Uio and <tool>. If you enjoyed it, please consider subscribing." (in the video's language). Replace `<tool>` with the name of the AI tool that made the video, e.g. Claude or Codex.
+## Documentaries, tutorials and explainers
+- Default to text-to-speech narration and subtitles when they help viewers follow the explanation. Choose sound effects, ambience and silence to suit the story.
+- Use public-domain or appropriately licensed Creative Commons images for downloaded illustrations. Record credits in the video's `CREDITS.md`.
+- End in a way that suits the film. An optional spoken and subtitled closing in the video's language is "This video was created by Uio and <tool>. If you enjoyed it, please consider subscribing." Replace `<tool>` with the name of the AI tool that made the video.
 
-## Subtitle style
+## Subtitle defaults
+Adapt the typography, placement and transitions to the film's visual style. Always keep captions readable, synchronized and clear of essential picture details.
+
 - Use compact, centered lower-third subtitles: English on the first line in warm white, Chinese below in soft gold, with medium-weight type and clear line spacing.
 - Keep captions directly over the picture with a subtle dark text shadow for contrast. Avoid a large opaque panel, thick border, separator line, or decorative bar behind every caption.
-- Write short, meaning-complete bilingual caption chunks and time each change to the spoken phrase. In `script.json`, use matching ` | ` boundaries in `en` and `zh`. If custom `say` wording is needed, provide it as a list of spoken phrases with the same count; do not put separators in that spoken text.
+- Time short, complete caption phrases to the speech. For bilingual projects using the shared `script.json` format, match ` | ` boundaries in `en` and `zh`. Supply custom `say` wording as a list of the same number of phrases without separators.
 - Keep each language to one line where possible. Split long sentences at natural phrase boundaries instead of leaving a paragraph on screen while the narration continues. Use a restrained fade when a caption appears or clears.
 - At 1080p, keep captions centered within about 1640 px, around 34 px for English and 31 px for Chinese, with at least 40 px below the Chinese line. Reduce the size slightly for longer phrases while keeping both languages readable.
 - Check short and long caption frames for wrapping, clipping, contrast, CJK font support, and overlap with essential picture details.
 
 ## Language
-- Default (when I don't say otherwise): narrate in English with a female voice; bilingual Chinese-English subtitles.
-- When I name a language for a video (e.g. "Chinese only", "Japanese only"): narration, subtitles, on-screen text, covers and the ending sentences all in that language, with a native-sounding female TTS voice by default.
+- For educational videos, default to English narration with a female voice and bilingual Chinese-English subtitles. For other films, choose whether to use speech or captions according to the creative brief.
+- When I specify a language, use it for any narration, subtitles, on-screen text, covers and closing lines. For narrated educational films, default to a native-sounding female voice.
 - For a language I may not read: also write a `translation.md` in the video folder with the script in English and Chinese side by side, so I can check what is said.
 - Use fonts that display the chosen language correctly; check rendered frames for missing characters.
 
