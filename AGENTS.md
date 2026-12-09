@@ -18,6 +18,7 @@ This is a public, open-source repository on GitHub: everything committed can be 
 - Write a README.md in the video folder: introduce the video, list the prerequisites, and explain how to build it with one command and step by step.
 - Add a short summary of the video to the README.md at the repository root (not the video folder).
 - Add a row for the video, with the next sequence number, to the "Videos in this repository" table below and to the film table in the root README.md.
+- Use the table's Status column to track each video: set it to `Not started` while the video is planned, `In progress` once creation begins, and `Finished` after the video is built and its rendered frames have been checked.
 
 ## When the video needs explanation (documentaries, tutorials, explainers; not music videos — ask me if unsure)
 - Narrate with text-to-speech and add subtitles, following the Language rules below.
@@ -34,19 +35,19 @@ This is a public, open-source repository on GitHub: everything committed can be 
 ## Videos in this repository
 Keep each video true to its goal and language when rebuilding or editing it.
 
-| No. | Folder | Video | Main goal: what it is made for | Narration | Subtitles |
-|---|---|---|---|---|---|
-| 1 | `math-video` | The Beauty of Mathematics · 数学之美 | A short, upbeat promotional film that makes viewers feel the beauty of mathematics, from a notched bone to a machine-checked proof and the maths of everyday life | English, female voice | English-Chinese |
-| 2 | `algebra-video` | The Beauty of Abstract Algebra · 抽象代数之美 | Show a general audience the idea of symmetry and groups, and where it leads: Galois, crystals, physics, the Rubik's cube, cryptography | English, female voice | English-Chinese |
-| 3 | `stardust-video` | From Stardust to Thought · 从星尘到思想 | Tell, in one thread, how the universe came to understand itself, from the Big Bang to machines that learn; narrated by Claude as co-author | English, female voice | English-Chinese |
-| 4 | `art-video` | Forty Thousand Years of Looking · 四万年的凝视 | A brief history of art through the question each age asked, with Claude's own views on art | English, female voice | English-Chinese |
-| 5 | `civilization-video` | The Long Fire · 薪火 | The human story from the first campfires to the forces shaping the next century, framed by Zhuangzi's image of the fire passed on | English, female voice | English-Chinese |
-| 6 | `puzzle-video` | Rubik's Cube Solving Tutorial · 魔方复原教程 | Teach beginners to solve the 3×3 cube, the Pyraminx and the Megaminx, with one real solve of each shown move by move | English, female voice | English-Chinese |
-| 7 | `galois-video` | Why There Is No Quintic Formula · 为什么没有五次方程求根公式 | A complete, step-by-step proof with Galois theory that the general quintic cannot be solved by radicals, assuming only school algebra | English, female voice | English-Chinese |
-| 8 | `norse-video` | Twilight of the Gods · 诸神的黄昏 | Retell the Norse myths as one story, from creation to Ragnarök, through real public-domain art | English, female voice | English-Chinese |
-| 9 | `attention-video` | Attention Is All You Need, Explained · 《Attention Is All You Need》详解 | Explain the Transformer paper to engineers, block by block, with every tensor shape and attention worked out with real numbers | English, male voice (by request) | English-Chinese |
-| 10 | `adeline-video` | Ballade pour Adeline · 水边的阿狄丽娜 | A music video: Julie Manet grows up through her mother Berthe Morisot's paintings, cut to the beat of a piano recording | None (music only) | Short English-Chinese captions |
-| 11 | `ai-video-tools-video` | AI Video Tools, Compared · AI 视频工具对比 | A practical guide to choosing AI video tools (Flow/Veo, Runway, Kling, Firefly, Pika, Luma): styles, cost and a step-by-step workflow | English, female voice | English-Chinese |
+| No. | Folder | Video | Main goal: what it is made for | Narration | Subtitles | Status |
+|---|---|---|---|---|---|---|
+| 1 | `math-video` | The Beauty of Mathematics · 数学之美 | A short, upbeat promotional film that makes viewers feel the beauty of mathematics, from a notched bone to a machine-checked proof and the maths of everyday life | English, female voice | English-Chinese | Finished |
+| 2 | `algebra-video` | The Beauty of Abstract Algebra · 抽象代数之美 | Show a general audience the idea of symmetry and groups, and where it leads: Galois, crystals, physics, the Rubik's cube, cryptography | English, female voice | English-Chinese | Finished |
+| 3 | `stardust-video` | From Stardust to Thought · 从星尘到思想 | Tell, in one thread, how the universe came to understand itself, from the Big Bang to machines that learn; narrated by Claude as co-author | English, female voice | English-Chinese | Finished |
+| 4 | `art-video` | Forty Thousand Years of Looking · 四万年的凝视 | A brief history of art through the question each age asked, with Claude's own views on art | English, female voice | English-Chinese | Finished |
+| 5 | `civilization-video` | The Long Fire · 薪火 | The human story from the first campfires to the forces shaping the next century, framed by Zhuangzi's image of the fire passed on | English, female voice | English-Chinese | Finished |
+| 6 | `puzzle-video` | Rubik's Cube Solving Tutorial · 魔方复原教程 | Teach beginners to solve the 3×3 cube, the Pyraminx and the Megaminx, with one real solve of each shown move by move | English, female voice | English-Chinese | Finished |
+| 7 | `galois-video` | Why There Is No Quintic Formula · 为什么没有五次方程求根公式 | A complete, step-by-step proof with Galois theory that the general quintic cannot be solved by radicals, assuming only school algebra | English, female voice | English-Chinese | Finished |
+| 8 | `norse-video` | Twilight of the Gods · 诸神的黄昏 | Retell the Norse myths as one story, from creation to Ragnarök, through real public-domain art | English, female voice | English-Chinese | Finished |
+| 9 | `attention-video` | Attention Is All You Need, Explained · 《Attention Is All You Need》详解 | Explain the Transformer paper to engineers, block by block, with every tensor shape and attention worked out with real numbers | English, male voice (by request) | English-Chinese | Finished |
+| 10 | `adeline-video` | Ballade pour Adeline · 水边的阿狄丽娜 | A music video: Julie Manet grows up through her mother Berthe Morisot's paintings, cut to the beat of a piano recording | None (music only) | Short English-Chinese captions | Finished |
+| 11 | `ai-video-tools-video` | AI Video Tools, Compared · AI 视频工具对比 | A practical guide to choosing AI video tools (Flow/Veo, Runway, Kling, Firefly, Pika, Luma): styles, cost and a step-by-step workflow | English, female voice | English-Chinese | Finished |
 
 ## Git
 - Work on my personal branch. Push only when I ask: merge into main locally, then `git push origin main`. Never push other branches.
