@@ -33,8 +33,8 @@ window.drawChapterInterlude = function(scene, s, api) {
       gear(500,565,112,t*.28,C.gold);
       for(let i=0;i<9;i++){
         const x=700+i*56,shift=(t*90+i*37)%340;
-        rr(x,505+24*Math.sin(t+i),38,74,7,'rgba(5,13,32,.84)',i%2?C.aqua+'99':C.gold+'99',2);
-        text(i%2?'1':'0',x+19,542+24*Math.sin(t+i),17,i%2?C.aqua:C.gold,800,'center');
+        rr(x,505,38,74,7,'rgba(5,13,32,.84)',i%2?C.aqua+'99':C.gold+'99',2);
+        text(i%2?'1':'0',x+19,542,17,i%2?C.aqua:C.gold,800,'center');
         if(shift<240)glow(shift+690,590,26,C.aqua,.26);
       }
       panel(1320,440,300,250,C.aqua);text('COMPUTE',1470,500,22,C.aqua,850,'center');
@@ -86,7 +86,7 @@ window.drawChapterInterlude = function(scene, s, api) {
       ys.forEach((y,i)=>{drawLine(500,530,760,y,C.aqua+'99',3);panel(760,y-48,260,96,C.aqua);text(i===0?'SYMPTOM':'RULE '+(i+1),890,y,20,C.aqua,850,'center');});
       drawLine(1020,555,1165,555,C.green,4);text('→',1092,555,40,C.green,850,'center');
       for(let i=0;i<3;i++){
-        const x=1220+i*120,y=460+55*Math.sin(t*1.7+i);
+        const x=1220+i*120,y=460;
         panel(x,y,92,178,[C.gold,C.pink,C.violet][i]);
         rr(x+17,y+25,58,52,8,['#ffd16644','#ff668c44','#ae79ff44'][i],null);
         drawLine(x+18,y+102,x+75,y+102,'#ffffff77',3);drawLine(x+18,y+123,x+66,y+123,'#ffffff55',3);

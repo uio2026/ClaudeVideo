@@ -127,12 +127,6 @@ function frameCard(x, y, w, h, t, color, label, mode = 0) {
   }
   text(label, x + 16, y + h - 18, 14, C.muted, 700);
 }
-function movingBeam(x, y, w, t, color = C.teal) {
-  const p = (t * 180) % w;
-  const g = ctx.createLinearGradient(x + p - 120, y, x + p + 90, y);
-  g.addColorStop(0, color + '00'); g.addColorStop(.48, color + 'bb'); g.addColorStop(1, color + '00');
-  rr(x, y, w, 3, 2, '#ffffff16'); rr(x, y, w, 3, 2, g);
-}
 function ambient(t) {
   const g = ctx.createLinearGradient(0, 0, W, H);
   g.addColorStop(0, '#101b36'); g.addColorStop(.46, '#091321'); g.addColorStop(1, '#180f29');
@@ -206,13 +200,12 @@ function drawIntro(t, sc, i) {
     text('DIRECT THE', 160, 365, 24, C.gold, 800);
     text('next frame', 154, 448, 80, C.ink, 800);
     text('AI VIDEO TOOLS · A CREATOR’S FIELD GUIDE', 160, 516, 18, C.teal, 800);
-    movingBeam(160, 562, 580, t, C.coral);
   } else if (i === 1) {
     imageGlow(1080, 246, 720, 540, t, C.gold, city);
     labelTitle('Our running example', 'One little robot. A whole story to direct.', 150, 300, C.gold);
     const steps = [['WAKE', C.coral], ['TURN', C.teal], ['DISCOVER', C.violet]];
     steps.forEach((v, k) => {
-      const x = 165 + k * 268, y = 588 + Math.sin(t * 1.5 + k) * 12;
+      const x = 165 + k * 268, y = 588;
       rr(x, y, 226, 104, 19, '#10243acc', v[1] + 'aa', 1.5);
       text(v[0], x + 113, y + 52, 20, v[1], 800, 'center');
       if (k < 2) arrow(x + 230, y + 52, x + 257, y + 52, C.gold, 3);
@@ -226,7 +219,6 @@ function drawIntro(t, sc, i) {
       text(v, x + cw / 2, y + 62, 26, C.ink, 800, 'center');
       if (k < 3) arrow(x + cw + 5, y + 65, x + cw + gap - 4, y + 65, C.gold, 4);
     });
-    movingBeam(x0, 768, 1320, t, C.teal);
   } else {
     labelTitle('Checked 09 Dec 2026', 'A dated snapshot—not a promise.', 142, 296, C.gold);
     text('MODEL ACCESS', 176, 500, 17, C.muted, 800);
@@ -253,7 +245,7 @@ function drawPaths(t, sc, i) {
     photo(180, 470, 420, 300, t, { phase: 1 });
     text('REFERENCE', 390, 804, 17, C.violet, 800, 'center');
     arrow(640, 620, 830, 620, C.violet, 5);
-    [0, 1, 2].forEach(k => frameCard(860 + k * 240, 450 + 22 * Math.sin(t * 1.5 + k), 205, 304, t + k, [C.violet, C.teal, C.coral][k], ['FIRST', 'MOTION', 'LAST'][k], k));
+    [0, 1, 2].forEach(k => frameCard(860 + k * 240, 450, 205, 304, t + k, [C.violet, C.teal, C.coral][k], ['FIRST', 'MOTION', 'LAST'][k], k));
     pill('SAME SUBJECT · GUIDED START', 866, 795, C.violet, 385);
   } else if (i === 2) {
     labelTitle('03 · CODE → VIDEO', 'Draw exact shapes and timing.', 142, 270, C.gold);
@@ -285,7 +277,7 @@ function drawToolbox(t, sc, i) {
   labelTitle('WORKSPACE ' + String(i + 1).padStart(2, '0'), names[i], 130, 264, colors[i]);
   if (i === 0) {
     text('SCENE', 1075, 304, 15, C.muted, 800); text('MODEL', 1390, 304, 15, C.muted, 800); text('SOUND', 1655, 304, 15, C.muted, 800);
-    [0, 1, 2].forEach(k => frameCard(1050 + k * 255, 360 + 18 * Math.sin(t * 1.1 + k), 220, 240, t, [C.teal, C.blue, C.gold][k], ['CITY', 'WINDOW', 'ROBOT'][k], k));
+    [0, 1, 2].forEach(k => frameCard(1050 + k * 255, 360, 220, 240, t, [C.teal, C.blue, C.gold][k], ['CITY', 'WINDOW', 'ROBOT'][k], k));
     arrow(1274, 483, 1295, 483, C.gold, 3); arrow(1530, 483, 1550, 483, C.gold, 3);
     for (let k = 0; k < 16; k++) {
       const h = 14 + 30 * Math.abs(Math.sin(k * .73 + t * 2));
@@ -321,7 +313,7 @@ function drawToolbox(t, sc, i) {
     text('ADOBE', 1064, 376, 17, C.gold, 800);
     const models = [['ADOBE', C.coral], ['GOOGLE', C.blue], ['OPENAI', C.teal], ['MORE', C.violet]];
     models.forEach((v, k) => {
-      const x = 1035 + k * 172, y = 420 + 22 * Math.sin(t * 1.3 + k);
+      const x = 1035 + k * 172, y = 420;
       rr(x, y, 150, 74, 16, '#17233b', v[1] + '99', 1.5); text(v[0], x + 75, y + 37, 16, v[1], 800, 'center');
     });
     arrow(1390, 528, 1515, 528, C.gold, 4);
@@ -359,7 +351,7 @@ function drawToolbox(t, sc, i) {
   } else if (i === 6) {
     const stages = [['WORKSPACE', C.teal], ['MODEL', C.violet], ['MODE + LENGTH', C.coral], ['CREDIT TOTAL', C.gold]];
     stages.forEach((v, k) => {
-      const x = 1035 + k * 174, y = 424 - 12 * Math.sin(t * 1.3 + k);
+      const x = 1035 + k * 174, y = 424;
       rr(x, y, 152, 212, 20, '#0e1b2d', v[1] + 'aa', 2);
       text(String(k + 1).padStart(2, '0'), x + 25, y + 34, 19, v[1], 800);
       wrap(v[0], x + 22, y + 74, 120, 20, C.ink, 700, 1.15);
@@ -386,7 +378,7 @@ function drawCredits(t, sc, i) {
   if (i === 0) {
     const units = [['DAILY POOL', C.teal], ['PER SECOND', C.violet], ['PER CLIP', C.pink], ['MODEL + SETTINGS', C.blue]];
     units.forEach((v, k) => {
-      const x = 1050 + (k % 2) * 335, y = 398 + Math.floor(k / 2) * 166 + 8 * Math.sin(t * 1.2 + k);
+      const x = 1050 + (k % 2) * 335, y = 398 + Math.floor(k / 2) * 166;
       rr(x, y, 300, 132, 20, '#111c30', v[1] + '88', 1.5);
       text(v[0], x + 20, y + 25, 14, v[1], 800);
       if (k === 0) {
@@ -412,7 +404,7 @@ function drawCredits(t, sc, i) {
     rr(x, 522, 610, 25, 12, '#ffffff15'); rr(x, 522, 122, 25, 12, C.teal);
     text('VEO 3.1 LITE · PER GENERATION', x, 601, 19, C.ink, 800);
     ['4 SEC', '6 SEC', '8 SEC'].forEach((v, k) => {
-      const xx = x + k * 178, yy = 642 + 14 * Math.sin(t * 1.6 + k);
+      const xx = x + k * 178, yy = 642;
       rr(xx, yy, 148, 77, 17, '#102c34', C.teal + 'aa', 1.6); text(v, xx + 74, yy + 27, 18, C.ink, 700, 'center');
       text('10 CREDITS', xx + 74, yy + 54, 14, C.teal, 800, 'center');
     });
@@ -440,14 +432,14 @@ function drawCredits(t, sc, i) {
   } else if (i === 5) {
     const opts = [['MODEL', C.coral], ['DURATION', C.gold], ['RESOLUTION', C.teal], ['AUDIO', C.violet], ['MULTI-SHOT', C.blue]];
     opts.forEach((v, k) => {
-      const x = 1060 + (k % 3) * 205, y = 406 + Math.floor(k / 3) * 126 + 10 * Math.sin(t * 1.5 + k);
+      const x = 1060 + (k % 3) * 205, y = 406 + Math.floor(k / 3) * 126;
       rr(x, y, 178, 68, 17, '#181a2b', v[1] + '88', 1.5); text(v[0], x + 89, y + 34, 15, v[1], 800, 'center');
     });
     text('CHECK EACH OPTION BEFORE GENERATING', 1390, 707, 17, C.coral, 800, 'center');
   } else if (i === 6) {
     const labels = [['DRAFT A', C.teal], ['DRAFT B', C.violet], ['FINAL', C.gold]];
     labels.forEach((v, k) => {
-      const x = 1050 + k * 220, y = 474 + Math.sin(t * 1.5 + k) * 18;
+      const x = 1050 + k * 220, y = 474;
       frameCard(x, y, 182, 210, t + k, v[1], v[0], k);
       if (k < 2) arrow(x + 185, y + 105, x + 215, y + 105, C.coral, 3);
     });
@@ -476,7 +468,7 @@ function drawFairTest(t, sc, i) {
     const names = ['FLOW', 'RUNWAY', 'KLING'];
     names.forEach((v, k) => {
       const x = 1040 + k * 238;
-      frameCard(x, 572 + Math.sin(t * 1.6 + k) * 8, 205, 170, t + k, [C.teal, C.violet, C.coral][k], v, k);
+      frameCard(x, 572, 205, 170, t + k, [C.teal, C.violet, C.coral][k], v, k);
     });
   } else if (i === 2) {
     labelTitle('WATCH THE SAME THINGS', 'Action · identity · editability', 140, 274, C.violet);
@@ -490,7 +482,7 @@ function drawFairTest(t, sc, i) {
     labelTitle('MAKE THE PROJECT DECISION', 'Shortlist, test, then choose.', 140, 274, C.lime);
     const cols = [['MOTION', C.coral], ['CONTROL', C.teal], ['EDIT', C.violet]];
     cols.forEach((v, k) => {
-      const x = 1050 + k * 220, h = 225 + 28 * Math.sin(t * 1.1 + k);
+      const x = 1050 + k * 220, h = 225;
       rr(x, 462, 184, h, 22, '#112038', v[1] + '99', 2);
       text(v[0], x + 92, 504, 17, v[1], 800, 'center');
       rr(x + 33, 548 + k * 7, 118, 94, 18, v[1] + '28');
@@ -504,7 +496,7 @@ function drawBrief(t, sc, i) {
     labelTitle('START WITH INTENT', 'Four notes make a usable brief.', 140, 272, C.gold);
     const notes = [['AUDIENCE', 'WHO?'], ['FEELING', 'WHY?'], ['LENGTH', 'HOW LONG?'], ['FORMAT', 'WHERE?']];
     notes.forEach((v, k) => {
-      const x = 1040 + k * 177, y = 426 + 16 * Math.sin(t * 1.3 + k);
+      const x = 1040 + k * 177, y = 426;
       rr(x, y, 150, 235, 19, '#151d31', [C.teal, C.coral, C.violet, C.gold][k] + 'aa', 1.5);
       text(String(k + 1).padStart(2, '0'), x + 22, y + 32, 17, [C.teal, C.coral, C.violet, C.gold][k], 800);
       wrap(v[0], x + 20, y + 82, 118, 17, C.muted, 700, 1.1);
@@ -514,7 +506,7 @@ function drawBrief(t, sc, i) {
     labelTitle('TURN IT INTO A SHOT LIST', 'Subject · action · camera', 140, 272, C.teal);
     const cards = [['ROBOT', 'wakes', C.teal], ['HEAD', 'turns', C.coral], ['CAMERA', 'pushes', C.gold], ['CITY', 'reveals', C.violet]];
     cards.forEach((v, k) => {
-      const x = 1040 + k * 180, y = 464 + 26 * Math.sin(t * 1.4 + k * .9);
+      const x = 1040 + k * 180, y = 464;
       frameCard(x, y, 158, 230, t + k, v[2], v[0], k);
       text(v[1].toUpperCase(), x + 79, 725, 15, v[2], 800, 'center');
       if (k < 3) arrow(x + 163, y + 111, x + 176, y + 111, C.gold, 3);
@@ -544,7 +536,6 @@ function drawReferencePrompt(t, sc, i) {
     labelTitle('FIRST · DESIGN THE FRAME', 'Original art can set a visual direction.', 140, 272, C.gold);
     photo(1035, 332, 676, 443, t, { phase: 0 });
     pill('REFERENCE FRAME', 1048, 792, C.gold, 215);
-    movingBeam(1290, 812, 400, t, C.gold);
   } else if (i === 1) {
     labelTitle('KEEP A CHARACTER ON MODEL', 'Reuse the reference—then inspect the result.', 140, 272, C.violet);
     photo(1080, 390, 280, 255, t, { phase: .2, image: robot });
@@ -557,7 +548,7 @@ function drawReferencePrompt(t, sc, i) {
     labelTitle('BUILD THE PROMPT', 'Describe what the camera should see.', 140, 272, C.teal);
     const parts = [['SUBJECT', 'paper robot', C.coral], ['ACTION', 'turns to window', C.teal], ['CAMERA', 'slow push-in', C.violet], ['LIGHT', 'warm dawn', C.gold], ['STYLE', 'stop-motion', C.blue]];
     parts.forEach((v, k) => {
-      const x = 1035 + (k % 3) * 226, y = 418 + Math.floor(k / 3) * 128 + 9 * Math.sin(t * 1.4 + k);
+      const x = 1035 + (k % 3) * 226, y = 418 + Math.floor(k / 3) * 128;
       rr(x, y, 202, 95, 17, '#101d30', v[2] + '99', 1.5);
       text(v[0], x + 18, y + 24, 13, v[2], 800); text(v[1], x + 18, y + 62, 17, C.ink, 650);
     });
@@ -566,7 +557,6 @@ function drawReferencePrompt(t, sc, i) {
     labelTitle('A SIMPLE MOTION PROMPT', 'Direct one action, one camera, one style.', 140, 272, C.coral);
     rr(1030, 388, 680, 296, 24, '#0d1728', '#ff8b7588', 1.7);
     wrap('The paper robot turns toward the window. Slow push-in. Warm dawn light. Handcrafted stop-motion. No text.', 1070, 432, 590, 29, C.ink, 600, 1.3);
-    movingBeam(1070, 704, 590, t, C.coral);
   } else {
     labelTitle('ADD TEXT IN THE EDIT', 'Make every word crisp and readable.', 140, 272, C.gold);
     photo(1030, 398, 375, 272, t, { phase: 1 });
@@ -582,13 +572,13 @@ function drawReferencePrompt(t, sc, i) {
 function drawDraft(t, sc, i) {
   if (i === 0) {
     labelTitle('LOW-COST FIRST PASS', 'Find the idea before polishing it.', 140, 272, C.teal);
-    [0, 1, 2].forEach(k => frameCard(1040 + k * 220, 400 + 10 * Math.sin(t * 1.6 + k), 190, 250, t + k, [C.teal, C.violet, C.coral][k], 'DRAFT ' + (k + 1), k));
+    [0, 1, 2].forEach(k => frameCard(1040 + k * 220, 400, 190, 250, t + k, [C.teal, C.violet, C.coral][k], 'DRAFT ' + (k + 1), k));
     text('2–3 SHORT TAKES', 1370, 714, 18, C.teal, 800, 'center');
   } else if (i === 1) {
     labelTitle('REVIEW THE WHOLE CLIP', 'Opening · middle · ending', 140, 272, C.violet);
     const w = 170;
     ['OPEN', 'MIDDLE', 'END'].forEach((v, k) => {
-      frameCard(1050 + k * 220, 414 + 17 * Math.sin(t * 1.3 + k), w, 252, t + k * 2, [C.teal, C.violet, C.gold][k], v, k);
+      frameCard(1050 + k * 220, 414, w, 252, t + k * 2, [C.teal, C.violet, C.gold][k], v, k);
       if (k < 2) arrow(1225 + k * 220, 538, 1256 + k * 220, 538, C.gold, 3);
     });
     text('ACTION SHOULD READ FROM START TO FINISH', 1375, 726, 16, C.muted, 800, 'center');
@@ -606,7 +596,7 @@ function drawDraft(t, sc, i) {
     labelTitle('TRACK YOUR BEST TAKE', 'Keep the recipe with the result.', 140, 272, C.lime);
     const recipe = [['MODEL', 'Veo 3.1 Lite'], ['PROMPT', 'Robot turns'], ['LENGTH', '6 seconds'], ['CREDITS', '10']];
     recipe.forEach((v, k) => {
-      const x = 1045 + k * 165, y = 432 - 12 * Math.sin(t * 1.2 + k);
+      const x = 1045 + k * 165, y = 432;
       rr(x, y, 145, 178, 18, '#101e30', [C.teal, C.violet, C.coral, C.gold][k] + '88');
       text(v[0], x + 18, y + 34, 14, C.muted, 800); wrap(v[1], x + 18, y + 79, 112, 18, C.ink, 700, 1.18);
     });
@@ -651,7 +641,7 @@ function drawEditHybrid(t, sc, i) {
   } else if (i === 3) {
     labelTitle('CODE-ONLY IS A REAL OPTION', 'Render exact visuals, frame by frame.', 140, 272, C.blue);
     ['SCRIPT', 'CANVAS', 'AUDIO', 'FFMPEG'].forEach((v, k) => {
-      const xx = 1040 + k * 170, yy = 458 + 26 * Math.sin(t * 1.1 + k);
+      const xx = 1040 + k * 170, yy = 458;
       rr(xx, yy, 142, 128, 21, '#0f2132', [C.teal, C.violet, C.coral, C.gold][k] + 'aa', 1.5);
       text(v, xx + 71, yy + 65, 17, [C.teal, C.violet, C.coral, C.gold][k], 800, 'center');
       if (k < 3) arrow(xx + 144, yy + 64, xx + 166, yy + 64, C.muted, 3);
@@ -691,7 +681,7 @@ function drawQuality(t, sc, i) {
     labelTitle('CHECK THE FINISH', 'Subtitles · mix · credits · export', 140, 272, C.lime);
     const list = [['SUBTITLES FIT', C.teal], ['VOICE IS CLEAR', C.violet], ['MUSIC SITS UNDER', C.coral], ['SOURCE + RIGHTS', C.gold]];
     list.forEach((v, k) => {
-      const x = 1045 + (k % 2) * 315, y = 420 + Math.floor(k / 2) * 136 + 9 * Math.sin(t * 1.2 + k);
+      const x = 1045 + (k % 2) * 315, y = 420 + Math.floor(k / 2) * 136;
       rr(x, y, 280, 96, 18, '#102035', v[1] + '77', 1.4);
       circle(x + 32, y + 48, 12, v[1]); text('✓', x + 32, y + 48, 14, '#09101a', 800, 'center');
       text(v[0], x + 61, y + 49, 15, C.ink, 750);
@@ -722,7 +712,6 @@ function drawOutro(t, sc, i) {
     rr(101, 227, 1718, 598, 24, g);
     text('THANK YOU FOR WATCHING', 164, 405, 29, C.gold, 800);
     text('See you in the next frame.', 160, 472, 46, C.ink, 750);
-    movingBeam(164, 538, 540, t, C.teal);
     text('Uio  ×  Codex', 164, 610, 24, C.muted, 650);
   }
 }

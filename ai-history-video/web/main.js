@@ -46,7 +46,6 @@ function drawBackground(shot,t,p,scene){
     const x=((i*353+t*(9+(i%4)*5))%(W+60))-30,y=(i*211+52*Math.sin(t*.19+i))%H;
     ctx.globalAlpha=.18+.22*(.5+.5*Math.sin(t*.8+i));ctx.fillStyle=[C.aqua,C.gold,C.pink,C.violet][i%4];ctx.beginPath();ctx.arc(x,y,1.5+(i%3),0,Math.PI*2);ctx.fill();
   }ctx.globalAlpha=1;
-  if(shot){const sweep=((t*260)%2200)-200;ctx.save();ctx.globalAlpha=.12;ctx.shadowColor=shot.accent;ctx.shadowBlur=30;drawLine(sweep,180,sweep+115,860,shot.accent,3);ctx.restore();}
 }
 function drawHeader(scene,t,lineIndex){
   rr(34,24,W-68,78,20,'rgba(5,10,27,.84)','#ffffff36',1.2);
@@ -90,7 +89,6 @@ function renderFrame(t){
   if(line&&shot){
     drawShotTitle(shot,p);
     window.drawStoryVisual(shot,{ctx,t,p,step:Math.max(0,activeCue(line,t)),chunkCount:(line.chunks||[]).length,line,scene},{W,H,C,clamp,ease,mix,rr,drawLine,text,pill,glow,DATA});
-    const transition=1-ease(p*10);if(transition>.01){ctx.save();ctx.globalAlpha=transition*.18;const x=clamp(p*7)*W;drawLine(x,160,x+90,H-110,shot.accent,7);ctx.restore();}
   }else{
     window.drawChapterInterlude(scene,{ctx,t,p,W,H,C},{clamp,ease,mix,rr,drawLine,text,pill,glow});subBox.style.opacity='0';
   }

@@ -45,7 +45,7 @@ window.drawStoryVisual = function (shot, s, api) {
     case 'sequence': {
       const labels=shot.labels||[],gap=300,x0=270,cols=[C.gold,C.pink,C.aqua,C.violet,C.green],active=Math.min(labels.length-1,step);
       dotsFlow(labels.map((_,i)=>x0+i*gap+95),y,[...cols],t*.32);
-      labels.forEach((label,i)=>{const x=x0+i*gap,lit=i<=active?1:.35,yy=475+12*Math.sin(t*1.6+i);card(x,yy,190,150,label,'',cols[i],lit);circle(x+95,yy+184,7,cols[i]);});
+      labels.forEach((label,i)=>{const x=x0+i*gap,lit=i<=active?1:.35,yy=475;card(x,yy,190,150,label,'',cols[i],lit);circle(x+95,yy+184,7,cols[i]);});
       text('A NEW CAPABILITY DOES NOT ERASE THE LAST',W/2,812,16,C.muted,700,'center');break;
     }
     case 'timeline': {
@@ -71,7 +71,7 @@ window.drawStoryVisual = function (shot, s, api) {
     }
     case 'dialogue': {
       const cards=[['HUMAN','hidden prompt',C.gold],['MACHINE','written response',C.aqua],['JUDGE','compare answers',C.violet]],xs=[390,960,1530];
-      cards.forEach((v,i)=>{const x=xs[i],yy=490+18*Math.sin(t*1.4+i);circle(x,yy-72,35,v[2],false);text(String(i+1),x,yy-72,19,v[2],850,'center');card(x-195,yy,390,144,v[0],v[1],v[2],ease((p*3)-i*.45));});
+      cards.forEach((v,i)=>{const x=xs[i],yy=490;circle(x,yy-72,35,v[2],false);text(String(i+1),x,yy-72,19,v[2],850,'center');card(x-195,yy,390,144,v[0],v[1],v[2],ease((p*3)-i*.45));});
       line(590,565,760,565,'#ffffff5a',3);line(1160,565,1330,565,'#ffffff5a',3);glow(960,760,110,accent,.18);text('AN IMITATION GAME',W/2,774,18,C.ink,800,'center');break;
     }
     case 'proposal': {
@@ -163,9 +163,9 @@ window.drawStoryVisual = function (shot, s, api) {
     }
     case 'imagewall': {
       const xs=[410,790,1170,1550],labels=['IMAGE 01','IMAGE 02','IMAGE 03','IMAGE 04'];
-      xs.forEach((x,i)=>{const yy=492+15*Math.sin(t*1.3+i);rr(x-120,yy-80,240,160,16,'rgba(5,15,35,.84)',[C.gold,C.aqua,C.violet,C.pink][i]+'bb',2);if(i===0){circle(x,yy-4,28,C.gold,false);line(x-55,yy+38,x+50,yy+38,C.gold,3);}else if(i===1){ctx.beginPath();ctx.moveTo(x,yy-34);ctx.lineTo(x+42,yy+36);ctx.lineTo(x-42,yy+36);ctx.closePath();ctx.fillStyle=C.aqua;ctx.fill();}else if(i===2){for(let k=0;k<4;k++)line(x-55,yy-35+k*22,x+50,yy-35+k*22,C.violet,3);}else{circle(x,yy,38,C.pink,false);circle(x,yy,12,C.pink);}
+      xs.forEach((x,i)=>{const yy=492;rr(x-120,yy-80,240,160,16,'rgba(5,15,35,.84)',[C.gold,C.aqua,C.violet,C.pink][i]+'bb',2);if(i===0){circle(x,yy-4,28,C.gold,false);line(x-55,yy+38,x+50,yy+38,C.gold,3);}else if(i===1){ctx.beginPath();ctx.moveTo(x,yy-34);ctx.lineTo(x+42,yy+36);ctx.lineTo(x-42,yy+36);ctx.closePath();ctx.fillStyle=C.aqua;ctx.fill();}else if(i===2){for(let k=0;k<4;k++)line(x-55,yy-35+k*22,x+50,yy-35+k*22,C.violet,3);}else{circle(x,yy,38,C.pink,false);circle(x,yy,12,C.pink);}
         text(labels[i],x,yy+118,13,C.muted,700,'center');});
-      const scan=400+(t*180)%1140;line(scan,385,scan,730,C.aqua,3);glow(scan,565,45,C.aqua,.3);break;
+      break;
     }
     case 'chart': {
       const d=api.DATA.imagenet2012,x=270,y0=410,w=1380,h=388,bottom=725,chartH=245,max=30,left=470;rr(x,y0,w,h,26,'rgba(5,13,33,.82)','#ffffff40',1.5);
@@ -214,7 +214,7 @@ window.drawStoryVisual = function (shot, s, api) {
     case 'attention': {
       const labels=shot.labels||[],xs=[280,548,816,1084,1352,1620],yy=520;
       for(let i=0;i<labels.length;i++)for(let j=i+1;j<labels.length;j++){const strength=.11+.38*(.5+.5*Math.sin(t*.7+i*.6+j));ctx.globalAlpha=strength;line(xs[i],yy+45,xs[j],yy+45,i===step?C.gold:C.violet,2);ctx.globalAlpha=1;const q=(t*.14+i*.12+j*.08)%1;if(q<.06){const x=mix(xs[i],xs[j],q/.06);glow(x,yy+45,25,C.aqua,.4);circle(x,yy+45,5,C.aqua);}}
-      labels.forEach((v,i)=>{const lift=9*Math.sin(t*1.3+i*.7),col=i===step?C.gold:[C.pink,C.violet,C.aqua,C.green,C.blue][i%5];card(xs[i]-93,yy-7+lift,186,94,v,'token',col,i===step?1:.65);});
+      labels.forEach((v,i)=>{const col=i===step?C.gold:[C.pink,C.violet,C.aqua,C.green,C.blue][i%5];card(xs[i]-93,yy-7,186,94,v,'token',col,i===step?1:.65);});
       text('CONTEXT FLOWS BETWEEN WORDS',W/2,760,17,C.muted,750,'center');break;
     }
     case 'corpus': {
@@ -244,7 +244,7 @@ window.drawStoryVisual = function (shot, s, api) {
     }
     case 'modalities': {
       const labels=shot.labels||[],cols=[C.gold,C.pink,C.aqua,C.violet,C.green],xs=[290,625,960,1295,1630];
-      labels.forEach((v,i)=>{const yy=520+22*Math.sin(t*1.4+i),active=i===step;card(xs[i]-130,yy,260,190,v,'',cols[i],active?1:.62);if(i===0){for(let k=0;k<3;k++)line(xs[i]-58,yy+112+k*17,xs[i]+58,yy+112+k*17,cols[i],3);}else if(i===1){circle(xs[i],yy+143,35,cols[i],false);circle(xs[i],yy+143,17,cols[i],false);}else if(i===2){for(let k=0;k<3;k++)line(xs[i]-50+k*38,yy+147,xs[i]-50+k*38,yy+147-28*Math.sin(k),cols[i],4);}else if(i===3){rr(xs[i]-50,yy+112,100,58,12,'rgba(174,121,255,.18)',cols[i],2);text('▶',xs[i],yy+141,23,cols[i],800,'center');}else{text('</>',xs[i],yy+143,30,cols[i],850,'center');}});
+      labels.forEach((v,i)=>{const yy=520,active=i===step;card(xs[i]-130,yy,260,190,v,'',cols[i],active?1:.62);if(i===0){for(let k=0;k<3;k++)line(xs[i]-58,yy+112+k*17,xs[i]+58,yy+112+k*17,cols[i],3);}else if(i===1){circle(xs[i],yy+143,35,cols[i],false);circle(xs[i],yy+143,17,cols[i],false);}else if(i===2){for(let k=0;k<3;k++)line(xs[i]-50+k*38,yy+147,xs[i]-50+k*38,yy+147-28*Math.sin(k),cols[i],4);}else if(i===3){rr(xs[i]-50,yy+112,100,58,12,'rgba(174,121,255,.18)',cols[i],2);text('▶',xs[i],yy+141,23,cols[i],800,'center');}else{text('</>',xs[i],yy+143,30,cols[i],850,'center');}});
       pill('CAPABLE OUTPUTS',420,770,C.green,260);pill('CAN BE WRONG',1240,770,C.pink,260);line(720,788,1195,788,'#ffffff45',3);break;
     }
     case 'spiral': {
