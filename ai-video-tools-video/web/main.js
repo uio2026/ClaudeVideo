@@ -1,6 +1,8 @@
 const canvas = document.getElementById('frame');
 const ctx = canvas.getContext('2d');
 const W = 1920, H = 1080, TL = window.TIMELINE;
+const subBox = document.getElementById('subs');
+const subEn = subBox.querySelector('.en'), subZh = subBox.querySelector('.zh');
 const C = {
   ink: '#f7f3ed', muted: '#b8c7d9', dim: '#7e91aa', dark: '#07101d',
   teal: '#52ead4', blue: '#79baff', violet: '#c5a0ff',
@@ -164,26 +166,20 @@ function header(scene, t) {
   }
 }
 function subtitle(t, scene) {
-  const active = (scene?.lines || []).find(ln => t >= ln.start && t <= ln.end);
-  if (!active) return;
-  const age = clamp((t - active.start) / .28);
-  ctx.save(); ctx.globalAlpha = .94 * ease(age);
-  rr(78, 864, W - 156, 174, 22, '#050a13ed', '#ffffff30', 1);
-  rr(96, 883, 6, 132, 3, C.teal);
-  const enH = wrap(active.en, 128, 886, W - 264, 27, C.ink, 650, 1.22);
-  ln(128, 893 + enH + 4, W - 128, 893 + enH + 4, '#ffffff26', 1.2);
-  let zhRows = [], row = '';
-  ctx.font = '500 25px "Microsoft YaHei", "Noto Sans SC", "PingFang SC", Arial, sans-serif';
-  for (const ch of active.zh) {
-    if (ctx.measureText(row + ch).width > W - 270 && row) { zhRows.push(row); row = ch; }
-    else row += ch;
+  const active = (scene?.lines || []).find(ln => t >= ln.start && t < ln.end);
+  const cue = active && (active.chunks || []).find(c => t >= c.s && t < c.e);
+  if (!cue) {
+    subBox.style.opacity = '0';
+    subBox.classList.remove('compact', 'dense');
+    return;
   }
-  if (row) zhRows.push(row);
-  zhRows.slice(0, 2).forEach((v, i) => {
-    ctx.font = '500 25px "Microsoft YaHei", "Noto Sans SC", "PingFang SC", Arial, sans-serif';
-    ctx.fillStyle = C.gold; ctx.textAlign = 'left'; ctx.textBaseline = 'top'; ctx.fillText(v, 128, 900 + enH + 8 + i * 31);
-  });
-  ctx.restore();
+  subEn.textContent = cue.en;
+  subZh.textContent = cue.zh;
+  const longest = Math.max(cue.en.length, cue.zh.length * 1.45);
+  subBox.classList.toggle('compact', longest > 72);
+  subBox.classList.toggle('dense', longest > 104);
+  const fadeIn = clamp((t - cue.s) / .18), fadeOut = clamp((cue.e - t) / .22);
+  subBox.style.opacity = String(Math.min(ease(fadeIn), ease(fadeOut)));
 }
 function activeIndex(scene, t) {
   const i = (scene?.lines || []).findIndex(ln => t >= ln.start && t <= ln.end);

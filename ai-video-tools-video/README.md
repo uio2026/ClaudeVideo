@@ -30,7 +30,7 @@ On macOS or Linux:
 ./build.sh
 ```
 
-The finished video is written to out/ai_video_tools_guide.mp4. The build also creates separate English and Chinese subtitle files, with both languages shown in the video, plus cover.png (1920×1080) and cover-vertical.png (1080×1920) in this video folder.
+The finished video is written to out/ai_video_tools_guide.mp4. The build also creates separate English and Chinese subtitle files plus a bilingual subtitle file, with both languages shown in the video, and cover.png (1920×1080) and cover-vertical.png (1080×1920) in this video folder.
 
 ### Step by step
 

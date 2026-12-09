@@ -9,118 +9,118 @@
       "id": "intro", "pre": 0.8, "post": 3.0,
       "chapter": { "num": "01", "en": "Start with the shot", "zh": "从镜头开始" },
       "lines": [
-        { "en": "Great AI video is shaped one shot at a time. The prompt is only the beginning.", "zh": "出色的 AI 视频，要一个镜头一个镜头地打磨。提示词只是起点。" },
-        { "en": "Let's follow one tiny paper robot as it wakes on a desk and sees a folded-paper city.", "zh": "让我们跟着一只小纸机器人，看它在桌上醒来，望见一座折纸城市。" },
-        { "en": "We'll choose a workflow, direct each shot, compare tools fairly and check the finished cut.", "zh": "我们将选择制作流程、设计每个镜头、公平比较工具，并检查最终剪辑。" },
-        { "en": "Product details here were checked on December ninth, twenty twenty-six. Models and costs change.", "zh": "本指南的产品信息核对于二零二六年十二月九日。模型和费用会变化。" }
+        { "en": "Great AI video is shaped one shot at a time. | The prompt is only the beginning.", "zh": "出色的 AI 视频，要一个镜头一个镜头地打磨。 | 提示词只是起点。" },
+        { "en": "Let's follow one tiny paper robot | as it wakes on a desk | and sees a folded-paper city.", "zh": "让我们跟着一只小纸机器人， | 看它在桌上醒来， | 望见一座折纸城市。" },
+        { "en": "We'll choose a workflow, | direct each shot, | compare tools fairly and check the finished cut.", "zh": "我们将选择制作流程、 | 设计每个镜头、 | 公平比较工具，并检查最终剪辑。" },
+        { "en": "Product details here were checked on December ninth, twenty twenty-six. | Models and costs change.", "zh": "本指南的产品信息核对于二零二六年十二月九日。 | 模型和费用会变化。" }
       ]
     },
     {
       "id": "paths", "pre": 0.7, "post": 2.5,
       "chapter": { "num": "02", "en": "Four ways to make a shot", "zh": "制作镜头的四种方式" },
       "lines": [
-        { "en": "Prompt-to-video starts from words. The model invents the first image and its movement.", "zh": "文字生成视频从描述开始，由模型创作初始画面和动作。" },
-        { "en": "Image-to-video starts from a chosen frame, giving you more say over the subject and look.", "zh": "图像生成视频从选定画面开始，让你更能掌控主体和风格。" },
-        { "en": "Code animation draws the frames directly. It is ideal for exact labels, diagrams and timing.", "zh": "代码动画直接绘制每一帧，适合精确的标签、示意图和时序。" },
-        { "en": "A hybrid combines generated footage with code-drawn titles, diagrams, sound and subtitles.", "zh": "混合制作将生成片段与代码绘制的标题、图表、声音和字幕结合起来。" }
+        { "en": "Prompt-to-video starts from words. | The model invents the first image and its movement.", "zh": "文字生成视频从描述开始， | 由模型创作初始画面和动作。" },
+        { "en": "Image-to-video starts from a chosen frame, | giving you more say over the subject and look.", "zh": "图像生成视频从选定画面开始， | 让你更能掌控主体和风格。" },
+        { "en": "Code animation draws the frames directly. | It is ideal for exact labels, diagrams and timing.", "zh": "代码动画直接绘制每一帧， | 适合精确的标签、示意图和时序。" },
+        { "en": "A hybrid combines generated footage with code-drawn titles, | diagrams, sound and subtitles.", "zh": "混合制作将生成片段与代码绘制的标题、 | 图表、声音和字幕结合起来。" }
       ]
     },
     {
       "id": "toolbox", "pre": 0.7, "post": 2.4,
       "chapter": { "num": "03", "en": "Tools are changing workspaces", "zh": "工具与创作平台" },
       "lines": [
-        { "en": "Google Flow brings its workspace together with Veo models. Check which model and controls your plan currently includes.", "zh": "Google Flow 将创作空间与 Veo 模型结合。请查看当前套餐包含的模型和控制功能。" },
-        { "en": "Runway offers several creative AI tools with model-specific credit rates. Check the exact model before comparing results.", "zh": "Runway 提供多种创意 AI 工具，各模型的积分费率不同。比较结果前，先确认具体模型。" },
-        { "en": "Kling offers different models and modes for image and video creation. Motion, duration and settings all matter.", "zh": "Kling 提供多种图像与视频创作模型和模式。动作、时长与设置都很重要。" },
-        { "en": "Adobe Firefly connects its own and partner models with an editing workflow, which can suit an Adobe-based project.", "zh": "Adobe Firefly 将自有及合作模型接入编辑流程，适合使用 Adobe 工具的项目。" },
-        { "en": "Pika groups video models with focused creative apps and effects. Check the credit cost for the specific model you choose.", "zh": "Pika 将视频模型与专门的创作应用和特效整合。请查看所选模型的具体积分费用。" },
-        { "en": "Luma's workspace offers its Ray models, other models and editing tools. Availability depends on the plan and model.", "zh": "Luma 的创作空间提供 Ray 模型、其他模型和编辑工具。可用功能取决于套餐和模型。" },
-        { "en": "A product name can mean a workspace, a model or a subscription. Compare the exact combination you will use.", "zh": "产品名称可能指平台、模型或订阅套餐。请比较你实际要用的组合。" },
-        { "en": "For a dated example, OpenAI's Sora web and app ended in April twenty twenty-six, and its API ended in September.", "zh": "举个有日期的例子：OpenAI 的 Sora 网页和应用于二零二六年四月停止，API 于九月停止。" }
+        { "en": "Google Flow brings its workspace together with Veo models. | Check which model and controls your plan currently includes.", "zh": "Google Flow 将创作空间与 Veo 模型结合。 | 请查看当前套餐包含的模型和控制功能。" },
+        { "en": "Runway offers several creative AI tools with model-specific credit rates. | Check the exact model before comparing results.", "zh": "Runway 提供多种创意 AI 工具，各模型的积分费率不同。 | 比较结果前，先确认具体模型。" },
+        { "en": "Kling offers different models and modes for image and video creation. | Motion, duration and settings all matter.", "zh": "Kling 提供多种图像与视频创作模型和模式。 | 动作、时长与设置都很重要。" },
+        { "en": "Adobe Firefly connects its own and partner models with an editing workflow, | which can suit an Adobe-based project.", "zh": "Adobe Firefly 将自有及合作模型接入编辑流程， | 适合使用 Adobe 工具的项目。" },
+        { "en": "Pika groups video models with focused creative apps and effects. | Check the credit cost for the specific model you choose.", "zh": "Pika 将视频模型与专门的创作应用和特效整合。 | 请查看所选模型的具体积分费用。" },
+        { "en": "Luma's workspace offers its Ray models, other models and editing tools. | Availability depends on the plan and model.", "zh": "Luma 的创作空间提供 Ray 模型、其他模型和编辑工具。 | 可用功能取决于套餐和模型。" },
+        { "en": "A product name can mean a workspace, a model or a subscription. | Compare the exact combination you will use.", "zh": "产品名称可能指平台、模型或订阅套餐。 | 请比较你实际要用的组合。" },
+        { "en": "For a dated example, | OpenAI's Sora web and app ended in April twenty twenty-six, | and its API ended in September.", "zh": "举个有日期的例子： | OpenAI 的 Sora 网页和应用于二零二六年四月停止， | API 于九月停止。" }
       ]
     },
     {
       "id": "credits", "pre": 0.7, "post": 2.8,
       "chapter": { "num": "04", "en": "Budget the usable shot", "zh": "计算可用镜头的成本" },
       "lines": [
-        { "en": "Credits have no universal value. Comparing credit counts across services is like comparing points from different games.", "zh": "积分没有通用价值。比较不同平台的积分，就像比较不同游戏的得分。" },
-        { "en": "Google Flow lists fifty daily credits. Veo three point one Lite usually costs ten credits per four, six or eight-second clip, or five for Ultra.", "zh": "Google Flow 列出每日五十积分。Veo 3.1 Lite 每段四、六或八秒的视频通常需十积分，Ultra 套餐则需五积分。" },
-        { "en": "Runway Gen four point five uses twelve credits per second, so a five-second generation uses sixty.", "zh": "Runway Gen-4.5 每秒需十二积分，因此生成五秒视频需六十积分。" },
-        { "en": "Pika lists about one hundred sixteen credits for a five-second, seven-twenty-pixel Seedance two point five clip.", "zh": "Pika 列出 Seedance 2.5 生成五秒、720 像素片段约需一百一十六积分。" },
-        { "en": "At base SDR and seven-twenty pixels, Luma Ray three point two lists one hundred credits for five seconds; without keyframes, add thirty.", "zh": "Luma Ray 3.2 基础 SDR 模式生成五秒、720p 视频需一百积分；不使用关键帧则加三十积分。" },
-        { "en": "Kling's cost can change with its model, length, resolution, audio and multi-shot settings.", "zh": "Kling 的费用会随模型、时长、分辨率、音频和多镜头设置而变化。" },
-        { "en": "These are separate examples, not a ranking. Retries, higher resolution and special features can add cost.", "zh": "这些是不同平台的示例，不代表排名。重试、更高分辨率和特殊功能都会增加费用。" },
-        { "en": "Record the model and settings, then count the credits on the shot you keep—not just the monthly plan.", "zh": "记录模型和设置，再计算最终采用镜头的积分，而不只看月费。" }
+        { "en": "Credits have no universal value. | Comparing credit counts across services | is like comparing points from different games.", "zh": "积分没有通用价值。 | 比较不同平台的积分， | 就像比较不同游戏的得分。" },
+        { "en": "Google Flow lists fifty daily credits. | Veo three point one Lite usually costs ten credits per four, six or eight-second clip, | or five for Ultra.", "zh": "Google Flow 列出每日五十积分。 | Veo 3.1 Lite 每段四、六或八秒的视频通常需十积分， | Ultra 套餐则需五积分。" },
+        { "en": "Runway Gen four point five uses twelve credits per second, | so a five-second generation uses sixty.", "zh": "Runway Gen-4.5 每秒需十二积分， | 因此生成五秒视频需六十积分。" },
+        { "en": "Pika lists about one hundred sixteen credits | for a five-second, seven-twenty-pixel Seedance two point five clip.", "zh": "Pika 列出约一百一十六积分， | 用于 Seedance 2.5 的五秒、720 像素片段。" },
+        { "en": "At base SDR and seven-twenty pixels, | Luma Ray three point two lists one hundred credits for five seconds; | without keyframes, add thirty.", "zh": "在基础 SDR、720p 条件下， | Luma Ray 3.2 生成五秒视频需一百积分； | 不使用关键帧则加三十积分。" },
+        { "en": "Kling's cost can change with its model, length, resolution, | audio and multi-shot settings.", "zh": "Kling 的费用会随模型、时长、分辨率， | 音频和多镜头设置而变化。" },
+        { "en": "These are separate examples, not a ranking. | Retries, higher resolution and special features can add cost.", "zh": "这些是不同平台的示例，不代表排名。 | 重试、更高分辨率和特殊功能都会增加费用。" },
+        { "en": "Record the model and settings, | then count the credits on the shot you keep—not just the monthly plan.", "zh": "记录模型和设置， | 再计算最终采用镜头的积分，而不只看月费。" }
       ]
     },
     {
       "id": "fair_test", "pre": 0.7, "post": 2.4,
       "chapter": { "num": "05", "en": "Compare the same idea", "zh": "比较同一个创意" },
       "lines": [
-        { "en": "There is no permanent quality winner. A stunning frame can still fail to continue the same subject.", "zh": "画质没有永远的赢家。惊艳的画面也可能无法延续相同主体。" },
-        { "en": "Test the same brief at a matching aspect ratio and duration, using the model settings each service offers.", "zh": "使用相同的提纲、画幅和时长，按照各平台提供的模型设置进行测试。" },
-        { "en": "Check whether the action reads clearly, the subject stays consistent, and the shot is easy to edit.", "zh": "检查动作是否清楚、主体是否连贯，以及镜头是否容易剪辑。" },
-        { "en": "Pick the tool that fits this project. Treat a comparison as a test, not a trophy ceremony.", "zh": "选择适合当前项目的工具。把比较当作测试，而不是颁奖典礼。" }
+        { "en": "There is no permanent quality winner. | A stunning frame can still fail to continue the same subject.", "zh": "画质没有永远的赢家。 | 惊艳的画面也可能无法延续相同主体。" },
+        { "en": "Test the same brief at a matching aspect ratio and duration, | using the model settings each service offers.", "zh": "使用相同的提纲、画幅和时长， | 按照各平台提供的模型设置进行测试。" },
+        { "en": "Check whether the action reads clearly, | the subject stays consistent, | and the shot is easy to edit.", "zh": "检查动作是否清楚， | 主体是否连贯， | 以及镜头是否容易剪辑。" },
+        { "en": "Pick the tool that fits this project. | Treat a comparison as a test, not a trophy ceremony.", "zh": "选择适合当前项目的工具。 | 把比较当作测试，而不是颁奖典礼。" }
       ]
     },
     {
       "id": "brief", "pre": 0.7, "post": 2.4,
       "chapter": { "num": "06", "en": "Turn an idea into shots", "zh": "把创意拆成镜头" },
       "lines": [
-        { "en": "Write one brief: who is watching, what should they feel, how long is the film, and where will it play?", "zh": "写一份提纲：观众是谁、希望他们感受什么、影片多长、在哪里播放？" },
-        { "en": "Break the story into short shots. Give each one a subject, one action and one camera move.", "zh": "把故事拆成短镜头。每个镜头设定一个主体、一个动作和一种摄影机运动。" },
-        { "en": "Our robot wakes, notices the window, crosses the desk, and discovers a city of folded paper.", "zh": "机器人醒来、注意到窗户、穿过桌面，发现一座折纸城市。" },
-        { "en": "Plan a new image or meaningful movement for each spoken beat. Do not leave a long explanation on one still.", "zh": "为每段讲述安排新画面或有意义的动作。不要让长段解释停留在同一张静图上。" }
+        { "en": "Write one brief: who is watching, what should they feel, | how long is the film, and where will it play?", "zh": "写一份提纲：观众是谁、希望他们感受什么， | 影片多长、在哪里播放？" },
+        { "en": "Break the story into short shots. | Give each one a subject, one action and one camera move.", "zh": "把故事拆成短镜头。 | 每个镜头设定一个主体、一个动作和一种摄影机运动。" },
+        { "en": "Our robot wakes, | notices the window, | crosses the desk, | and discovers a city of folded paper.", "zh": "机器人醒来， | 注意到窗户， | 穿过桌面， | 发现一座折纸城市。" },
+        { "en": "Plan a new image or meaningful movement for each spoken beat. | Do not leave a long explanation on one still.", "zh": "为每段讲述安排新画面或有意义的动作。 | 不要让长段解释停留在同一张静图上。" }
       ]
     },
     {
       "id": "reference_prompt", "pre": 0.7, "post": 2.6,
       "chapter": { "num": "07", "en": "Direct with a reference and a prompt", "zh": "用参考图和提示词来导演" },
       "lines": [
-        { "en": "A custom image can define the robot, palette and first frame before a video model adds movement.", "zh": "先用原创图像确定机器人、色调和首帧，再让视频模型添加动作。" },
-        { "en": "Reuse a clean reference when the same subject must return. It guides the model, but cannot guarantee a perfect match.", "zh": "需要同一主体再次出现时，重复使用清晰的参考图。它能提供引导，但不能保证完全一致。" },
-        { "en": "Describe the subject, action, setting, camera, light and style. Keep one main action in each prompt.", "zh": "描述主体、动作、场景、摄影机、光线和风格。每条提示词只安排一个主要动作。" },
-        { "en": "For example: the paper robot turns toward the window; slow push-in; warm dawn light; handmade stop-motion. No text.", "zh": "例如：纸机器人转向窗户；镜头缓慢推进；温暖晨光；手工定格动画风格。不要文字。" },
-        { "en": "Add exact titles, prices and subtitles later in your editor or in code, where every letter stays readable.", "zh": "之后再用剪辑软件或代码添加精确标题、价格和字幕，确保每个字都清晰可读。" }
+        { "en": "A custom image can define the robot, | palette and first frame before a video model adds movement.", "zh": "先用原创图像确定机器人、色调和首帧， | 再让视频模型添加动作。" },
+        { "en": "Reuse a clean reference when the same subject must return. | It guides the model, but cannot guarantee a perfect match.", "zh": "需要同一主体再次出现时，重复使用清晰的参考图。 | 它能提供引导，但不能保证完全一致。" },
+        { "en": "Describe the subject, action, setting, camera, light and style. | Keep one main action in each prompt.", "zh": "描述主体、动作、场景、摄影机、光线和风格。 | 每条提示词只安排一个主要动作。" },
+        { "en": "For example: | the paper robot turns toward the window; | slow push-in; | warm dawn light; | handmade stop-motion. | No text.", "zh": "例如： | 纸机器人转向窗户； | 镜头缓慢推进； | 温暖晨光； | 手工定格动画风格。 | 不要文字。" },
+        { "en": "Add exact titles, prices and subtitles later in your editor or in code, | where every letter stays readable.", "zh": "之后再用剪辑软件或代码添加精确标题、价格和字幕， | 确保每个字都清晰可读。" }
       ]
     },
     {
       "id": "draft", "pre": 0.7, "post": 2.5,
       "chapter": { "num": "08", "en": "Draft, compare, refine", "zh": "先试做，再比较和改进" },
       "lines": [
-        { "en": "Start with a low-cost setting that can answer your question. Make two or three short versions.", "zh": "先用能回答问题的低成本设置，制作两到三段短版本。" },
-        { "en": "Review the opening, middle and ending. Look for clear movement, stable shapes and a usable cut.", "zh": "检查开头、中间和结尾，看看动作是否清楚、主体是否稳定、剪辑点是否可用。" },
-        { "en": "If a take misses, change one thing—perhaps the camera or action—then generate again.", "zh": "如果效果不理想，一次只改一个要素，例如摄影机运动或动作，然后再生成。" },
-        { "en": "Keep notes on the model, prompt, settings and credits. Upgrade only the take whose composition works.", "zh": "记录模型、提示词、设置和积分。只有构图有效的镜头才升级画质。" }
+        { "en": "Start with a low-cost setting that can answer your question. | Make two or three short versions.", "zh": "先用能回答问题的低成本设置， | 制作两到三段短版本。" },
+        { "en": "Review the opening, middle and ending. | Look for clear movement, stable shapes and a usable cut.", "zh": "检查开头、中间和结尾， | 看看动作是否清楚、主体是否稳定、剪辑点是否可用。" },
+        { "en": "If a take misses, | change one thing—perhaps the camera or action— | then generate again.", "zh": "如果效果不理想， | 一次只改一个要素，例如摄影机运动或动作， | 然后再生成。" },
+        { "en": "Keep notes on the model, prompt, settings and credits. | Upgrade only the take whose composition works.", "zh": "记录模型、提示词、设置和积分。 | 只有构图有效的镜头才升级画质。" }
       ]
     },
     {
       "id": "edit_hybrid", "pre": 0.7, "post": 2.5,
       "chapter": { "num": "09", "en": "Assemble the film", "zh": "组接成片" },
       "lines": [
-        { "en": "Cut on a change of action or idea. Give each sentence a visual response, and remove pauses that do not help the story.", "zh": "在动作或想法变化时剪切。让每句话都有画面回应，并删掉无助于故事的停顿。" },
-        { "en": "Use code or an editor for crisp titles, charts, maps, lower thirds and bilingual subtitles.", "zh": "用代码或剪辑软件制作清晰的标题、图表、地图、人物条和双语字幕。" },
-        { "en": "Keep narration easy to hear. Let the music support the mood and use sound effects only when they add meaning.", "zh": "确保旁白清楚可听。让音乐烘托情绪，只在能增加信息时加入音效。" },
-        { "en": "A code-only film can draw every frame in HTML or canvas, then render them with FFmpeg.", "zh": "纯代码影片可以用 HTML 或 Canvas 绘制每一帧，再通过 FFmpeg 渲染。" },
-        { "en": "A hybrid uses generated shots for atmosphere and code for precision. The best workflow can change from scene to scene.", "zh": "混合制作以生成镜头营造氛围、用代码控制精度。最佳流程可以随场景调整。" }
+        { "en": "Cut on a change of action or idea. | Give each sentence a visual response, | and remove pauses that do not help the story.", "zh": "在动作或想法变化时剪切。 | 让每句话都有画面回应， | 并删掉无助于故事的停顿。" },
+        { "en": "Use code or an editor for crisp titles, charts, maps, | lower thirds and bilingual subtitles.", "zh": "用代码或剪辑软件制作清晰的标题、图表、地图， | 人物条和双语字幕。" },
+        { "en": "Keep narration easy to hear. | Let the music support the mood | and use sound effects only when they add meaning.", "zh": "确保旁白清楚可听。 | 让音乐烘托情绪， | 只在能增加信息时加入音效。" },
+        { "en": "A code-only film can draw every frame in HTML or canvas, | then render them with FFmpeg.", "zh": "纯代码影片可以用 HTML 或 Canvas 绘制每一帧， | 再通过 FFmpeg 渲染。" },
+        { "en": "A hybrid uses generated shots for atmosphere and code for precision. | The best workflow can change from scene to scene.", "zh": "混合制作以生成镜头营造氛围、用代码控制精度。 | 最佳流程可以随场景调整。" }
       ]
     },
     {
       "id": "quality", "pre": 0.7, "post": 2.4,
       "chapter": { "num": "10", "en": "Check the finished cut", "zh": "检查最终成片" },
       "lines": [
-        { "en": "Inspect frames at every scene change. Look for flicker, warped edges and unexpected extra details.", "zh": "在每个场景切换处检查画面，留意闪烁、扭曲边缘和意外细节。" },
-        { "en": "Check that returning characters, objects, lighting and color still belong to the same story.", "zh": "检查再次出现的角色、物品、光线和颜色是否仍属于同一个故事。" },
-        { "en": "Read the subtitles on a small screen. Check voice levels, music, credits, rights and the final export.", "zh": "在小屏幕上检查字幕，并确认旁白音量、音乐、署名、授权和最终导出。" },
-        { "en": "If something distracts the viewer, improve that shot before adding more decoration.", "zh": "如果有画面让观众分心，先改进那个镜头，再考虑增加装饰。" }
+        { "en": "Inspect frames at every scene change. | Look for flicker, warped edges and unexpected extra details.", "zh": "在每个场景切换处检查画面， | 留意闪烁、扭曲边缘和意外细节。" },
+        { "en": "Check that returning characters, objects, lighting and color | still belong to the same story.", "zh": "检查再次出现的角色、物品、光线和颜色， | 是否仍属于同一个故事。" },
+        { "en": "Read the subtitles on a small screen. | Check voice levels, music, credits, rights and the final export.", "zh": "在小屏幕上检查字幕， | 并确认旁白音量、音乐、署名、授权和最终导出。" },
+        { "en": "If something distracts the viewer, | improve that shot before adding more decoration.", "zh": "如果有画面让观众分心， | 先改进那个镜头，再考虑增加装饰。" }
       ]
     },
     {
       "id": "outro", "pre": 0.8, "post": 3.0,
       "chapter": { "num": "11", "en": "Make the next shot count", "zh": "让下一个镜头更出色" },
       "lines": [
-        { "en": "Choose the workflow that fits, direct each beat, and spend credits only where they improve the film.", "zh": "选择合适的流程，为每段内容做好设计，只在真正提升影片时使用积分。" },
-        { "en": "This video was created by Uio and Codex. If you enjoyed it, please consider subscribing.", "zh": "本视频由 Uio 和 Codex 创作。如果你喜欢，请考虑订阅。" }
+        { "en": "Choose the workflow that fits, | direct each beat, | and spend credits only where they improve the film.", "zh": "选择合适的流程， | 为每段内容做好设计， | 只在真正提升影片时使用积分。" },
+        { "en": "This video was created by Uio and Codex. | If you enjoyed it, please consider subscribing.", "zh": "本视频由 Uio 和 Codex 创作。 | 如果你喜欢，请考虑订阅。" }
       ]
     }
   ]

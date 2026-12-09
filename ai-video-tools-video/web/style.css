@@ -1,2 +1,23 @@
+* { box-sizing: border-box; }
 html, body { margin: 0; width: 1920px; height: 1080px; overflow: hidden; background: #080d1b; }
-canvas { display: block; width: 1920px; height: 1080px; }
+#stage { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; overflow: hidden; background: #080d1b; }
+#frame { position: absolute; inset: 0; display: block; width: 1920px; height: 1080px; }
+#subs { position: absolute; left: 0; right: 0; bottom: 40px; z-index: 4; padding: 0 140px; text-align: center; pointer-events: none; opacity: 0; }
+#subs .en, #subs .zh { max-width: 1640px; margin-left: auto; margin-right: auto; overflow-wrap: break-word; text-wrap: pretty; }
+#subs .en {
+  font-family: Inter, "Segoe UI", Arial, sans-serif;
+  font-weight: 500; font-size: 34px; line-height: 1.25; letter-spacing: .2px;
+  color: #f8f4ec;
+  text-shadow: 0 0 6px rgba(0,0,0,.95), 0 2px 14px rgba(0,0,0,.9), 0 0 30px rgba(0,0,0,.6);
+}
+#subs .zh {
+  margin-top: 8px;
+  font-family: "Noto Sans SC", "Microsoft YaHei", "PingFang SC", sans-serif;
+  font-weight: 500; font-size: 31px; line-height: 1.35; letter-spacing: 1.2px;
+  color: #f3d79b;
+  text-shadow: 0 0 6px rgba(0,0,0,.95), 0 2px 14px rgba(0,0,0,.9), 0 0 30px rgba(0,0,0,.6);
+}
+#subs.compact .en { font-size: 30px; }
+#subs.compact .zh { font-size: 28px; }
+#subs.dense .en { font-size: 27px; line-height: 1.2; }
+#subs.dense .zh { font-size: 25px; line-height: 1.28; }

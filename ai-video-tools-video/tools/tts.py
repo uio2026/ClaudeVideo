@@ -4,9 +4,9 @@ Outputs:
   build/tts/line_XX.mp3 + .json  (cached by text hash)
   build/timeline.json, web/timeline.js
   build/narration.wav            (48 kHz mono, placed on the master timeline)
-  out/subtitles_en.srt, out/subtitles_zh.srt
+  out/subtitles_en.srt, out/subtitles_zh.srt, out/subtitles_bilingual.srt
 """
-import asyncio, hashlib, json, os, subprocess, sys, types, inspect, wave
+import asyncio, hashlib, json, os, re, subprocess, sys, types, inspect, wave
 import numpy as np
 import edge_tts.communicate as C
 
@@ -61,6 +61,29 @@ def srt_time(t):
     return f"{h:02d}:{m:02d}:{s:02d},{ms:03d}"
 
 
+def split_caption(s):
+    return [part.strip() for part in s.split("|") if part.strip()]
+
+
+def norm_word(s):
+    return re.sub(r"[^a-z0-9]", "", s.lower())
+
+
+def chunk_word_indices(parts, words):
+    """Align each authored English phrase boundary to edge-tts word timings."""
+    indices, expected, previous = [0], 0, 0
+    spoken = [norm_word(w["w"]) for w in words]
+    for part in parts[1:]:
+        expected += sum(bool(norm_word(token)) for token in parts[len(indices) - 1].split())
+        first = next((norm_word(token) for token in part.split() if norm_word(token)), "")
+        candidates = [j for j, value in enumerate(spoken) if j > previous and value and
+                      (value == first or value.startswith(first) or first.startswith(value))]
+        j = min(candidates, key=lambda k: abs(k - expected)) if candidates else min(max(previous + 1, expected), len(words) - 1)
+        indices.append(j)
+        previous = j
+    return indices
+
+
 async def main():
     script = json.load(open(os.path.join(ROOT, "script.json"), encoding="utf-8"))
     voice, rate, gap = script["voice"], script["rate"], script["gap"]
@@ -70,7 +93,11 @@ async def main():
     jobs = []
     for sc in script["scenes"]:
         for ln in sc["lines"]:
-            say = ln.get("say", ln["en"])
+            raw_say = ln.get("say")
+            say_parts = ([part.strip() for part in raw_say] if isinstance(raw_say, list)
+                         else split_caption(raw_say if raw_say is not None else ln["en"]))
+            say = " ".join(say_parts)
+            ln["_say_parts"] = say_parts
             key = hashlib.sha1(f"{voice}|{rate}|{say}".encode()).hexdigest()[:10]
             ln["_mp3"] = os.path.join(TTS_DIR, f"line_{idx:02d}_{key}.mp3")
             ln["_json"] = ln["_mp3"][:-4] + ".json"
@@ -103,11 +130,22 @@ async def main():
             last = words[-1]["t"] + words[-1]["d"]
             clip_start = t - first
             clips.append((clip_start, audio))
+            en_parts, zh_parts = split_caption(ln["en"]), split_caption(ln["zh"])
+            if not (len(en_parts) == len(zh_parts) == len(ln["_say_parts"])):
+                raise ValueError(f"caption chunk mismatch at line {line_no}: English, Chinese, and spoken phrase counts must match")
+            starts = [words[j]["t"] for j in chunk_word_indices(ln["_say_parts"], words)]
+            end = clip_start + last
+            chunks = []
+            for k, (en, zh) in enumerate(zip(en_parts, zh_parts)):
+                cue_start = t - 0.12 if k == 0 else clip_start + starts[k] - 0.10
+                cue_end = clip_start + starts[k + 1] - 0.10 if k + 1 < len(en_parts) else end + 0.32
+                chunks.append({"en": en, "zh": zh, "s": round(cue_start, 3), "e": round(cue_end, 3)})
             entry = {
                 "n": line_no,
-                "en": ln["en"], "zh": ln["zh"],
-                "start": round(t, 3), "end": round(clip_start + last, 3),
+                "en": " ".join(en_parts), "zh": "".join(zh_parts),
+                "start": round(t, 3), "end": round(end, 3),
                 "words": [{"w": w["w"], "t": round(clip_start + w["t"], 3)} for w in words],
+                "chunks": chunks,
             }
             if "tag" in ln:
                 entry["tag"] = ln["tag"]
@@ -137,13 +175,12 @@ async def main():
         w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR); w.writeframes(pcm.tobytes())
 
     # 4. subtitles
-    for lang in ("en", "zh"):
+    cues = [c for scene in timeline["scenes"] for line in scene["lines"] for c in line["chunks"]]
+    for lang in ("en", "zh", "bilingual"):
         rows = []
-        k = 1
-        for sc in timeline["scenes"]:
-            for ln in sc["lines"]:
-                rows.append(f"{k}\n{srt_time(ln['start'] - 0.1)} --> {srt_time(ln['end'] + 0.35)}\n{ln[lang]}\n")
-                k += 1
+        for k, cue in enumerate(cues, 1):
+            caption = cue[lang] if lang != "bilingual" else cue["en"] + "\n" + cue["zh"]
+            rows.append(f"{k}\n{srt_time(cue['s'])} --> {srt_time(cue['e'])}\n{caption}\n")
         open(os.path.join(OUT, f"subtitles_{lang}.srt"), "w", encoding="utf-8").write("\n".join(rows))
     print("done")
 

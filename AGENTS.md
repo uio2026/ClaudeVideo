@@ -28,6 +28,14 @@ This is a public, open-source repository on GitHub: everything committed can be 
 - Images may be downloaded when needed, only public domain or Creative Commons; record credits in the video's CREDITS.md.
 - End the video with these two sentences, spoken and subtitled: "This video was created by Uio and <tool>. If you enjoyed it, please consider subscribing." (in the video's language). Replace `<tool>` with the name of the AI tool that made the video, e.g. Claude or Codex.
 
+## Subtitle style
+- Use compact, centered lower-third subtitles: English on the first line in warm white, Chinese below in soft gold, with medium-weight type and clear line spacing.
+- Keep captions directly over the picture with a subtle dark text shadow for contrast. Avoid a large opaque panel, thick border, separator line, or decorative bar behind every caption.
+- Write short, meaning-complete bilingual caption chunks and time each change to the spoken phrase. In `script.json`, use matching ` | ` boundaries in `en` and `zh`. If custom `say` wording is needed, provide it as a list of spoken phrases with the same count; do not put separators in that spoken text.
+- Keep each language to one line where possible. Split long sentences at natural phrase boundaries instead of leaving a paragraph on screen while the narration continues. Use a restrained fade when a caption appears or clears.
+- At 1080p, keep captions centered within about 1640 px, around 34 px for English and 31 px for Chinese, with at least 40 px below the Chinese line. Reduce the size slightly for longer phrases while keeping both languages readable.
+- Check short and long caption frames for wrapping, clipping, contrast, CJK font support, and overlap with essential picture details.
+
 ## Language
 - Default (when I don't say otherwise): narrate in English with a female voice; bilingual Chinese-English subtitles.
 - When I name a language for a video (e.g. "Chinese only", "Japanese only"): narration, subtitles, on-screen text, covers and the ending sentences all in that language, with a native-sounding female TTS voice by default.
