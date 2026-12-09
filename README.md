@@ -1,8 +1,8 @@
-# Claude Video · 代码生成的影片
+# AI Video · AI 视频
 
-Short documentary films made by **Uio and Claude**, where every film is generated from code that Claude writes.
+Short documentary films made by **Uio and an AI coding tool** (Claude for most films, Codex for one), where every film is generated from code the AI writes.
 
-There is no video editor and no timeline to drag clips around in. Uio chooses the subject and directs; Claude writes the script, the animation, the narration pipeline, the subtitles, the music and the build scripts. Running the build turns that code into a finished 1080p film. Most of the films have:
+There is no video editor and no timeline to drag clips around in. Uio chooses the subject and directs; the AI tool writes the script, the animation, the narration pipeline, the subtitles, the music and the build scripts. Running the build turns that code into a finished 1080p film. Most of the films have:
 
 * a **neural narrator**, through [edge-tts](https://github.com/rany2/edge-tts): a female voice (Microsoft *Ava*) by default, and a male voice (Microsoft *Andrew*) for the *Attention Is All You Need* film, at Uio's request
 * **bilingual subtitles** in English and Chinese, burned into the picture and also saved as `.srt` files
@@ -12,19 +12,19 @@ There is no video editor and no timeline to drag clips around in. Uio chooses th
 
 ## The films
 
-| Film | Subject | Length | Folder | Made with |
-|---|---|---|---|---|
-| **The Beauty of Mathematics** · 数学之美 | the history of mathematics, from counting to today | 4:50 | [`math-video`](math-video/) | Claude Code · Claude Opus 5.5 |
-| **The Beauty of Abstract Algebra** · 抽象代数之美 | symmetry and group theory | 7:14 | [`algebra-video`](algebra-video/) | Claude Code · Claude Opus 5.5 |
-| **From Stardust to Thought** · 从星尘到思想 | how the universe came to understand itself | 6:36 | [`stardust-video`](stardust-video/) | Claude Code · Claude Opus 5.5 |
-| **Forty Thousand Years of Looking** · 四万年的凝视 | a brief history of art | 10:49 | [`art-video`](art-video/) | Claude Code · Claude Opus 5.5 |
-| **The Long Fire** · 薪火 | the history of civilization, and where it might go | 12:07 | [`civilization-video`](civilization-video/) | Claude Code · Claude Opus 5.5 |
-| **Rubik's Cube Solving Tutorial** · 魔方复原教程 | a tutorial: solving the 3×3 cube, the Pyraminx and the Megaminx | 11:54 | [`puzzle-video`](puzzle-video/) | Claude Code · Claude Opus 5.5 |
-| **Why There Is No Quintic Formula** · 为什么没有五次方程求根公式 | a complete proof, with Galois theory, that the general quintic has no solution in radicals | 47:07 | [`galois-video`](galois-video/) | Claude Code · Claude Opus 5.5 |
-| **Twilight of the Gods** · 诸神的黄昏 | the Norse myths, retold as one story through real art | 20:25 | [`norse-video`](norse-video/) | Claude Code · Claude Opus 5.5 |
-| **Attention Is All You Need, Explained** · 《Attention Is All You Need》详解 | the Transformer paper, layer by layer, for engineers | 25:39 | [`attention-video`](attention-video/) | Claude Code · Claude Opus 5.5 |
-| **Ballade pour Adeline** · 水边的阿狄丽娜 | a music video: Julie Manet grows up through her mother Berthe Morisot's paintings | 2:49 | [`adeline-video`](adeline-video/) | Claude Code · Claude Opus 5.5 |
-| **AI Video Tools, Compared** · AI 视频工具对比 | a practical guide to choosing and using AI video tools | 11:25 | [`ai-video-tools-video`](ai-video-tools-video/) | Codex · gpt-6-luna |
+| No. | Film | Subject | Length | Folder | Made with |
+|---|---|---|---|---|---|
+| 1 | **The Beauty of Mathematics** · 数学之美 | the history of mathematics, from counting to today | 4:50 | [`math-video`](math-video/) | Claude Code · Claude Opus 5.5 |
+| 2 | **The Beauty of Abstract Algebra** · 抽象代数之美 | symmetry and group theory | 7:14 | [`algebra-video`](algebra-video/) | Claude Code · Claude Opus 5.5 |
+| 3 | **From Stardust to Thought** · 从星尘到思想 | how the universe came to understand itself | 6:36 | [`stardust-video`](stardust-video/) | Claude Code · Claude Opus 5.5 |
+| 4 | **Forty Thousand Years of Looking** · 四万年的凝视 | a brief history of art | 10:49 | [`art-video`](art-video/) | Claude Code · Claude Opus 5.5 |
+| 5 | **The Long Fire** · 薪火 | the history of civilization, and where it might go | 12:07 | [`civilization-video`](civilization-video/) | Claude Code · Claude Opus 5.5 |
+| 6 | **Rubik's Cube Solving Tutorial** · 魔方复原教程 | a tutorial: solving the 3×3 cube, the Pyraminx and the Megaminx | 11:54 | [`puzzle-video`](puzzle-video/) | Claude Code · Claude Opus 5.5 |
+| 7 | **Why There Is No Quintic Formula** · 为什么没有五次方程求根公式 | a complete proof, with Galois theory, that the general quintic has no solution in radicals | 47:07 | [`galois-video`](galois-video/) | Claude Code · Claude Opus 5.5 |
+| 8 | **Twilight of the Gods** · 诸神的黄昏 | the Norse myths, retold as one story through real art | 20:25 | [`norse-video`](norse-video/) | Claude Code · Claude Opus 5.5 |
+| 9 | **Attention Is All You Need, Explained** · 《Attention Is All You Need》详解 | the Transformer paper, layer by layer, for engineers | 25:39 | [`attention-video`](attention-video/) | Claude Code · Claude Opus 5.5 |
+| 10 | **Ballade pour Adeline** · 水边的阿狄丽娜 | a music video: Julie Manet grows up through her mother Berthe Morisot's paintings | 2:49 | [`adeline-video`](adeline-video/) | Claude Code · Claude Opus 5.5 |
+| 11 | **AI Video Tools, Compared** · AI 视频工具对比 | a practical guide to choosing and using AI video tools | 11:25 | [`ai-video-tools-video`](ai-video-tools-video/) | Codex · gpt-6-luna |
 
 ### AI Video Tools, Compared · AI 视频工具对比
 
@@ -127,8 +127,9 @@ On Linux or macOS, use `./build.sh` (or `pwsh ./build.ps1`). The film is written
 ## Layout
 
 ```
-claudevideo/
-├── CLAUDE.md            the rules Claude follows when it makes a film
+ai-video/
+├── AGENTS.md            the rules every AI coding tool follows when it makes a film
+├── CLAUDE.md            points Claude Code to AGENTS.md
 ├── package.json         npm workspaces: one shared node_modules for every film
 ├── <name>-video/
 │   ├── README.md        what the film is, its chapters, and how to build it
@@ -152,10 +153,10 @@ Each film's `build` and `clean` scripts are generated, not written by hand: add 
 
 ## Credits
 
-Created by Uio and Claude. The mathematics, algebra, stardust, puzzle and quintic films are generated entirely by code. The art, civilization, Norse and Adeline films also use artworks, photographs and data from public sources such as Wikimedia Commons, credited on screen and in [`art-video/CREDITS.md`](art-video/CREDITS.md), [`civilization-video/CREDITS.md`](civilization-video/CREDITS.md), [`norse-video/CREDITS.md`](norse-video/CREDITS.md) and [`adeline-video/CREDITS.md`](adeline-video/CREDITS.md). The Attention film shows figures and tables from the paper it explains (Vaswani et al., 2017), credited on screen and reproduced with Google's permission for scholarly use; the paper itself is not in this repository. The music of the Adeline film, *Ballade pour Adeline* by Paul de Senneville (1976), is under copyright and is not in this repository; the builder supplies a recording of it.
+Created by Uio and Claude, except *AI Video Tools, Compared*, created by Uio and Codex. The mathematics, algebra, stardust, puzzle and quintic films are generated entirely by code. The art, civilization, Norse and Adeline films also use artworks, photographs and data from public sources such as Wikimedia Commons, credited on screen and in [`art-video/CREDITS.md`](art-video/CREDITS.md), [`civilization-video/CREDITS.md`](civilization-video/CREDITS.md), [`norse-video/CREDITS.md`](norse-video/CREDITS.md) and [`adeline-video/CREDITS.md`](adeline-video/CREDITS.md). The Attention film shows figures and tables from the paper it explains (Vaswani et al., 2017), credited on screen and reproduced with Google's permission for scholarly use; the paper itself is not in this repository. The music of the Adeline film, *Ballade pour Adeline* by Paul de Senneville (1976), is under copyright and is not in this repository; the builder supplies a recording of it.
 
 ## License
 
 * **Code** (everything that is a program: `tools/`, `web/`, the build scripts): [MIT License](LICENSE).
-* **Films and content** (the rendered films, covers, narration scripts, subtitles and music): [CC BY-NC 4.0](LICENSE-CONTENT.md). Share and adapt them with credit to "Uio and Claude", but not commercially.
+* **Films and content** (the rendered films, covers, narration scripts, subtitles and music): [CC BY-NC 4.0](LICENSE-CONTENT.md). Share and adapt them with credit to "Uio and Claude" (or "Uio and Codex" for the film made with Codex; see the *Made with* column above), but not commercially.
 * **Third-party material** (the artworks, photographs and data in the art, civilization, Norse and Adeline films; the Adeline film's music, *Ballade pour Adeline* by Paul de Senneville, which is not in this repository; the fonts; the narration voice) keeps its own license; see [LICENSE-CONTENT.md](LICENSE-CONTENT.md) and each film's `CREDITS.md`.

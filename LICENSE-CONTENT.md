@@ -6,7 +6,7 @@ The films in this repository and the creative content they are made from are lic
 Full legal text: <https://creativecommons.org/licenses/by-nc/4.0/legalcode>
 Summary: <https://creativecommons.org/licenses/by-nc/4.0/>
 
-Copyright (c) 2026 Uio. The films were created by Uio and Claude.
+Copyright (c) 2026 Uio. The films were created by Uio with an AI coding tool: Claude for most of them, and Codex for *AI Video Tools, Compared*. The film table in [README.md](README.md) names the tool behind each film.
 
 ## What this license covers
 
@@ -23,7 +23,7 @@ licensed separately under the MIT License: see [LICENSE](LICENSE).
 You may share the films and adapt them (cut clips, translate the subtitles, show them in class, re-edit them),
 as long as you:
 
-* **give credit**: "*Film title* by Uio and Claude, CC BY-NC 4.0", with a link to this repository or the license, and say if you changed anything;
+* **give credit**: "*Film title* by Uio and Claude, CC BY-NC 4.0" (or "by Uio and Codex" for a film made with Codex), with a link to this repository or the license, and say if you changed anything;
 * **do not use them commercially**: no selling, no paid products, and no advertising revenue from the films or adaptations of them.
 
 For commercial use, ask the copyright holder first.
