@@ -19,7 +19,7 @@ The narration and code-rendered graphics are original to this film. Historical c
 
 ## Visuals, narration and music
 
-- The panorama in `assets/ai-history-panorama.png` is an original AI-generated image made for this film with OpenAI image generation (2026). The binary image is excluded from Git by the repository's media policy; the renderer has a code-drawn fallback.
-- Other diagrams, timelines, cards and animations are original canvas graphics in `web/main.js`.
+- The scene plates in `assets/scene-automata.png`, `scene-turing.png`, `scene-dartmouth.png`, `scene-expert-systems.png` and `scene-modern-ai.png` are original images generated for this film with OpenAI image generation (2026). The binary images are excluded from Git by the repository's media policy; code-rendered backgrounds keep the film buildable without them.
+- All shot-specific diagrams, timelines, charts, transitions and animations are original Canvas graphics in `web/visuals.js`, mapped to narration statements by `web/storyboard.js`.
 - Narration uses Microsoft Ava through `edge-tts`.
 - Original background music is synthesized sample by sample in `tools/music.py`; it uses no recordings or samples.

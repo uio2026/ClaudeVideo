@@ -2,7 +2,7 @@
 
 A short, visual introduction to AI's long development: from the mathematical idea of a programmable machine and the Dartmouth workshop, through symbolic systems, expert systems and AI winters, to machine learning, deep learning, transformers and generative AI. The story emphasizes changing approaches and recurring limits instead of presenting progress as a straight line.
 
-The film is narrated in English by a female neural voice, with English and Chinese subtitles. Its original score is composed in Python. The chapter graphics are rendered from code, with an original AI-generated historical panorama used as an in-video image. If that optional image is absent on another checkout, the renderer uses a code-drawn background so the film still builds.
+The film is narrated in English by a female neural voice, with English and Chinese subtitles. Its original score is composed in Python. Five original AI-generated scene plates are combined with statement-by-statement Canvas animation and data visualization. The plates are optional local assets; code-rendered backgrounds keep the film buildable when they are absent.
 
 ## Build it
 
@@ -43,7 +43,7 @@ python tools/mix.py --mux
 node tools/cover.mjs
 ```
 
-`script.json` contains the narration and its Chinese translation, with `|` marking phrase breaks. `tools/tts.py` uses speech word timings to synchronize each bilingual phrase cue. The captions use the two-row HTML overlay pattern from `art-video` and `civilization-video`; `web/main.js` animates the timeline at 1080p. `tools/music.py` composes the score, and `tools/render.mjs` captures frames in headless Chrome and encodes them with FFmpeg. The panorama in `assets/` is an optional local generated image; if it is missing, the code-drawn visual fallback is used.
+`script.json` contains the narration, Chinese translation, phrase breaks and one shot ID for every statement. `STORYBOARD.md` explains the visual plan; `web/storyboard.js` maps shot IDs to art direction, and `web/visuals.js` animates each beat. `tools/tts.py` uses speech word timings to synchronize each bilingual phrase cue. The captions use the two-row HTML overlay pattern from `art-video` and `civilization-video`. `tools/music.py` composes the score, and `tools/render.mjs` captures frames in headless Chrome and encodes them with FFmpeg.
 
 Use `./clean.ps1` or `./clean.sh` before a clean rebuild. Set `WORKERS=3` with the shell script or use `./build.ps1 -Workers 3` on a smaller machine.
 

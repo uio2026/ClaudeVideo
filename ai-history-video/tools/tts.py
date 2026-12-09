@@ -142,6 +142,8 @@ async def main():
             }
             if "tag" in ln:
                 entry["tag"] = ln["tag"]
+            if "shot" in ln:
+                entry["shot"] = ln["shot"]
             scene["lines"].append(entry)
             line_no += 1
             t = entry["end"] + (ln.get("gap", gap) if i < len(sc["lines"]) - 1 else 0)

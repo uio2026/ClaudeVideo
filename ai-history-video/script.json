@@ -1,6 +1,6 @@
 {
-  "title": { "en": "A History of Artificial Intelligence", "zh": "人工智能发展史" },
-  "subtitle": { "en": "From rules to learning to generation", "zh": "从规则、学习到生成" },
+  "title": {"en": "A History of Artificial Intelligence", "zh": "人工智能发展史"},
+  "subtitle": {"en": "From rules to learning to generation", "zh": "从规则、学习到生成"},
   "voice": "en-US-AvaMultilingualNeural",
   "rate": "-4%",
   "gap": 0.45,
@@ -8,85 +8,85 @@
     {
       "id": "intro", "pre": 0.6, "post": 3.8,
       "lines": [
-        { "en": "Every generation builds a machine that seems to cross a boundary.", "zh": "每一代人都会造出一台似乎跨越边界的机器。" },
-        { "en": "First it calculates. | Then it plays. | Now it talks, draws, and writes code.", "zh": "它先会计算， |后来会下棋， |如今还能对话、绘图、编写代码。" },
-        { "en": "To understand this moment, | follow the longer story of artificial intelligence.", "zh": "要理解此刻， |我们得沿着人工智能更漫长的历史一路走来。" }
+        {"shot": "threshold", "en": "Every generation builds a machine that seems to cross a boundary.", "zh": "每一代人都会造出一台似乎跨越边界的机器。"},
+        {"shot": "capability-sequence", "en": "First it calculates. | Then it plays. | Now it talks, draws, and writes code.", "zh": "它先会计算， |后来会下棋， |如今还能对话、绘图、编写代码。"},
+        {"shot": "history-journey", "en": "To understand this moment, | follow the longer story of artificial intelligence.", "zh": "要理解此刻， |我们得沿着人工智能更漫长的历史一路走来。"}
       ]
     },
     {
       "id": "dreams", "pre": 0.8, "post": 3.2,
-      "chapter": { "num": "01", "en": "The dream becomes a question", "zh": "梦想成为问题" },
+      "chapter": {"num": "01", "en": "The dream becomes a question", "zh": "梦想成为问题"},
       "lines": [
-        { "en": "For centuries, people imagined artificial servants: | statues that moved, clockwork that imitated life, | and stories of made beings.", "zh": "几个世纪以来，人们想象着人造仆从： | 会动的雕像、模仿生命的钟表机械， |以及被创造出来的生命故事。" },
-        { "en": "Those dreams were not artificial intelligence. | They were a question waiting for a new kind of machine.", "zh": "那些梦想还不是人工智能， |而是在等待一种新机器来回答的问题。" },
-        { "en": "In the nineteen thirties, Alan Turing described | a simple abstract machine that could follow instructions and compute.", "zh": "二十世纪三十年代，艾伦·图灵描述了一种 |能够遵循指令并进行计算的简单抽象机器。" },
-        { "en": "In nineteen fifty, he asked whether machines could think, | and proposed an imitation game | to make that question testable.", "zh": "一九五〇年，他提出机器能否思考， | 并设计了模仿游戏， |让这个问题可以接受检验。" }
+        {"shot": "clockwork-dreams", "en": "For centuries, people imagined artificial servants: | statues that moved, clockwork that imitated life, | and stories of made beings.", "zh": "几个世纪以来，人们想象着人造仆从： | 会动的雕像、模仿生命的钟表机械， |以及被创造出来的生命故事。"},
+        {"shot": "question-to-machine", "en": "Those dreams were not artificial intelligence. | They were a question waiting for a new kind of machine.", "zh": "那些梦想还不是人工智能， |而是在等待一种新机器来回答的问题。"},
+        {"shot": "turing-machine", "en": "In the nineteen thirties, Alan Turing described | a simple abstract machine that could follow instructions and compute.", "zh": "二十世纪三十年代，艾伦·图灵描述了一种 |能够遵循指令并进行计算的简单抽象机器。"},
+        {"shot": "imitation-game", "en": "In nineteen fifty, he asked whether machines could think, | and proposed an imitation game | to make that question testable.", "zh": "一九五〇年，他提出机器能否思考， | 并设计了模仿游戏， |让这个问题可以接受检验。"}
       ]
     },
     {
       "id": "birth", "pre": 0.8, "post": 3.2,
-      "chapter": { "num": "02", "en": "A field gets a name", "zh": "一个领域有了名字" },
+      "chapter": {"num": "02", "en": "A field gets a name", "zh": "一个领域有了名字"},
       "lines": [
-        { "en": "In nineteen fifty-five, John McCarthy and his colleagues | proposed a summer study at Dartmouth College.", "zh": "一九五五年，约翰·麦卡锡和同事 |提议在达特茅斯学院举办一次夏季研究项目。" },
-        { "en": "The proposal used a new name: artificial intelligence. | The workshop took place in nineteen fifty-six.", "zh": "提案使用了一个新名称：人工智能。 |研讨会在一九五六年举行。" },
-        { "en": "Its bold conjecture was that learning and intelligence | might be described precisely enough for a machine to simulate them.", "zh": "它大胆猜想：学习和智能 |或许能被精确描述到足以让机器模拟的程度。" },
-        { "en": "Early programs proved logic theorems and solved toy problems. | A new science seemed close to human reasoning.", "zh": "早期程序证明逻辑定理、解决简化问题。 |一门新科学似乎已接近人类推理。" },
-        { "en": "In nineteen fifty-eight, Frank Rosenblatt described the perceptron, | an early system that adjusted its connections to learn simple patterns.", "zh": "一九五八年，弗兰克·罗森布拉特提出感知机， |这种早期系统会调整连接来学习简单模式。" }
+        {"shot": "dartmouth-proposal", "en": "In nineteen fifty-five, John McCarthy and his colleagues | proposed a summer study at Dartmouth College.", "zh": "一九五五年，约翰·麦卡锡和同事 |提议在达特茅斯学院举办一次夏季研究项目。"},
+        {"shot": "field-name", "en": "The proposal used a new name: artificial intelligence. | The workshop took place in nineteen fifty-six.", "zh": "提案使用了一个新名称：人工智能。 |研讨会在一九五六年举行。"},
+        {"shot": "intelligence-conjecture", "en": "Its bold conjecture was that learning and intelligence | might be described precisely enough for a machine to simulate them.", "zh": "它大胆猜想：学习和智能 |或许能被精确描述到足以让机器模拟的程度。"},
+        {"shot": "proof-tree", "en": "Early programs proved logic theorems and solved toy problems. | A new science seemed close to human reasoning.", "zh": "早期程序证明逻辑定理、解决简化问题。 |一门新科学似乎已接近人类推理。"},
+        {"shot": "perceptron", "en": "In nineteen fifty-eight, Frank Rosenblatt described the perceptron, | an early system that adjusted its connections to learn simple patterns.", "zh": "一九五八年，弗兰克·罗森布拉特提出感知机， |这种早期系统会调整连接来学习简单模式。"}
       ]
     },
     {
       "id": "winter", "pre": 0.8, "post": 3.2,
-      "chapter": { "num": "03", "en": "The winters of overconfidence", "zh": "过度乐观之后的寒冬" },
+      "chapter": {"num": "03", "en": "The winters of overconfidence", "zh": "过度乐观之后的寒冬"},
       "lines": [
-        { "en": "But a demonstration is not a general intelligence. | Programs that worked in small worlds struggled with messy reality.", "zh": "但一次演示并不等于通用智能。 |在小环境里有效的程序，面对复杂现实便会力不从心。" },
-        { "en": "Computers were slow, data was scarce, | and early promises outran what the machines could deliver.", "zh": "当时的计算机速度慢、数据稀缺， |早期承诺远远超过了机器的能力。" },
-        { "en": "A nineteen seventy-three British review led by James Lighthill | criticized much of the field's progress and helped trigger funding cuts.", "zh": "一九七三年，詹姆斯·莱特希尔主持的英国评估 |批评了该领域的许多进展，并助推了经费削减。" },
-        { "en": "Researchers call the resulting cycles of retreat and renewed hope AI winters. | The work continued, but expectations cooled.", "zh": "研究者把随后希望退潮、再度兴起的周期称为人工智能寒冬。 |研究仍在继续，只是期待降温了。" }
+        {"shot": "toy-world", "en": "But a demonstration is not a general intelligence. | Programs that worked in small worlds struggled with messy reality.", "zh": "但一次演示并不等于通用智能。 |在小环境里有效的程序，面对复杂现实便会力不从心。"},
+        {"shot": "scarcity", "en": "Computers were slow, data was scarce, | and early promises outran what the machines could deliver.", "zh": "当时的计算机速度慢、数据稀缺， |早期承诺远远超过了机器的能力。"},
+        {"shot": "lighthill-review", "en": "A nineteen seventy-three British review led by James Lighthill | criticized much of the field's progress and helped trigger funding cuts.", "zh": "一九七三年，詹姆斯·莱特希尔主持的英国评估 |批评了该领域的许多进展，并助推了经费削减。"},
+        {"shot": "winter-cycle", "en": "Researchers call the resulting cycles of retreat and renewed hope AI winters. | The work continued, but expectations cooled.", "zh": "研究者把随后希望退潮、再度兴起的周期称为人工智能寒冬。 |研究仍在继续，只是期待降温了。"}
       ]
     },
     {
       "id": "rules", "pre": 0.8, "post": 3.2,
-      "chapter": { "num": "04", "en": "Teach the rules, then learn from examples", "zh": "先教规则，再从例子中学习" },
+      "chapter": {"num": "04", "en": "Teach the rules, then learn from examples", "zh": "先教规则，再从例子中学习"},
       "lines": [
-        { "en": "In the nineteen seventies and eighties, expert systems found a practical path: | put specialists' knowledge into explicit rules.", "zh": "在二十世纪七八十年代，专家系统找到了一条实用路径： |把专家知识写成明确规则。" },
-        { "en": "Stanford's MYCIN research system used rules | to advise doctors about infections and possible antibiotic treatments.", "zh": "斯坦福的 MYCIN 研究系统运用规则， |为医生提供感染诊断和抗生素治疗建议。" },
-        { "en": "These systems could be useful in a narrow domain, | but every new fact had to be gathered and encoded by people.", "zh": "这些系统在狭窄领域可能很有用， |但每一条新知识都要由人搜集并编码。" },
-        { "en": "Rules were brittle outside their boundaries. | Maintaining them became costly, | and the market for specialized AI machines collapsed.", "zh": "规则一旦超出适用范围就很脆弱。 |维护成本越来越高， |专用人工智能机器的市场也随之崩塌。" },
-        { "en": "Another idea kept growing: | instead of writing every rule, let a program learn patterns from examples.", "zh": "另一个想法却持续发展： |与其逐条编写规则，不如让程序从例子中学习模式。" }
+        {"shot": "expert-rules", "en": "In the nineteen seventies and eighties, expert systems found a practical path: | put specialists' knowledge into explicit rules.", "zh": "在二十世纪七八十年代，专家系统找到了一条实用路径： |把专家知识写成明确规则。"},
+        {"shot": "mycin-advice", "en": "Stanford's MYCIN research system used rules | to advise doctors about infections and possible antibiotic treatments.", "zh": "斯坦福的 MYCIN 研究系统运用规则， |为医生提供感染诊断和抗生素治疗建议。"},
+        {"shot": "knowledge-bottleneck", "en": "These systems could be useful in a narrow domain, | but every new fact had to be gathered and encoded by people.", "zh": "这些系统在狭窄领域可能很有用， |但每一条新知识都要由人搜集并编码。"},
+        {"shot": "market-collapse", "en": "Rules were brittle outside their boundaries. | Maintaining them became costly, | and the market for specialized AI machines collapsed.", "zh": "规则一旦超出适用范围就很脆弱。 |维护成本越来越高， |专用人工智能机器的市场也随之崩塌。"},
+        {"shot": "learn-from-examples", "en": "Another idea kept growing: | instead of writing every rule, let a program learn patterns from examples.", "zh": "另一个想法却持续发展： |与其逐条编写规则，不如让程序从例子中学习模式。"}
       ]
     },
     {
       "id": "learning", "pre": 0.8, "post": 3.2,
-      "chapter": { "num": "05", "en": "Data changes the scale", "zh": "数据改变了规模" },
+      "chapter": {"num": "05", "en": "Data changes the scale", "zh": "数据改变了规模"},
       "lines": [
-        { "en": "Statistics, better computers, larger datasets, and learning algorithms | gradually changed what was practical.", "zh": "统计方法、更好的计算机、更大的数据集和学习算法， |逐渐改变了人工智能能做到的事。" },
-        { "en": "In nineteen eighty-six, researchers demonstrated | how backpropagation could help networks of artificial neurons | learn useful internal representations.", "zh": "一九八六年，研究者展示了 |反向传播如何帮助人工神经网络 |学到有用的内部表示。" },
-        { "en": "In nineteen ninety-seven, IBM's Deep Blue defeated chess champion Garry Kasparov in a match, | using specialized hardware and search.", "zh": "一九九七年，IBM 的深蓝在比赛中击败了国际象棋冠军加里·卡斯帕罗夫， |依靠的是专用硬件与搜索。" },
-        { "en": "Then, in twenty twelve, a deep neural network called AlexNet | sharply improved image recognition on the ImageNet benchmark.", "zh": "随后在二〇一二年，名为 AlexNet 的深度神经网络 |大幅提升了 ImageNet 基准上的图像识别表现。" },
-        { "en": "On the ImageNet test, the winning AlexNet ensemble | had a top-five error of fifteen point three percent; | the runner-up scored twenty-six point two.", "zh": "在 ImageNet 测试中，AlexNet 获胜集成模型 |的前五项错误率为百分之十五点三； | 第二名为百分之二十六点二。" },
-        { "en": "Instead of hand-writing visual rules, | the network learned layered features from many labeled pictures.", "zh": "研究者不再手写视觉规则， |而是让网络从大量标注图片中学习层层递进的特征。" },
-        { "en": "In twenty sixteen, AlphaGo combined neural networks with search | to defeat Lee Sedol, a leading Go champion.", "zh": "二〇一六年，AlphaGo 将神经网络与搜索结合， |击败了顶尖围棋冠军李世石。" }
+        {"shot": "scale-factors", "en": "Statistics, better computers, larger datasets, and learning algorithms | gradually changed what was practical.", "zh": "统计方法、更好的计算机、更大的数据集和学习算法， |逐渐改变了人工智能能做到的事。"},
+        {"shot": "backpropagation", "en": "In nineteen eighty-six, researchers demonstrated | how backpropagation could help networks of artificial neurons | learn useful internal representations.", "zh": "一九八六年，研究者展示了 |反向传播如何帮助人工神经网络 |学到有用的内部表示。"},
+        {"shot": "deep-blue", "en": "In nineteen ninety-seven, IBM's Deep Blue defeated chess champion Garry Kasparov in a match, | using specialized hardware and search.", "zh": "一九九七年，IBM 的深蓝在比赛中击败了国际象棋冠军加里·卡斯帕罗夫， |依靠的是专用硬件与搜索。"},
+        {"shot": "imagenet-vision", "en": "Then, in twenty twelve, a deep neural network called AlexNet | sharply improved image recognition on the ImageNet benchmark.", "zh": "随后在二〇一二年，名为 AlexNet 的深度神经网络 |大幅提升了 ImageNet 基准上的图像识别表现。"},
+        {"shot": "imagenet-result", "en": "On the ImageNet test, the winning AlexNet ensemble | had a top-five error of fifteen point three percent; | the runner-up scored twenty-six point two.", "zh": "在 ImageNet 测试中，AlexNet 获胜集成模型 |的前五项错误率为百分之十五点三； | 第二名为百分之二十六点二。"},
+        {"shot": "layered-features", "en": "Instead of hand-writing visual rules, | the network learned layered features from many labeled pictures.", "zh": "研究者不再手写视觉规则， |而是让网络从大量标注图片中学习层层递进的特征。"},
+        {"shot": "alphago", "en": "In twenty sixteen, AlphaGo combined neural networks with search | to defeat Lee Sedol, a leading Go champion.", "zh": "二〇一六年，AlphaGo 将神经网络与搜索结合， |击败了顶尖围棋冠军李世石。"}
       ]
     },
     {
       "id": "generation", "pre": 0.8, "post": 3.4,
-      "chapter": { "num": "06", "en": "From recognition to generation", "zh": "从识别走向生成" },
+      "chapter": {"num": "06", "en": "From recognition to generation", "zh": "从识别走向生成"},
       "lines": [
-        { "en": "A paper in twenty seventeen introduced the Transformer, | a way to process sequences using attention rather than recurrence.", "zh": "二〇一七年的一篇论文提出了 Transformer： |用注意力机制处理序列，而不依赖循环结构。" },
-        { "en": "Training on vast collections of text | let language models learn patterns that could transfer to many tasks.", "zh": "在海量文本上训练， |使语言模型学到的模式可以迁移到许多任务。" },
-        { "en": "The GPT-three paper compared model sizes | from one hundred and twenty-five million | to one hundred and seventy-five billion parameters.", "zh": "GPT-3 论文比较了不同规模的模型， | 参数量从一亿两千五百万 |到一千七百五十亿。" },
-        { "en": "GPT-three, published in twenty twenty, showed that a large language model | could adapt to some tasks from examples in its prompt.", "zh": "二〇二〇年发表的 GPT-3 展示了大型语言模型 |如何根据提示中的示例适应某些任务。" },
-        { "en": "When ChatGPT arrived in twenty twenty-two, | millions of people could try a conversational AI for themselves.", "zh": "二〇二二年 ChatGPT 面世后， |数百万人可以亲自体验对话式人工智能。" },
-        { "en": "Today, generative systems can produce text, images, audio, video, and code. | They can also sound certain while being wrong.", "zh": "如今，生成式系统可以创作文字、图像、音频、视频和代码； |它们有时也会在出错时显得信心十足。" },
-        { "en": "Their history is not a straight line from failure to triumph. | It is a long exchange between bold ideas, real limits, | and patient work.", "zh": "这段历史并非从失败直线走向胜利。 | 而是大胆设想、现实局限 |与耐心探索之间漫长的往复。" }
+        {"shot": "transformer-attention", "en": "A paper in twenty seventeen introduced the Transformer, | a way to process sequences using attention rather than recurrence.", "zh": "二〇一七年的一篇论文提出了 Transformer： |用注意力机制处理序列，而不依赖循环结构。"},
+        {"shot": "language-training", "en": "Training on vast collections of text | let language models learn patterns that could transfer to many tasks.", "zh": "在海量文本上训练， |使语言模型学到的模式可以迁移到许多任务。"},
+        {"shot": "gpt3-scaling", "en": "The GPT-three paper compared model sizes | from one hundred and twenty-five million | to one hundred and seventy-five billion parameters.", "zh": "GPT-3 论文比较了不同规模的模型， | 参数量从一亿两千五百万 |到一千七百五十亿。"},
+        {"shot": "few-shot-learning", "en": "GPT-three, published in twenty twenty, showed that a large language model | could adapt to some tasks from examples in its prompt.", "zh": "二〇二〇年发表的 GPT-3 展示了大型语言模型 |如何根据提示中的示例适应某些任务。"},
+        {"shot": "chatgpt", "en": "When ChatGPT arrived in twenty twenty-two, | millions of people could try a conversational AI for themselves.", "zh": "二〇二二年 ChatGPT 面世后， |数百万人可以亲自体验对话式人工智能。"},
+        {"shot": "multimodal-output", "en": "Today, generative systems can produce text, images, audio, video, and code. | They can also sound certain while being wrong.", "zh": "如今，生成式系统可以创作文字、图像、音频、视频和代码； |它们有时也会在出错时显得信心十足。"},
+        {"shot": "not-a-line", "en": "Their history is not a straight line from failure to triumph. | It is a long exchange between bold ideas, real limits, | and patient work.", "zh": "这段历史并非从失败直线走向胜利。 | 而是大胆设想、现实局限 |与耐心探索之间漫长的往复。"}
       ]
     },
     {
       "id": "ending", "pre": 0.9, "post": 4.5,
-      "chapter": { "num": "07", "en": "The story is still unfolding", "zh": "故事仍在继续" },
+      "chapter": {"num": "07", "en": "The story is still unfolding", "zh": "故事仍在继续"},
       "lines": [
-        { "en": "This video was created by Uio and Codex.", "zh": "本视频由 Uio 与 Codex 共同创作。" },
-        { "en": "If you enjoyed it, please consider subscribing.", "zh": "如果你喜欢本视频，欢迎订阅。" }
+        {"shot": "closing-credit", "en": "This video was created by Uio and Codex.", "zh": "本视频由 Uio 与 Codex 共同创作。"},
+        {"shot": "subscribe", "en": "If you enjoyed it, please consider subscribing.", "zh": "如果你喜欢本视频，欢迎订阅。"}
       ]
     }
   ]
