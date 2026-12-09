@@ -25,10 +25,15 @@ There is no video editor and no timeline to drag clips around in. Uio chooses th
 | 9 | **Attention Is All You Need, Explained** · 《Attention Is All You Need》详解 | the Transformer paper, layer by layer, for engineers | 25:39 | [`attention-video`](attention-video/) | Claude Code · Claude Opus 5.5 |
 | 10 | **Ballade pour Adeline** · 水边的阿狄丽娜 | a music video: Julie Manet grows up through her mother Berthe Morisot's paintings | 2:49 | [`adeline-video`](adeline-video/) | Claude Code · Claude Opus 5.5 |
 | 11 | **AI Video Tools, Compared** · AI 视频工具对比 | a practical guide to choosing and using AI video tools | 11:25 | [`ai-video-tools-video`](ai-video-tools-video/) | Codex · gpt-6-luna |
+| 12 | **A History of Artificial Intelligence** · 人工智能发展史 | the development of AI, from early ideas and symbolic reasoning to machine learning, deep learning and generative models | 5:10 | [`ai-history-video`](ai-history-video/) | Codex · GPT-6 |
 
 ### AI Video Tools, Compared · AI 视频工具对比
 
 A practical guide to prompt-to-video, image-to-video, code-only animation and hybrid workflows. It compares Google Flow/Veo, Runway, Kling, Adobe Firefly, Pika and Luma by task fit and current US-dollar credit examples, then walks through planning shots, prompting, drafting, editing and checking a finished video. Prices were checked on December 7, 2026 and can change; the comparison also explains how to make an entire video with code without paying per-clip model credits. See [`ai-video-tools-video`](ai-video-tools-video/) for the build scripts and source links.
+
+### A History of Artificial Intelligence · 人工智能发展史
+
+A visual introduction to the history of AI, from Turing's question and the 1956 Dartmouth workshop through symbolic programs, expert systems and AI winters to data-driven machine learning, AlexNet, AlphaGo, Transformers and today's generative models. It tells the story as cycles of ambition, limits and patient learning. See [`ai-history-video`](ai-history-video/) for build instructions and historical sources.
 
 ### The Beauty of Mathematics · 数学之美
 

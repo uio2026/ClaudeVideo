@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<style>
+*{box-sizing:border-box}html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#07111d;color:#f4f1e9;font-family:Arial,"Microsoft YaHei",sans-serif}
+.cover{width:100vw;height:100vh;position:relative;display:flex;flex-direction:column;justify-content:center;align-items:center;overflow:hidden;background:radial-gradient(ellipse at 50% 42%,#153c52 0,#0d1a2b 48%,#07111d 100%)}
+.cover:before{content:"";position:absolute;inset:0;background:linear-gradient(110deg,#07111d77,#07111d44),url("../assets/ai-history-panorama.png") center/cover;opacity:.45}
+.glow{position:absolute;width:58vw;height:58vw;border-radius:50%;background:radial-gradient(circle,#5e64ec 0,transparent 68%);opacity:.18;right:-4vw;top:2vh}
+.eyebrow{position:relative;font-size:clamp(18px,1.45vw,28px);letter-spacing:.3em;text-transform:uppercase;color:#69dfd3;margin-bottom:3vh}
+h1{position:relative;text-align:center;font-size:clamp(48px,7.6vw,146px);line-height:.95;letter-spacing:-.04em;margin:0 5vw 2vh;font-weight:800;max-width:1720px;text-shadow:0 8px 40px #000b}
+.zh{position:relative;font-size:clamp(26px,3vw,58px);color:#ffc879;letter-spacing:.14em;margin-bottom:4vh}
+.timeline{position:relative;display:flex;align-items:center;gap:1.1vw;margin:1vh 5vw}.item{width:18vw;height:14vh;min-height:100px;border:1px solid #ffffff35;border-radius:20px;background:linear-gradient(145deg,#132840e8,#12182be8);display:flex;align-items:center;justify-content:center;text-align:center;padding:1vw;font-size:clamp(16px,1.6vw,30px);font-weight:700;box-shadow:0 18px 55px #0008}.item:nth-child(2){color:#ffc879}.item:nth-child(3){color:#69dfd3}.item:nth-child(4){color:#b79cff}.arrow{color:#ffffff99;font-size:2vw}
+.footer{position:absolute;bottom:4vh;font-size:clamp(16px,1.3vw,25px);color:#d2d8e3;letter-spacing:.12em}
+@media(max-aspect-ratio:4/5){.cover{justify-content:flex-start;padding-top:8vh}.eyebrow{font-size:2.4vw;margin-bottom:2vh}h1{font-size:8vw;line-height:.96;margin:0 5vw 2vh}.zh{font-size:4vw;margin-bottom:3vh}.timeline{display:grid;grid-template-columns:1fr 1fr;gap:1.5vh 2vw;width:84vw;margin:0}.item{width:100%;height:12vh;min-height:0;font-size:4vw}.timeline .item:nth-of-type(3){grid-column:1/-1;width:50%;justify-self:center}.arrow{display:none}.footer{bottom:4vh;font-size:3.5vw}}
+</style>
+<div class="cover"><div class="glow"></div><div class="eyebrow">A VISUAL INTRODUCTION</div><h1>ARTIFICIAL<br>INTELLIGENCE</h1><div class="zh">人工智能发展史</div><div class="timeline"><div class="item">RULES</div><span class="arrow">›</span><div class="item">LEARNING</div><span class="arrow">›</span><div class="item">GENERATION</div></div><div class="footer">Uio &amp; Codex</div></div>
+</html>

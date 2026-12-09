@@ -12,7 +12,7 @@ This is a public, open-source repository on GitHub: everything committed can be 
 ## When creating a video
 - Create a new folder in this repository, named `<topic>-video`.
 - Aim for the highest quality: 1080p, narration in sync with the picture, no text cut off, and check rendered frames before saying it is done.
-- When the AI agent can generate images, create original images for scenes that would benefit from them and use them in the video; not every scene needs one.
+- When image generation is available, create original images for scenes that benefit from them and include those generated images in the rendered video. Use code-rendered visuals for the other scenes.
 - Generate two covers in the video folder: horizontal `cover.png` (1920×1080) and vertical `cover-vertical.png` (1080×1920).
 - Write clean and build scripts for Windows (`.ps1`) and macOS/Linux (`.sh`): `clean` deletes the previous build output; `build` builds the whole video from code.
 - Write a README.md in the video folder: introduce the video, list the prerequisites, and explain how to build it with one command and step by step.
@@ -48,6 +48,7 @@ Keep each video true to its goal and language when rebuilding or editing it.
 | 9 | `attention-video` | Attention Is All You Need, Explained · 《Attention Is All You Need》详解 | Explain the Transformer paper to engineers, block by block, with every tensor shape and attention worked out with real numbers | English, male voice (by request) | English-Chinese | Finished |
 | 10 | `adeline-video` | Ballade pour Adeline · 水边的阿狄丽娜 | A music video: Julie Manet grows up through her mother Berthe Morisot's paintings, cut to the beat of a piano recording | None (music only) | Short English-Chinese captions | Finished |
 | 11 | `ai-video-tools-video` | AI Video Tools, Compared · AI 视频工具对比 | A practical guide to choosing AI video tools (Flow/Veo, Runway, Kling, Firefly, Pika, Luma): styles, cost and a step-by-step workflow | English, female voice | English-Chinese | Finished |
+| 12 | `ai-history-video` | A History of Artificial Intelligence · 人工智能发展史 | Introduce the development of AI, from early ideas and symbolic reasoning through machine learning and deep learning to today's generative models | English, female voice | English-Chinese | Finished |
 
 ## Git
-- Work on my personal branch. Push only when I ask: merge into main locally, then `git push origin main`. Never push other branches.
+- Work on my personal branch. Commit each completed change and leave the staging area clean. Push only when I ask: merge into main locally, then `git push origin main`. Never push other branches.

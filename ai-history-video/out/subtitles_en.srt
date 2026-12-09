@@ -1,0 +1,315 @@
+1
+00:00:00,480 --> 00:00:04,657
+Every generation builds a machine that seems to cross a boundary.
+
+2
+00:00:04,667 --> 00:00:06,354
+First it calculates.
+
+3
+00:00:06,354 --> 00:00:07,747
+Then it plays.
+
+4
+00:00:07,747 --> 00:00:10,563
+Now it talks, draws, and writes code.
+
+5
+00:00:10,573 --> 00:00:12,429
+To understand this moment,
+
+6
+00:00:12,429 --> 00:00:16,000
+follow the longer story of artificial intelligence.
+
+7
+00:00:20,160 --> 00:00:24,060
+For centuries, people imagined artificial servants:
+
+8
+00:00:24,060 --> 00:00:28,227
+statues that moved, clockwork that imitated life,
+
+9
+00:00:28,227 --> 00:00:30,600
+and stories of made beings.
+
+10
+00:00:30,610 --> 00:00:33,690
+Those dreams were not artificial intelligence.
+
+11
+00:00:33,690 --> 00:00:37,092
+They were a question waiting for a new kind of machine.
+
+12
+00:00:37,102 --> 00:00:40,052
+In the nineteen thirties, Alan Turing described
+
+13
+00:00:40,052 --> 00:00:44,847
+a simple abstract machine that could follow instructions and compute.
+
+14
+00:00:44,857 --> 00:00:48,614
+In nineteen fifty, he asked whether machines could think,
+
+15
+00:00:48,614 --> 00:00:50,567
+and proposed an imitation game
+
+16
+00:00:50,567 --> 00:00:52,576
+to make that question testable.
+
+17
+00:00:56,136 --> 00:00:59,515
+In nineteen fifty-five, John McCarthy and his colleagues
+
+18
+00:00:59,515 --> 00:01:02,774
+proposed a summer study at Dartmouth College.
+
+19
+00:01:02,784 --> 00:01:06,801
+The proposal used a new name: artificial intelligence.
+
+20
+00:01:06,801 --> 00:01:09,904
+The workshop took place in nineteen fifty-six.
+
+21
+00:01:09,914 --> 00:01:12,968
+Its bold conjecture was that learning and intelligence
+
+22
+00:01:12,968 --> 00:01:16,982
+might be described precisely enough for a machine to simulate them.
+
+23
+00:01:16,992 --> 00:01:21,517
+Early programs proved logic theorems and solved toy problems.
+
+24
+00:01:21,517 --> 00:01:24,971
+A new science seemed close to human reasoning.
+
+25
+00:01:24,981 --> 00:01:29,259
+In nineteen fifty-eight, Frank Rosenblatt described the perceptron,
+
+26
+00:01:29,259 --> 00:01:33,885
+an early system that adjusted its connections to learn simple patterns.
+
+27
+00:01:37,445 --> 00:01:41,358
+But a demonstration is not a general intelligence.
+
+28
+00:01:41,358 --> 00:01:45,515
+Programs that worked in small worlds struggled with messy reality.
+
+29
+00:01:45,525 --> 00:01:48,436
+Computers were slow, data was scarce,
+
+30
+00:01:48,436 --> 00:01:52,163
+and early promises outran what the machines could deliver.
+
+31
+00:01:52,173 --> 00:01:55,591
+A nineteen seventy-three British review led by James Lighthill
+
+32
+00:01:55,591 --> 00:02:00,165
+criticized much of the field's progress and helped trigger funding cuts.
+
+33
+00:02:00,175 --> 00:02:05,768
+Researchers call the resulting cycles of retreat and renewed hope AI winters.
+
+34
+00:02:05,768 --> 00:02:09,222
+The work continued, but expectations cooled.
+
+35
+00:02:12,782 --> 00:02:18,010
+In the nineteen seventies and eighties, expert systems found a practical path:
+
+36
+00:02:18,010 --> 00:02:21,256
+put specialists' knowledge into explicit rules.
+
+37
+00:02:21,266 --> 00:02:23,981
+Stanford's MYCIN research system used rules
+
+38
+00:02:23,981 --> 00:02:28,854
+to advise doctors about infections and possible antibiotic treatments.
+
+39
+00:02:28,864 --> 00:02:31,384
+These systems could be useful in a narrow domain,
+
+40
+00:02:31,384 --> 00:02:35,580
+but every new fact had to be gathered and encoded by people.
+
+41
+00:02:35,590 --> 00:02:38,425
+Rules were brittle outside their boundaries.
+
+42
+00:02:38,425 --> 00:02:40,664
+Maintaining them became costly,
+
+43
+00:02:40,664 --> 00:02:44,222
+and the market for specialized AI machines collapsed.
+
+44
+00:02:44,232 --> 00:02:46,374
+Another idea kept growing:
+
+45
+00:02:46,374 --> 00:02:51,443
+instead of writing every rule, let a program learn patterns from examples.
+
+46
+00:02:55,003 --> 00:02:59,580
+Statistics, better computers, larger datasets, and learning algorithms
+
+47
+00:02:59,580 --> 00:03:02,344
+gradually changed what was practical.
+
+48
+00:03:02,354 --> 00:03:05,186
+In nineteen eighty-six, researchers demonstrated
+
+49
+00:03:05,186 --> 00:03:08,936
+how backpropagation could help networks of artificial neurons
+
+50
+00:03:08,936 --> 00:03:11,857
+learn useful internal representations.
+
+51
+00:03:11,867 --> 00:03:18,541
+In nineteen ninety-seven, IBM's Deep Blue defeated chess champion Garry Kasparov in a match,
+
+52
+00:03:18,541 --> 00:03:21,448
+using specialized hardware and search.
+
+53
+00:03:21,458 --> 00:03:25,970
+Then, in twenty twelve, a deep neural network called AlexNet
+
+54
+00:03:25,970 --> 00:03:30,114
+sharply improved image recognition on the ImageNet benchmark.
+
+55
+00:03:30,124 --> 00:03:33,647
+On the ImageNet test, the winning AlexNet ensemble
+
+56
+00:03:33,647 --> 00:03:37,397
+had a top-five error of fifteen point three percent;
+
+57
+00:03:37,397 --> 00:03:40,186
+the runner-up scored twenty-six point two.
+
+58
+00:03:40,196 --> 00:03:42,885
+Instead of hand-writing visual rules,
+
+59
+00:03:42,885 --> 00:03:46,717
+the network learned layered features from many labeled pictures.
+
+60
+00:03:46,727 --> 00:03:51,070
+In twenty sixteen, AlphaGo combined neural networks with search
+
+61
+00:03:51,070 --> 00:03:54,745
+to defeat Lee Sedol, a leading Go champion.
+
+62
+00:03:58,305 --> 00:04:02,166
+A paper in twenty seventeen introduced the Transformer,
+
+63
+00:04:02,166 --> 00:04:06,662
+a way to process sequences using attention rather than recurrence.
+
+64
+00:04:06,672 --> 00:04:09,114
+Training on vast collections of text
+
+65
+00:04:09,114 --> 00:04:13,870
+let language models learn patterns that could transfer to many tasks.
+
+66
+00:04:13,880 --> 00:04:16,660
+The GPT-three paper compared model sizes
+
+67
+00:04:16,660 --> 00:04:18,874
+from one hundred and twenty-five million
+
+68
+00:04:18,874 --> 00:04:22,041
+to one hundred and seventy-five billion parameters.
+
+69
+00:04:22,051 --> 00:04:27,032
+GPT-three, published in twenty twenty, showed that a large language model
+
+70
+00:04:27,032 --> 00:04:30,642
+could adapt to some tasks from examples in its prompt.
+
+71
+00:04:30,652 --> 00:04:33,966
+When ChatGPT arrived in twenty twenty-two,
+
+72
+00:04:33,966 --> 00:04:37,681
+millions of people could try a conversational AI for themselves.
+
+73
+00:04:37,691 --> 00:04:43,870
+Today, generative systems can produce text, images, audio, video, and code.
+
+74
+00:04:43,870 --> 00:04:46,725
+They can also sound certain while being wrong.
+
+75
+00:04:46,735 --> 00:04:50,817
+Their history is not a straight line from failure to triumph.
+
+76
+00:04:50,817 --> 00:04:54,307
+It is a long exchange between bold ideas, real limits,
+
+77
+00:04:54,307 --> 00:04:55,821
+and patient work.
+
+78
+00:04:59,681 --> 00:05:03,116
+This video was created by Uio and Codex.
+
+79
+00:05:03,126 --> 00:05:06,144
+If you enjoyed it, please consider subscribing.
