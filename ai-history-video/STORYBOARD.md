@@ -35,7 +35,7 @@ Generated scene plates establish a historical place and period. Camera drift, la
 | 24 | `imagenet-vision` | Sample images pass through a scanning line into visual features. |
 | 25 | `imagenet-result` | Source-based top-five error bars reveal the 2012 comparison. |
 | 26 | `layered-features` | Edges, shapes, parts and objects build across four animated panels. |
-| 27 | `alphago` | Stones appear on a Go board while policy and search cards guide the next move. |
+| 27 | `alphago` | A full 19 × 19 Go board uses star points and a dispersed opening to show influence, groups and territory rather than five-in-a-row; policy and search cards guide the next move. |
 | 28 | `transformer-attention` | Attention links pulse between tokens in a sequence. |
 | 29 | `language-training` | Text patterns flow through a model and branch toward different tasks. |
 | 30 | `gpt3-scaling` | Selected GPT-3 paper model sizes animate on a logarithmic axis. |

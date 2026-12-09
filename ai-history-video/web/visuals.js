@@ -184,10 +184,32 @@ window.drawStoryVisual = function (shot, s, api) {
       });break;
     }
     case 'go': {
-      const x0=535,y0=405,size=570,cell=71.25;board(x0,y0,size,9,'#e9c990');
-      const moves=[[4,4,0],[3,4,1],[4,5,0],[5,3,1],[2,5,0],[6,4,1],[3,6,0],[5,5,1],[4,3,0],[2,3,1],[6,6,0],[5,2,1]];
-      const count=Math.min(moves.length,Math.max(2,Math.floor(p*moves.length)+step*2));moves.slice(0,count).forEach((m,i)=>{const x=x0+m[0]*cell,y0m=y0+m[1]*cell;stone(x,y0m,24,m[2]?C.ink:'#101a2b');if(i===count-1){ctx.strokeStyle=C.gold;ctx.lineWidth=3;ctx.beginPath();ctx.arc(x,y0m,31,0,Math.PI*2);ctx.stroke();}});
-      card(1240,475,330,116,'NETWORK','policy',C.aqua,ease(p*2));card(1240,625,330,116,'SEARCH','tree',C.violet,ease(p*2.3));line(1108,572,1230,530,C.aqua,3);line(1108,600,1230,680,C.violet,3);break;
+      const x0=465,y0=390,size=530,cell=size/18;
+      const wood=ctx.createLinearGradient(x0,y0,x0+size,y0+size);wood.addColorStop(0,'#e9c783');wood.addColorStop(1,'#bd8850');
+      ctx.save();ctx.shadowColor='#00000066';ctx.shadowBlur=18;rr(x0-18,y0-18,size+36,size+36,12,wood,'#f2d59b',3);ctx.restore();
+      board(x0,y0,size,19,'#5e432a');
+      // Standard 19-line Go star points (hoshi), including the tengen at center.
+      [3,9,15].forEach(ix=>[3,9,15].forEach(iy=>{ctx.beginPath();ctx.arc(x0+ix*cell,y0+iy*cell,4.2,0,Math.PI*2);ctx.fillStyle='#503923';ctx.fill();}));
+      pill('19 × 19 GO BOARD',595,322,C.green,270);
+      // A loose opening spread across corners and the center; it illustrates influence, not five-in-a-row.
+      const moves=[
+        [3,3,0],[15,15,1],[15,3,0],[3,15,1],[6,3,1],[12,3,0],
+        [3,8,1],[15,10,0],[8,8,0],[10,10,1],[5,5,1],[13,13,0],
+        [5,12,0],[13,6,1],[8,12,1],[10,6,0],[6,9,0],[12,9,1],
+        [9,4,1],[9,14,0],[4,10,1],[14,8,0],[7,7,0],[11,11,1],
+        [7,11,1],[11,7,0]
+      ];
+      const count=Math.min(moves.length,Math.max(4,Math.floor(p*moves.length)+step*3));
+      moves.slice(0,count).forEach((m,i)=>{
+        const x=x0+m[0]*cell,yStone=y0+m[1]*cell;
+        stone(x,yStone,12.5,m[2]?C.ink:'#17212a');
+        if(i===count-1){ctx.strokeStyle=C.gold;ctx.lineWidth=2.5;ctx.beginPath();ctx.arc(x,yStone,18,0,Math.PI*2);ctx.stroke();}
+      });
+      card(1180,455,390,126,'POLICY NETWORK','suggests promising moves',C.aqua,ease(p*2));
+      card(1180,625,390,126,'TREE SEARCH','compares likely outcomes',C.violet,ease(p*2.3));
+      line(1015,555,1168,505,C.aqua,3);line(1015,615,1168,690,C.violet,3);
+      pill('GROUPS · LIBERTIES · TERRITORY',1375,815,C.green,420);
+      break;
     }
     case 'attention': {
       const labels=shot.labels||[],xs=[280,548,816,1084,1352,1620],yy=520;

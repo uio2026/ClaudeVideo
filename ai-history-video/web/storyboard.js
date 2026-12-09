@@ -26,7 +26,7 @@ window.STORYBOARD = {
   'imagenet-vision': { type: 'imagewall', kicker: 'A NEW WAY TO SEE', title: 'A network learns visual features', accent: '#ffd166', labels: ['PIXELS', 'FEATURES', 'LABEL'] },
   'imagenet-result': { type: 'chart', kicker: 'IMAGENET · 2012', title: 'A sharp change on the benchmark', accent: '#48e8ff' },
   'layered-features': { type: 'features', kicker: 'LEARNING FROM PICTURES', title: 'Features build in layers', accent: '#a979ff', labels: ['EDGES', 'SHAPES', 'PARTS', 'OBJECTS'] },
-  alphago: { type: 'go', kicker: 'ALPHAGO · 2016', title: 'A network searches the Go board', accent: '#55f0b0', labels: ['POLICY', 'SEARCH', 'MOVE'] },
+  alphago: { type: 'go', kicker: 'ALPHAGO · 2016', title: 'Strategy spreads across a 19 × 19 board', accent: '#55f0b0', labels: ['POLICY', 'SEARCH', 'MOVE'] },
   'transformer-attention': { type: 'attention', kicker: 'TRANSFORMER · 2017', title: 'Attention links the sequence', accent: '#a979ff', labels: ['THE', 'PAST', 'SHAPES', 'WHAT', 'COMES', 'NEXT'] },
   'language-training': { type: 'corpus', kicker: 'LEARNING FROM TEXT', title: 'Patterns transfer across tasks', accent: '#48e8ff', labels: ['TEXT', 'PATTERNS', 'TASKS'] },
   'gpt3-scaling': { type: 'scale', kicker: 'GPT-3 · 2020', title: 'The paper compares model sizes', accent: '#ff6b8a' },
