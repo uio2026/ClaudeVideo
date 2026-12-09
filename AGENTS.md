@@ -12,6 +12,8 @@ This is a public, open-source repository on GitHub: everything committed can be 
 ## When creating a video
 - Create a new folder in this repository, named `<topic>-video`.
 - Aim for the highest quality: 1080p, narration in sync with the picture, no text cut off, and check rendered frames before saying it is done.
+- Keep visuals moving with the narration: give each spoken statement or short beat a matching scene or animation, and time visual changes to the ideas being spoken.
+- Avoid long stretches of narration over a completely static background; use purposeful motion, evolving compositions, or timed cutaways to maintain visual interest.
 - When image generation is available, create original images for scenes that benefit from them and include those generated images in the rendered video. Use code-rendered visuals for the other scenes.
 - Generate two covers in the video folder: horizontal `cover.png` (1920×1080) and vertical `cover-vertical.png` (1080×1920).
 - Write clean and build scripts for Windows (`.ps1`) and macOS/Linux (`.sh`): `clean` deletes the previous build output; `build` builds the whole video from code.
