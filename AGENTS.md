@@ -30,7 +30,7 @@ This is a public, open-source repository on GitHub: everything committed can be 
 ## Documentaries, tutorials and explainers
 - Default to text-to-speech narration and subtitles when they help viewers follow the explanation. Choose sound effects, ambience and silence to suit the story.
 - Use public-domain or appropriately licensed Creative Commons images for downloaded illustrations. Record credits in the video's `CREDITS.md`.
-- End in a way that suits the film. An optional spoken and subtitled closing in the video's language is "Uio created this video with the help of <tool>. Thanks for watching!" Replace `<tool>` with the name of the AI tool used to make the video.
+- End in a way that suits the film. An optional spoken and subtitled closing in the video's language is "This video was created by Uio and <tool>. Thanks for watching!" Replace `<tool>` with the name of the AI tool used to make the video.
 
 ## Subtitle defaults
 Adapt the typography, placement and transitions to the film's visual style. Always keep captions readable, synchronized and clear of essential picture details.
