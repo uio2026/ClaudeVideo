@@ -29,6 +29,7 @@ There is no video editor and no timeline to drag clips around in. Uio chooses th
 | 13 | **Why Is the Sky Blue?** · 为什么天空是蓝色的？ | Rayleigh scattering, color vision, sunsets and the skies of all eight planets | 11:10 | [`sky-colors-video`](sky-colors-video/) | Codex | `gpt-6.2-astra` | Finished |
 | 14 | **The Other Sky** | a wordless animated short following a probe and a manta ray | 2:28 | [`the-other-sky`](the-other-sky/) | Codex | `gpt-6.2-astra` | Finished |
 | 15 | **On Borrowed Wings** | a migrating bird's flight from wetland to orbit | 0:48 | [`borrowed-wings-video`](borrowed-wings-video/) | Codex | `gpt-6.2-astra` | Finished |
+| 16 | **Wolf-Age** · 狼的时代 | a wordless animated Ragnarök, from the gods' golden game to the world rising again | — | [`ragnarok-video`](ragnarok-video/) | Claude Code | Claude Opus 5.5 | In progress |
 
 ### On Borrowed Wings
 

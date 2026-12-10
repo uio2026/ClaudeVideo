@@ -68,6 +68,7 @@ Keep each video true to its goal and language when rebuilding or editing it.
 | 13 | `sky-colors-video` | Why Is the Sky Blue? · 为什么天空是蓝色的？ | Explain scattering and human color vision on Earth, then compare surface skies and atmospheric views across the other seven planets | English, female voice | English-Chinese | Finished |
 | 14 | `the-other-sky` | The Other Sky | Follow a survey probe and a manta ray through a submerged world | None | None | Finished |
 | 15 | `borrowed-wings-video` | On Borrowed Wings | Fly with a migrating flock from marsh and alpine forest through two future cities to a ringed planet | None | None | Finished |
+| 16 | `ragnarok-video` | Wolf-Age · 狼的时代 | A wordless animated Ragnarök in luminous shadow play, from the gods' golden game through winter, fire and flood to the green world rising again | None | Short English-Chinese verse captions from the *Völuspá* | In progress |
 
 ## Git
 - Work on my personal branch. Commit each completed change and leave the staging area clean. Push only when I ask: merge into main locally, then `git push origin main`. Never push other branches.
