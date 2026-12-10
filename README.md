@@ -29,7 +29,11 @@ There is no video editor and no timeline to drag clips around in. Uio chooses th
 | 13 | **Why Is the Sky Blue?** · 为什么天空是蓝色的？ | Rayleigh scattering, color vision, sunsets and the skies of all eight planets | 11:10 | [`sky-colors-video`](sky-colors-video/) | Codex | `gpt-6.2-astra` | Finished |
 | 14 | **The Other Sky** | a wordless animated short following a probe and a manta ray | 2:28 | [`the-other-sky`](the-other-sky/) | Codex | `gpt-6.2-astra` | Finished |
 | 15 | **On Borrowed Wings** | a migrating bird's flight from wetland to orbit | 0:48 | [`borrowed-wings-video`](borrowed-wings-video/) | Codex | `gpt-6.2-astra` | Finished |
-| 16 | **Wolf-Age** · 狼的时代 | a wordless animated Ragnarök, from the gods' golden game to the world rising again | — | [`ragnarok-video`](ragnarok-video/) | Claude Code | Claude Opus 5.5 | In progress |
+| 16 | **Wolf-Age** · 狼的时代 | an animated Ragnarök without narration, from the gods' golden game to the world rising again | 3:38 | [`ragnarok-video`](ragnarok-video/) | Claude Code | Claude Opus 5.5 | Finished |
+
+### Wolf-Age · 狼的时代
+
+An animated Ragnarök without narration, in luminous shadow play. The gods' golden game pieces lie in a summer meadow, and then the end comes. Three winters follow with no summer between. A wolf of storm cloud swallows the sun, the stars fall, Fenrir breaks free and the World Serpent rises. Heimdall blows the horn, Surtr's fire comes and Bifröst breaks. Odin rides into the wolf's jaws and Thor falls after nine steps. The world burns, sinks into the sea and rises again green, and the golden pieces are found in the new grass. Ten lines of the *Völuspá*, newly translated, appear in English and Chinese. GPU shaders written for the film render every frame natively in 4K over a synthesized score. See [`ragnarok-video`](ragnarok-video/).
 
 ### On Borrowed Wings
 

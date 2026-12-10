@@ -79,3 +79,12 @@ On-screen verses are new translations from the Old Norse of the *Völuspá* (Cod
 ## Left to the builder
 
 Shot lengths, camera moves, palettes and the exact score, within the arc above; the Chinese wording of the verses; cover compositions.
+
+## As built
+
+The finished film runs 3:38 in 22 shots. It follows the table above, with these changes made while building it:
+
+* The hosts on Vígríðr are a frieze of the gods' riders galloping along a ridge against the fire. A wide view of two armies on a plain did not read at this scale.
+* Thor has two shots: the strike, with the serpent's fall, and the nine steps.
+* The burning and the sinking are separate shots, joined by a dissolve, and the black water has a shot of its own.
+* The scenes that frame the film are ray-marched in 3D. Every other scene is shadow play: silhouettes on painted skies, sea, fire, snow and smoke, all rendered by GPU shaders. The README in `ragnarok-video/` describes how.
