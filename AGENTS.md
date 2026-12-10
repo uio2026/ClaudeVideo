@@ -66,6 +66,8 @@ Keep each video true to its goal and language when rebuilding or editing it.
 | 11 | `ai-video-tools-video` | AI Video Tools, Compared · AI 视频工具对比 | A practical guide to choosing AI video tools (Flow/Veo, Runway, Kling, Firefly, Pika, Luma): styles, cost and a step-by-step workflow | English, female voice | English-Chinese | Finished |
 | 12 | `ai-history-video` | A History of Artificial Intelligence · 人工智能发展史 | Introduce the development of AI, from early ideas and symbolic reasoning through machine learning and deep learning to today's generative models | English, female voice | English-Chinese | Finished |
 | 13 | `sky-colors-video` | Why Is the Sky Blue? · 为什么天空是蓝色的？ | Explain scattering and human color vision on Earth, then compare surface skies and atmospheric views across the other seven planets | English, female voice | English-Chinese | Finished |
+| 14 | `the-other-sky` | The Other Sky | Follow a survey probe and a manta ray through a submerged world | None | None | Finished |
+| 15 | `borrowed-wings-video` | On Borrowed Wings | Fly with a migrating flock from marsh and alpine forest through two future cities to a ringed planet | None | None | Finished |
 
 ## Git
 - Work on my personal branch. Commit each completed change and leave the staging area clean. Push only when I ask: merge into main locally, then `git push origin main`. Never push other branches.

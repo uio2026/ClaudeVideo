@@ -12,22 +12,27 @@ There is no video editor and no timeline to drag clips around in. Uio chooses th
 
 ## The films
 
-| No. | Film | Subject | Length | Folder | Coding tool | Model and version |
-|---|---|---|---|---|---|---|
-| 1 | **The Beauty of Mathematics** · 数学之美 | the history of mathematics, from counting to today | 4:50 | [`math-video`](math-video/) | Claude Code | Claude Opus 5.5 |
-| 2 | **The Beauty of Abstract Algebra** · 抽象代数之美 | symmetry and group theory | 7:14 | [`algebra-video`](algebra-video/) | Claude Code | Claude Opus 5.5 |
-| 3 | **From Stardust to Thought** · 从星尘到思想 | how the universe came to understand itself | 6:36 | [`stardust-video`](stardust-video/) | Claude Code | Claude Opus 5.5 |
-| 4 | **Forty Thousand Years of Looking** · 四万年的凝视 | a brief history of art | 10:49 | [`art-video`](art-video/) | Claude Code | Claude Opus 5.5 |
-| 5 | **The Long Fire** · 薪火 | the history of civilization, and where it might go | 12:07 | [`civilization-video`](civilization-video/) | Claude Code | Claude Opus 5.5 |
-| 6 | **Rubik's Cube Solving Tutorial** · 魔方复原教程 | a tutorial: solving the 3×3 cube, the Pyraminx and the Megaminx | 11:54 | [`puzzle-video`](puzzle-video/) | Claude Code | Claude Opus 5.5 |
-| 7 | **Why There Is No Quintic Formula** · 为什么没有五次方程求根公式 | a complete proof, with Galois theory, that the general quintic has no solution in radicals | 47:07 | [`galois-video`](galois-video/) | Claude Code | Claude Opus 5.5 |
-| 8 | **Twilight of the Gods** · 诸神的黄昏 | the Norse myths, retold as one story through real art | 20:25 | [`norse-video`](norse-video/) | Claude Code | Claude Opus 5.5 |
-| 9 | **Attention Is All You Need, Explained** · 《Attention Is All You Need》详解 | the Transformer paper, layer by layer, for engineers | 25:39 | [`attention-video`](attention-video/) | Claude Code | Claude Opus 5.5 |
-| 10 | **Ballade pour Adeline** · 水边的阿狄丽娜 | a music video: Julie Manet grows up through her mother Berthe Morisot's paintings | 2:49 | [`adeline-video`](adeline-video/) | Claude Code | Claude Opus 5.5 |
-| 11 | **AI Video Tools, Compared** · AI 视频工具对比 | a practical guide to choosing and using AI video tools | 6:44 | [`ai-video-tools-video`](ai-video-tools-video/) | Codex | `gpt-6-luna` |
-| 12 | **A History of Artificial Intelligence** · 人工智能发展史 | the development of AI, from early ideas and symbolic reasoning to machine learning, deep learning and generative models | 5:10 | [`ai-history-video`](ai-history-video/) | Codex | `gpt-6-luna` |
-| 13 | **Why Is the Sky Blue?** · 为什么天空是蓝色的？ | Rayleigh scattering, color vision, sunsets and the skies of all eight planets | 11:10 | [`sky-colors-video`](sky-colors-video/) | Codex | `gpt-6.2-astra` |
-| 14 | **The Other Sky** | a wordless animated short following a probe and a manta ray | 2:28 | [`the-other-sky`](the-other-sky/) | Codex | `gpt-6.2-astra` |
+| No. | Film | Subject | Length | Folder | Coding tool | Model and version | Status |
+|---|---|---|---|---|---|---|---|
+| 1 | **The Beauty of Mathematics** · 数学之美 | the history of mathematics, from counting to today | 4:50 | [`math-video`](math-video/) | Claude Code | Claude Opus 5.5 | Finished |
+| 2 | **The Beauty of Abstract Algebra** · 抽象代数之美 | symmetry and group theory | 7:14 | [`algebra-video`](algebra-video/) | Claude Code | Claude Opus 5.5 | Finished |
+| 3 | **From Stardust to Thought** · 从星尘到思想 | how the universe came to understand itself | 6:36 | [`stardust-video`](stardust-video/) | Claude Code | Claude Opus 5.5 | Finished |
+| 4 | **Forty Thousand Years of Looking** · 四万年的凝视 | a brief history of art | 10:49 | [`art-video`](art-video/) | Claude Code | Claude Opus 5.5 | Finished |
+| 5 | **The Long Fire** · 薪火 | the history of civilization, and where it might go | 12:07 | [`civilization-video`](civilization-video/) | Claude Code | Claude Opus 5.5 | Finished |
+| 6 | **Rubik's Cube Solving Tutorial** · 魔方复原教程 | a tutorial: solving the 3×3 cube, the Pyraminx and the Megaminx | 11:54 | [`puzzle-video`](puzzle-video/) | Claude Code | Claude Opus 5.5 | Finished |
+| 7 | **Why There Is No Quintic Formula** · 为什么没有五次方程求根公式 | a complete proof, with Galois theory, that the general quintic has no solution in radicals | 47:07 | [`galois-video`](galois-video/) | Claude Code | Claude Opus 5.5 | Finished |
+| 8 | **Twilight of the Gods** · 诸神的黄昏 | the Norse myths, retold as one story through real art | 20:25 | [`norse-video`](norse-video/) | Claude Code | Claude Opus 5.5 | Finished |
+| 9 | **Attention Is All You Need, Explained** · 《Attention Is All You Need》详解 | the Transformer paper, layer by layer, for engineers | 25:39 | [`attention-video`](attention-video/) | Claude Code | Claude Opus 5.5 | Finished |
+| 10 | **Ballade pour Adeline** · 水边的阿狄丽娜 | a music video: Julie Manet grows up through her mother Berthe Morisot's paintings | 2:49 | [`adeline-video`](adeline-video/) | Claude Code | Claude Opus 5.5 | Finished |
+| 11 | **AI Video Tools, Compared** · AI 视频工具对比 | a practical guide to choosing and using AI video tools | 6:44 | [`ai-video-tools-video`](ai-video-tools-video/) | Codex | `gpt-6-luna` | Finished |
+| 12 | **A History of Artificial Intelligence** · 人工智能发展史 | the development of AI, from early ideas and symbolic reasoning to machine learning, deep learning and generative models | 5:10 | [`ai-history-video`](ai-history-video/) | Codex | `gpt-6-luna` | Finished |
+| 13 | **Why Is the Sky Blue?** · 为什么天空是蓝色的？ | Rayleigh scattering, color vision, sunsets and the skies of all eight planets | 11:10 | [`sky-colors-video`](sky-colors-video/) | Codex | `gpt-6.2-astra` | Finished |
+| 14 | **The Other Sky** | a wordless animated short following a probe and a manta ray | 2:28 | [`the-other-sky`](the-other-sky/) | Codex | `gpt-6.2-astra` | Finished |
+| 15 | **On Borrowed Wings** | a migrating bird's flight from wetland to orbit | 0:48 | [`borrowed-wings-video`](borrowed-wings-video/) | Codex | `gpt-6.2-astra` | Finished |
+
+### On Borrowed Wings
+
+A bird skims a tidal marsh, rides an updraft through a conifer valley and follows a flock through the arches of a canal city and past floating garden domes above the clouds. Beyond the atmosphere, its last wingbeat carries it over the rings of a distant world.
 
 ### Why Is the Sky Blue? · 为什么天空是蓝色的？
 
