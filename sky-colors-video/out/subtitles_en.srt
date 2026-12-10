@@ -1,0 +1,739 @@
+1
+00:00:01,130 --> 00:00:05,436
+Imagine a sunlit mountain, under a perfectly blue sky.
+
+2
+00:00:05,436 --> 00:00:09,502
+Now take away the air, but leave the Sun exactly where it is.
+
+3
+00:00:09,502 --> 00:00:11,998
+The mountain is still bright.
+
+4
+00:00:11,998 --> 00:00:14,863
+But the sky behind it goes black.
+
+5
+00:00:14,863 --> 00:00:17,236
+Where did all that blue light come from?
+
+6
+00:00:17,236 --> 00:00:20,696
+Look at a patch of sky well away from the Sun.
+
+7
+00:00:20,696 --> 00:00:22,779
+A straight line from your eye through that patch
+
+8
+00:00:22,779 --> 00:00:24,644
+misses the Sun entirely.
+
+9
+00:00:24,644 --> 00:00:28,182
+Yet sunlight reaches your eye from that direction.
+
+10
+00:00:28,182 --> 00:00:31,893
+Somewhere along the way, something turned the light.
+
+11
+00:00:31,893 --> 00:00:34,787
+That change of direction is called scattering.
+
+12
+00:00:34,787 --> 00:00:38,494
+This also rules out a popular explanation.
+
+13
+00:00:38,494 --> 00:00:41,866
+The sky is blue over dry deserts too.
+
+14
+00:00:41,866 --> 00:00:44,266
+It doesn't need an ocean to reflect.
+
+15
+00:00:46,276 --> 00:00:49,775
+Sunlight arriving at Earth looks nearly white.
+
+16
+00:00:49,775 --> 00:00:53,030
+A prism spreads that light into a continuous spectrum,
+
+17
+00:00:53,030 --> 00:00:55,169
+from violet through green to red.
+
+18
+00:00:55,169 --> 00:00:58,212
+Light is an electromagnetic wave.
+
+19
+00:00:58,212 --> 00:01:02,183
+Wavelength is the distance between successive crests.
+
+20
+00:01:02,183 --> 00:01:04,765
+Blue waves are shorter than red ones.
+
+21
+00:01:04,765 --> 00:01:07,910
+Take blue light at four hundred and fifty nanometers,
+
+22
+00:01:07,910 --> 00:01:10,907
+and red light at six hundred and fifty.
+
+23
+00:01:10,907 --> 00:01:13,384
+A nanometer is a billionth of a meter.
+
+24
+00:01:13,384 --> 00:01:16,633
+About seventy eight percent of dry air is nitrogen,
+
+25
+00:01:16,633 --> 00:01:19,526
+and twenty one percent is oxygen.
+
+26
+00:01:19,526 --> 00:01:22,654
+Both are mostly molecules made of two atoms.
+
+27
+00:01:22,654 --> 00:01:27,390
+A molecule of either gas is a few tenths of a nanometer across.
+
+28
+00:01:27,390 --> 00:01:30,267
+More than a thousand could fit, side by side,
+
+29
+00:01:30,267 --> 00:01:32,653
+within one wavelength of blue light.
+
+30
+00:01:32,653 --> 00:01:35,486
+As a light wave passes, its electric field
+
+31
+00:01:35,486 --> 00:01:39,824
+nudges the molecule's electrons relative to its nuclei.
+
+32
+00:01:39,824 --> 00:01:43,056
+The direction of that tiny shift keeps reversing.
+
+33
+00:01:43,056 --> 00:01:47,128
+For an instant, one side is slightly more negative.
+
+34
+00:01:47,128 --> 00:01:49,445
+Then the other side is.
+
+35
+00:01:49,445 --> 00:01:53,133
+Physicists call this an induced, oscillating dipole.
+
+36
+00:01:53,134 --> 00:01:57,583
+Accelerating charges radiate electromagnetic waves.
+
+37
+00:01:57,583 --> 00:02:00,265
+So the molecule sends some of the incoming light
+
+38
+00:02:00,265 --> 00:02:03,146
+in new directions, including toward you.
+
+39
+00:02:03,146 --> 00:02:07,100
+In Rayleigh scattering, the light keeps its frequency.
+
+40
+00:02:07,100 --> 00:02:09,796
+A red photon stays red.
+
+41
+00:02:09,796 --> 00:02:12,677
+Blue light is already present in the sunlight.
+
+42
+00:02:14,687 --> 00:02:17,235
+Why does the frequency matter?
+
+43
+00:02:17,235 --> 00:02:20,842
+For the same displacement, doubling the oscillation frequency
+
+44
+00:02:20,842 --> 00:02:24,244
+makes the peak acceleration four times as large.
+
+45
+00:02:24,244 --> 00:02:28,198
+Radiated power scales with acceleration squared.
+
+46
+00:02:28,198 --> 00:02:30,646
+Four squared is sixteen.
+
+47
+00:02:30,646 --> 00:02:34,139
+That's where the strong preference for short waves comes from.
+
+48
+00:02:34,139 --> 00:02:36,919
+For molecules much smaller than the wavelength,
+
+49
+00:02:36,919 --> 00:02:40,240
+away from strong absorption bands, scattering strength
+
+50
+00:02:40,240 --> 00:02:44,201
+varies approximately as one over wavelength to the fourth power.
+
+51
+00:02:44,201 --> 00:02:47,530
+Let's put our two wavelengths into that rule.
+
+52
+00:02:47,530 --> 00:02:51,606
+Divide six hundred and fifty by four hundred and fifty.
+
+53
+00:02:51,606 --> 00:02:54,266
+Then raise the result to the fourth power.
+
+54
+00:02:54,266 --> 00:02:57,255
+For equal incoming intensities, the blue light
+
+55
+00:02:57,255 --> 00:03:01,892
+scatters about four point three five times as strongly as the red.
+
+56
+00:03:01,892 --> 00:03:05,021
+That's a ratio for one scattering process.
+
+57
+00:03:05,021 --> 00:03:08,533
+The actual sky mixes many wavelengths.
+
+58
+00:03:08,533 --> 00:03:11,449
+Its brightness also depends on the solar spectrum,
+
+59
+00:03:11,449 --> 00:03:14,734
+the path through air, and how often light scatters.
+
+60
+00:03:14,734 --> 00:03:18,376
+Violet waves are even shorter than blue waves.
+
+61
+00:03:18,376 --> 00:03:21,358
+So why don't we see a violet sky?
+
+62
+00:03:21,358 --> 00:03:24,447
+We need to follow the light all the way into the eye.
+
+63
+00:03:24,447 --> 00:03:27,514
+In daylight, three types of cone cells in the retina
+
+64
+00:03:27,514 --> 00:03:31,045
+respond to overlapping ranges of wavelengths.
+
+65
+00:03:31,045 --> 00:03:33,483
+None of them measures just one color.
+
+66
+00:03:33,483 --> 00:03:37,789
+Less sunlight arrives at the short violet end than in the blue.
+
+67
+00:03:37,789 --> 00:03:40,289
+The lens also filters some violet,
+
+68
+00:03:40,289 --> 00:03:44,511
+and human vision is relatively insensitive to that end of the spectrum.
+
+69
+00:03:44,511 --> 00:03:48,164
+Together, the cone responses to that broad mix of skylight
+
+70
+00:03:48,164 --> 00:03:50,770
+give us the sensation of blue.
+
+71
+00:03:50,770 --> 00:03:55,214
+A spectrometer still finds violet, green, and red in the sky.
+
+72
+00:03:57,224 --> 00:03:59,980
+Scattering leaves another clue.
+
+73
+00:03:59,980 --> 00:04:04,850
+A light wave's electric field vibrates across its direction of travel.
+
+74
+00:04:04,850 --> 00:04:08,578
+The orientation of that vibration is its polarization.
+
+75
+00:04:08,578 --> 00:04:12,374
+An oscillating dipole radiates most strongly sideways,
+
+76
+00:04:12,374 --> 00:04:16,087
+and sends no radiation along its own axis.
+
+77
+00:04:16,087 --> 00:04:20,622
+At a right angle to the incoming beam, this selects one polarization.
+
+78
+00:04:20,622 --> 00:04:24,366
+Point a polarizing filter at blue sky ninety degrees from the Sun.
+
+79
+00:04:24,366 --> 00:04:29,134
+Rotate it. The patch darkens, then brightens.
+
+80
+00:04:29,134 --> 00:04:32,679
+Multiple scattering keeps the effect from being perfect.
+
+81
+00:04:32,679 --> 00:04:36,620
+Look from directly overhead down toward the horizon.
+
+82
+00:04:36,620 --> 00:04:39,172
+The blue usually fades.
+
+83
+00:04:39,172 --> 00:04:43,225
+You're looking through a longer stretch of dense, low altitude air.
+
+84
+00:04:43,225 --> 00:04:47,114
+Light can scatter several times along that path.
+
+85
+00:04:47,114 --> 00:04:51,255
+Dust, salt and other airborne particles, called aerosols,
+
+86
+00:04:51,255 --> 00:04:55,308
+often scatter visible colors more evenly than molecules do.
+
+87
+00:04:55,308 --> 00:04:59,458
+Cloud droplets are typically many wavelengths across.
+
+88
+00:04:59,458 --> 00:05:03,182
+They scatter strongly across the visible spectrum.
+
+89
+00:05:03,182 --> 00:05:07,195
+After many changes of direction, the mixed light looks white.
+
+90
+00:05:07,195 --> 00:05:11,293
+A thick cloud sends much of its light back out the top.
+
+91
+00:05:11,293 --> 00:05:14,027
+Less daylight reaches the base.
+
+92
+00:05:14,027 --> 00:05:18,431
+From below, even a cloud made of clear water can look dark gray.
+
+93
+00:05:18,431 --> 00:05:20,719
+Now let the Sun sink.
+
+94
+00:05:20,719 --> 00:05:26,213
+At noon, with the Sun overhead, its light crosses the air nearly vertically.
+
+95
+00:05:26,213 --> 00:05:29,511
+Near sunset it grazes Earth's curved surface.
+
+96
+00:05:29,511 --> 00:05:32,187
+On that longer journey, much of the blue and green
+
+97
+00:05:32,187 --> 00:05:34,989
+scatters out of the direct beam.
+
+98
+00:05:34,989 --> 00:05:39,575
+The sunlight that continues toward you becomes yellow, orange, then red.
+
+99
+00:05:39,575 --> 00:05:43,881
+After sunset, high layers of air are still sunlit.
+
+100
+00:05:43,881 --> 00:05:47,006
+They scatter light into the shadow below.
+
+101
+00:05:47,006 --> 00:05:50,811
+Ozone absorption also helps deepen the blue of twilight.
+
+102
+00:05:52,821 --> 00:05:56,606
+Let's take the same question to every other planet.
+
+103
+00:05:56,606 --> 00:06:00,382
+First, stand on Mercury in broad daylight.
+
+104
+00:06:00,382 --> 00:06:03,797
+Its bright ground sits beneath an almost black sky.
+
+105
+00:06:03,797 --> 00:06:08,415
+Mercury has a tenuous envelope of atoms called an exosphere.
+
+106
+00:06:08,415 --> 00:06:11,918
+They are so far apart that they rarely collide.
+
+107
+00:06:11,918 --> 00:06:15,098
+Too little light scatters to fill the sky with color.
+
+108
+00:06:15,098 --> 00:06:18,100
+At Mercury's average distance, the Sun spans
+
+109
+00:06:18,100 --> 00:06:22,008
+about two and a half times its apparent width from Earth.
+
+110
+00:06:22,008 --> 00:06:25,462
+Brilliant sunshine and a black sky can coexist.
+
+111
+00:06:25,462 --> 00:06:28,869
+Venus looks bright and creamy from space.
+
+112
+00:06:28,869 --> 00:06:33,010
+Its high clouds contain droplets of sulfuric acid.
+
+113
+00:06:33,010 --> 00:06:36,724
+They reflect much of the incoming sunlight back to space.
+
+114
+00:06:36,724 --> 00:06:39,322
+At the surface, the Soviet Venera landers
+
+115
+00:06:39,322 --> 00:06:42,944
+found a world bathed in warm, diffuse light.
+
+116
+00:06:42,944 --> 00:06:47,049
+Imagine a yellow to orange overcast, with soft shadows.
+
+117
+00:06:47,049 --> 00:06:52,292
+Light must cross thick clouds and an enormous column of carbon dioxide.
+
+118
+00:06:52,292 --> 00:06:56,446
+Repeated scattering and absorption reshape the spectrum.
+
+119
+00:06:56,446 --> 00:06:59,535
+Much less blue light makes it down to the rocks.
+
+120
+00:06:59,535 --> 00:07:02,420
+Mars also has mostly carbon dioxide,
+
+121
+00:07:02,420 --> 00:07:06,927
+but its surface pressure is less than one percent of Earth's on average.
+
+122
+00:07:06,927 --> 00:07:10,198
+The same main gas gives us a very different sky.
+
+123
+00:07:10,198 --> 00:07:14,660
+In that thin air, scattering by gas molecules is weak.
+
+124
+00:07:14,660 --> 00:07:19,009
+Winds lift fine mineral dust containing iron oxides.
+
+125
+00:07:19,009 --> 00:07:23,387
+The suspended dust gives many daytime skies a butterscotch tint.
+
+126
+00:07:23,387 --> 00:07:28,552
+Martian dust grains are comparable to or larger than visible wavelengths.
+
+127
+00:07:28,552 --> 00:07:32,302
+Their composition affects which colors they absorb.
+
+128
+00:07:32,302 --> 00:07:35,483
+Their size affects where they send the remaining light.
+
+129
+00:07:35,483 --> 00:07:37,664
+Watch the sky close to the setting Sun.
+
+130
+00:07:37,664 --> 00:07:40,151
+Rovers have photographed a blue glow there,
+
+131
+00:07:40,151 --> 00:07:43,918
+even while much of the surrounding sky remains dusty and warm.
+
+132
+00:07:43,918 --> 00:07:47,857
+For typical Martian dust, blue light stays more concentrated
+
+133
+00:07:47,857 --> 00:07:51,349
+near the incoming direction than red light does.
+
+134
+00:07:51,349 --> 00:07:55,233
+The long path at sunset makes that contrast easier to see.
+
+135
+00:07:57,243 --> 00:08:01,184
+At Jupiter, we lose our familiar place to stand.
+
+136
+00:08:01,184 --> 00:08:05,677
+None of the four giant planets has a solid surface like Earth's.
+
+137
+00:08:05,677 --> 00:08:09,130
+We must say where our imaginary observer is floating.
+
+138
+00:08:09,130 --> 00:08:14,048
+From orbit, Jupiter shows cream zones and darker brown belts.
+
+139
+00:08:14,048 --> 00:08:17,577
+Pale ammonia ice clouds reflect sunlight.
+
+140
+00:08:17,577 --> 00:08:21,512
+Differences in cloud height and colored particles shape the bands.
+
+141
+00:08:21,512 --> 00:08:25,440
+Scientists call the coloring agents chromophores.
+
+142
+00:08:25,440 --> 00:08:29,047
+The exact chemicals responsible for Jupiter's reds and browns
+
+143
+00:08:29,047 --> 00:08:31,616
+are still an active research question.
+
+144
+00:08:31,616 --> 00:08:36,456
+High in clear hydrogen and helium, scattered light can look blue.
+
+145
+00:08:36,456 --> 00:08:40,831
+Near a bright cloud deck, reflected light can wash it out.
+
+146
+00:08:40,831 --> 00:08:44,154
+Deeper down, daylight becomes dim and diffuse.
+
+147
+00:08:44,154 --> 00:08:47,223
+Saturn looks pale gold from afar.
+
+148
+00:08:47,223 --> 00:08:51,494
+A veil of haze softens the contrast of its cloud bands.
+
+149
+00:08:51,494 --> 00:08:54,778
+But one spacecraft found a striking exception.
+
+150
+00:08:54,778 --> 00:08:59,657
+During northern winter, Cassini saw blue above Saturn's rings.
+
+151
+00:08:59,657 --> 00:09:04,670
+With less haze in the way, sunlight traveled farther through clear gas.
+
+152
+00:09:04,670 --> 00:09:07,902
+Short wavelengths scattered efficiently back out.
+
+153
+00:09:07,902 --> 00:09:11,648
+As sunlight returned to the north, the blue faded.
+
+154
+00:09:11,648 --> 00:09:15,724
+Sunlight drives chemical reactions that can build haze.
+
+155
+00:09:15,724 --> 00:09:19,633
+Even on one planet, sky color can change with the season.
+
+156
+00:09:21,643 --> 00:09:24,556
+Uranus looks pale blue green.
+
+157
+00:09:24,556 --> 00:09:27,902
+Its upper atmosphere is mostly hydrogen and helium,
+
+158
+00:09:27,902 --> 00:09:31,577
+with a small but optically important ingredient, methane.
+
+159
+00:09:31,577 --> 00:09:35,844
+Methane absorbs light in several bands toward the red end.
+
+160
+00:09:35,844 --> 00:09:39,685
+Sunlight passing down through the gas, reflecting off clouds,
+
+161
+00:09:39,685 --> 00:09:43,295
+and traveling back out loses some of its red along the way.
+
+162
+00:09:43,295 --> 00:09:45,908
+Neptune has methane too.
+
+163
+00:09:45,908 --> 00:09:49,854
+In carefully calibrated visible light, it looks greenish blue,
+
+164
+00:09:49,854 --> 00:09:51,979
+just a little bluer than Uranus.
+
+165
+00:09:51,979 --> 00:09:55,413
+You may remember a deep royal blue Neptune.
+
+166
+00:09:55,413 --> 00:09:59,293
+Some widely reproduced Voyager images had their contrast enhanced
+
+167
+00:09:59,293 --> 00:10:01,783
+to bring out subtle clouds and storms.
+
+168
+00:10:01,783 --> 00:10:06,115
+One model fits both planets with similar layers of haze.
+
+169
+00:10:06,115 --> 00:10:09,071
+A thicker middle layer on Uranus reflects more light
+
+170
+00:10:09,071 --> 00:10:13,371
+before methane can remove as much red, making the planet paler.
+
+171
+00:10:13,371 --> 00:10:17,638
+In a clear layer, you might see a blue or cyan sky.
+
+172
+00:10:17,638 --> 00:10:21,805
+Within a cloud, you might see a nearly featureless glow.
+
+173
+00:10:21,805 --> 00:10:26,196
+These are predictions, not photographs from inside either planet.
+
+174
+00:10:26,196 --> 00:10:30,135
+At Neptune, about thirty times farther from the Sun than Earth,
+
+175
+00:10:30,135 --> 00:10:34,421
+sunlight spreads over roughly nine hundred times the area.
+
+176
+00:10:34,421 --> 00:10:39,190
+Before it even reaches the clouds, it's only one nine hundredth as intense.
+
+177
+00:10:41,200 --> 00:10:44,124
+So if you ever get a postcard from another world,
+
+178
+00:10:44,124 --> 00:10:46,470
+ask where the camera was.
+
+179
+00:10:46,470 --> 00:10:49,767
+Was it looking down at clouds, or up through the air?
+
+180
+00:10:49,767 --> 00:10:52,484
+What scattered the light toward you?
+
+181
+00:10:52,484 --> 00:10:55,219
+What absorbed part of the spectrum?
+
+182
+00:10:55,219 --> 00:10:58,686
+And how far did the light travel before it reached your eyes?
+
+183
+00:10:58,686 --> 00:11:02,354
+On a clear day, look at a patch of blue above you.
+
+184
+00:11:02,354 --> 00:11:04,659
+You're seeing sunlight that changed direction
+
+185
+00:11:04,659 --> 00:11:07,474
+in the invisible air between you and space.

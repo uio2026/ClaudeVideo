@@ -1,0 +1,435 @@
+{
+  "voice": "en-US-AriaNeural",
+  "rate": "-4%",
+  "gap": 0.44,
+  "scenes": [
+    {
+      "id": "01 / Looking away from the Sun",
+      "pre": 1.25,
+      "post": 1.2,
+      "lines": [
+        {
+          "shot": "day",
+          "tag": "Why is the sky blue?",
+          "en": "Imagine a sunlit mountain, under a perfectly blue sky. | Now take away the air, but leave the Sun exactly where it is.",
+          "zh": "想象一座阳光下的山，头顶是一片湛蓝的天空。 | 现在把空气抽走，让太阳留在原处。"
+        },
+        {
+          "shot": "void",
+          "tag": "Daylight without air",
+          "en": "The mountain is still bright. | But the sky behind it goes black. | Where did all that blue light come from?",
+          "zh": "山依然明亮。 | 可它身后的天空却变黑了。 | 那么，原先的蓝光从何而来？"
+        },
+        {
+          "shot": "path",
+          "tag": "Two paths to your eye",
+          "en": "Look at a patch of sky well away from the Sun. | A straight line from your eye through that patch | misses the Sun entirely.",
+          "zh": "看向远离太阳的一小片天空。 | 从眼睛穿过那片天空画一条直线， | 它根本不会经过太阳。"
+        },
+        {
+          "shot": "scatter",
+          "tag": "A turn in the air",
+          "en": "Yet sunlight reaches your eye from that direction. | Somewhere along the way, something turned the light. | That change of direction is called scattering.",
+          "zh": "然而阳光却能从那个方向进入眼睛。 | 一路上，有东西改变了光的方向。 | 这种现象叫作散射。"
+        },
+        {
+          "shot": "day",
+          "tag": "Even above a desert",
+          "en": "This also rules out a popular explanation. | The sky is blue over dry deserts too. | It doesn't need an ocean to reflect.",
+          "zh": "这也排除了一个常见的解释。 | 干旱沙漠上空的天空也呈蓝色。 | 天空的蓝色无须靠海洋反射。"
+        }
+      ]
+    },
+    {
+      "id": "02 / The scale of a wave",
+      "pre": 1.25,
+      "post": 1.2,
+      "lines": [
+        {
+          "shot": "spectrum",
+          "tag": "White light, many wavelengths",
+          "en": "Sunlight arriving at Earth looks nearly white. | A prism spreads that light into a continuous spectrum, | from violet through green to red.",
+          "zh": "到达地球的阳光看起来接近白色。 | 棱镜把光展开成连续的光谱， | 从紫色经过绿色，一直延伸到红色。"
+        },
+        {
+          "shot": "waves",
+          "tag": "What wavelength measures",
+          "en": "Light is an electromagnetic wave. | Wavelength is the distance between successive crests. | Blue waves are shorter than red ones.",
+          "zh": "光是一种电磁波。 | 波长是相邻两个波峰之间的距离。 | 蓝光的波长比红光短。"
+        },
+        {
+          "shot": "waves",
+          "tag": "A billionth of a metre",
+          "en": "Take blue light at four hundred and fifty nanometers, | and red light at six hundred and fifty. | A nanometer is a billionth of a meter.",
+          "zh": "以波长为450纳米的蓝光 | 和650纳米的红光为例。 | 一纳米等于十亿分之一米。"
+        },
+        {
+          "shot": "molecule",
+          "tag": "What fills clear air?",
+          "en": "About seventy eight percent of dry air is nitrogen, | and twenty one percent is oxygen. | Both are mostly molecules made of two atoms.",
+          "zh": "干燥空气中约78%是氮气， | 约21%是氧气。 | 它们的分子都主要由两个原子组成。"
+        },
+        {
+          "shot": "molecule",
+          "tag": "A thousand times smaller",
+          "en": "A molecule of either gas is a few tenths of a nanometer across. | More than a thousand could fit, side by side, | within one wavelength of blue light.",
+          "zh": "这两种气体分子的大小只有零点几纳米。 | 在一个蓝光波长的距离内， | 可以并排放下一千多个这样的分子。"
+        },
+        {
+          "shot": "dipole",
+          "tag": "The electric field",
+          "en": "As a light wave passes, its electric field | nudges the molecule's electrons relative to its nuclei. | The direction of that tiny shift keeps reversing.",
+          "zh": "光波经过时，电场 | 使分子中的电子相对原子核发生微小位移。 | 这种偏移的方向在不断反转。"
+        },
+        {
+          "shot": "dipole",
+          "tag": "A tiny oscillating dipole",
+          "en": "For an instant, one side is slightly more negative. | Then the other side is. | Physicists call this an induced, oscillating dipole.",
+          "zh": "这一瞬间，分子一侧略带负电。 | 下一瞬间，另一侧略带负电。 | 物理学家称它为感生振荡电偶极子。"
+        },
+        {
+          "shot": "scatter",
+          "tag": "Light sent sideways",
+          "en": "Accelerating charges radiate electromagnetic waves. | So the molecule sends some of the incoming light | in new directions, including toward you.",
+          "zh": "加速运动的电荷会辐射电磁波。 | 因此，分子把一部分入射光 | 散向新的方向，其中一些正好朝向你。"
+        },
+        {
+          "shot": "waves",
+          "tag": "A change of direction",
+          "en": "In Rayleigh scattering, the light keeps its frequency. | A red photon stays red. | Blue light is already present in the sunlight.",
+          "zh": "在瑞利散射中，光的频率保持不变。 | 红光光子依然是红光光子。 | 蓝光本来就存在于阳光中。"
+        }
+      ]
+    },
+    {
+      "id": "03 / Why blue wins",
+      "pre": 1.25,
+      "post": 1.2,
+      "lines": [
+        {
+          "shot": "dipole",
+          "tag": "Faster oscillation, stronger radiation",
+          "en": "Why does the frequency matter? | For the same displacement, doubling the oscillation frequency | makes the peak acceleration four times as large.",
+          "zh": "为什么频率很重要？ | 在位移振幅相同的情况下，振荡频率翻倍， | 加速度的峰值就变为四倍。"
+        },
+        {
+          "shot": "curve",
+          "tag": "The fourth power",
+          "en": "Radiated power scales with acceleration squared. | Four squared is sixteen. | That's where the strong preference for short waves comes from.",
+          "zh": "辐射功率与加速度的平方成正比。 | 四的平方是十六。 | 这就是短波更容易被散射的原因。"
+        },
+        {
+          "shot": "curve",
+          "tag": "Rayleigh’s law",
+          "en": "For molecules much smaller than the wavelength, | away from strong absorption bands, scattering strength | varies approximately as one over wavelength to the fourth power.",
+          "zh": "当分子远小于波长时， | 在远离强吸收带的区域，散射强度 | 近似与波长的四次方成反比。"
+        },
+        {
+          "shot": "ratio",
+          "tag": "Blue versus red",
+          "en": "Let's put our two wavelengths into that rule. | Divide six hundred and fifty by four hundred and fifty. | Then raise the result to the fourth power.",
+          "zh": "把刚才的两个波长代入公式。 | 用650除以450， | 再把结果取四次方。"
+        },
+        {
+          "shot": "ratio",
+          "tag": "About 4.35 times",
+          "en": "For equal incoming intensities, the blue light | scatters about four point three five times as strongly as the red. | That's a ratio for one scattering process.",
+          "zh": "当入射光强相同时，蓝光的散射强度 | 约为红光的4.35倍。 | 这是针对一次散射过程的比值。"
+        },
+        {
+          "shot": "spectrum",
+          "tag": "The whole spectrum matters",
+          "en": "The actual sky mixes many wavelengths. | Its brightness also depends on the solar spectrum, | the path through air, and how often light scatters.",
+          "zh": "真实的天空混合了许多波长的光。 | 天空亮度还取决于太阳光谱、 | 光在空气中的路径，以及散射次数。"
+        },
+        {
+          "shot": "cones",
+          "tag": "Why not violet?",
+          "en": "Violet waves are even shorter than blue waves. | So why don't we see a violet sky? | We need to follow the light all the way into the eye.",
+          "zh": "紫光的波长甚至比蓝光更短。 | 为什么我们看不到紫色的天空？ | 要回答这个问题，得跟着光进入眼睛。"
+        },
+        {
+          "shot": "cones",
+          "tag": "Three overlapping responses",
+          "en": "In daylight, three types of cone cells in the retina | respond to overlapping ranges of wavelengths. | None of them measures just one color.",
+          "zh": "在日光下，视网膜中的三类视锥细胞 | 对彼此重叠的波长范围产生响应。 | 它们并非各自只感受一种颜色。"
+        },
+        {
+          "shot": "cones",
+          "tag": "How we see blue",
+          "en": "Less sunlight arrives at the short violet end than in the blue. | The lens also filters some violet, | and human vision is relatively insensitive to that end of the spectrum.",
+          "zh": "到达地面的短波紫光比蓝光少。 | 晶状体还会滤掉部分紫光， | 人眼对光谱这一端的光也不太敏感。"
+        },
+        {
+          "shot": "day",
+          "tag": "A color made by vision",
+          "en": "Together, the cone responses to that broad mix of skylight | give us the sensation of blue. | A spectrometer still finds violet, green, and red in the sky.",
+          "zh": "视锥细胞对天空中多种波长的光共同响应， | 让我们产生蓝色的感觉。 | 光谱仪仍能在天光中检测到紫光、绿光和红光。"
+        }
+      ]
+    },
+    {
+      "id": "04 / A sky that changes",
+      "pre": 1.25,
+      "post": 1.2,
+      "lines": [
+        {
+          "shot": "angle",
+          "tag": "A hidden pattern",
+          "en": "Scattering leaves another clue. | A light wave's electric field vibrates across its direction of travel. | The orientation of that vibration is its polarization.",
+          "zh": "散射还留下另一条线索。 | 光波的电场沿垂直于传播方向的方向振动。 | 振动的取向就是光的偏振方向。"
+        },
+        {
+          "shot": "angle",
+          "tag": "A right angle to the Sun",
+          "en": "An oscillating dipole radiates most strongly sideways, | and sends no radiation along its own axis. | At a right angle to the incoming beam, this selects one polarization.",
+          "zh": "振荡电偶极子向侧面辐射最强， | 沿自身轴线的辐射为零。 | 在与入射光成直角的方向上，这就筛选出一种偏振。"
+        },
+        {
+          "shot": "polar",
+          "tag": "Rotate a polarizing filter",
+          "en": "Point a polarizing filter at blue sky ninety degrees from the Sun. | Rotate it. The patch darkens, then brightens. | Multiple scattering keeps the effect from being perfect.",
+          "zh": "把偏振片对准与太阳相隔90度的蓝天。 | 转动它，这片天空会先变暗，再变亮。 | 多次散射使这种偏振效果并不完全。"
+        },
+        {
+          "shot": "horizon",
+          "tag": "Pale near the horizon",
+          "en": "Look from directly overhead down toward the horizon. | The blue usually fades. | You're looking through a longer stretch of dense, low altitude air.",
+          "zh": "从头顶向地平线看去， | 蓝色通常会逐渐变淡。 | 视线穿过了更长的一段稠密低空大气。"
+        },
+        {
+          "shot": "haze",
+          "tag": "Haze adds a white veil",
+          "en": "Light can scatter several times along that path. | Dust, salt and other airborne particles, called aerosols, | often scatter visible colors more evenly than molecules do.",
+          "zh": "光沿途可能散射多次。 | 粉尘、海盐等悬浮在空中的颗粒称为气溶胶， | 它们对可见光各色的散射通常比分子更均匀。"
+        },
+        {
+          "shot": "cloud",
+          "tag": "Why clouds look white",
+          "en": "Cloud droplets are typically many wavelengths across. | They scatter strongly across the visible spectrum. | After many changes of direction, the mixed light looks white.",
+          "zh": "云滴的直径通常是可见光波长的许多倍。 | 它们对各种可见光都能产生强烈散射。 | 光多次改变方向后，混合起来就呈白色。"
+        },
+        {
+          "shot": "storm",
+          "tag": "And why some look gray",
+          "en": "A thick cloud sends much of its light back out the top. | Less daylight reaches the base. | From below, even a cloud made of clear water can look dark gray.",
+          "zh": "厚云把很大一部分光送回上方。 | 能到达云底的日光就少了。 | 因此从下方看，透明水滴组成的云也可能呈深灰色。"
+        },
+        {
+          "shot": "orbit",
+          "tag": "The long way through",
+          "en": "Now let the Sun sink. | At noon, with the Sun overhead, its light crosses the air nearly vertically. | Near sunset it grazes Earth's curved surface.",
+          "zh": "现在让太阳慢慢下沉。 | 当正午太阳位于头顶时，阳光几乎垂直穿过大气。 | 日落时，阳光擦着弯曲的地表而来。"
+        },
+        {
+          "shot": "sunset",
+          "tag": "What reaches you directly",
+          "en": "On that longer journey, much of the blue and green | scatters out of the direct beam. | The sunlight that continues toward you becomes yellow, orange, then red.",
+          "zh": "在更长的路程中，大量蓝光和绿光 | 被散射到直射光束之外。 | 继续向你传播的阳光逐渐变成黄色、橙色和红色。"
+        },
+        {
+          "shot": "twilight",
+          "tag": "After the Sun goes down",
+          "en": "After sunset, high layers of air are still sunlit. | They scatter light into the shadow below. | Ozone absorption also helps deepen the blue of twilight.",
+          "zh": "日落后，高层大气仍被太阳照亮。 | 它们把光散射到下方的阴影里。 | 臭氧的吸收也让暮色中的蓝色更加深邃。"
+        }
+      ]
+    },
+    {
+      "id": "05 / Worlds with solid ground",
+      "pre": 1.25,
+      "post": 1.2,
+      "lines": [
+        {
+          "shot": "mercury",
+          "tag": "Mercury",
+          "en": "Let's take the same question to every other planet. | First, stand on Mercury in broad daylight. | Its bright ground sits beneath an almost black sky.",
+          "zh": "现在把同一个问题带到其余每一颗行星上。 | 首先，想象白天站在水星上。 | 明亮的地面上方，天空几乎一片漆黑。"
+        },
+        {
+          "shot": "mercuryLand",
+          "tag": "Too few atoms",
+          "en": "Mercury has a tenuous envelope of atoms called an exosphere. | They are so far apart that they rarely collide. | Too little light scatters to fill the sky with color.",
+          "zh": "水星有一层极为稀薄的原子外衣，叫作外逸层。 | 原子相距很远，几乎不会碰撞。 | 散射光太少，无法让天空显出颜色。"
+        },
+        {
+          "shot": "mercuryLand",
+          "tag": "A larger Sun",
+          "en": "At Mercury's average distance, the Sun spans | about two and a half times its apparent width from Earth. | Brilliant sunshine and a black sky can coexist.",
+          "zh": "按水星与太阳的平均距离计算， | 太阳的视直径约为地球上所见的两倍半。 | 强烈的阳光和黑色的天空可以同时存在。"
+        },
+        {
+          "shot": "venus",
+          "tag": "Venus",
+          "en": "Venus looks bright and creamy from space. | Its high clouds contain droplets of sulfuric acid. | They reflect much of the incoming sunlight back to space.",
+          "zh": "从太空看，金星明亮，呈乳白色。 | 它的高层云中含有硫酸液滴， | 把大量入射阳光反射回太空。"
+        },
+        {
+          "shot": "venusLand",
+          "tag": "Beneath the clouds",
+          "en": "At the surface, the Soviet Venera landers | found a world bathed in warm, diffuse light. | Imagine a yellow to orange overcast, with soft shadows.",
+          "zh": "在金星表面，苏联的金星号着陆器 | 发现整个世界笼罩在暖色的漫射光中。 | 可以想象一片黄橙色的阴天，阴影十分柔和。"
+        },
+        {
+          "shot": "venusLand",
+          "tag": "Filtered daylight",
+          "en": "Light must cross thick clouds and an enormous column of carbon dioxide. | Repeated scattering and absorption reshape the spectrum. | Much less blue light makes it down to the rocks.",
+          "zh": "阳光必须穿过厚云和极厚的二氧化碳大气。 | 反复散射和吸收改变了光谱。 | 能到达岩石表面的蓝光少得多。"
+        },
+        {
+          "shot": "mars",
+          "tag": "Mars",
+          "en": "Mars also has mostly carbon dioxide, | but its surface pressure is less than one percent of Earth's on average. | The same main gas gives us a very different sky.",
+          "zh": "火星大气也主要是二氧化碳， | 但平均地表气压不到地球的百分之一。 | 主要气体相同，天空的颜色却大不相同。"
+        },
+        {
+          "shot": "marsLand",
+          "tag": "Dust in daylight",
+          "en": "In that thin air, scattering by gas molecules is weak. | Winds lift fine mineral dust containing iron oxides. | The suspended dust gives many daytime skies a butterscotch tint.",
+          "zh": "稀薄大气中，气体分子的散射很弱。 | 风卷起含氧化铁的细小矿物粉尘。 | 悬浮尘埃使许多白天的天空呈焦糖般的黄褐色。"
+        },
+        {
+          "shot": "marsLand",
+          "tag": "Particle size matters",
+          "en": "Martian dust grains are comparable to or larger than visible wavelengths. | Their composition affects which colors they absorb. | Their size affects where they send the remaining light.",
+          "zh": "火星尘粒的大小与可见光波长相当或更大。 | 成分影响尘粒吸收哪些颜色， | 大小则影响其余光线散向哪里。"
+        },
+        {
+          "shot": "marsSet",
+          "tag": "A blue Martian sunset",
+          "en": "Watch the sky close to the setting Sun. | Rovers have photographed a blue glow there, | even while much of the surrounding sky remains dusty and warm.",
+          "zh": "看落日附近的天空。 | 火星车曾在那里拍到蓝色光晕， | 而周围大片天空仍呈温暖的尘土色。"
+        },
+        {
+          "shot": "marsSet",
+          "tag": "A narrow forward glow",
+          "en": "For typical Martian dust, blue light stays more concentrated | near the incoming direction than red light does. | The long path at sunset makes that contrast easier to see.",
+          "zh": "对典型的火星尘埃而言，蓝光比红光 | 更集中在靠近入射方向的范围内。 | 日落时的长路径使这种反差更明显。"
+        }
+      ]
+    },
+    {
+      "id": "06 / Above the giant planets",
+      "pre": 1.25,
+      "post": 1.2,
+      "lines": [
+        {
+          "shot": "jupiter",
+          "tag": "Jupiter",
+          "en": "At Jupiter, we lose our familiar place to stand. | None of the four giant planets has a solid surface like Earth's. | We must say where our imaginary observer is floating.",
+          "zh": "到了木星，我们失去了熟悉的立足之地。 | 四颗巨行星都没有地球这样的固体表面。 | 必须先说明假想的观察者漂浮在哪里。"
+        },
+        {
+          "shot": "jupiter",
+          "tag": "Belts and zones",
+          "en": "From orbit, Jupiter shows cream zones and darker brown belts. | Pale ammonia ice clouds reflect sunlight. | Differences in cloud height and colored particles shape the bands.",
+          "zh": "从轨道上看，木星有乳白色的亮区和较暗的棕色条带。 | 浅色的氨冰云反射阳光。 | 云层高度和着色颗粒的差异塑造出这些条带。"
+        },
+        {
+          "shot": "jupiter",
+          "tag": "A puzzle in the clouds",
+          "en": "Scientists call the coloring agents chromophores. | The exact chemicals responsible for Jupiter's reds and browns | are still an active research question.",
+          "zh": "科学家把这些着色物质称为发色团。 | 究竟哪些化学物质让木星呈红色和棕色， | 仍然是研究中的问题。"
+        },
+        {
+          "shot": "joveAir",
+          "tag": "A view between cloud decks",
+          "en": "High in clear hydrogen and helium, scattered light can look blue. | Near a bright cloud deck, reflected light can wash it out. | Deeper down, daylight becomes dim and diffuse.",
+          "zh": "在高处清澈的氢氦大气中，散射光可能呈蓝色。 | 靠近明亮云层时，反射光会冲淡这种蓝色。 | 再往下，日光逐渐变暗，变得弥散。"
+        },
+        {
+          "shot": "saturn",
+          "tag": "Saturn",
+          "en": "Saturn looks pale gold from afar. | A veil of haze softens the contrast of its cloud bands. | But one spacecraft found a striking exception.",
+          "zh": "远看土星呈淡金色。 | 薄雾减弱了云带的明暗反差。 | 然而，一艘探测器发现了醒目的例外。"
+        },
+        {
+          "shot": "saturnBlue",
+          "tag": "Blue in the winter north",
+          "en": "During northern winter, Cassini saw blue above Saturn's rings. | With less haze in the way, sunlight traveled farther through clear gas. | Short wavelengths scattered efficiently back out.",
+          "zh": "北半球冬季，卡西尼号看到土星环上方呈蓝色。 | 薄雾较少时，阳光能在清澈气体中传播更远。 | 短波光被高效地散射回来。"
+        },
+        {
+          "shot": "saturnBlue",
+          "tag": "Seasons change the haze",
+          "en": "As sunlight returned to the north, the blue faded. | Sunlight drives chemical reactions that can build haze. | Even on one planet, sky color can change with the season.",
+          "zh": "随着阳光重返北半球，蓝色逐渐消退。 | 阳光驱动的化学反应能形成薄雾。 | 即使在同一颗行星上，天空颜色也会随季节变化。"
+        }
+      ]
+    },
+    {
+      "id": "07 / The ice giants",
+      "pre": 1.25,
+      "post": 1.2,
+      "lines": [
+        {
+          "shot": "uranus",
+          "tag": "Uranus",
+          "en": "Uranus looks pale blue green. | Its upper atmosphere is mostly hydrogen and helium, | with a small but optically important ingredient, methane.",
+          "zh": "天王星呈淡蓝绿色。 | 它的高层大气主要是氢和氦， | 还有少量对光影响很大的甲烷。"
+        },
+        {
+          "shot": "methane",
+          "tag": "Taking red out of the mix",
+          "en": "Methane absorbs light in several bands toward the red end. | Sunlight passing down through the gas, reflecting off clouds, | and traveling back out loses some of its red along the way.",
+          "zh": "甲烷在偏红的多个波段吸收光。 | 阳光穿过气体，经过云层反射， | 再向外传播，途中损失了一部分红光。"
+        },
+        {
+          "shot": "neptune",
+          "tag": "Neptune",
+          "en": "Neptune has methane too. | In carefully calibrated visible light, it looks greenish blue, | just a little bluer than Uranus.",
+          "zh": "海王星也有甲烷。 | 在仔细校准的可见光图像中，它呈略带绿色的蓝色， | 只比天王星稍蓝一些。"
+        },
+        {
+          "shot": "compare",
+          "tag": "Closer in color than you think",
+          "en": "You may remember a deep royal blue Neptune. | Some widely reproduced Voyager images had their contrast enhanced | to bring out subtle clouds and storms.",
+          "zh": "你记忆中的海王星也许是深宝蓝色。 | 一些广为流传的旅行者号图像增强了对比度， | 以突出不易察觉的云层和风暴。"
+        },
+        {
+          "shot": "compare",
+          "tag": "A difference in haze",
+          "en": "One model fits both planets with similar layers of haze. | A thicker middle layer on Uranus reflects more light | before methane can remove as much red, making the planet paler.",
+          "zh": "一种模型用相似的几层薄雾解释两颗行星的观测。 | 天王星较厚的中层薄雾会更早反射更多光， | 甲烷来不及吸收那么多红光，行星就显得更淡。"
+        },
+        {
+          "shot": "iceAir",
+          "tag": "What would you see inside?",
+          "en": "In a clear layer, you might see a blue or cyan sky. | Within a cloud, you might see a nearly featureless glow. | These are predictions, not photographs from inside either planet.",
+          "zh": "在清澈的气层中，你或许会看到蓝色或青色的天空。 | 在云层内部，你可能只看到一片均匀的微光。 | 这些是预测，并非在这两颗行星内部拍摄的照片。"
+        },
+        {
+          "shot": "flux",
+          "tag": "The fading Sun",
+          "en": "At Neptune, about thirty times farther from the Sun than Earth, | sunlight spreads over roughly nine hundred times the area. | Before it even reaches the clouds, it's only one nine hundredth as intense.",
+          "zh": "海王星与太阳的距离约为日地距离的30倍， | 阳光分布的面积便约为900倍。 | 所以还没到达云层，日照强度就只有地球附近的九百分之一。"
+        }
+      ]
+    },
+    {
+      "id": "08 / One light, many skies",
+      "pre": 1.25,
+      "post": 3,
+      "lines": [
+        {
+          "shot": "worlds",
+          "tag": "How to read a sky",
+          "en": "So if you ever get a postcard from another world, | ask where the camera was. | Was it looking down at clouds, or up through the air?",
+          "zh": "如果有一天你收到来自另一个世界的明信片， | 先问问相机在哪里。 | 它是在向下看云层，还是透过大气向上看？"
+        },
+        {
+          "shot": "spectrum",
+          "tag": "Three questions about light",
+          "en": "What scattered the light toward you? | What absorbed part of the spectrum? | And how far did the light travel before it reached your eyes?",
+          "zh": "是什么把光散射向你？ | 是什么吸收了部分光谱？ | 在到达你的眼睛之前，光又走了多远？"
+        },
+        {
+          "shot": "day",
+          "tag": "The light between us",
+          "en": "On a clear day, look at a patch of blue above you. | You're seeing sunlight that changed direction | in the invisible air between you and space.",
+          "zh": "在晴朗的日子里，抬头看看那一片蔚蓝。 | 你看到的是改变了方向的阳光， | 让它转向的，是你与太空之间看不见的空气。"
+        }
+      ]
+    }
+  ]
+}

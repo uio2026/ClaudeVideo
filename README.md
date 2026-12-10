@@ -26,6 +26,11 @@ There is no video editor and no timeline to drag clips around in. Uio chooses th
 | 10 | **Ballade pour Adeline** · 水边的阿狄丽娜 | a music video: Julie Manet grows up through her mother Berthe Morisot's paintings | 2:49 | [`adeline-video`](adeline-video/) | Claude Code · Claude Opus 5.5 |
 | 11 | **AI Video Tools, Compared** · AI 视频工具对比 | a practical guide to choosing and using AI video tools | 6:44 | [`ai-video-tools-video`](ai-video-tools-video/) | Codex · GPT-6 |
 | 12 | **A History of Artificial Intelligence** · 人工智能发展史 | the development of AI, from early ideas and symbolic reasoning to machine learning, deep learning and generative models | 5:10 | [`ai-history-video`](ai-history-video/) | Codex · GPT-6 |
+| 13 | **Why Is the Sky Blue?** · 为什么天空是蓝色的？ | Rayleigh scattering, color vision, sunsets and the skies of all eight planets | 11:10 | [`sky-colors-video`](sky-colors-video/) | Codex · GPT-6 |
+
+### Why Is the Sky Blue? · 为什么天空是蓝色的？
+
+Follow sunlight through a molecule of air, calculate how strongly blue and red light scatter, and see how our eyes turn a spectrum into sky blue. The [planetary tour](sky-colors-video/) visits Mercury through Neptune and distinguishes views from orbit, lander observations and hypothetical views inside the giant planets.
 
 ### AI Video Tools, Compared · AI 视频工具对比
 
