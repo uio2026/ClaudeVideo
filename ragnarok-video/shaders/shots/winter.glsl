@@ -77,7 +77,7 @@ void scene(vec2 p, out vec3 col, out vec4 aux){
             c *= .75 + .25*sstep(hill - .25, hill, q4.y);
         }else{
             float nearTop = sstep(.018, .0, tree - q4.y);
-            float clumps = sat((noise(q4*90.) - .5)*4.)*.6;
+            float clumps = sat((fbm(q4*55., 3) - .48)*3.5)*.6;
             c = mix(vec3(.02, .028, .034), vec3(.55, .6, .7), sat(nearTop*.55 + clumps*(1. - nearTop*.5)));
         }
         col = mix(col, c, sat((tree - q4.y)/px4 + .5));

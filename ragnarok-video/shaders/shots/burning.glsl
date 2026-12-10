@@ -38,15 +38,17 @@ void scene(vec2 p, out vec3 col, out vec4 aux){
         col = mix(col, c, cov);
     }
     // the burning plain and a wall of fire
-    float ground = -.78 + .03*gnoise(vec2(q.x*2., 3.));
+    float ground = -.58 + .03*gnoise(vec2(q.x*2., 3.));
     float wallH = ground + (.25 + .3*fbm(vec2(q.x*2. - t*.3, t*.2), 4))*u_wall;
     float wf = flame(q*vec2(1.2, 1.), t, 3., 1.6);
     float inWall = sat((wallH - q.y)/.15)*step(ground, q.y);
-    col += fireRamp(sat(wf*1.1*inWall))*sat(inWall*1.5)*.75*u_wall;
+    col += fireRamp(sat(wf*1.1*inWall))*sat(inWall*1.5)*.5*u_wall;
     if(q.y < ground){
-        vec3 g = vec3(.02, .007, .005) + fireRamp(.6)*pow(noise(q*vec2(8., 20.) + vec2(0., t)), 4.)*.4;
+        vec3 g = vec3(.02, .007, .005) + fireRamp(.6)*pow(sat(fbm(q*vec2(5., 11.) + vec2(t*.1, t*.3), 4)*1.6 - .45), 3.)*.45;
         col = mix(col, g, sat((ground - q.y)/px + .5));
     }
+    // a little shade low in the frame, where the verse is set
+    col *= 1. - .35*sstep(-.55, -.95, p.y);
     col += embers(view(p, 1.25), t, .08, .3, .004, .35, 1., 2.)*(.4 + .4*u_burn);
     col += embers(view(p, 2.), t, .14, .45, .008, .22, .9, 5.)*.45;
     aux = vec4(0.);

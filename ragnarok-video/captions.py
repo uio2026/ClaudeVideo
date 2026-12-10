@@ -122,9 +122,10 @@ def caption_strip(en, zh):
         dz.text((w / 2, 252 * s), zh, font=fz, fill=255, anchor='ms')
         text = np.maximum(np.asarray(mask_en), np.asarray(mask_zh)).astype('f4') / 255
         both = Image.fromarray((text * 255).astype('u1'))
-        wide = np.asarray(both.filter(ImageFilter.GaussianBlur(9 * s))).astype('f4') / 255
-        tight = np.asarray(both.filter(ImageFilter.GaussianBlur(2.2 * s))).astype('f4') / 255
-        shadow = np.clip(wide * 0.55 + tight * 0.6, 0, 0.85)
+        # a soft dark halo hugging the letters (normalised, since thin strokes blur to little)
+        wide = np.asarray(both.filter(ImageFilter.GaussianBlur(14 * s))).astype('f4') / 255
+        tight = np.asarray(both.filter(ImageFilter.GaussianBlur(2.5 * s))).astype('f4') / 255
+        shadow = np.clip(np.clip(wide * 2.6, 0, 1) * 0.5 + np.clip(tight * 2.0, 0, 1) * 0.55, 0, 0.82)
         en_a = np.asarray(mask_en).astype('f4') / 255
         zh_a = np.asarray(mask_zh).astype('f4') / 255
         col = np.zeros((sh, w, 3), 'f4')

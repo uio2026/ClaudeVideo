@@ -291,9 +291,9 @@ def crackles(dur, rate, vel=1.0, lo=2500, hi=7000, ring=0.02):
     n = int(dur * SR)
     out = np.zeros((2, n), np.float32)
     k = int(dur * rate)
+    m = int(ring * SR)
     for _ in range(k):
-        i = RNG.integers(0, n - 2000)
-        m = int(ring * SR)
+        i = RNG.integers(0, max(n - m - 1, 1))
         c = bp(noise(m), lo, hi) * np.exp(-np.arange(m) / (m * 0.2))
         out[:, i:i + m] += pan(c * RNG.uniform(0.2, 1.0), RNG.uniform(-0.8, 0.8))
     return out * vel
@@ -464,6 +464,7 @@ def tock(vel=1.0):
 BEAT = 60 / 72
 GOLDEN = [(74, 1), (78, .5), (81, .5), (83, 1), (81, .5), (78, .5), (76, 1), (74, .5), (76, .5), (78, 2),
           (81, 1), (78, .5), (76, .5), (74, 1), (76, .5), (78, .5), (76, 1), (74, 3)]
+GOLDEN_A = GOLDEN[:10] + [(81, 1), (78, .5), (76, .5), (74, 2)]
 PROPHECY = [(69, 1.5), (74, .5), (72, 1), (69, 1), (67, 1.5), (65, .5), (64, 1), (62, 3)]
 REBIRTH = [(69, 1.5), (74, .5), (73, 1), (69, 1), (71, 1.5), (73, .5), (76, 1), (74, 3)]
 
@@ -482,8 +483,8 @@ def score():
     # 1 the golden game: lyre in D major over a warm drone, birds and summer wind
     t0 = at('meadow', 0.4)
     add(MUSIC, t0, pan(drone(midi(50), 20.0, 0.3, 0.1), 0), 0.6)
-    t = play(MUSIC, at('meadow', 1.2), GOLDEN, lyre, vel=0.9, p=0.15, transpose=0)
-    for i, m in enumerate([50, 57, 62, 66, 69, 66, 62, 57] * 4):
+    t = play(MUSIC, at('meadow', 1.2), GOLDEN_A, lyre, vel=0.9, p=0.15, transpose=0)
+    for i, m in enumerate([50, 57, 62, 66, 69, 66, 62, 57] * 3):
         add(MUSIC, at('meadow', 1.2) + i * BEAT / 2, pan(lyre(midi(m), 1.0, 0.35, 0.6), -0.3), 1.0)
     add(SFX, at('meadow', 0.0), wind(14.0, 0.08, 300, 2000, 0.3, 1))
     add(SFX, at('meadow', 0.0), birds(13.0, 1.2), 0.9)
@@ -646,7 +647,7 @@ def score():
     # 19 the rising: dawn in D major; the lyre returns; the rebirth theme on the flute
     add(MUSIC, at('rising', 0.5), pan(drone(midi(50), 24.0, 0.3, 0.12), 0), 0.6)
     add(MUSIC, at('rising', 0.5), choir([62, 69, 74, 78], 11.5, 'o', 0.45, 3.0), 0.8)
-    for i, m in enumerate([62, 69, 74, 78, 81, 78, 74, 69] * 5):
+    for i, m in enumerate([62, 69, 74, 78, 81, 78, 74, 69] * 3 + [62, 69, 74, 78]):
         add(MUSIC, at('rising', 2.0) + i * BEAT / 2, pan(lyre(midi(m), 1.2, 0.32, 0.8), -0.25), 1.0)
     play(MUSIC, at('rising', 4.0), REBIRTH, flute, beat=0.95, vel=0.8, p=0.2)
     add(SFX, at('rising', 0.0), water(12.0, 0.12, 300, 3000, 0.3))
@@ -662,7 +663,7 @@ def score():
     # 21 the golden pieces: the golden theme again, a wooden tap, the final chord
     add(SFX, at('pieces', 0.0), wind(14.0, 0.07, 300, 2000, 0.3, 8))
     add(SFX, at('pieces', 0.0), birds(14.0, 1.0), 0.8)
-    play(MUSIC, at('pieces', 1.0), GOLDEN, lyre, vel=0.8, p=0.1)
+    play(MUSIC, at('pieces', 1.0), GOLDEN_A, lyre, vel=0.8, p=0.1)
     add(MUSIC, at('pieces', 0.0), pan(drone(midi(50), 24.0, 0.25, 0.1), 0), 0.5)
     add(SFX, at('pieces', 11.9), pan(tock(0.9), 0.05))
     add(MUSIC, at('pieces', 12.0), choir([50, 57, 62, 66, 69], 11.0, 'o', 0.6, 2.5), 0.8)

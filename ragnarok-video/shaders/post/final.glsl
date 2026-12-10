@@ -1,4 +1,4 @@
-#version 430
+#version 410
 // Exposure, light shafts, bloom, filmic tone curve, grade, vignette, grain, captions, fades.
 layout(location=0) out vec4 o_col;
 uniform sampler2D u_src, u_bloom, u_rays, u_cap;

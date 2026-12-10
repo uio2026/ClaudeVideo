@@ -1,4 +1,4 @@
-#version 430
+#version 410
 // Bloom downsample (13-tap), with a soft threshold and firefly control on the first level.
 layout(location=0) out vec4 o_col;
 uniform sampler2D u_src;

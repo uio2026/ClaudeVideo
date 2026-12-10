@@ -234,9 +234,10 @@ def wolf(pose, x=0.0, y=0.0, s=1.0, flip=False, detail=6, teeth=False):
     if teeth and P['jaw'] > 0.05:
         for k, u in enumerate(np.linspace(0.16, 0.45, 5)):
             h = 0.06 if k == 4 else 0.022
-            up = np.array([[u - 0.012, 0.012], [u + 0.012, 0.012], [u + 0.002, 0.012 - h]])
+            # each tooth is rooted well inside the jaw, so only the point shows
+            up = np.array([[u - 0.014, 0.045], [u + 0.014, 0.045], [u + 0.002, 0.006 - h]])
             parts.append((rot(up * H, ha) + hpiv, 0.0, 2.0))
-            lo = np.array([[u - 0.18 - 0.012, 0.012], [u - 0.18 + 0.012, 0.012], [u - 0.18 + 0.002, 0.012 + h]])
+            lo = np.array([[u - 0.18 - 0.014, -0.03], [u - 0.18 + 0.014, -0.03], [u - 0.18 + 0.002, 0.018 + h]])
             if u - 0.18 > -0.02:
                 parts.append((rot((rot(lo, -P['jaw']) + jp) * H, ha) + hpiv, 0.0, 2.0))
 

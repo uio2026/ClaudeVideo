@@ -1,4 +1,4 @@
-#version 430
+#version 410
 // Blend two accumulated shots for a dissolve. Mode 1 lets bright parts of B arrive first.
 layout(location=0) out vec4 o_col;
 layout(location=1) out vec4 o_aux;

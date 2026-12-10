@@ -5,6 +5,7 @@ A frame is the average of several sub-frames, each with its own pixel jitter and
 time, which gives anti-aliasing and motion blur. Then come light shafts, depth of field
 (3D shots only), bloom, the grade, captions and film grain.
 """
+import os
 import subprocess
 from pathlib import Path
 
@@ -16,10 +17,10 @@ HERE = Path(__file__).resolve().parent
 SHADERS = HERE / 'shaders'
 LIBRARY = ['common.glsl', 'shapes.glsl', 'sky.glsl', 'land.glsl', 'water.glsl', 'fx.glsl']
 
-FULLSCREEN = '''#version 430
+FULLSCREEN = '''#version 410
 void main(){ vec2 p = vec2((gl_VertexID<<1)&2, gl_VertexID&2); gl_Position = vec4(p*2.-1., 0., 1.); }'''
 
-SCENE_HEAD = '''#version 430
+SCENE_HEAD = '''#version 410
 layout(location=0) out vec4 o_col;
 layout(location=1) out vec4 o_aux;
 uniform vec2 u_res;
@@ -73,7 +74,11 @@ class Engine:
 
     def __init__(self, width, height):
         self.w, self.h = width, height
-        ctx = self.ctx = moderngl.create_standalone_context(require=430)
+        # OpenGL 4.1 is enough (and is the most macOS offers). On a headless Linux server set
+        # MODERNGL_BACKEND=egl to render without a display.
+        backend = os.environ.get('MODERNGL_BACKEND')
+        kw = dict(backend=backend) if backend else {}
+        ctx = self.ctx = moderngl.create_standalone_context(require=410, **kw)
         self.renderer = ctx.info['GL_RENDERER']
         self.programs = {}
         self.post = {}

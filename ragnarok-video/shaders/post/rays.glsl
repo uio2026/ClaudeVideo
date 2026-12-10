@@ -1,4 +1,4 @@
-#version 430
+#version 410
 // Light shafts: march from each pixel toward the light through aux.r (visible light).
 layout(location=0) out vec4 o_col;
 uniform sampler2D u_aux;

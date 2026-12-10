@@ -360,8 +360,8 @@ def serpent(t):
     cam = (keys(t, [(0.0, -0.1), (12.0, 0.25)]), keys(t, [(0.0, -0.05), (12.0, 0.08)]), keys(t, [(0.0, 1.0), (12.0, 1.1)]), 0.0)
     u = dict(u_cam=cam, u_flash=fl, u_flashpos=(-0.4 + 0.6 * math.sin(t * 3.1), 0.9), u_wy=-0.12, u_rain=1.0, u_H=3.0,
              u_yh=-0.08, u_amp=1.1, u_spray=rise, u_thor=(0.0, 0.0, 0.0))
-    look = dict(exposure=1.15, bloom=0.1, thresh=0.9, sat=0.85, contrast=1.1, vignette=0.5, tint=(0.95, 1.0, 1.06), grain=0.035,
-                flash=0.12 * fl, flash_color=(0.8, 0.85, 1.0))
+    look = dict(exposure=1.05, bloom=0.1, thresh=0.9, sat=0.85, contrast=1.12, vignette=0.5, tint=(0.95, 1.0, 1.06), grain=0.035,
+                flash=0.06 * fl, flash_color=(0.8, 0.85, 1.0))
     return dict(u=u, tubes=tubes, polys={1: head}, look=look)
 
 
@@ -495,8 +495,8 @@ THOR_STRIKE = [1.15, 1.3]
 @shot('thor', 4.0, samples=6, shader='serpent')
 def thor(t):
     fall = ramp(1.4, 3.6, t)
-    rise = 1.0 - 0.9 * fall
-    tube, head = serpent_shapes(t + 12.0, rise, 1.0 - fall, 0.7 * (1 - ramp(1.2, 1.6, t)), x0=-2.3, x1=-0.25, base=-0.42 - 0.6 * fall)
+    rise = 0.62 - 0.55 * fall
+    tube, head = serpent_shapes(t + 12.0, rise, 0.3 * (1 - fall), 0.7 * (1 - ramp(1.2, 1.6, t)), x0=-2.3, x1=-0.1, base=-0.42 - 0.6 * fall)
     pose = dict(prop='hammer', beard=True, build=1.35, cloak=0.5, cloak_len=0.7, shoulders=(2.6 - 1.6 * ramp(1.0, 1.25, t), -0.4),
                 elbows=(0.3, 0.2), prop_angle=-0.3, hips=(0.25, -0.2), lean=-0.1)
     th = rigs.figure(pose, 0.98, 0.05, 0.22)

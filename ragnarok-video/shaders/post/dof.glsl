@@ -1,4 +1,4 @@
-#version 430
+#version 410
 // Single-pass gather depth of field. aux.g = blur size (0..1 of u_max pixels), aux.b = depth.
 layout(location=0) out vec4 o_col;
 uniform sampler2D u_col, u_aux;

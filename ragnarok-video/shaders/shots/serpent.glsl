@@ -9,8 +9,8 @@ vec3 stormSky(vec2 q, float t){
     float cl2 = fbm(q*vec2(3., 5.) - vec2(t*.1, 0.), 4);
     c *= .5 + 1.1*cl;
     // lightning lights the clouds from within
-    float fl = u_flash*exp(-length((q - u_flashpos)*vec2(.6, 1.))/.9);
-    c += vec3(.55, .6, .8)*fl*(cl*1.3 + cl2*.6)*1.4 + vec3(.2, .22, .3)*u_flash*.25;
+    float fl = u_flash*exp(-length((q - u_flashpos)*vec2(.7, 1.))/.55);
+    c += vec3(.55, .6, .8)*fl*(cl*cl*2.2 + cl2*.5) + vec3(.12, .13, .18)*u_flash*.12;
     return c;
 }
 
@@ -61,11 +61,11 @@ void scene(vec2 p, out vec3 col, out vec4 aux){
         vec2 rq = dirToScreen(s.refl, u_yh, f);
         vec3 refl = stormSky(rq, t);
         vec3 water = vec3(.004, .008, .01) + refl*s.fres;
-        water += vec3(.08, .12, .12)*s.crest*(.3 + u_flash*1.5);
+        water += vec3(.08, .12, .12)*s.crest*(.3 + u_flash*.8);
         float foam = sat(s.crest*1.6 - .7)*fbm(s.pos.xz*.6 + t*.2, 3);
-        water = mix(water, vec3(.4, .45, .5)*(.25 + u_flash*1.2), sat(foam*1.5)*.7);
+        water = mix(water, vec3(.4, .45, .5)*(.25 + u_flash*.6), sat(foam*1.5)*.7);
         float haze = 1. - exp(-s.t*.006);
-        water = mix(water, stormSky(vec2(qs.x, -.05), t)*.9, haze*.7);
+        water = mix(water, stormSky(vec2(qs.x, -.05), t)*.8, haze*.55);
         float w = nearSea ? 1. : 1. - cov;
         col = mix(col, water, w);
     }

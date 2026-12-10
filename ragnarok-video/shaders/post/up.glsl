@@ -1,4 +1,4 @@
-#version 430
+#version 410
 // Bloom upsample: tent filter of the smaller level added to this level.
 layout(location=0) out vec4 o_col;
 uniform sampler2D u_src, u_base;
