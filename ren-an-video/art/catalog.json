@@ -1,0 +1,30 @@
+{
+  "note": "Pictures used in the film. `file` is the Wikimedia Commons file name; `label` is the wall label shown in the film (Chinese); `crop` [x0,y0,x1,y1] (fractions) trims museum frames or mounts before use.",
+  "works": [
+    { "id": "sima_album", "file": "歷代聖賢半身像 冊 司馬遷 (Sima Qian).png", "label": "《历代圣贤半身像》册 · 司马迁", "where": "台北故宫博物院藏", "attribution": "National Palace Museum, Taipei (國立故宮博物院)" },
+    { "id": "sima_painted", "file": "Sima Qian (painted portrait).jpg", "label": "司马迁像", "where": "" },
+    { "id": "liuche", "file": "Liu Che (Emperor Wu of Han).png", "label": "《圣君贤臣全身像》册 · 汉武帝", "where": "台北故宫博物院藏" },
+    { "id": "battle", "file": "Rubbing of stone relief showing a battle on a bridge, from the Wu Family Shrines, Shandong province - Vanderbilt Fine Arts Gallery - 1981.033.tif", "label": "武氏祠画像石拓片 · 桥上之战 · 东汉", "where": "范德堡大学美术馆藏" },
+    { "id": "chariots", "file": "Wu Family Shrine chariots and horses.jpg", "label": "武氏祠画像石拓片 · 车马出行 · 东汉", "where": "" },
+    { "id": "wuliang", "file": "Ink Rubbing of Reliefs from the Offering Shrine of Wu Liang - Vanderbilt Fine Arts Gallery - 1985.022.tif", "label": "武梁祠画像石拓片 · 东汉", "where": "范德堡大学美术馆藏" },
+    { "id": "slips", "file": "Cavalry documents on bamboo slips scroll in Han Dynasty.jpg", "label": "汉代张掖郡骑士名籍简", "where": "" },
+    { "id": "suli", "file": "Su And Li 1635.jpg", "label": "陈洪绶《苏李泣别图》· 明", "where": "" },
+    { "id": "wenji", "file": "Lady Wenji's Return to China, by Chen Juzhong.jpg", "label": "陈居中《文姬归汉图》· 南宋", "where": "" },
+    { "id": "quyuan", "file": "Qu Yuan Chen Hongshou.jpg", "label": "陈洪绶《屈子行吟图》· 明", "where": "" },
+    { "id": "confucius", "file": "至聖先賢半身像 冊-001-孔子.jpg", "label": "《至圣先贤半身像》册 · 孔子 · 元", "where": "台北故宫博物院藏" },
+    { "id": "zuoqiu", "file": "至聖先賢半身像 冊-087-左丘明.jpg", "label": "《至圣先贤半身像》册 · 左丘明 · 元", "where": "台北故宫博物院藏" },
+    { "id": "kingwen", "file": "Portraits of Famous Men - King Wen of Zhou.jpg", "label": "周文王像 · 清末", "where": "" },
+    { "id": "fankuan", "file": "Fan Kuan - Travelers Among Mountains and Streams - Google Art Project.jpg", "label": "范宽《溪山行旅图》· 北宋", "where": "台北故宫博物院藏" },
+    { "id": "snow", "file": "Cao Zhibai - Clearing Snow on Mountain Peaks.jpg", "label": "曹知白《群峰雪霁图》· 元", "where": "台北故宫博物院藏" },
+    { "id": "river", "file": "Ma Yuan - Water Album - The Yellow River Breaches its Course.jpg", "label": "马远《水图》· 黄河逆流 · 南宋", "where": "北京故宫博物院藏" },
+    { "id": "clouds", "file": "Ma Yuan - Water Album - Clouds Rising from the Green Sea.jpg", "label": "马远《水图》· 云生沧海 · 南宋", "where": "北京故宫博物院藏" },
+    { "id": "flood", "file": "Ma Yuan - Water Album - The Waving Surface of the Autumn Flood.jpg", "label": "马远《水图》· 秋水回波 · 南宋", "where": "北京故宫博物院藏" },
+    { "id": "ximeng", "file": "Wang Ximeng - A Thousand Li of River1.jpg", "label": "王希孟《千里江山图》（局部）· 北宋", "where": "北京故宫博物院藏" },
+    { "id": "wall", "file": "Western End of the Great Wall Hanchangcheng Dunhuang Jiuquan Gansu China 敦煌 汉长城遗址 狼煙 - panoramio (2).jpg", "label": "敦煌汉长城遗址", "where": "", "photo": true },
+    { "id": "temple", "file": "Temple of Sima Qian, Hancheng (20250113111702).jpg", "label": "陕西韩城司马迁祠", "where": "", "photo": true },
+    { "id": "tomb", "file": "Tombstone of Sima Qian (20250113111453).jpg", "label": "司马迁墓碑 · 韩城", "where": "", "photo": true },
+    { "id": "mural", "file": "Han Tomb Mural, Luoyang.jpg", "label": "汉墓壁画 · 洛阳", "where": "", "photo": true },
+    { "id": "horse", "file": "Eastern Han Bronze Galloping Horse (10094846996).jpg", "label": "铜奔马 · 东汉", "where": "甘肃省博物馆藏", "photo": true },
+    { "id": "shiji", "file": "Records of the Grand Historian.jpg", "label": "《史记》书影", "where": "" }
+  ]
+}

@@ -9,6 +9,23 @@ const repo = process.argv[2];
 const PY_PS = "$py = if ($env:OS -eq 'Windows_NT' -or -not (Get-Command python3 -ErrorAction SilentlyContinue)) { 'python' } else { 'python3' }";
 
 const VIDEOS = {
+  'ren-an-video': {
+    title: 'Letter to Ren An (Bao Ren An Shu)', what: 'checked script, pictures, narration, score, mix, picture, final film, covers', film: 'ren_an_letter.mp4', workers: 6, keep: ['tts', 'art_src'],
+    keepNote: 'build/art_src (downloads) and build/tts (narration, cached by text)',
+    kept: 'The subtitles in out/, translation.md, web/timeline.js, web/art.js and CREDITS.md are kept: they are committed.',
+    keptSh: '(the committed subtitles, translation.md and web/*.js are kept)',
+    covers: ['cover.png', 'cover-vertical.png'],
+    steps: [
+      ['check', 'py', ['tools/check_script.py', 'tools/translation.py'], 'the letter matches its source text, every glyph is in the fonts -> translation.md'],
+      ['fetch', 'py', 'tools/fetch_art.py', 'pictures from Wikimedia Commons, licences checked -> build/art, web/art.js, CREDITS.md'],
+      ['tts', 'py', 'tools/tts.py', 'narration, the time of every character, subtitles -> build/narration.wav, web/timeline.js, out/*.srt'],
+      ['music', 'py', 'tools/music.py', 'the score, following the timeline -> build/music.wav'],
+      ['mix', 'py', 'tools/mix.py', 'voice + score -> build/mix.wav, build/preview_mix.m4a'],
+      ['render', 'node', 'tools/render.mjs video --workers $W', 'every frame through headless Chrome -> build/video.mp4'],
+      ['mux', 'py', 'tools/mix.py --mux', 'picture + sound -> out/ren_an_letter.mp4'],
+      ['cover', 'node', 'tools/render.mjs cover', 'the two covers -> cover.png (1920x1080), cover-vertical.png (1080x1920)'],
+    ],
+  },
   'norse-video': {
     title: 'Twilight of the Gods', what: 'checked pictures, narration, score, mix, picture, final film', film: 'twilight_of_the_gods.mp4', workers: 6, keep: ['tts', 'art_src'],
     keepNote: 'build/art_src (downloads) and build/tts (narration, cached by text)',
@@ -254,7 +271,7 @@ function cleanPs1(c) {
   ${c.kept || 'The subtitles in out/ and web/timeline.js are kept: they are committed to the repository.'}
 
 .EXAMPLE
-  ./clean.ps1        # remove build outputs, the final film and the cover; keep ${c.keepNote}
+  ./clean.ps1        # remove build outputs, the final film and the cover${(c.covers || []).length > 1 ? 's' : ''}; keep ${c.keepNote}
   ./clean.ps1 -All   # remove the whole build/ folder too
 #>
 param([switch]$All)
@@ -270,8 +287,7 @@ if ($All) {
   Get-ChildItem build | Where-Object { $_.Name -notin @(${c.keep.map(k => `'${k}'`).join(', ')}) } | ForEach-Object { Remove-Path $_.FullName }
 }
 Remove-Path out/${c.film}
-Remove-Path out/cover.png
-Remove-Path out/cover.jpg
+${(c.covers || ['out/cover.png', 'out/cover.jpg']).map(f => `Remove-Path ${f}`).join('\n')}
 Write-Host 'clean.'
 `;
 }
@@ -279,7 +295,7 @@ Write-Host 'clean.'
 function cleanSh(c) {
   return `#!/usr/bin/env sh
 # Removes the files the last build produced ${c.keptSh || '(the committed subtitles in out/ are kept)'}.
-#   ./clean.sh         remove build outputs, the final film and the cover; keep ${c.keepNote}
+#   ./clean.sh         remove build outputs, the final film and the cover${(c.covers || []).length > 1 ? 's' : ''}; keep ${c.keepNote}
 #   ./clean.sh --all   remove the whole build/ folder too
 set -e
 cd "$(dirname "$0")"
@@ -291,7 +307,7 @@ elif [ -d build ]; then
     case "$p" in ${c.keep.map(k => `build/${k}`).join('|')}) ;; *) rm -rf "$p" && echo "removed $p" ;; esac
   done
 fi
-rm -f out/${c.film} out/cover.png out/cover.jpg
+rm -f out/${c.film} ${(c.covers || ['out/cover.png', 'out/cover.jpg']).join(' ')}
 echo "clean."
 `;
 }

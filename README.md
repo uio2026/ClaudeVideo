@@ -4,8 +4,8 @@ Uio directs these films. The film table credits the coding tool and model that w
 
 There is no video editor and no timeline to drag clips around in. Uio chooses the subject and directs; the AI tool writes the script, the animation, the narration pipeline, the subtitles, the music and the build scripts. Running the build turns that code into a finished 1080p film. Most of the films have:
 
-* a **neural narrator**, through [edge-tts](https://github.com/rany2/edge-tts): a female voice (Microsoft *Ava*) by default, and a male voice (Microsoft *Andrew*) for the *Attention Is All You Need* film, at Uio's request
-* **bilingual subtitles** in English and Chinese, burned into the picture and also saved as `.srt` files
+* a **neural narrator**, through [edge-tts](https://github.com/rany2/edge-tts): a female voice (Microsoft *Ava*) by default, and male voices, at Uio's request, for the *Attention Is All You Need* film (Microsoft *Andrew*) and the Chinese *Letter to Ren An* (Microsoft *Yunyang*)
+* **bilingual subtitles** in English and Chinese, burned into the picture and also saved as `.srt` files (the *Letter to Ren An* is in Chinese only)
 * an **original score**, synthesized sample by sample in Python, with no samples or recordings
 
 *Ballade pour Adeline* is a music video and is the exception: it has no narration and no subtitles (the piano recording carries it, with short bilingual captions), and no original score. Every film has a **cover image** drawn from a frame of the film.
@@ -30,6 +30,11 @@ There is no video editor and no timeline to drag clips around in. Uio chooses th
 | 14 | **The Other Sky** | a wordless animated short following a probe and a manta ray | 2:28 | [`the-other-sky`](the-other-sky/) | Codex | `gpt-6.2-astra` | Finished |
 | 15 | **On Borrowed Wings** | a migrating bird's flight from wetland to orbit | 0:48 | [`borrowed-wings-video`](borrowed-wings-video/) | Codex | `gpt-6.2-astra` | Finished |
 | 16 | **Wolf-Age** · 狼的时代 | an animated Ragnarök without narration, from the gods' golden game to the world rising again | 3:38 | [`ragnarok-video`](ragnarok-video/) | Claude Code | Claude Opus 5.5 | Finished |
+| 17 | **Letter to Ren An** · 报任安书 | Sima Qian's letter, in Chinese: its story, then the full classical text read aloud and written onto a handscroll, with a modern translation | 18:48 | [`ren-an-video`](ren-an-video/) | Claude Code | Claude Opus 5.5 | Finished |
+
+### Letter to Ren An · 报任安书
+
+A film entirely in Chinese about Sima Qian's *Letter to Ren An*. First the story, told by a Mandarin narrator over Han stone-relief rubbings, Han bamboo slips and Song and Yuan paintings: Sima Qian's defence of the defeated general Li Ling, his death sentence, the castration he chose so that he could finish the *Shiji*, and Ren An waiting in prison for the winter executions. Then the whole letter, read in classical Chinese, is written onto a long handscroll as it is read, each character inked at the moment it is spoken, with paintings mounted where the letter speaks of them and a modern Chinese translation beneath. The narration is a male voice, at Uio's request. See [`ren-an-video`](ren-an-video/).
 
 ### Wolf-Age · 狼的时代
 
@@ -174,7 +179,7 @@ Each film's `build` and `clean` scripts are generated, not written by hand: add 
 
 ## Credits
 
-The mathematics, algebra, stardust, puzzle and quintic films are generated entirely by code. The art, civilization, Norse and Adeline films also use artworks, photographs and data from public sources such as Wikimedia Commons, credited on screen and in [`art-video/CREDITS.md`](art-video/CREDITS.md), [`civilization-video/CREDITS.md`](civilization-video/CREDITS.md), [`norse-video/CREDITS.md`](norse-video/CREDITS.md) and [`adeline-video/CREDITS.md`](adeline-video/CREDITS.md). The Attention film shows figures and tables from the paper it explains (Vaswani et al., 2017), credited on screen and reproduced with Google's permission for scholarly use; the paper itself is not in this repository. The music of the Adeline film, *Ballade pour Adeline* by Paul de Senneville (1976), is under copyright and is not in this repository; the builder supplies a recording of it.
+The mathematics, algebra, stardust, puzzle and quintic films are generated entirely by code. The art, civilization, Norse, Adeline and Ren An films also use artworks, photographs and data from public sources such as Wikimedia Commons, credited on screen and in [`art-video/CREDITS.md`](art-video/CREDITS.md), [`civilization-video/CREDITS.md`](civilization-video/CREDITS.md), [`norse-video/CREDITS.md`](norse-video/CREDITS.md), [`adeline-video/CREDITS.md`](adeline-video/CREDITS.md) and [`ren-an-video/CREDITS.md`](ren-an-video/CREDITS.md). The Attention film shows figures and tables from the paper it explains (Vaswani et al., 2017), credited on screen and reproduced with Google's permission for scholarly use; the paper itself is not in this repository. The music of the Adeline film, *Ballade pour Adeline* by Paul de Senneville (1976), is under copyright and is not in this repository; the builder supplies a recording of it.
 
 ## License
 

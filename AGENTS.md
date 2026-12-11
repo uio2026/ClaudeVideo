@@ -69,6 +69,7 @@ Keep each video true to its goal and language when rebuilding or editing it.
 | 14 | `the-other-sky` | The Other Sky | Follow a survey probe and a manta ray through a submerged world | None | None | Finished |
 | 15 | `borrowed-wings-video` | On Borrowed Wings | Fly with a migrating flock from marsh and alpine forest through two future cities to a ringed planet | None | None | Finished |
 | 16 | `ragnarok-video` | Wolf-Age · 狼的时代 | An animated Ragnarök without narration, in luminous shadow play, from the gods' golden game through winter, fire and flood to the green world rising again | None | Short English-Chinese verse captions from the *Völuspá* | Finished |
+| 17 | `ren-an-video` | Letter to Ren An · 报任安书 | Introduce Sima Qian's *Letter to Ren An*, entirely in Chinese: the story behind it (Li Ling, the castration, the *Shiji*, Ren An's death sentence), then the full classical text read aloud with a modern Chinese translation on screen | Mandarin, male voice (by request) | Chinese only: the letter inked onto a scroll as it is read, modern translation below | Finished |
 
 ## Git
 - Work on my personal branch. Commit each completed change and leave the staging area clean. Push only when I ask: merge into main locally, then `git push origin main`. Never push other branches.

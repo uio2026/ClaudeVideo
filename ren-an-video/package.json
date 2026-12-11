@@ -1,0 +1,16 @@
+{
+  "name": "ren-an-letter",
+  "version": "1.0.0",
+  "private": true,
+  "description": "报任安书: Sima Qian's Letter to Ren An, its story and a full reading with a modern Chinese translation, written onto a handscroll as it is read",
+  "license": "MIT",
+  "scripts": {
+    "snap": "node tools/render.mjs snap",
+    "render": "node tools/render.mjs video"
+  },
+  "dependencies": {
+    "@fontsource/noto-serif-sc": "^5.2.0",
+    "lxgw-wenkai-webfont": "^1.7.0",
+    "puppeteer-core": "^26.0.0"
+  }
+}
