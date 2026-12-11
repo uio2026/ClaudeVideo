@@ -4,7 +4,7 @@
   The subtitles in out/ and web/timeline.js are kept: they are committed to the repository.
 
 .EXAMPLE
-  ./clean.ps1        # remove build outputs, the final film and the cover; keep build/tts (narration, cached by text)
+  ./clean.ps1        # remove build outputs, the final film and the covers; keep build/tts (narration, cached by text)
   ./clean.ps1 -All   # remove the whole build/ folder too
 #>
 param([switch]$All)
@@ -21,7 +21,8 @@ try {
     Get-ChildItem build | Where-Object { $_.Name -notin @('tts') } | ForEach-Object { Remove-Path $_.FullName }
   }
   Remove-Path out/why_no_quintic_formula.mp4
-  Remove-Path out/cover.png
+  Remove-Path cover.png
+  Remove-Path cover-vertical.png
   Remove-Path out/cover.jpg
   Write-Host 'clean.'
 } finally { Pop-Location }

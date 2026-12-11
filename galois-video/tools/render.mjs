@@ -1,5 +1,6 @@
 // Headless renderer for web/index.html.
 //   node tools/render.mjs snap 12.5 40 80            -> build/snaps/t_XXXX.XX.jpg (+ console errors, missed word cues)
+//   node tools/render.mjs cover [t]                 -> cover.png, cover-vertical.png, out/cover.jpg
 //   node tools/render.mjs video [--workers 6] [--fps 30] [--from s] [--to s] [--out name.mp4]  -> build/video.mp4
 import http from 'node:http';
 import fs from 'node:fs';
@@ -93,28 +94,36 @@ if (mode === 'snap') {
   if (ctx.errors.length) console.log('CONSOLE:', ctx.errors.slice(0, 20).join('\n'));
   await ctx.browser.close();
 } else if (mode === 'cover') {
-  // Cover image: one frame of the film, with subtitles and HUD hidden, under the title layer in web/cover.html.
-  //   node tools/render.mjs cover [t]  -> out/cover.png (1920x1080) and out/cover.jpg (1280x720, for upload sites)
+  // The two covers: one frame of the film, with subtitles and HUD hidden, under the title layers in web/cover.html.
+  //   node tools/render.mjs cover [t]  -> cover.png (1920x1080) and cover-vertical.png (1080x1920) in this video's folder,
+  //                                      and out/cover.jpg (1280x720, for upload sites)
   // web/cover.html picks the frame with data-time="<seconds>"; a t on the command line overrides it.
+  // <body data-cover="h|v"> chooses its horizontal or vertical layer and stage framing.
   const coverFile = path.join(ROOT, 'web', 'cover.html');
   const html = fs.existsSync(coverFile) ? fs.readFileSync(coverFile, 'utf8') : '';
   const t = args[1] !== undefined ? parseFloat(args[1]) : parseFloat((html.match(/data-time="([\d.]+)"/) || [])[1] || '0');
   const ctx = await openPage(port);
   await ctx.page.evaluate(tt => window.renderFrame(tt), t);
-  await ctx.page.evaluate(async h => {
+  await ctx.page.evaluate(h => {
     for (const id of ['subs', 'hud', 'controls']) { const e = document.getElementById(id); if (e) e.style.visibility = 'hidden'; }
     const layer = document.createElement('div'); layer.innerHTML = h; document.body.appendChild(layer);
-    await new Promise(r => requestAnimationFrame(() => requestAnimationFrame(r)));
-    await document.fonts.ready;
   }, html);
-  const r = await ctx.cdp.send('Page.captureScreenshot', { format: 'png' });
   const outDir = path.join(ROOT, 'out'); fs.mkdirSync(outDir, { recursive: true });
-  const png = path.join(outDir, 'cover.png'), jpg = path.join(outDir, 'cover.jpg');
-  fs.writeFileSync(png, Buffer.from(r.data, 'base64'));
+  const png = path.join(ROOT, 'cover.png'), vpng = path.join(ROOT, 'cover-vertical.png'), jpg = path.join(outDir, 'cover.jpg');
+  for (const [orient, w, h, file] of [['h', 1920, 1080, png], ['v', 1080, 1920, vpng]]) {
+    await ctx.page.setViewport({ width: w, height: h, deviceScaleFactor: 1 });
+    await ctx.page.evaluate(async o => {
+      document.body.dataset.cover = o;
+      await new Promise(r => requestAnimationFrame(() => requestAnimationFrame(r)));
+      await document.fonts.ready;
+    }, orient);
+    const r = await ctx.cdp.send('Page.captureScreenshot', { format: 'png' });
+    fs.writeFileSync(file, Buffer.from(r.data, 'base64'));
+  }
   await new Promise(res => spawn('ffmpeg', ['-y', '-v', 'error', '-i', png, '-vf', 'scale=1280:720:flags=lanczos', '-q:v', '2', jpg], { stdio: 'inherit' }).on('close', res));
   if (ctx.errors.length) console.log('CONSOLE:', ctx.errors.slice(0, 20).join('\n'));
   await ctx.browser.close();
-  console.log(`cover (t=${t}s) -> ${png}, ${jpg}`);
+  console.log(`covers (t=${t}s) -> ${png}, ${vpng}, ${jpg}`);
 } else if (mode === 'video') {
   const fps = parseInt(opt('fps', '30'));
   const workers = parseInt(opt('workers', '6'));

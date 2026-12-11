@@ -67,6 +67,7 @@ const VIDEOS = {
   'galois-video': {
     title: 'Why There Is No Quintic Formula', what: 'checked mathematics, narration, score, mix, picture, final film', film: 'why_no_quintic_formula.mp4', workers: 6, keep: ['tts'],
     keepNote: 'build/tts (narration, cached by text)',
+    covers: ['cover.png', 'cover-vertical.png', 'out/cover.jpg'],
     steps: [
       ['verify', 'py', 'tools/verify.py', 'every computed claim the film shows, checked (stops the build on a failure)'],
       ['tts', 'py', 'tools/tts.py', 'narration, timeline, subtitles -> build/narration.wav, web/timeline.js, out/*.srt'],
@@ -74,7 +75,7 @@ const VIDEOS = {
       ['mix', 'py', 'tools/mix.py', 'voice + score -> build/mix.wav, build/preview_mix.m4a'],
       ['render', 'node', 'tools/render.mjs video --workers $W', 'every frame through headless Chrome -> build/video.mp4'],
       ['mux', 'py', 'tools/mix.py --mux', 'picture + sound -> out/why_no_quintic_formula.mp4'],
-      ['cover', 'node', 'tools/render.mjs cover', 'one frame + the title from web/cover.html -> out/cover.png, out/cover.jpg'],
+      ['cover', 'node', 'tools/render.mjs cover', 'one frame + the titles from web/cover.html -> cover.png (1920x1080), cover-vertical.png (1080x1920), out/cover.jpg'],
     ],
   },
   'puzzle-video': {

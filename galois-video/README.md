@@ -23,7 +23,8 @@ Everything is made by code in this folder:
 | File | What it is |
 |---|---|
 | `out/why_no_quintic_formula.mp4` | 1920×1080, 30 fps, H.264 High (BT.709), AAC 256 kbps stereo, −16 LUFS / −1.5 dBTP, 47:07 |
-| `out/cover.png`, `out/cover.jpg` | Cover image: the film's closing frame with the bilingual title from `web/cover.html`; 1920×1080 PNG and a 1280×720 JPEG for upload sites |
+| `cover.png`, `cover-vertical.png` | Covers: the film's closing frame with the bilingual title from `web/cover.html`; 1920×1080 and 1080×1920 PNG |
+| `out/cover.jpg` | The horizontal cover as a 1280×720 JPEG, for upload sites |
 | `out/subtitles_en.srt`, `out/subtitles_zh.srt`, `out/subtitles_bilingual.srt` | Subtitles |
 
 ## Chapters
@@ -83,7 +84,7 @@ web/math.js + web/scenes*.js ◄────────────────
 ./build.ps1
 ```
 
-On Linux or macOS: `./build.sh` (or `pwsh ./build.ps1`). The film is written to `out/why_no_quintic_formula.mp4`, and the cover to `out/cover.png` and `out/cover.jpg`. Rendering 47 minutes takes a while: about 85,000 frames on six Chrome workers. To start again from nothing, run `./clean.ps1` (or `./clean.sh`) first; add `-All` (`--all`) to also discard the cached narration.
+On Linux or macOS: `./build.sh` (or `pwsh ./build.ps1`). The film is written to `out/why_no_quintic_formula.mp4`, the covers to `cover.png` and `cover-vertical.png`, and a 1280×720 copy of the horizontal one to `out/cover.jpg`. Rendering 47 minutes takes a while: about 85,000 frames on six Chrome workers. To start again from nothing, run `./clean.ps1` (or `./clean.sh`) first; add `-All` (`--all`) to also discard the cached narration.
 
 ### Step by step
 
@@ -135,7 +136,7 @@ tools/
   tts.py             narration, timeline, subtitles
   music.py           the score
   mix.py             mix and mux
-  render.mjs         frame renderer, snapshots and the cover
+  render.mjs         frame renderer, snapshots and the covers
   mapcheck.cjs       checks the proof map's order against the timeline
 web/
   core.js            palette, scene timing, KaTeX overlay, background, chapter HUD, subtitles
@@ -143,7 +144,7 @@ web/
   scenes1.js         opening and chapters I-III
   scenes2.js         chapters IV-VII
   scenes3.js         chapters VIII-XI and the end card
-  cover.html         the cover's title layer
+  cover.html         the covers' title layers, horizontal and vertical
 build.ps1, build.sh  build the film in one step, or step by step
 clean.ps1, clean.sh  remove the last build's output
 ```
