@@ -20,7 +20,7 @@ This is a public, open-source repository on GitHub: everything committed can be 
 - Deliver at least 1080p. Inspect rendered frames for clipping and visual defects, and check narration and caption timing when present.
 - Plan visual changes around the story and spoken ideas. Use movement, cuts and stillness deliberately. Avoid long static passages that lose the viewer's attention, repetitive sweeps and idle wobbling of text or panels.
 - Combine original generated images, footage, illustration, 3D animation, code and editing tools as the film requires. Use image generation where it improves a scene.
-- Generate two covers in the video folder: horizontal `cover.png` (1920×1080) and vertical `cover-vertical.png` (1080×1920).
+- Generate two covers in the video folder as JPG files, which take far less space than PNG: horizontal `cover.jpg` (1920×1080) and vertical `cover-vertical.jpg` (1080×1920). Save them at quality 92 without chroma subsampling (4:4:4), and check titles and coloured text for compression artifacts.
 - Provide clean and build scripts for Windows (`.ps1`) and macOS/Linux (`.sh`) where supported. Automate repeatable steps and keep separately stored source assets safe during cleanup.
 - Introduce the film in its README. List prerequisites, supported platforms, external assets and manual production steps. Include a one-command build where possible and step-by-step instructions for recreating the final export.
 - Add a short summary of the video to the README.md at the repository root (not the video folder).
