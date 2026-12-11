@@ -1,8 +1,8 @@
 {
-  "name": "ai-history-video",
+  "name": "ielts-video",
   "version": "1.0.0",
   "private": true,
-  "description": "A code-generated introduction to the history of artificial intelligence.",
+  "description": "IELTS, Explained: a code-generated guide for IELTS test takers.",
   "dependencies": {
     "puppeteer-core": "^26.0.0"
   }
