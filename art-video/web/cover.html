@@ -1,7 +1,10 @@
 <!-- Cover title layer, drawn over one frame of the film by `node tools/render.mjs cover`.
-     data-time picks the frame: 6 s, the wall of hand stencils the film opens and closes on. -->
+     data-time picks the frame: 6 s, the wall of hand stencils the film opens and closes on.
+     The renderer sets <body data-cover="h"> for cover.jpg (1920x1080) and data-cover="v" for cover-vertical.jpg (1080x1920);
+     #cover is the horizontal layer, #cover-v the vertical one. -->
 <div id="cover" data-time="6">
 <style>
+  body[data-cover="h"] #cover-v, body[data-cover="v"] #cover { display: none; }
   #cover { position: fixed; inset: 0; width: 1920px; height: 1080px; z-index: 50; pointer-events: none; }
   #cover .shade { position: absolute; inset: 0;
     background: linear-gradient(to top, rgba(12,8,5,0.97) 0%, rgba(12,8,5,0.9) 26%, rgba(12,8,5,0.55) 44%, rgba(12,8,5,0) 62%),
@@ -22,6 +25,41 @@
 <div class="shade"></div>
 <div class="block">
   <div class="en">Forty Thousand Years of Looking</div>
+  <div class="row"><div class="line"></div><div class="zh">四万年的凝视</div><div class="line r"></div></div>
+  <div class="tag">A brief history of art, and what I make of it</div>
+  <div class="tag-zh">一部艺术简史，以及我的思考</div>
+</div>
+<div class="credit">Uio &amp; Claude</div>
+</div>
+
+<div id="cover-v">
+<style>
+  /* Vertical: the photograph of the hand stencils (build/art/hands.jpg, 2400x1800) at about its own size, graded
+     darker to match the film; the title sits low, as on the horizontal cover. */
+  body[data-cover="v"] #stage { visibility: hidden; }
+  body[data-cover="v"] { background: #0c0805; }
+  #cover-v { position: fixed; inset: 0; width: 1080px; height: 1920px; z-index: 50; pointer-events: none; text-align: center; overflow: hidden; }
+  #cover-v img { position: absolute; left: -760px; top: 0; height: 1920px; width: auto; filter: brightness(0.8) saturate(1.0) contrast(1.08); }
+  #cover-v .shade { position: absolute; inset: 0;
+    background: linear-gradient(to top, rgba(12,8,5,0.98) 0%, rgba(12,8,5,0.92) 24%, rgba(12,8,5,0.55) 38%, rgba(12,8,5,0) 54%),
+                radial-gradient(ellipse 90% 60% at 50% 30%, rgba(0,0,0,0), rgba(0,0,0,0.5) 100%); }
+  #cover-v .block { position: absolute; left: 0; right: 0; bottom: 120px; color: #f1e4d0; }
+  #cover-v .en { font: 400 124px/1.02 "Cormorant Garamond", serif; letter-spacing: 0.02em; color: #f7ecdb;
+    text-shadow: 0 0 40px rgba(230,140,80,0.3), 0 4px 18px rgba(0,0,0,0.85); }
+  #cover-v .row { display: flex; align-items: center; justify-content: center; gap: 30px; margin-top: 40px; }
+  #cover-v .line { width: 110px; height: 1px; background: linear-gradient(to right, rgba(214,150,100,0), rgba(214,150,100,0.9)); }
+  #cover-v .line.r { background: linear-gradient(to left, rgba(214,150,100,0), rgba(214,150,100,0.9)); }
+  #cover-v .zh { font: 500 70px/1 "Noto Serif SC", serif; letter-spacing: 0.42em; margin-right: -0.42em; color: #e9a877;
+    text-shadow: 0 0 26px rgba(230,130,70,0.35), 0 3px 12px rgba(0,0,0,0.8); }
+  #cover-v .tag { margin-top: 40px; font: italic 400 36px/1.3 "Cormorant Garamond", serif; color: rgba(241,228,208,0.88); }
+  #cover-v .tag-zh { margin-top: 10px; font: 300 26px/1.5 "Noto Serif SC", serif; letter-spacing: 0.2em; text-indent: 0.2em; color: rgba(241,228,208,0.66); }
+  #cover-v .credit { position: absolute; left: 0; right: 0; top: 70px; font: 300 22px/1 Inter, sans-serif;
+    letter-spacing: 0.32em; text-indent: 0.32em; text-transform: uppercase; color: rgba(241,228,208,0.6); text-shadow: 0 2px 8px rgba(0,0,0,0.8); }
+</style>
+<img src="../build/art/hands.jpg" alt="">
+<div class="shade"></div>
+<div class="block">
+  <div class="en">Forty Thousand<br>Years of Looking</div>
   <div class="row"><div class="line"></div><div class="zh">四万年的凝视</div><div class="line r"></div></div>
   <div class="tag">A brief history of art, and what I make of it</div>
   <div class="tag-zh">一部艺术简史，以及我的思考</div>

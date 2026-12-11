@@ -36,7 +36,7 @@ const VIDEOS = {
       ['mix', 'py', 'tools/mix.py', 'voice + score -> build/mix.wav, build/preview_mix.m4a'],
       ['render', 'node', 'tools/render.mjs video --workers $W', 'every frame through headless Chrome -> build/video.mp4'],
       ['mux', 'py', 'tools/mix.py --mux', 'picture + sound -> out/twilight_of_the_gods.mp4'],
-      ['cover', 'node', 'tools/render.mjs cover', 'one frame + the title from web/cover.html -> cover.jpg (1920x1080)'],
+      ['cover', 'node', 'tools/render.mjs cover', 'one frame + the titles from web/cover.html -> cover.jpg (1920x1080), cover-vertical.jpg (1080x1920)'],
     ],
   },
   'attention-video': {
@@ -50,7 +50,7 @@ const VIDEOS = {
       ['mix', 'py', 'tools/mix.py', 'voice + score -> build/mix.wav, build/preview_mix.m4a'],
       ['render', 'node', 'tools/render.mjs video --workers $W', 'every frame through headless Chrome -> build/video.mp4'],
       ['mux', 'py', 'tools/mix.py --mux', 'picture + sound -> out/attention_is_all_you_need.mp4'],
-      ['cover', 'node', 'tools/render.mjs cover', 'one frame + the title from web/cover.html -> cover.jpg (1920x1080)'],
+      ['cover', 'node', 'tools/render.mjs cover', 'one frame + the titles from web/cover.html -> cover.jpg (1920x1080), cover-vertical.jpg (1080x1920)'],
     ],
   },
   'adeline-video': {
@@ -61,7 +61,7 @@ const VIDEOS = {
       ['analyze', 'py', ['tools/analyze.py', 'tools/check_timeline.py'], 'beats, phrases and a slot per painting from the recording, checked; the levelled audio -> web/timeline.js, build/audio.wav, build/preview_mix.m4a'],
       ['render', 'node', 'tools/render.mjs video --workers $W', 'every frame through headless Chrome -> build/video.mp4'],
       ['mux', 'py', 'tools/mux.py', 'picture + the recording -> out/ballade_pour_adeline.mp4'],
-      ['cover', 'node', 'tools/render.mjs cover', 'one frame + the title from web/cover.html -> cover.jpg (1920x1080)'],
+      ['cover', 'node', 'tools/render.mjs cover', 'one frame + the titles from web/cover.html -> cover.jpg (1920x1080), cover-vertical.jpg (1080x1920)'],
     ],
   },
   'galois-video': {
@@ -88,7 +88,7 @@ const VIDEOS = {
       ['mix', 'py', 'tools/mix.py', 'voice + score -> build/mix.wav, build/preview_mix.m4a'],
       ['render', 'node', 'tools/render.mjs video --workers $W', 'every frame through headless Chrome -> build/video.mp4'],
       ['mux', 'py', 'tools/mix.py --mux', 'picture + sound -> out/rubiks_cube_solving_tutorial.mp4'],
-      ['cover', 'node', 'tools/render.mjs cover', 'one frame + the title from web/cover.html -> cover.jpg (1920x1080)'],
+      ['cover', 'node', 'tools/render.mjs cover', 'one frame + the titles from web/cover.html -> cover.jpg (1920x1080), cover-vertical.jpg (1080x1920)'],
     ],
   },
   'civilization-video': {
@@ -101,7 +101,7 @@ const VIDEOS = {
       ['mix', 'py', 'tools/mix.py', 'voice + score -> build/mix.wav, build/preview_mix.m4a'],
       ['render', 'node', 'tools/render.mjs video --workers $W', 'every frame through headless Chrome -> build/video.mp4'],
       ['mux', 'py', 'tools/mix.py --mux', 'picture + sound -> out/the_long_fire.mp4'],
-      ['cover', 'node', 'tools/render.mjs cover', 'one frame + the title from web/cover.html -> cover.jpg (1920x1080)'],
+      ['cover', 'node', 'tools/render.mjs cover', 'one frame + the titles from web/cover.html -> cover.jpg (1920x1080), cover-vertical.jpg (1080x1920)'],
     ],
   },
   'algebra-video': {
@@ -113,7 +113,7 @@ const VIDEOS = {
       ['music', 'py', 'tools/music.py', 'the score, synced to the timeline -> build/music.wav'],
       ['render', 'node', 'tools/render.mjs video --workers $W', 'every frame through headless Chrome -> build/video.mp4'],
       ['mux', 'py', 'tools/mix.py --mux', 'voice + score, then picture + sound -> out/the_beauty_of_abstract_algebra.mp4'],
-      ['cover', 'node', 'tools/render.mjs cover', 'one frame + the title from web/cover.html -> cover.jpg (1920x1080)'],
+      ['cover', 'node', 'tools/render.mjs cover', 'one frame + the titles from web/cover.html -> cover.jpg (1920x1080), cover-vertical.jpg (1080x1920)'],
     ],
   },
   'art-video': {
@@ -126,7 +126,7 @@ const VIDEOS = {
       ['mix', 'py', 'tools/mix.py', 'voice + score -> build/mix.wav, build/preview_mix.m4a'],
       ['render', 'node', 'tools/render.mjs video --workers $W', 'every frame through headless Chrome -> build/video.mp4'],
       ['mux', 'py', 'tools/mix.py --mux', 'picture + sound -> out/forty_thousand_years_of_looking.mp4'],
-      ['cover', 'node', 'tools/render.mjs cover', 'one frame + the title from web/cover.html -> cover.jpg (1920x1080)'],
+      ['cover', 'node', 'tools/render.mjs cover', 'one frame + the titles from web/cover.html -> cover.jpg (1920x1080), cover-vertical.jpg (1080x1920)'],
     ],
   },
   'math-video': {
@@ -137,7 +137,7 @@ const VIDEOS = {
       ['music', 'py', 'tools/music.py', 'the score -> build/music.wav'],
       ['render', 'node', 'tools/render.mjs video --workers $W', 'every frame through headless Chrome -> build/video.mp4'],
       ['mux', 'py', 'tools/mix.py --mux', 'voice + score, then picture + sound -> out/math_beauty_promo.mp4'],
-      ['cover', 'node', 'tools/render.mjs cover', 'one frame + the title from web/cover.html -> cover.jpg (1920x1080)'],
+      ['cover', 'node', 'tools/render.mjs cover', 'one frame + the titles from web/cover.html -> cover.jpg (1920x1080), cover-vertical.jpg (1080x1920)'],
     ],
   },
   'stardust-video': {
@@ -148,7 +148,7 @@ const VIDEOS = {
       ['music', 'py', 'tools/music.py', 'the score, synced to the timeline -> build/music.wav'],
       ['render', 'node', 'tools/render.mjs video --workers $W', 'every frame through headless Chrome -> build/video.mp4'],
       ['mux', 'py', 'tools/mix.py --mux', 'voice + score, then picture + sound -> out/from_stardust_to_thought.mp4'],
-      ['cover', 'node', 'tools/render.mjs cover', 'one frame + the title from web/cover.html -> cover.jpg (1920x1080)'],
+      ['cover', 'node', 'tools/render.mjs cover', 'one frame + the titles from web/cover.html -> cover.jpg (1920x1080), cover-vertical.jpg (1080x1920)'],
     ],
   },
 };
@@ -272,7 +272,7 @@ function cleanPs1(c) {
   ${c.kept || 'The subtitles in out/ and web/timeline.js are kept: they are committed to the repository.'}
 
 .EXAMPLE
-  ./clean.ps1        # remove build outputs, the final film and the cover${(c.covers || []).length > 1 ? 's' : ''}; keep ${c.keepNote}
+  ./clean.ps1        # remove build outputs, the final film and the covers; keep ${c.keepNote}
   ./clean.ps1 -All   # remove the whole build/ folder too
 #>
 param([switch]$All)
@@ -288,7 +288,7 @@ if ($All) {
   Get-ChildItem build | Where-Object { $_.Name -notin @(${c.keep.map(k => `'${k}'`).join(', ')}) } | ForEach-Object { Remove-Path $_.FullName }
 }
 Remove-Path out/${c.film}
-${(c.covers || ['cover.jpg']).map(f => `Remove-Path ${f}`).join('\n')}
+${(c.covers || ['cover.jpg', 'cover-vertical.jpg']).map(f => `Remove-Path ${f}`).join('\n')}
 Write-Host 'clean.'
 `;
 }
@@ -296,7 +296,7 @@ Write-Host 'clean.'
 function cleanSh(c) {
   return `#!/usr/bin/env sh
 # Removes the files the last build produced ${c.keptSh || '(the committed subtitles in out/ are kept)'}.
-#   ./clean.sh         remove build outputs, the final film and the cover${(c.covers || []).length > 1 ? 's' : ''}; keep ${c.keepNote}
+#   ./clean.sh         remove build outputs, the final film and the covers; keep ${c.keepNote}
 #   ./clean.sh --all   remove the whole build/ folder too
 set -e
 cd "$(dirname "$0")"
@@ -308,7 +308,7 @@ elif [ -d build ]; then
     case "$p" in ${c.keep.map(k => `build/${k}`).join('|')}) ;; *) rm -rf "$p" && echo "removed $p" ;; esac
   done
 fi
-rm -f out/${c.film} ${(c.covers || ['cover.jpg']).join(' ')}
+rm -f out/${c.film} ${(c.covers || ['cover.jpg', 'cover-vertical.jpg']).join(' ')}
 echo "clean."
 `;
 }

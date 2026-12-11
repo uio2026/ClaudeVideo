@@ -26,7 +26,7 @@ try {
     music  = { & $py tools/music.py }                                # the score -> build/music.wav
     render = { node tools/render.mjs video --workers $Workers }      # every frame through headless Chrome -> build/video.mp4
     mux    = { & $py tools/mix.py --mux }                            # voice + score, then picture + sound -> out/math_beauty_promo.mp4
-    cover  = { node tools/render.mjs cover }                         # one frame + the title from web/cover.html -> cover.jpg (1920x1080)
+    cover  = { node tools/render.mjs cover }                         # one frame + the titles from web/cover.html -> cover.jpg (1920x1080), cover-vertical.jpg (1080x1920)
   }
 
   foreach ($tool in $py, 'node', 'ffmpeg') {

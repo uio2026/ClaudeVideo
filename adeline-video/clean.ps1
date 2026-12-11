@@ -4,7 +4,7 @@
   web/timeline.js is kept: it is committed to the repository.
 
 .EXAMPLE
-  ./clean.ps1        # remove build outputs, the final film and the cover; keep build/art_src (the downloaded pictures)
+  ./clean.ps1        # remove build outputs, the final film and the covers; keep build/art_src (the downloaded pictures)
   ./clean.ps1 -All   # remove the whole build/ folder too
 #>
 param([switch]$All)
@@ -22,5 +22,6 @@ try {
   }
   Remove-Path out/ballade_pour_adeline.mp4
   Remove-Path cover.jpg
+  Remove-Path cover-vertical.jpg
   Write-Host 'clean.'
 } finally { Pop-Location }

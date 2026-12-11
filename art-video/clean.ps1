@@ -4,7 +4,7 @@
   The subtitles in out/ and web/timeline.js are kept: they are committed to the repository.
 
 .EXAMPLE
-  ./clean.ps1        # remove build outputs, the final film and the cover; keep build/art_src (downloads) and build/tts (narration, cached by text)
+  ./clean.ps1        # remove build outputs, the final film and the covers; keep build/art_src (downloads) and build/tts (narration, cached by text)
   ./clean.ps1 -All   # remove the whole build/ folder too
 #>
 param([switch]$All)
@@ -22,5 +22,6 @@ try {
   }
   Remove-Path out/forty_thousand_years_of_looking.mp4
   Remove-Path cover.jpg
+  Remove-Path cover-vertical.jpg
   Write-Host 'clean.'
 } finally { Pop-Location }

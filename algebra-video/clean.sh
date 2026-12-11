@@ -1,6 +1,6 @@
 #!/usr/bin/env sh
 # Removes the files the last build produced (the committed subtitles in out/ are kept).
-#   ./clean.sh         remove build outputs, the final film and the cover; keep build/tts (narration, cached by text)
+#   ./clean.sh         remove build outputs, the final film and the covers; keep build/tts (narration, cached by text)
 #   ./clean.sh --all   remove the whole build/ folder too
 set -e
 cd "$(dirname "$0")"
@@ -12,5 +12,5 @@ elif [ -d build ]; then
     case "$p" in build/tts) ;; *) rm -rf "$p" && echo "removed $p" ;; esac
   done
 fi
-rm -f out/the_beauty_of_abstract_algebra.mp4 cover.jpg
+rm -f out/the_beauty_of_abstract_algebra.mp4 cover.jpg cover-vertical.jpg
 echo "clean."
