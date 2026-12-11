@@ -1,0 +1,9 @@
+{
+  "name": "ai-history-video",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A code-generated introduction to the history of artificial intelligence.",
+  "dependencies": {
+    "puppeteer-core": "^26.0.0"
+  }
+}

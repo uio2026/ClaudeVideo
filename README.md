@@ -32,6 +32,11 @@ There is no video editor and no timeline to drag clips around in. Uio chooses th
 | 16 | **Wolf-Age** · 狼的时代 | an animated Ragnarök without narration, from the gods' golden game to the world rising again | 3:38 | [`ragnarok-video`](ragnarok-video/) | Claude Code | Claude Opus 5.5 | Finished |
 | 17 | **Letter to Ren An** · 报任安书 | Sima Qian's letter, in Chinese: its story, then the full classical text read aloud and written onto a handscroll, with a modern translation | 21:05 | [`ren-an-video`](ren-an-video/) | Claude Code | Claude Opus 5.5 | Finished |
 | 18 | **Li Sao** · 离骚 | Qu Yuan's poem, in Chinese: Chu, the poet and the poem's imagery, then the whole poem read aloud in Chu lacquer and silk-painting scenes, with a modern rendering | 23:13 | [`li-sao-video`](li-sao-video/) | Claude Code | Claude Opus 5.5 | Finished |
+| 19 | **IELTS, Explained** · 雅思考试全解析 | a guide for test takers: the four skills, how scores work and how to prepare | 8:32 | [`ielts-video`](ielts-video/) | Claude Code | Claude Opus 5.5 | Finished |
+
+### IELTS, Explained · 雅思考试全解析
+
+A practical guide for anyone planning to take the IELTS. It explains who runs the test and who accepts it, how Academic and General Training differ, what IELTS for UKVI is, and how the test moved to computer in 2026. It then follows test day through Listening, Reading, Writing and Speaking, each with worked examples: a speaker who corrects himself, True / False / Not Given against a short passage, an Academic Task 1 overview, a General Training letter and an essay plan. Then come scores: the nine bands, raw scores, averaging and rounding (why 6.125 is a 6 but 6.25 is a 6.5), results and One Skill Retake. It ends with a preparation plan and a test-day checklist. A British female voice narrates in English with English and Chinese subtitles, over exam-paper graphics drawn in code and an original score. See [`ielts-video`](ielts-video/).
 
 ### Li Sao · 离骚
 
@@ -185,7 +190,7 @@ Each film's `build` and `clean` scripts are generated, not written by hand: add 
 
 ## Credits
 
-The mathematics, algebra, stardust, puzzle and quintic films are generated entirely by code. The art, civilization, Norse, Adeline, Ren An and Li Sao films also use artworks, photographs and data from public sources such as Wikimedia Commons, credited on screen and in [`art-video/CREDITS.md`](art-video/CREDITS.md), [`civilization-video/CREDITS.md`](civilization-video/CREDITS.md), [`norse-video/CREDITS.md`](norse-video/CREDITS.md), [`adeline-video/CREDITS.md`](adeline-video/CREDITS.md), [`ren-an-video/CREDITS.md`](ren-an-video/CREDITS.md) and [`li-sao-video/CREDITS.md`](li-sao-video/CREDITS.md). The Attention film shows figures and tables from the paper it explains (Vaswani et al., 2017), credited on screen and reproduced with Google's permission for scholarly use; the paper itself is not in this repository. The music of the Adeline film, *Ballade pour Adeline* by Paul de Senneville (1976), is under copyright and is not in this repository; the builder supplies a recording of it.
+The mathematics, algebra, stardust, puzzle, quintic and IELTS films are generated entirely by code. The art, civilization, Norse, Adeline, Ren An and Li Sao films also use artworks, photographs and data from public sources such as Wikimedia Commons, credited on screen and in [`art-video/CREDITS.md`](art-video/CREDITS.md), [`civilization-video/CREDITS.md`](civilization-video/CREDITS.md), [`norse-video/CREDITS.md`](norse-video/CREDITS.md), [`adeline-video/CREDITS.md`](adeline-video/CREDITS.md), [`ren-an-video/CREDITS.md`](ren-an-video/CREDITS.md) and [`li-sao-video/CREDITS.md`](li-sao-video/CREDITS.md). The Attention film shows figures and tables from the paper it explains (Vaswani et al., 2017), credited on screen and reproduced with Google's permission for scholarly use; the paper itself is not in this repository. The music of the Adeline film, *Ballade pour Adeline* by Paul de Senneville (1976), is under copyright and is not in this repository; the builder supplies a recording of it.
 
 ## License
 

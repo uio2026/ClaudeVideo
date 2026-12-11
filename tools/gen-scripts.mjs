@@ -9,6 +9,19 @@ const repo = process.argv[2];
 const PY_PS = "$py = if ($env:OS -eq 'Windows_NT' -or -not (Get-Command python3 -ErrorAction SilentlyContinue)) { 'python' } else { 'python3' }";
 
 const VIDEOS = {
+  'ielts-video': {
+    title: 'IELTS, Explained', what: 'narration, score, mix, picture, final film, covers', film: 'ielts_explained.mp4', workers: 6, keep: ['tts'],
+    keepNote: 'build/tts (narration, cached by text)',
+    covers: ['cover.jpg', 'cover-vertical.jpg'],
+    steps: [
+      ['tts', 'py', 'tools/tts.py', 'narration, word timings, subtitles -> build/narration.wav, web/timeline.js, out/*.srt'],
+      ['music', 'py', 'tools/music.py', 'the original score, following the timeline -> build/music.wav'],
+      ['mix', 'py', 'tools/mix.py', 'voice + score at -16 LUFS -> build/mix.wav, build/preview_mix.m4a'],
+      ['render', 'node', 'tools/render.mjs video --workers $W', 'every frame through headless Chrome -> build/video.mp4'],
+      ['mux', 'py', 'tools/mix.py --mux', 'picture + sound -> out/ielts_explained.mp4'],
+      ['cover', 'node', 'tools/cover.mjs', 'web/cover.html -> cover.jpg (1920x1080), cover-vertical.jpg (1080x1920)'],
+    ],
+  },
   'li-sao-video': {
     title: 'Li Sao', what: 'checked text and script, pictures, narration, score, mix, picture, final film, covers', film: 'li_sao.mp4', workers: 8, keep: ['tts', 'art_src', 'src'],
     keepNote: 'build/art_src (downloads), build/src (the source text) and build/tts (narration, cached by text)',

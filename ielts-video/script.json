@@ -1,0 +1,130 @@
+{
+  "title": {"en": "IELTS, Explained", "zh": "雅思考试全解析"},
+  "subtitle": {"en": "How the test works, and how to prepare for it", "zh": "考试怎么考，又该如何备考"},
+  "voice": "en-GB-SoniaNeural",
+  "rate": "-3%",
+  "gap": 0.5,
+  "scenes": [
+    {
+      "id": "intro", "pre": 0.8, "post": 0.4,
+      "lines": [
+        {"shot": "cold-open", "en": "Two hours and forty-five minutes. | Four skills. | One number between zero and nine.", "zh": "两小时四十五分钟。|四项技能。|一个介于零到九之间的分数。"},
+        {"shot": "doors", "en": "Every year, that number opens doors for millions of people: | a university place, | a new job, | a new country.", "zh": "每年，这个分数为数以百万计的人打开大门：|大学的录取，|新的工作，|新的国家。"},
+        {"shot": "roadmap", "en": "This video explains how the IELTS works, | how it is scored, | and how to prepare for it, step by step.", "say": ["This video explains how the eye-elts works,", "how it is scored,", "and how to prepare for it, step by step."], "zh": "本视频将讲解雅思考试怎么考、|怎么评分，|以及如何一步步备考。"}
+      ]
+    },
+    {
+      "id": "what", "pre": 2.6, "post": 0.4,
+      "chapter": {"num": "01", "en": "What IELTS is", "zh": "雅思是什么"},
+      "lines": [
+        {"shot": "owners", "en": "IELTS is the International English Language Testing System. | It is run jointly by the British Council, IDP, | and Cambridge University Press and Assessment.", "say": ["Eye-elts is the International English Language Testing System.", "It is run jointly by the British Council, I.D.P.,", "and Cambridge University Press and Assessment."], "zh": "IELTS 即国际英语语言测试系统，|由英国文化协会、IDP|与剑桥大学出版社与考评院共同主办。"},
+        {"shot": "recognition", "en": "More than twelve thousand organisations in over 140 countries use it: | universities, employers, professional bodies | and immigration authorities.", "zh": "全球140多个国家和地区的一万两千多家机构认可它：|大学、雇主、专业机构|以及移民部门。"},
+        {"shot": "versions", "en": "There are two main versions. | IELTS Academic is for university study and professional registration. | IELTS General Training is for work, vocational training or migration.", "say": ["There are two main versions.", "Eye-elts Academic is for university study and professional registration.", "Eye-elts General Training is for work, vocational training or migration."], "zh": "考试主要分为两类。|学术类用于大学深造和职业注册，|培训类用于工作、职业培训或移民。"},
+        {"shot": "same-different", "en": "Listening and Speaking are identical in both. | Only Reading and Writing differ.", "zh": "两类考试的听力和口语完全相同，|只有阅读和写作不同。"},
+        {"shot": "ukvi", "en": "If you need IELTS for a UK visa, | check whether you must book IELTS for UKVI: | the same test, taken at approved centres.", "say": ["If you need eye-elts for a U.K. visa,", "check whether you must book eye-elts for U.K.V.I.:", "the same test, taken at approved centres."], "zh": "如果你考雅思是为了英国签证，|请确认是否必须报考“用于英国签证的雅思”（UKVI）：|考试内容相同，在指定考点进行。"},
+        {"shot": "computer", "en": "Since mid-2026, IELTS is delivered on computer. | You read, listen and type your answers on screen, | though some centres still let you handwrite the Writing test.", "say": ["Since mid twenty twenty-six, eye-elts is delivered on computer.", "You read, listen and type your answers on screen,", "though some centres still let you handwrite the Writing test."], "zh": "自2026年年中起，雅思全面改为机考。|你在屏幕上阅读、听录音并输入答案，|不过部分考点仍允许写作部分手写作答。"}
+      ]
+    },
+    {
+      "id": "day", "pre": 2.6, "post": 0.4,
+      "chapter": {"num": "02", "en": "The shape of test day", "zh": "考试日的安排"},
+      "lines": [
+        {"shot": "day-timeline", "en": "Listening, Reading and Writing come first, | back to back, with no breaks: | about thirty minutes, then sixty, then sixty.", "zh": "听力、阅读和写作最先进行，|三科连考，中间不休息：|约三十分钟，然后六十分钟，再六十分钟。"},
+        {"shot": "speaking-slot", "en": "Speaking is a live interview with an examiner, | eleven to fourteen minutes long, | on the same day, or up to a week before or after.", "zh": "口语是与考官的现场对话，|时长十一到十四分钟，|安排在同一天，或前后一周之内。"}
+      ]
+    },
+    {
+      "id": "listening", "pre": 2.6, "post": 0.4,
+      "chapter": {"num": "03", "en": "Listening", "zh": "听力"},
+      "lines": [
+        {"shot": "listen-parts", "en": "Listening has four recordings and forty questions. | You hear each recording once only.", "zh": "听力共有四段录音、四十道题。|每段录音只播放一次。"},
+        {"shot": "listen-ladder", "en": "It gets harder as it goes: | an everyday conversation, | a talk on an everyday topic, | a discussion in a study setting, | and finally, a lecture.", "zh": "难度逐段上升：|日常对话，|日常话题的独白，|学习场景中的讨论，|最后是一场讲座。"},
+        {"shot": "question-types", "en": "Expect forms and notes to complete, | maps and plans to label, | multiple choice, and matching.", "zh": "常见题型有：填写表格和笔记，|标注地图和平面图，|单选多选，以及配对。"},
+        {"shot": "read-ahead", "en": "Before each part, you get time to read the questions. | Use it to predict the kind of answer you need: | a number, a name, a date, a place.", "zh": "每段开始前都有读题时间。|用它预判答案的类型：|数字、人名、日期还是地点。"},
+        {"shot": "distractor", "en": "Listen for corrections. | Speakers often change their minds. | It's on Tuesday... oh, sorry, Thursday. | Only the final answer counts.", "say": ["Listen for corrections.", "Speakers often change their minds.", "It's on Tuesday... oh, sorry, Thursday.", "Only the final answer counts."], "zh": "注意说话人的改口。|他们常常会改变主意。|“是周二……哦，抱歉，是周四。”|只有最后的答案才算数。"},
+        {"shot": "spelling", "en": "Spelling counts, | and so does the word limit. | If the task says no more than two words, | a three-word answer is wrong.", "zh": "拼写算分，|字数限制也同样重要。|如果题目要求不超过两个词，|写三个词就会判错。"}
+      ]
+    },
+    {
+      "id": "reading", "pre": 2.6, "post": 0.4,
+      "chapter": {"num": "04", "en": "Reading", "zh": "阅读"},
+      "lines": [
+        {"shot": "reading-overview", "en": "Reading gives you sixty minutes | for three sections and forty questions.", "zh": "阅读考试共六十分钟，|三个部分，四十道题。"},
+        {"shot": "reading-versions", "en": "In Academic, you read three long texts from books, journals and newspapers. | In General Training, you begin with notices, adverts and workplace documents, | then finish with one longer text.", "zh": "学术类要读三篇选自书籍、期刊和报纸的长文章。|培训类先读告示、广告和职场文件，|最后读一篇较长的文章。"},
+        {"shot": "tfng", "en": "Many candidates fear one question type most: | True, False, or Not Given. | False means the text says the opposite. | Not Given means the text simply doesn't say.", "zh": "许多考生最怕的一种题型是：|判断正确、错误还是未提及。|“错误”表示原文与之相反，|“未提及”表示原文根本没有说。"},
+        {"shot": "tfng-example", "en": "If the passage says the bridge opened in 1932, | then it opened before 1940 is True, | it opened in 1935 is False, | and it was expensive is Not Given.", "say": ["If the passage says the bridge opened in nineteen thirty-two,", "then, it opened before nineteen forty, is True,", "it opened in nineteen thirty-five, is False,", "and, it was expensive, is Not Given."], "zh": "如果原文说这座桥于1932年通车，|那么“它在1940年前通车”为正确，|“它在1935年通车”为错误，|“它造价昂贵”则为未提及。"},
+        {"shot": "skim-scan", "en": "Don't start by reading every word. | Skim for the main idea of each paragraph, | then scan for names, numbers and key words.", "zh": "不要一开始就逐字阅读。|先略读，抓住每段的大意，|再扫读，寻找人名、数字和关键词。"},
+        {"shot": "reading-time", "en": "Give each section about twenty minutes. | If a question stops you, guess, flag it and move on: | a blank answer can never score.", "zh": "每个部分大约分配二十分钟。|遇到卡住的题，先猜一个、做好标记，然后继续：|空着的题永远不会得分。"}
+      ]
+    },
+    {
+      "id": "writing", "pre": 2.6, "post": 0.4,
+      "chapter": {"num": "05", "en": "Writing", "zh": "写作"},
+      "lines": [
+        {"shot": "writing-overview", "en": "Writing has two tasks in sixty minutes. | Task 2 is worth twice as much as Task 1, | so give it about forty minutes.", "zh": "写作共两项任务，限时六十分钟。|任务二的分值是任务一的两倍，|所以要给它留出约四十分钟。"},
+        {"shot": "task1-academic", "en": "In Academic Task 1, you describe a graph, table, chart, | a map or a process, | in at least 150 words.", "zh": "学术类任务一要求描述图表、表格、|地图或流程图，|不少于150词。"},
+        {"shot": "task1-overview", "en": "The key is an overview: | one or two sentences on the main trends, | before the detailed numbers.", "zh": "关键是写出概述：|先用一两句话概括主要趋势，|再写具体数据。"},
+        {"shot": "task1-letter", "en": "In General Training, Task 1 is a letter. | Cover every bullet point in the task, | and choose the right tone, formal or friendly.", "zh": "培训类的任务一是写一封信。|题目中的每个要点都要写到，|并选择恰当的语气：正式或友好。"},
+        {"shot": "task2", "en": "Task 2 is an essay of at least 250 words: | you give and support an opinion, | discuss two views, or explore a problem.", "zh": "任务二是一篇不少于250词的议论文：|提出并论证观点，|讨论两种看法，或分析一个问题。"},
+        {"shot": "writing-criteria", "en": "Examiners mark four things, with equal weight: | how fully you answer the task, | how clearly your ideas are organised, | your vocabulary, | and your grammar.", "zh": "考官从四个方面评分，权重相同：|是否完整回应题目，|观点组织是否清晰，|词汇，|以及语法。"},
+        {"shot": "essay-plan", "en": "A clear plan wins. | An introduction that states your position, | two or three body paragraphs, each with one main idea, | and a short conclusion.", "zh": "清晰的结构最有效。|开头段亮明立场，|两到三个主体段，每段一个中心思想，|最后简短结尾。"},
+        {"shot": "word-count", "en": "Writing too little is penalised. | Writing far too much only costs time, | and gives you more chances to make mistakes.", "zh": "字数不足会被扣分。|写得过多只会浪费时间，|还会增加出错的机会。"}
+      ]
+    },
+    {
+      "id": "speaking", "pre": 2.6, "post": 0.4,
+      "chapter": {"num": "06", "en": "Speaking", "zh": "口语"},
+      "lines": [
+        {"shot": "speak-part1", "en": "Speaking has three parts. | Part 1 is short questions on familiar topics: | your home, your work or studies, your interests.", "zh": "口语考试分三个部分。|第一部分是关于熟悉话题的简短问答：|你的家乡、工作或学习、兴趣爱好。"},
+        {"shot": "cue-card", "en": "In Part 2, you get a task card | and one minute to make notes. | Then you speak on your own for up to two minutes.", "zh": "第二部分，你会拿到一张话题卡，|有一分钟准备笔记，|然后独自陈述，最长两分钟。"},
+        {"shot": "speak-part3", "en": "Part 3 is a deeper discussion | of more abstract ideas linked to that topic.", "zh": "第三部分是更深入的讨论，|围绕与该话题相关的更抽象的问题展开。"},
+        {"shot": "speaking-criteria", "en": "You are assessed on fluency and coherence, | vocabulary, | grammar, | and pronunciation.", "zh": "评分标准包括：流利度与连贯性，|词汇，|语法，|以及发音。"},
+        {"shot": "speaking-tips", "en": "It is not a test of knowledge or opinions. | Extend your answers with reasons and examples. | Your accent is fine, as long as you are clear.", "zh": "它考的不是知识，也不是观点对错。|用理由和例子把回答展开。|有口音没关系，只要表达清楚。"}
+      ]
+    },
+    {
+      "id": "scores", "pre": 2.6, "post": 0.4,
+      "chapter": {"num": "07", "en": "How scores work", "zh": "分数怎么算"},
+      "lines": [
+        {"shot": "band-scale", "en": "Each skill gets a band from 0 to 9, in half-band steps. | Band 9 is an expert user. | Band 6 is a competent user.", "zh": "每项技能的分数为0到9分，以半分为单位。|9分代表专家级使用者，|6分代表合格的使用者。"},
+        {"shot": "raw-to-band", "en": "In Listening and Reading, your correct answers convert to a band. | As a rough guide, about 30 out of 40 in Listening | earns a band 7.", "zh": "听力和阅读按答对题数换算成分数。|粗略来说，听力答对约30题，|可以得到7分。"},
+        {"shot": "overall", "en": "Your overall score is the average of the four skills, | rounded to the nearest half band.", "zh": "总分是四项分数的平均值，|四舍五入到最接近的半分。"},
+        {"shot": "rounding-a", "en": "Take six and a half, six and a half, five and a half, and six. | The average is 6.125, | so the overall score is 6.", "say": ["Take six and a half, six and a half, five and a half, and six.", "The average is six point one two five,", "so the overall score is six."], "zh": "比如6.5、6.5、5.5和6。|平均分是6.125，|所以总分为6分。"},
+        {"shot": "rounding-b", "en": "Lift Writing by half a band, | and the average becomes 6.25, | which rounds up to six and a half.", "say": ["Lift Writing by half a band,", "and the average becomes six point two five,", "which rounds up to six and a half."], "zh": "如果写作提高半分，|平均分就变成6.25，|向上取整为6.5分。"},
+        {"shot": "results", "en": "Computer results usually arrive within a few days. | Most organisations accept them for two years.", "zh": "机考成绩通常几天内就能出来。|大多数机构认可两年内的成绩。"},
+        {"shot": "retake", "en": "And if one skill lets you down, | many centres offer One Skill Retake: | you resit just that skill, within sixty days.", "zh": "如果某一项没考好，|许多考点提供单科重考：|在六十天内只重考那一项。"}
+      ]
+    },
+    {
+      "id": "prepare", "pre": 2.6, "post": 0.4,
+      "chapter": {"num": "08", "en": "How to prepare", "zh": "如何备考"},
+      "lines": [
+        {"shot": "target", "en": "Preparation starts with your target. | Check the exact score your university, employer or visa requires, | including any minimum for each skill.", "zh": "备考从明确目标开始。|查清你的大学、雇主或签证要求的具体分数，|包括每个单项的最低分。"},
+        {"shot": "diagnostic", "en": "Then take a full official practice test, with real timing. | That is your starting point, | and it shows the gap you need to close.", "zh": "然后严格计时，做一套完整的官方模拟题。|这就是你的起点，|它会显示出你需要弥补的差距。"},
+        {"shot": "time-needed", "en": "Raising your score by a full band usually takes months, not weeks, | so book a test date that leaves you room.", "zh": "总分提高一整分通常需要几个月，而不是几周，|所以考试日期要留足准备时间。"},
+        {"shot": "plan", "en": "A simple plan has three stages. | First, learn the format and every question type. | Next, train your weakest skill every day. | Finally, sit full mock tests under exam conditions.", "zh": "一个简单的计划分三个阶段。|首先，熟悉考试形式和所有题型。|然后，每天训练最薄弱的技能。|最后，按考试条件做完整模考。"},
+        {"shot": "daily-input", "en": "Feed your English every day: | podcasts, talks and news for listening, | quality articles for reading.", "zh": "每天给自己输入英语：|听播客、演讲和新闻，|读高质量的文章。"},
+        {"shot": "feedback", "en": "Writing and Speaking need feedback. | Record yourself, | compare your work with the public band descriptors, | and if you can, have a teacher mark it.", "zh": "写作和口语需要反馈。|给自己录音，|对照公开的评分标准检查，|条件允许的话，请老师批改。"},
+        {"shot": "vocab", "en": "Learn vocabulary by topic, in natural phrases: | make a decision, a sharp rise, | rather than rare words you can't use with confidence.", "zh": "按话题积累词汇，并学习自然的搭配，|比如 make a decision、a sharp rise，|而不是死记那些你没把握用好的生僻词。"},
+        {"shot": "error-log", "en": "Keep an error log. | Every mistake you write down | is one you are less likely to repeat.", "zh": "建立一本错题本。|每一个记下来的错误，|都不太容易再犯。"},
+        {"shot": "materials", "en": "Use official materials: | the free practice tests from the IELTS partners, | and Cambridge's books of authentic practice tests.", "say": ["Use official materials:", "the free practice tests from the eye-elts partners,", "and Cambridge's books of authentic practice tests."], "zh": "使用官方资料：|雅思主办方提供的免费模拟题，|以及剑桥出版的真题集。"}
+      ]
+    },
+    {
+      "id": "testday", "pre": 2.6, "post": 0.4,
+      "chapter": {"num": "09", "en": "On the day", "zh": "考试当天"},
+      "lines": [
+        {"shot": "checklist", "en": "The day before, check the time, the venue, | and your ID: | bring the same document you used to register.", "zh": "考试前一天，确认时间、考点|和身份证件：|务必携带报名时使用的同一证件。"},
+        {"shot": "on-the-day", "en": "Arrive early. | Phones and bags stay outside the room. | Read every instruction, and keep an eye on the clock.", "zh": "提前到达。|手机和包要放在考场外。|仔细阅读每一条说明，并留意时间。"}
+      ]
+    },
+    {
+      "id": "outro", "pre": 1.2, "post": 4.0,
+      "lines": [
+        {"shot": "closing", "en": "IELTS doesn't measure how clever you are. | It measures how well you use English, | and that is a skill you can train.", "say": ["Eye-elts doesn't measure how clever you are.", "It measures how well you use English,", "and that is a skill you can train."], "zh": "雅思衡量的不是你有多聪明，|而是你运用英语的能力，|而这种能力是可以练出来的。"},
+        {"shot": "closing-2", "en": "Know the test. | Practise with purpose. | Walk in ready.", "zh": "了解考试，|有目的地练习，|从容走进考场。"},
+        {"shot": "credit", "en": "This video was created by Uio and Claude. | Thanks for watching!", "say": ["This video was created by Yoo-ee-oh and Claude.", "Thanks for watching!"], "zh": "本视频由 Uio 和 Claude 制作。|感谢观看！"}
+      ]
+    }
+  ]
+}

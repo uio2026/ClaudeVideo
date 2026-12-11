@@ -1,0 +1,879 @@
+1
+00:00:00,680 --> 00:00:03,396
+Two hours and forty-five minutes.
+两小时四十五分钟。
+
+2
+00:00:03,396 --> 00:00:04,826
+Four skills.
+四项技能。
+
+3
+00:00:04,826 --> 00:00:07,437
+One number between zero and nine.
+一个介于零到九之间的分数。
+
+4
+00:00:07,497 --> 00:00:11,396
+Every year, that number opens doors for millions of people:
+每年，这个分数为数以百万计的人打开大门：
+
+5
+00:00:11,396 --> 00:00:12,852
+a university place,
+大学的录取，
+
+6
+00:00:12,852 --> 00:00:13,728
+a new job,
+新的工作，
+
+7
+00:00:13,728 --> 00:00:14,973
+a new country.
+新的国家。
+
+8
+00:00:15,033 --> 00:00:17,927
+This video explains how the IELTS works,
+本视频将讲解雅思考试怎么考、
+
+9
+00:00:17,927 --> 00:00:19,061
+how it is scored,
+怎么评分，
+
+10
+00:00:19,061 --> 00:00:21,891
+and how to prepare for it, step by step.
+以及如何一步步备考。
+
+11
+00:00:24,451 --> 00:00:28,609
+IELTS is the International English Language Testing System.
+IELTS 即国际英语语言测试系统，
+
+12
+00:00:28,609 --> 00:00:32,269
+It is run jointly by the British Council, IDP,
+由英国文化协会、IDP
+
+13
+00:00:32,269 --> 00:00:35,253
+and Cambridge University Press and Assessment.
+与剑桥大学出版社与考评院共同主办。
+
+14
+00:00:35,313 --> 00:00:40,410
+More than twelve thousand organisations in over 140 countries use it:
+全球140多个国家和地区的一万两千多家机构认可它：
+
+15
+00:00:40,410 --> 00:00:43,709
+universities, employers, professional bodies
+大学、雇主、专业机构
+
+16
+00:00:43,709 --> 00:00:45,727
+and immigration authorities.
+以及移民部门。
+
+17
+00:00:45,787 --> 00:00:47,806
+There are two main versions.
+考试主要分为两类。
+
+18
+00:00:47,806 --> 00:00:52,780
+IELTS Academic is for university study and professional registration.
+学术类用于大学深造和职业注册，
+
+19
+00:00:52,780 --> 00:00:57,891
+IELTS General Training is for work, vocational training or migration.
+培训类用于工作、职业培训或移民。
+
+20
+00:00:57,951 --> 00:01:01,362
+Listening and Speaking are identical in both.
+两类考试的听力和口语完全相同，
+
+21
+00:01:01,362 --> 00:01:03,869
+Only Reading and Writing differ.
+只有阅读和写作不同。
+
+22
+00:01:03,929 --> 00:01:06,333
+If you need IELTS for a UK visa,
+如果你考雅思是为了英国签证，
+
+23
+00:01:06,333 --> 00:01:09,245
+check whether you must book IELTS for UKVI:
+请确认是否必须报考“用于英国签证的雅思”（UKVI）：
+
+24
+00:01:09,245 --> 00:01:12,243
+the same test, taken at approved centres.
+考试内容相同，在指定考点进行。
+
+25
+00:01:12,303 --> 00:01:16,977
+Since mid-2026, IELTS is delivered on computer.
+自2026年年中起，雅思全面改为机考。
+
+26
+00:01:16,977 --> 00:01:20,392
+You read, listen and type your answers on screen,
+你在屏幕上阅读、听录音并输入答案，
+
+27
+00:01:20,392 --> 00:01:23,866
+though some centres still let you handwrite the Writing test.
+不过部分考点仍允许写作部分手写作答。
+
+28
+00:01:26,426 --> 00:01:29,217
+Listening, Reading and Writing come first,
+听力、阅读和写作最先进行，
+
+29
+00:01:29,217 --> 00:01:31,420
+back to back, with no breaks:
+三科连考，中间不休息：
+
+30
+00:01:31,420 --> 00:01:34,920
+about thirty minutes, then sixty, then sixty.
+约三十分钟，然后六十分钟，再六十分钟。
+
+31
+00:01:34,980 --> 00:01:37,796
+Speaking is a live interview with an examiner,
+口语是与考官的现场对话，
+
+32
+00:01:37,796 --> 00:01:39,716
+eleven to fourteen minutes long,
+时长十一到十四分钟，
+
+33
+00:01:39,716 --> 00:01:43,474
+on the same day, or up to a week before or after.
+安排在同一天，或前后一周之内。
+
+34
+00:01:46,034 --> 00:01:49,704
+Listening has four recordings and forty questions.
+听力共有四段录音、四十道题。
+
+35
+00:01:49,704 --> 00:01:52,379
+You hear each recording once only.
+每段录音只播放一次。
+
+36
+00:01:52,439 --> 00:01:54,263
+It gets harder as it goes:
+难度逐段上升：
+
+37
+00:01:54,263 --> 00:01:55,913
+an everyday conversation,
+日常对话，
+
+38
+00:01:55,913 --> 00:01:57,755
+a talk on an everyday topic,
+日常话题的独白，
+
+39
+00:01:57,755 --> 00:01:59,650
+a discussion in a study setting,
+学习场景中的讨论，
+
+40
+00:01:59,650 --> 00:02:01,642
+and finally, a lecture.
+最后是一场讲座。
+
+41
+00:02:01,702 --> 00:02:04,235
+Expect forms and notes to complete,
+常见题型有：填写表格和笔记，
+
+42
+00:02:04,235 --> 00:02:06,116
+maps and plans to label,
+标注地图和平面图，
+
+43
+00:02:06,116 --> 00:02:08,379
+multiple choice, and matching.
+单选多选，以及配对。
+
+44
+00:02:08,439 --> 00:02:12,301
+Before each part, you get time to read the questions.
+每段开始前都有读题时间。
+
+45
+00:02:12,301 --> 00:02:14,891
+Use it to predict the kind of answer you need:
+用它预判答案的类型：
+
+46
+00:02:14,891 --> 00:02:18,107
+a number, a name, a date, a place.
+数字、人名、日期还是地点。
+
+47
+00:02:18,167 --> 00:02:20,160
+Listen for corrections.
+注意说话人的改口。
+
+48
+00:02:20,160 --> 00:02:22,815
+Speakers often change their minds.
+他们常常会改变主意。
+
+49
+00:02:22,815 --> 00:02:26,384
+It's on Tuesday... oh, sorry, Thursday.
+“是周二……哦，抱歉，是周四。”
+
+50
+00:02:26,384 --> 00:02:28,763
+Only the final answer counts.
+只有最后的答案才算数。
+
+51
+00:02:28,823 --> 00:02:30,183
+Spelling counts,
+拼写算分，
+
+52
+00:02:30,183 --> 00:02:32,195
+and so does the word limit.
+字数限制也同样重要。
+
+53
+00:02:32,195 --> 00:02:34,811
+If the task says no more than two words,
+如果题目要求不超过两个词，
+
+54
+00:02:34,811 --> 00:02:36,752
+a three-word answer is wrong.
+写三个词就会判错。
+
+55
+00:02:39,312 --> 00:02:41,123
+Reading gives you sixty minutes
+阅读考试共六十分钟，
+
+56
+00:02:41,123 --> 00:02:44,005
+for three sections and forty questions.
+三个部分，四十道题。
+
+57
+00:02:44,065 --> 00:02:49,692
+In Academic, you read three long texts from books, journals and newspapers.
+学术类要读三篇选自书籍、期刊和报纸的长文章。
+
+58
+00:02:49,692 --> 00:02:54,989
+In General Training, you begin with notices, adverts and workplace documents,
+培训类先读告示、广告和职场文件，
+
+59
+00:02:54,989 --> 00:02:57,380
+then finish with one longer text.
+最后读一篇较长的文章。
+
+60
+00:02:57,440 --> 00:03:00,488
+Many candidates fear one question type most:
+许多考生最怕的一种题型是：
+
+61
+00:03:00,488 --> 00:03:03,016
+True, False, or Not Given.
+判断正确、错误还是未提及。
+
+62
+00:03:03,016 --> 00:03:05,889
+False means the text says the opposite.
+“错误”表示原文与之相反，
+
+63
+00:03:05,889 --> 00:03:09,132
+Not Given means the text simply doesn't say.
+“未提及”表示原文根本没有说。
+
+64
+00:03:09,192 --> 00:03:12,588
+If the passage says the bridge opened in 1932,
+如果原文说这座桥于1932年通车，
+
+65
+00:03:12,588 --> 00:03:15,874
+then it opened before 1940 is True,
+那么“它在1940年前通车”为正确，
+
+66
+00:03:15,874 --> 00:03:18,735
+it opened in 1935 is False,
+“它在1935年通车”为错误，
+
+67
+00:03:18,735 --> 00:03:21,642
+and it was expensive is Not Given.
+“它造价昂贵”则为未提及。
+
+68
+00:03:21,702 --> 00:03:24,404
+Don't start by reading every word.
+不要一开始就逐字阅读。
+
+69
+00:03:24,404 --> 00:03:27,226
+Skim for the main idea of each paragraph,
+先略读，抓住每段的大意，
+
+70
+00:03:27,226 --> 00:03:30,636
+then scan for names, numbers and key words.
+再扫读，寻找人名、数字和关键词。
+
+71
+00:03:30,696 --> 00:03:33,618
+Give each section about twenty minutes.
+每个部分大约分配二十分钟。
+
+72
+00:03:33,618 --> 00:03:37,355
+If a question stops you, guess, flag it and move on:
+遇到卡住的题，先猜一个、做好标记，然后继续：
+
+73
+00:03:37,355 --> 00:03:39,463
+a blank answer can never score.
+空着的题永远不会得分。
+
+74
+00:03:42,023 --> 00:03:45,252
+Writing has two tasks in sixty minutes.
+写作共两项任务，限时六十分钟。
+
+75
+00:03:45,252 --> 00:03:48,435
+Task 2 is worth twice as much as Task 1,
+任务二的分值是任务一的两倍，
+
+76
+00:03:48,435 --> 00:03:50,582
+so give it about forty minutes.
+所以要给它留出约四十分钟。
+
+77
+00:03:50,642 --> 00:03:55,185
+In Academic Task 1, you describe a graph, table, chart,
+学术类任务一要求描述图表、表格、
+
+78
+00:03:55,185 --> 00:03:56,822
+a map or a process,
+地图或流程图，
+
+79
+00:03:56,822 --> 00:03:59,317
+in at least 150 words.
+不少于150词。
+
+80
+00:03:59,377 --> 00:04:01,034
+The key is an overview:
+关键是写出概述：
+
+81
+00:04:01,034 --> 00:04:03,598
+one or two sentences on the main trends,
+先用一两句话概括主要趋势，
+
+82
+00:04:03,598 --> 00:04:05,577
+before the detailed numbers.
+再写具体数据。
+
+83
+00:04:05,637 --> 00:04:08,945
+In General Training, Task 1 is a letter.
+培训类的任务一是写一封信。
+
+84
+00:04:08,945 --> 00:04:11,329
+Cover every bullet point in the task,
+题目中的每个要点都要写到，
+
+85
+00:04:11,329 --> 00:04:14,494
+and choose the right tone, formal or friendly.
+并选择恰当的语气：正式或友好。
+
+86
+00:04:14,554 --> 00:04:18,466
+Task 2 is an essay of at least 250 words:
+任务二是一篇不少于250词的议论文：
+
+87
+00:04:18,466 --> 00:04:20,244
+you give and support an opinion,
+提出并论证观点，
+
+88
+00:04:20,244 --> 00:04:23,177
+discuss two views, or explore a problem.
+讨论两种看法，或分析一个问题。
+
+89
+00:04:23,237 --> 00:04:26,492
+Examiners mark four things, with equal weight:
+考官从四个方面评分，权重相同：
+
+90
+00:04:26,492 --> 00:04:28,309
+how fully you answer the task,
+是否完整回应题目，
+
+91
+00:04:28,309 --> 00:04:30,499
+how clearly your ideas are organised,
+观点组织是否清晰，
+
+92
+00:04:30,499 --> 00:04:31,569
+your vocabulary,
+词汇，
+
+93
+00:04:31,569 --> 00:04:32,762
+and your grammar.
+以及语法。
+
+94
+00:04:32,822 --> 00:04:34,609
+A clear plan wins.
+清晰的结构最有效。
+
+95
+00:04:34,609 --> 00:04:37,045
+An introduction that states your position,
+开头段亮明立场，
+
+96
+00:04:37,045 --> 00:04:40,756
+two or three body paragraphs, each with one main idea,
+两到三个主体段，每段一个中心思想，
+
+97
+00:04:40,756 --> 00:04:42,452
+and a short conclusion.
+最后简短结尾。
+
+98
+00:04:42,512 --> 00:04:45,240
+Writing too little is penalised.
+字数不足会被扣分。
+
+99
+00:04:45,240 --> 00:04:47,959
+Writing far too much only costs time,
+写得过多只会浪费时间，
+
+100
+00:04:47,959 --> 00:04:50,621
+and gives you more chances to make mistakes.
+还会增加出错的机会。
+
+101
+00:04:53,181 --> 00:04:55,406
+Speaking has three parts.
+口语考试分三个部分。
+
+102
+00:04:55,406 --> 00:04:58,615
+Part 1 is short questions on familiar topics:
+第一部分是关于熟悉话题的简短问答：
+
+103
+00:04:58,615 --> 00:05:02,321
+your home, your work or studies, your interests.
+你的家乡、工作或学习、兴趣爱好。
+
+104
+00:05:02,381 --> 00:05:04,733
+In Part 2, you get a task card
+第二部分，你会拿到一张话题卡，
+
+105
+00:05:04,733 --> 00:05:06,771
+and one minute to make notes.
+有一分钟准备笔记，
+
+106
+00:05:06,771 --> 00:05:09,987
+Then you speak on your own for up to two minutes.
+然后独自陈述，最长两分钟。
+
+107
+00:05:10,047 --> 00:05:12,116
+Part 3 is a deeper discussion
+第三部分是更深入的讨论，
+
+108
+00:05:12,116 --> 00:05:15,423
+of more abstract ideas linked to that topic.
+围绕与该话题相关的更抽象的问题展开。
+
+109
+00:05:15,483 --> 00:05:18,261
+You are assessed on fluency and coherence,
+评分标准包括：流利度与连贯性，
+
+110
+00:05:18,261 --> 00:05:19,356
+vocabulary,
+词汇，
+
+111
+00:05:19,356 --> 00:05:20,039
+grammar,
+语法，
+
+112
+00:05:20,039 --> 00:05:21,645
+and pronunciation.
+以及发音。
+
+113
+00:05:21,705 --> 00:05:24,742
+It is not a test of knowledge or opinions.
+它考的不是知识，也不是观点对错。
+
+114
+00:05:24,742 --> 00:05:28,312
+Extend your answers with reasons and examples.
+用理由和例子把回答展开。
+
+115
+00:05:28,312 --> 00:05:31,605
+Your accent is fine, as long as you are clear.
+有口音没关系，只要表达清楚。
+
+116
+00:05:34,165 --> 00:05:38,696
+Each skill gets a band from 0 to 9, in half-band steps.
+每项技能的分数为0到9分，以半分为单位。
+
+117
+00:05:38,696 --> 00:05:41,326
+Band 9 is an expert user.
+9分代表专家级使用者，
+
+118
+00:05:41,326 --> 00:05:44,001
+Band 6 is a competent user.
+6分代表合格的使用者。
+
+119
+00:05:44,061 --> 00:05:48,451
+In Listening and Reading, your correct answers convert to a band.
+听力和阅读按答对题数换算成分数。
+
+120
+00:05:48,451 --> 00:05:51,943
+As a rough guide, about 30 out of 40 in Listening
+粗略来说，听力答对约30题，
+
+121
+00:05:51,943 --> 00:05:53,510
+earns a band 7.
+可以得到7分。
+
+122
+00:05:53,570 --> 00:05:56,850
+Your overall score is the average of the four skills,
+总分是四项分数的平均值，
+
+123
+00:05:56,850 --> 00:05:59,087
+rounded to the nearest half band.
+四舍五入到最接近的半分。
+
+124
+00:05:59,147 --> 00:06:04,053
+Take six and a half, six and a half, five and a half, and six.
+比如6.5、6.5、5.5和6。
+
+125
+00:06:04,053 --> 00:06:06,694
+The average is 6.125,
+平均分是6.125，
+
+126
+00:06:06,694 --> 00:06:08,996
+so the overall score is 6.
+所以总分为6分。
+
+127
+00:06:09,056 --> 00:06:11,125
+Lift Writing by half a band,
+如果写作提高半分，
+
+128
+00:06:11,125 --> 00:06:13,741
+and the average becomes 6.25,
+平均分就变成6.25，
+
+129
+00:06:13,741 --> 00:06:15,926
+which rounds up to six and a half.
+向上取整为6.5分。
+
+130
+00:06:15,986 --> 00:06:19,731
+Computer results usually arrive within a few days.
+机考成绩通常几天内就能出来。
+
+131
+00:06:19,731 --> 00:06:23,309
+Most organisations accept them for two years.
+大多数机构认可两年内的成绩。
+
+132
+00:06:23,369 --> 00:06:25,296
+And if one skill lets you down,
+如果某一项没考好，
+
+133
+00:06:25,296 --> 00:06:27,886
+many centres offer One Skill Retake:
+许多考点提供单科重考：
+
+134
+00:06:27,886 --> 00:06:31,129
+you resit just that skill, within sixty days.
+在六十天内只重考那一项。
+
+135
+00:06:33,689 --> 00:06:36,520
+Preparation starts with your target.
+备考从明确目标开始。
+
+136
+00:06:36,520 --> 00:06:41,236
+Check the exact score your university, employer or visa requires,
+查清你的大学、雇主或签证要求的具体分数，
+
+137
+00:06:41,236 --> 00:06:43,860
+including any minimum for each skill.
+包括每个单项的最低分。
+
+138
+00:06:43,920 --> 00:06:47,962
+Then take a full official practice test, with real timing.
+然后严格计时，做一套完整的官方模拟题。
+
+139
+00:06:47,962 --> 00:06:49,728
+That is your starting point,
+这就是你的起点，
+
+140
+00:06:49,728 --> 00:06:52,197
+and it shows the gap you need to close.
+它会显示出你需要弥补的差距。
+
+141
+00:06:52,257 --> 00:06:56,646
+Raising your score by a full band usually takes months, not weeks,
+总分提高一整分通常需要几个月，而不是几周，
+
+142
+00:06:56,646 --> 00:06:59,076
+so book a test date that leaves you room.
+所以考试日期要留足准备时间。
+
+143
+00:06:59,136 --> 00:07:01,864
+A simple plan has three stages.
+一个简单的计划分三个阶段。
+
+144
+00:07:01,864 --> 00:07:05,549
+First, learn the format and every question type.
+首先，熟悉考试形式和所有题型。
+
+145
+00:07:05,549 --> 00:07:08,848
+Next, train your weakest skill every day.
+然后，每天训练最薄弱的技能。
+
+146
+00:07:08,848 --> 00:07:12,915
+Finally, sit full mock tests under exam conditions.
+最后，按考试条件做完整模考。
+
+147
+00:07:12,975 --> 00:07:14,876
+Feed your English every day:
+每天给自己输入英语：
+
+148
+00:07:14,876 --> 00:07:17,943
+podcasts, talks and news for listening,
+听播客、演讲和新闻，
+
+149
+00:07:17,943 --> 00:07:20,013
+quality articles for reading.
+读高质量的文章。
+
+150
+00:07:20,073 --> 00:07:22,839
+Writing and Speaking need feedback.
+写作和口语需要反馈。
+
+151
+00:07:22,839 --> 00:07:24,089
+Record yourself,
+给自己录音，
+
+152
+00:07:24,089 --> 00:07:26,899
+compare your work with the public band descriptors,
+对照公开的评分标准检查，
+
+153
+00:07:26,899 --> 00:07:29,638
+and if you can, have a teacher mark it.
+条件允许的话，请老师批改。
+
+154
+00:07:29,698 --> 00:07:33,107
+Learn vocabulary by topic, in natural phrases:
+按话题积累词汇，并学习自然的搭配，
+
+155
+00:07:33,107 --> 00:07:35,427
+make a decision, a sharp rise,
+比如 make a decision、a sharp rise，
+
+156
+00:07:35,427 --> 00:07:38,566
+rather than rare words you can't use with confidence.
+而不是死记那些你没把握用好的生僻词。
+
+157
+00:07:38,626 --> 00:07:40,221
+Keep an error log.
+建立一本错题本。
+
+158
+00:07:40,221 --> 00:07:41,909
+Every mistake you write down
+每一个记下来的错误，
+
+159
+00:07:41,909 --> 00:07:44,481
+is one you are less likely to repeat.
+都不太容易再犯。
+
+160
+00:07:44,541 --> 00:07:46,326
+Use official materials:
+使用官方资料：
+
+161
+00:07:46,326 --> 00:07:49,303
+the free practice tests from the IELTS partners,
+雅思主办方提供的免费模拟题，
+
+162
+00:07:49,303 --> 00:07:52,481
+and Cambridge's books of authentic practice tests.
+以及剑桥出版的真题集。
+
+163
+00:07:55,041 --> 00:07:58,012
+The day before, check the time, the venue,
+考试前一天，确认时间、考点
+
+164
+00:07:58,012 --> 00:07:59,249
+and your ID:
+和身份证件：
+
+165
+00:07:59,249 --> 00:08:01,886
+bring the same document you used to register.
+务必携带报名时使用的同一证件。
+
+166
+00:08:01,946 --> 00:08:03,308
+Arrive early.
+提前到达。
+
+167
+00:08:03,308 --> 00:08:06,130
+Phones and bags stay outside the room.
+手机和包要放在考场外。
+
+168
+00:08:06,130 --> 00:08:09,668
+Read every instruction, and keep an eye on the clock.
+仔细阅读每一条说明，并留意时间。
+
+169
+00:08:10,828 --> 00:08:13,556
+IELTS doesn't measure how clever you are.
+雅思衡量的不是你有多聪明，
+
+170
+00:08:13,556 --> 00:08:15,875
+It measures how well you use English,
+而是你运用英语的能力，
+
+171
+00:08:15,875 --> 00:08:18,009
+and that is a skill you can train.
+而这种能力是可以练出来的。
+
+172
+00:08:18,069 --> 00:08:19,481
+Know the test.
+了解考试，
+
+173
+00:08:19,481 --> 00:08:21,531
+Practise with purpose.
+有目的地练习，
+
+174
+00:08:21,531 --> 00:08:22,956
+Walk in ready.
+从容走进考场。
+
+175
+00:08:23,016 --> 00:08:26,800
+This video was created by Uio and Claude.
+本视频由 Uio 和 Claude 制作。
+
+176
+00:08:26,800 --> 00:08:28,393
+Thanks for watching!
+感谢观看！
