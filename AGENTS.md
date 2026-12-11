@@ -17,7 +17,7 @@ This is a public, open-source repository on GitHub: everything committed can be 
 
 ## When creating a video
 - Create a new folder in this repository, named `<topic>-video`.
-- Deliver at least 1080p and prefer native 4K when practical. Inspect rendered frames for clipping and visual defects, and check narration and caption timing when present.
+- Deliver at least 1080p. Inspect rendered frames for clipping and visual defects, and check narration and caption timing when present.
 - Plan visual changes around the story and spoken ideas. Use movement, cuts and stillness deliberately. Avoid long static passages that lose the viewer's attention, repetitive sweeps and idle wobbling of text or panels.
 - Combine original generated images, footage, illustration, 3D animation, code and editing tools as the film requires. Use image generation where it improves a scene.
 - Generate two covers in the video folder: horizontal `cover.png` (1920×1080) and vertical `cover-vertical.png` (1080×1920).
