@@ -12,5 +12,5 @@ elif [ -d build ]; then
     case "$p" in build/tts) ;; *) rm -rf "$p" && echo "removed $p" ;; esac
   done
 fi
-rm -f out/why_no_quintic_formula.mp4 cover.png cover-vertical.png out/cover.jpg
+rm -f out/why_no_quintic_formula.mp4 cover.jpg cover-vertical.jpg
 echo "clean."

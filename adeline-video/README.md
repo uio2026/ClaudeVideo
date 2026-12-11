@@ -39,7 +39,7 @@ In film order. Julie's age is the painting's year minus 1879.
 | File | What it is |
 |---|---|
 | `out/ballade_pour_adeline.mp4` | 1920×1080, 30 fps, H.264 High (BT.709), AAC 256 kbps stereo, 2:49 |
-| `out/cover.png`, `out/cover.jpg` | Cover image: *Julie Daydreaming* under the bilingual title from `web/cover.html`; 1920×1080 PNG and a 1280×720 JPEG for upload sites |
+| `cover.jpg` | Cover image: *Julie Daydreaming* under the bilingual title from `web/cover.html`; a 1920×1080 JPEG in this video's folder |
 
 ## The recording, and the rights
 
@@ -71,7 +71,7 @@ The build was made with a recording by Josep Monter (MP3, 44.1 kHz stereo, 2:44)
 ./build.ps1
 ```
 
-On Linux or macOS: `./build.sh` (or `pwsh ./build.ps1`). The film is written to `out/ballade_pour_adeline.mp4`, and the cover to `out/cover.png` and `out/cover.jpg`. To start again from nothing, run `./clean.ps1` (or `./clean.sh`) first. It keeps the downloaded pictures; add `-All` (`--all`) to remove those too.
+On Linux or macOS: `./build.sh` (or `pwsh ./build.ps1`). The film is written to `out/ballade_pour_adeline.mp4`, and the cover to `cover.jpg`. To start again from nothing, run `./clean.ps1` (or `./clean.sh`) first. It keeps the downloaded pictures; add `-All` (`--all`) to remove those too.
 
 ### Step by step
 

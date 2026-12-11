@@ -1,11 +1,11 @@
 // Headless renderer for web/index.html.
 //   node tools/render.mjs snap 12.5 40 80            -> build/snaps/t_XXXX.XX.jpg (+ console errors, missed word cues)
-//   node tools/render.mjs cover [t]                 -> cover.png, cover-vertical.png, out/cover.jpg
+//   node tools/render.mjs cover [t]                 -> cover.jpg, cover-vertical.jpg
 //   node tools/render.mjs video [--workers 6] [--fps 30] [--from s] [--to s] [--out name.mp4]  -> build/video.mp4
 import http from 'node:http';
 import fs from 'node:fs';
 import path from 'node:path';
-import { spawn } from 'node:child_process';
+import { spawn, spawnSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 import puppeteer from 'puppeteer-core';
 
@@ -24,6 +24,13 @@ const CHROME = process.env.CHROME_PATH || (() => {
   return candidates.find(p => fs.existsSync(p)) || candidates[0];
 })();
 const MIME = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.woff2': 'font/woff2', '.woff': 'font/woff', '.ttf': 'font/ttf', '.json': 'application/json', '.m4a': 'audio/mp4', '.wav': 'audio/wav' };
+
+// Writes a lossless screenshot as a JPG at full colour resolution (4:4:4), as the repository's cover rule asks.
+function saveJpg(png, file) {
+  const r = spawnSync('ffmpeg', ['-y', '-v', 'error', '-f', 'png_pipe', '-i', '-', '-frames:v', '1', '-update', '1', '-pix_fmt', 'yuvj444p', '-q:v', '2', file],
+    { input: png, stdio: ['pipe', 'inherit', 'inherit'] });
+  if (r.status !== 0) throw new Error(`ffmpeg could not write ${file}`);
+}
 
 function serve() {
   return new Promise(res => {
@@ -95,8 +102,7 @@ if (mode === 'snap') {
   await ctx.browser.close();
 } else if (mode === 'cover') {
   // The two covers: one frame of the film, with subtitles and HUD hidden, under the title layers in web/cover.html.
-  //   node tools/render.mjs cover [t]  -> cover.png (1920x1080) and cover-vertical.png (1080x1920) in this video's folder,
-  //                                      and out/cover.jpg (1280x720, for upload sites)
+  //   node tools/render.mjs cover [t]  -> cover.jpg (1920x1080) and cover-vertical.jpg (1080x1920) in this video's folder
   // web/cover.html picks the frame with data-time="<seconds>"; a t on the command line overrides it.
   // <body data-cover="h|v"> chooses its horizontal or vertical layer and stage framing.
   const coverFile = path.join(ROOT, 'web', 'cover.html');
@@ -108,9 +114,8 @@ if (mode === 'snap') {
     for (const id of ['subs', 'hud', 'controls']) { const e = document.getElementById(id); if (e) e.style.visibility = 'hidden'; }
     const layer = document.createElement('div'); layer.innerHTML = h; document.body.appendChild(layer);
   }, html);
-  const outDir = path.join(ROOT, 'out'); fs.mkdirSync(outDir, { recursive: true });
-  const png = path.join(ROOT, 'cover.png'), vpng = path.join(ROOT, 'cover-vertical.png'), jpg = path.join(outDir, 'cover.jpg');
-  for (const [orient, w, h, file] of [['h', 1920, 1080, png], ['v', 1080, 1920, vpng]]) {
+  const jpg = path.join(ROOT, 'cover.jpg'), vjpg = path.join(ROOT, 'cover-vertical.jpg');
+  for (const [orient, w, h, file] of [['h', 1920, 1080, jpg], ['v', 1080, 1920, vjpg]]) {
     await ctx.page.setViewport({ width: w, height: h, deviceScaleFactor: 1 });
     await ctx.page.evaluate(async o => {
       document.body.dataset.cover = o;
@@ -118,12 +123,11 @@ if (mode === 'snap') {
       await document.fonts.ready;
     }, orient);
     const r = await ctx.cdp.send('Page.captureScreenshot', { format: 'png' });
-    fs.writeFileSync(file, Buffer.from(r.data, 'base64'));
+    saveJpg(Buffer.from(r.data, 'base64'), file);
   }
-  await new Promise(res => spawn('ffmpeg', ['-y', '-v', 'error', '-i', png, '-vf', 'scale=1280:720:flags=lanczos', '-q:v', '2', jpg], { stdio: 'inherit' }).on('close', res));
   if (ctx.errors.length) console.log('CONSOLE:', ctx.errors.slice(0, 20).join('\n'));
   await ctx.browser.close();
-  console.log(`covers (t=${t}s) -> ${png}, ${vpng}, ${jpg}`);
+  console.log(`covers (t=${t}s) -> ${jpg}, ${vjpg}`);
 } else if (mode === 'video') {
   const fps = parseInt(opt('fps', '30'));
   const workers = parseInt(opt('workers', '6'));

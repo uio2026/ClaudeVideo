@@ -28,7 +28,7 @@ try {
     mix    = { & $py tools/mix.py }                                  # voice + score -> build/mix.wav, build/preview_mix.m4a
     render = { node tools/render.mjs video --workers $Workers }      # every frame through headless Chrome -> build/video.mp4
     mux    = { & $py tools/mix.py --mux }                            # picture + sound -> out/rubiks_cube_solving_tutorial.mp4
-    cover  = { node tools/render.mjs cover }                         # one frame + the title from web/cover.html -> out/cover.png, out/cover.jpg
+    cover  = { node tools/render.mjs cover }                         # one frame + the title from web/cover.html -> cover.jpg (1920x1080)
   }
 
   foreach ($tool in $py, 'node', 'ffmpeg') {

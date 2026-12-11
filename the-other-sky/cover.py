@@ -34,7 +34,7 @@ def render_cover(w,h,vertical):
                lamp=a[:3,3]+aim*.63,aim=aim)
     rgb=r.frame(47.2,state)
     im=Image.frombytes('RGB',(w,h),rgb).transpose(Image.Transpose.FLIP_TOP_BOTTOM)
-    im.save('cover-vertical.png' if vertical else 'cover.png')
+    im.save('cover-vertical.jpg' if vertical else 'cover.jpg',quality=92,subsampling=0)
 if __name__=='__main__':
     render_cover(1920,1080,False)
     render_cover(1080,1920,True)

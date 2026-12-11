@@ -5,7 +5,7 @@
 import http from 'node:http';
 import fs from 'node:fs';
 import path from 'node:path';
-import { spawn } from 'node:child_process';
+import { spawn, spawnSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 import puppeteer from 'puppeteer-core';
 
@@ -24,6 +24,13 @@ const CHROME = process.env.CHROME_PATH || (() => {
   return candidates.find(p => fs.existsSync(p)) || candidates[0];
 })();
 const MIME = { '.png': 'image/png', '.jpg': 'image/jpeg', '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.woff2': 'font/woff2', '.woff': 'font/woff', '.ttf': 'font/ttf', '.json': 'application/json', '.m4a': 'audio/mp4', '.wav': 'audio/wav' };
+
+// Writes a lossless screenshot as a JPG at full colour resolution (4:4:4), as the repository's cover rule asks.
+function saveJpg(png, file) {
+  const r = spawnSync('ffmpeg', ['-y', '-v', 'error', '-f', 'png_pipe', '-i', '-', '-frames:v', '1', '-update', '1', '-pix_fmt', 'yuvj444p', '-q:v', '2', file],
+    { input: png, stdio: ['pipe', 'inherit', 'inherit'] });
+  if (r.status !== 0) throw new Error(`ffmpeg could not write ${file}`);
+}
 
 function serve() {
   return new Promise(res => {
@@ -95,7 +102,7 @@ if (mode === 'snap') {
   await ctx.browser.close();
 } else if (mode === 'cover') {
   // Cover image: one frame of the film, with subtitles and HUD hidden, under the title layer in web/cover.html.
-  //   node tools/render.mjs cover [t]  -> out/cover.png (1920x1080) and out/cover.jpg (1280x720, for upload sites)
+  //   node tools/render.mjs cover [t]  -> cover.jpg (1920x1080) in this video's folder
   // web/cover.html picks the frame with data-time="<seconds>"; a t on the command line overrides it.
   const coverFile = path.join(ROOT, 'web', 'cover.html');
   const html = fs.existsSync(coverFile) ? fs.readFileSync(coverFile, 'utf8') : '';
@@ -109,13 +116,11 @@ if (mode === 'snap') {
     await document.fonts.ready;
   }, html);
   const r = await ctx.cdp.send('Page.captureScreenshot', { format: 'png' });
-  const outDir = path.join(ROOT, 'out'); fs.mkdirSync(outDir, { recursive: true });
-  const png = path.join(outDir, 'cover.png'), jpg = path.join(outDir, 'cover.jpg');
-  fs.writeFileSync(png, Buffer.from(r.data, 'base64'));
-  await new Promise(res => spawn('ffmpeg', ['-y', '-v', 'error', '-i', png, '-vf', 'scale=1280:720:flags=lanczos', '-q:v', '2', jpg], { stdio: 'inherit' }).on('close', res));
+  const jpg = path.join(ROOT, 'cover.jpg');
+  saveJpg(Buffer.from(r.data, 'base64'), jpg);
   if (ctx.errors.length) console.log('CONSOLE:', ctx.errors.slice(0, 20).join('\n'));
   await ctx.browser.close();
-  console.log(`cover (t=${t}s) -> ${png}, ${jpg}`);
+  console.log(`cover (t=${t}s) -> ${jpg}`);
 } else if (mode === 'video') {
   const fps = parseInt(opt('fps', '30'));
   const workers = parseInt(opt('workers', '6'));

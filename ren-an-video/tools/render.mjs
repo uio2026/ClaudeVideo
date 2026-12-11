@@ -1,11 +1,11 @@
 // Headless renderer for web/index.html.
 //   node tools/render.mjs snap 12.5 40 80        -> build/snaps/*.jpg (+ console errors)
-//   node tools/render.mjs cover                   -> cover.png, cover-vertical.png
+//   node tools/render.mjs cover                   -> cover.jpg, cover-vertical.jpg
 //   node tools/render.mjs video [--workers 5] [--fps 30] [--from s] [--to s]   -> build/video.mp4
 import http from 'node:http';
 import fs from 'node:fs';
 import path from 'node:path';
-import { spawn } from 'node:child_process';
+import { spawn, spawnSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 import puppeteer from 'puppeteer-core';
 
@@ -24,6 +24,13 @@ const CHROME = process.env.CHROME_PATH || (() => {
   return candidates.find(p => fs.existsSync(p)) || candidates[0];
 })();
 const MIME = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.png': 'image/png', '.jpg': 'image/jpeg', '.woff2': 'font/woff2', '.woff': 'font/woff', '.ttf': 'font/ttf', '.json': 'application/json', '.m4a': 'audio/mp4', '.wav': 'audio/wav' };
+
+// Writes a lossless screenshot as a JPG at full colour resolution (4:4:4), as the repository's cover rule asks.
+function saveJpg(png, file) {
+  const r = spawnSync('ffmpeg', ['-y', '-v', 'error', '-f', 'png_pipe', '-i', '-', '-frames:v', '1', '-update', '1', '-pix_fmt', 'yuvj444p', '-q:v', '2', file],
+    { input: png, stdio: ['pipe', 'inherit', 'inherit'] });
+  if (r.status !== 0) throw new Error(`ffmpeg could not write ${file}`);
+}
 
 function serve() {
   return new Promise(res => {
@@ -84,13 +91,13 @@ if (mode === 'snap') {
   await ctx.browser.close();
 } else if (mode === 'cover') {
   // The two covers, drawn by window.renderCover in web/film.js:
-  //   node tools/render.mjs cover  -> cover.png (1920x1080) and cover-vertical.png (1080x1920) in this video's folder
+  //   node tools/render.mjs cover  -> cover.jpg (1920x1080) and cover-vertical.jpg (1080x1920) in this video's folder
   const ctx = await openPage(port);
-  for (const [orient, w, h, name] of [['h', 1920, 1080, 'cover.png'], ['v', 1080, 1920, 'cover-vertical.png']]) {
+  for (const [orient, w, h, name] of [['h', 1920, 1080, 'cover.jpg'], ['v', 1080, 1920, 'cover-vertical.jpg']]) {
     await ctx.page.setViewport({ width: w, height: h, deviceScaleFactor: 1 });
     await ctx.page.evaluate(o => window.renderCover(o), orient);
     const el = await ctx.page.$('#c');
-    await el.screenshot({ path: path.join(ROOT, name), type: 'png' });
+    saveJpg(Buffer.from(await el.screenshot({ type: 'png' })), path.join(ROOT, name));
     console.log('cover ->', path.join(ROOT, name));
   }
   if (ctx.errors.length) console.log('CONSOLE:', ctx.errors.slice(0, 20).join('\n'));

@@ -26,7 +26,7 @@ try {
     music  = { & $py tools/music.py }                                # the score, synced to the timeline -> build/music.wav
     render = { node tools/render.mjs video --workers $Workers }      # every frame through headless Chrome -> build/video.mp4
     mux    = { & $py tools/mix.py --mux }                            # voice + score, then picture + sound -> out/from_stardust_to_thought.mp4
-    cover  = { node tools/render.mjs cover }                         # one frame + the title from web/cover.html -> out/cover.png, out/cover.jpg
+    cover  = { node tools/render.mjs cover }                         # one frame + the title from web/cover.html -> cover.jpg (1920x1080)
   }
 
   foreach ($tool in $py, 'node', 'ffmpeg') {

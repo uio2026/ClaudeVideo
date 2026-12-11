@@ -114,7 +114,7 @@ script.json ──tts──► narration + word timings ──► timeline ─�
 3. **Picture.** `web/` is a web page that can draw any moment of the film. Visual events are cued to words in the narration, so a formula appears exactly when it is named. `tools/render.mjs` opens the page in headless Chrome, draws every frame and hands them to ffmpeg.
 4. **Music.** `tools/music.py` composes the score against the same timeline, so its accents land where the picture changes: the title, each new chapter, the final chord.
 5. **Mix and mux.** `tools/mix.py` mixes voice and music to a steady −16 LUFS and joins them with the picture.
-6. **Cover.** `node tools/render.mjs cover` draws one chosen frame with the title from `web/cover.html` on top.
+6. **Cover.** `node tools/render.mjs cover` draws one chosen frame with the title from `web/cover.html` on top, saved as a JPEG cover in the film's folder.
 
 Because everything is code, a film can be changed and rebuilt: fix a sentence in `script.json`, rebuild, and the narration, subtitles, timing and music all follow.
 
@@ -144,7 +144,7 @@ cd stardust-video
 ./build.ps1
 ```
 
-On Linux or macOS, use `./build.sh` (or `pwsh ./build.ps1`). The film is written to `out/`, with its cover next to it. `./clean.ps1` (or `./clean.sh`) removes the last build's output so the next one starts fresh.
+On Linux or macOS, use `./build.sh` (or `pwsh ./build.ps1`). The film is written to `out/`, and its JPEG covers to the film's folder. `./clean.ps1` (or `./clean.sh`) removes the last build's output so the next one starts fresh.
 
 ### Step by step
 
@@ -164,8 +164,9 @@ ai-video/
 │   ├── tools/           narration, music, mixing and rendering scripts
 │   ├── build.ps1/.sh    build the film in one step, or step by step
 │   ├── clean.ps1/.sh    remove the last build's output
+│   ├── cover*.jpg       the covers once built (not in git)
 │   ├── build/           intermediate files (not in git)
-│   └── out/             the subtitles, plus the film and cover once built (media not in git)
+│   └── out/             the subtitles, plus the film once built (media not in git)
 └── node_modules/        shared JavaScript packages (not in git)
 ```
 

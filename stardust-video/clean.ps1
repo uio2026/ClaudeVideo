@@ -21,7 +21,6 @@ try {
     Get-ChildItem build | Where-Object { $_.Name -notin @('tts') } | ForEach-Object { Remove-Path $_.FullName }
   }
   Remove-Path out/from_stardust_to_thought.mp4
-  Remove-Path out/cover.png
-  Remove-Path out/cover.jpg
+  Remove-Path cover.jpg
   Write-Host 'clean.'
 } finally { Pop-Location }

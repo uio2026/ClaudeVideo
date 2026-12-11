@@ -104,7 +104,7 @@ class Flight:
         return self.fbo.read(components=3,alignment=1)
 
 def covers(renderer):
-    for size,name in [((1920,1080),'cover.png'),((1080,1920),'cover-vertical.png')]:
+    for size,name in [((1920,1080),'cover.jpg'),((1080,1920),'cover-vertical.jpg')]:
         image=Image.frombytes('RGB',size,renderer.frame(40.8,size)).transpose(Image.Transpose.FLIP_TOP_BOTTOM)
         draw=ImageDraw.Draw(image)
         for font in ['georgia.ttf','/System/Library/Fonts/Supplemental/Georgia.ttf','DejaVuSerif.ttf']:
@@ -113,7 +113,7 @@ def covers(renderer):
             except OSError: continue
         else: raise RuntimeError("Install Georgia or DejaVu Serif to build covers")
         draw.multiline_text((size[0]*.065,size[1]*.09),'On Borrowed\nWings',font=face,fill='#fff0da',spacing=0,stroke_width=1,stroke_fill='#54444d')
-        image.save(ROOT/name)
+        image.save(ROOT/name,quality=92,subsampling=0)
 
 def main():
     os.chdir(ROOT)

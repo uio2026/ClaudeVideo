@@ -9,7 +9,7 @@
 $ErrorActionPreference = 'Stop'
 Push-Location -Path $PSScriptRoot
 try {
-  foreach ($p in 'build', 'out/Wolf-Age - 4K.mp4', 'out/Wolf-Age.mp4', 'cover.png', 'cover-vertical.png') {
+  foreach ($p in 'build', 'out/Wolf-Age - 4K.mp4', 'out/Wolf-Age.mp4', 'cover.jpg', 'cover-vertical.jpg') {
     if (Test-Path -LiteralPath $p) { Remove-Item -LiteralPath $p -Recurse -Force -Confirm:$false; Write-Host "removed $p" }
   }
   Write-Host 'clean.'

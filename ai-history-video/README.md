@@ -30,7 +30,7 @@ On macOS or Linux:
 ./build.sh
 ```
 
-The finished video is written to `out/history_of_artificial_intelligence.mp4`. The build also creates phrase-timed English, Chinese and bilingual SRT files, plus horizontal (`cover.png`, 1920×1080) and vertical (`cover-vertical.png`, 1080×1920) covers.
+The finished video is written to `out/history_of_artificial_intelligence.mp4`. The build also creates phrase-timed English, Chinese and bilingual SRT files, plus horizontal (`cover.jpg`, 1920×1080) and vertical (`cover-vertical.jpg`, 1080×1920) JPEG covers.
 
 ### Step by step
 

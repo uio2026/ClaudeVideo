@@ -14,7 +14,7 @@ Install Python 3.10 or later, FFmpeg with libx264 and AAC on the command path, a
 The production export was rendered on Windows. Linux supports headless rendering with an EGL driver. The macOS and Linux launchers require a working ModernGL context and have not been tested on those platforms.
 
 1. The build synthesizes the original stereo score and field effects at 48 kHz from oscillators and filtered noise.
-2. It renders two cover compositions directly at 1920×1080 and 1080×1920 and writes `cover.png` and `cover-vertical.png`.
+2. It renders two cover compositions directly at 1920×1080 and 1080×1920 and writes them as the JPEG files `cover.jpg` and `cover-vertical.jpg`.
 3. It builds the landscapes, buildings and birds from seeded geometry, renders each frame from the bird's perspective, and encodes at 24 fps. The final file is `out/On Borrowed Wings - 4K.mp4` or `out/On Borrowed Wings.mp4`.
 
 All picture and sound sources ship as code. No downloaded assets, paid services or manual editing are required. Run `./clean.ps1` or `sh clean.sh` to remove the generated audio, covers and exports.

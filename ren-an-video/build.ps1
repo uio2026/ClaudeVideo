@@ -29,7 +29,7 @@ try {
     mix    = { & $py tools/mix.py }                                  # voice + score -> build/mix.wav, build/preview_mix.m4a
     render = { node tools/render.mjs video --workers $Workers }      # every frame through headless Chrome -> build/video.mp4
     mux    = { & $py tools/mix.py --mux }                            # picture + sound -> out/ren_an_letter.mp4
-    cover  = { node tools/render.mjs cover }                         # the two covers -> cover.png (1920x1080), cover-vertical.png (1080x1920)
+    cover  = { node tools/render.mjs cover }                         # the two covers -> cover.jpg (1920x1080), cover-vertical.jpg (1080x1920)
   }
 
   foreach ($tool in $py, 'node', 'ffmpeg') {

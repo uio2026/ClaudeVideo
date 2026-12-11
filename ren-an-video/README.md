@@ -24,7 +24,7 @@ Everything in the film is made by the code in this folder, except the pictures, 
 | File | What it is |
 |---|---|
 | `out/ren_an_letter.mp4` | 1920×1080, 30 fps, H.264 (BT.709), AAC 256 kbps stereo, −16 LUFS / −1.5 dBTP, 21:05 |
-| `cover.png`, `cover-vertical.png` | Covers: 1920×1080 and 1080×1920 |
+| `cover.jpg`, `cover-vertical.jpg` | Covers: 1920×1080 and 1080×1920 JPEG |
 | `out/subtitles_zh.srt` | What is spoken: the narration, and the letter in classical Chinese |
 | `out/subtitles_zh_translation.srt` | The same, with the modern translation under each sentence of the letter |
 | [`translation.md`](translation.md) | The whole script in Chinese and English side by side (for the letter: original, modern Chinese, English) |
@@ -91,7 +91,7 @@ Supported platforms: Windows, macOS and Linux. The film was built and checked on
 ./build.ps1
 ```
 
-On Linux or macOS: `./build.sh` (or `pwsh ./build.ps1`). The film is written to `out/ren_an_letter.mp4` and the covers to `cover.png` and `cover-vertical.png`. A full build takes about 40 minutes on an 8-core machine, most of it the first download of the pictures; the render itself takes about 16 minutes. To start again from nothing, run `./clean.ps1` (or `./clean.sh`) first; it keeps the downloaded pictures and the cached narration, and `-All` (`--all`) removes those too.
+On Linux or macOS: `./build.sh` (or `pwsh ./build.ps1`). The film is written to `out/ren_an_letter.mp4` and the covers to `cover.jpg` and `cover-vertical.jpg`. A full build takes about 40 minutes on an 8-core machine, most of it the first download of the pictures; the render itself takes about 16 minutes. To start again from nothing, run `./clean.ps1` (or `./clean.sh`) first; it keeps the downloaded pictures and the cached narration, and `-All` (`--all`) removes those too.
 
 ### Step by step
 

@@ -1,4 +1,5 @@
-"""The two covers, rendered from the film's own shots: cover.png (1920 x 1080) and cover-vertical.png (1080 x 1920)."""
+"""The two covers, rendered from the film's own shots: cover.jpg (1920 x 1080) and cover-vertical.jpg (1080 x 1920),
+saved as high-quality JPEG with full colour resolution (4:4:4)."""
 from pathlib import Path
 
 import numpy as np
@@ -59,7 +60,7 @@ def main():
     im = title(im, [('WOLF-AGE', captions.font_title(500), int(200 * s), 640, 470, 52 * s, None),
                     ('狼的时代', captions.font_cjk(), int(96 * s), 640, 575, 40 * s, 500)],
                (1.0, 0.45, 0.12), (1.0, 0.9, 0.75))
-    im.save(HERE / 'cover.png')
+    im.convert('RGB').save(HERE / 'cover.jpg', quality=92, subsampling=0)
     # vertical: the black sun under the aurora, the title beneath it
     eng = Engine(1080, 1920)
     im = frame(eng, 'skywolf', 18.0, u=dict(u_cam=(1.5, 0.05, 1.05, 0.0), u_title=0.0, u_aur=0.6),
@@ -68,8 +69,8 @@ def main():
     im = title(im, [('WOLF-AGE', captions.font_title(500), int(128 * s), 540, 1340, 30 * s, None),
                     ('狼的时代', captions.font_cjk(), int(84 * s), 540, 1460, 34 * s, 500)],
                (0.55, 0.7, 1.0), (0.92, 0.95, 1.0))
-    im.save(HERE / 'cover-vertical.png')
-    print('wrote cover.png and cover-vertical.png')
+    im.convert('RGB').save(HERE / 'cover-vertical.jpg', quality=92, subsampling=0)
+    print('wrote cover.jpg and cover-vertical.jpg')
 
 
 if __name__ == '__main__':

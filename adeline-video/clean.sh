@@ -12,5 +12,5 @@ elif [ -d build ]; then
     case "$p" in build/art_src) ;; *) rm -rf "$p" && echo "removed $p" ;; esac
   done
 fi
-rm -f out/ballade_pour_adeline.mp4 out/cover.png out/cover.jpg
+rm -f out/ballade_pour_adeline.mp4 cover.jpg
 echo "clean."

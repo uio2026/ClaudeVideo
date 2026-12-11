@@ -18,7 +18,7 @@ Everything is made by code in this folder:
 | File | What it is |
 |---|---|
 | `out/rubiks_cube_solving_tutorial.mp4` | 1920×1080, 30 fps, H.264 High (BT.709), AAC 256 kbps stereo, −16 LUFS / −1.5 dBTP, 11:54 |
-| `out/cover.png`, `out/cover.jpg` | Cover image: one frame of the film with the bilingual title from `web/cover.html`; 1920×1080 PNG and a 1280×720 JPEG for upload sites |
+| `cover.jpg` | Cover image: one frame of the film with the bilingual title from `web/cover.html`; a 1920×1080 JPEG in this video's folder |
 | `out/subtitles_en.srt`, `out/subtitles_zh.srt`, `out/subtitles_bilingual.srt` | Subtitles |
 
 ## Chapters
@@ -95,7 +95,7 @@ web/puzzle.js + web/stage.js + web/scenes*.js ◄──────────�
 ./build.ps1
 ```
 
-On Linux or macOS: `./build.sh` (or `pwsh ./build.ps1`). The film is written to `out/rubiks_cube_solving_tutorial.mp4`, and the cover to `out/cover.png` and `out/cover.jpg`. To start again from nothing, run `./clean.ps1` (or `./clean.sh`) first; add `-All` (`--all`) to also discard the cached narration.
+On Linux or macOS: `./build.sh` (or `pwsh ./build.ps1`). The film is written to `out/rubiks_cube_solving_tutorial.mp4`, and the cover to `cover.jpg`. To start again from nothing, run `./clean.ps1` (or `./clean.sh`) first; add `-All` (`--all`) to also discard the cached narration.
 
 ### Step by step
 

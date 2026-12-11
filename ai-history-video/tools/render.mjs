@@ -80,29 +80,6 @@ if (mode === 'snap') {
   if (misses.length) console.log('MISSED WORD CUES:', misses.join(', '));
   if (ctx.errors.length) console.log('CONSOLE:', ctx.errors.slice(0, 20).join('\n'));
   await ctx.browser.close();
-} else if (mode === 'cover') {
-  // Cover image: one frame of the film, with subtitles and HUD hidden, under the title layer in web/cover.html.
-  //   node tools/render.mjs cover [t]  -> out/cover.png (1920x1080) and out/cover.jpg (1280x720, for upload sites)
-  // web/cover.html picks the frame with data-time="<seconds>"; a t on the command line overrides it.
-  const coverFile = path.join(ROOT, 'web', 'cover.html');
-  const html = fs.existsSync(coverFile) ? fs.readFileSync(coverFile, 'utf8') : '';
-  const t = args[1] !== undefined ? parseFloat(args[1]) : parseFloat((html.match(/data-time="([\d.]+)"/) || [])[1] || '0');
-  const ctx = await openPage(port);
-  await ctx.page.evaluate(tt => window.renderFrame(tt), t);
-  await ctx.page.evaluate(async h => {
-    for (const id of ['subs', 'hud', 'controls']) { const e = document.getElementById(id); if (e) e.style.visibility = 'hidden'; }
-    const layer = document.createElement('div'); layer.innerHTML = h; document.body.appendChild(layer);
-    await new Promise(r => requestAnimationFrame(() => requestAnimationFrame(r)));
-    await document.fonts.ready;
-  }, html);
-  const r = await ctx.cdp.send('Page.captureScreenshot', { format: 'png' });
-  const outDir = path.join(ROOT, 'out'); fs.mkdirSync(outDir, { recursive: true });
-  const png = path.join(outDir, 'cover.png'), jpg = path.join(outDir, 'cover.jpg');
-  fs.writeFileSync(png, Buffer.from(r.data, 'base64'));
-  await new Promise(res => spawn('ffmpeg', ['-y', '-v', 'error', '-i', png, '-vf', 'scale=1280:720:flags=lanczos', '-q:v', '2', jpg], { stdio: 'inherit' }).on('close', res));
-  if (ctx.errors.length) console.log('CONSOLE:', ctx.errors.slice(0, 20).join('\n'));
-  await ctx.browser.close();
-  console.log(`cover (t=${t}s) -> ${png}, ${jpg}`);
 } else if (mode === 'video') {
   const fps = parseInt(opt('fps', '30'));
   const workers = parseInt(opt('workers', '5'));

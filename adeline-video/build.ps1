@@ -26,7 +26,7 @@ try {
     analyze = { & $py tools/analyze.py; if ($LASTEXITCODE) { return }; & $py tools/check_timeline.py } # beats, phrases and a slot per painting from the recording, checked; the levelled audio -> web/timeline.js, build/audio.wav, build/preview_mix.m4a
     render = { node tools/render.mjs video --workers $Workers }      # every frame through headless Chrome -> build/video.mp4
     mux    = { & $py tools/mux.py }                                  # picture + the recording -> out/ballade_pour_adeline.mp4
-    cover  = { node tools/render.mjs cover }                         # one frame + the title from web/cover.html -> out/cover.png, out/cover.jpg
+    cover  = { node tools/render.mjs cover }                         # one frame + the title from web/cover.html -> cover.jpg (1920x1080)
   }
 
   foreach ($tool in $py, 'node', 'ffmpeg') {

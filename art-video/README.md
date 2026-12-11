@@ -21,7 +21,7 @@ The narration's word timings drive everything. Camera moves, annotations and mus
 | File | What it is |
 |---|---|
 | `out/forty_thousand_years_of_looking.mp4` | 1920×1080, 30 fps, H.264 High (BT.709), AAC 256 kbps stereo, −16 LUFS / −1.5 dBTP, 10:49 |
-| `out/cover.png`, `out/cover.jpg` | Cover image: one frame of the film with the bilingual title from `web/cover.html`; 1920×1080 PNG and a 1280×720 JPEG for upload sites |
+| `cover.jpg` | Cover image: one frame of the film with the bilingual title from `web/cover.html`; a 1920×1080 JPEG in this video's folder |
 | `out/subtitles_bilingual.srt` | English and Chinese in each cue |
 | `out/subtitles_en.srt`, `out/subtitles_zh.srt` | One language each |
 
@@ -103,7 +103,7 @@ Requirements:
 ./build.ps1
 ```
 
-On Linux or macOS: `./build.sh` (or `pwsh ./build.ps1`). The film is written to `out/forty_thousand_years_of_looking.mp4` and the cover to `out/cover.png` and `out/cover.jpg`. To start again from nothing, run `./clean.ps1` (or `./clean.sh`) first; add `-All` (`--all`) to also discard the downloaded artworks and the cached narration.
+On Linux or macOS: `./build.sh` (or `pwsh ./build.ps1`). The film is written to `out/forty_thousand_years_of_looking.mp4` and the cover to `cover.jpg`. To start again from nothing, run `./clean.ps1` (or `./clean.sh`) first; add `-All` (`--all`) to also discard the downloaded artworks and the cached narration.
 
 ### Step by step
 
@@ -119,7 +119,7 @@ python tools/music.py          # original score, synced to the timeline -> build
 python tools/mix.py            # voice + music, loudness-normalised -> build/mix.wav, build/preview_mix.m4a
 node tools/render.mjs video --workers 5   # every frame through headless Chrome -> build/video.mp4
 python tools/mix.py --mux      # final film -> out/forty_thousand_years_of_looking.mp4
-node tools/render.mjs cover    # cover: one frame + the title in web/cover.html -> out/cover.png, out/cover.jpg
+node tools/render.mjs cover    # cover: one frame + the title in web/cover.html -> cover.jpg
 ```
 
 Each step writes its results to `build/` and reads only what earlier steps produced, so a step can be rerun after you change its input. Narration lines are cached by text hash, so editing one line of `script.json` only re-synthesizes that line. After a narration change, rerun every step from `tts.py` on, because the timeline moves.

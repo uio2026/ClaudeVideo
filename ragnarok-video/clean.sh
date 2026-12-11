@@ -4,5 +4,5 @@
 set -e
 cd "$(dirname "$0")"
 rm -rf build
-rm -f "out/Wolf-Age - 4K.mp4" "out/Wolf-Age.mp4" cover.png cover-vertical.png
+rm -f "out/Wolf-Age - 4K.mp4" "out/Wolf-Age.mp4" cover.jpg cover-vertical.jpg
 echo "clean."

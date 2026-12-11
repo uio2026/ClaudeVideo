@@ -14,7 +14,7 @@ The video is not hand-animated. The narration's word timings drive everything: e
 | File | What it is |
 |---|---|
 | `out/math_beauty_promo.mp4` | 1920×1080 at 30 fps, H.264 High (BT.709, TV range), AAC 256 kbps stereo, −16 LUFS / −1.5 dBTP |
-| `out/cover.png`, `out/cover.jpg` | Cover image: one frame of the film with the bilingual title from `web/cover.html`; 1920×1080 PNG and a 1280×720 JPEG for upload sites |
+| `cover.jpg` | Cover image: one frame of the film with the bilingual title from `web/cover.html`; a 1920×1080 JPEG in this video's folder |
 | `out/subtitles_en.srt` | English subtitles (also burned in) |
 | `out/subtitles_zh.srt` | Chinese subtitles (also burned in) |
 
@@ -85,7 +85,7 @@ The source material is:
 ./build.ps1
 ```
 
-On Linux or macOS: `./build.sh` (or `pwsh ./build.ps1`). The film is written to `out/math_beauty_promo.mp4` and the cover to `out/cover.png` and `out/cover.jpg`. To start again from nothing, run `./clean.ps1` (or `./clean.sh`) first; add `-All` (`--all`) to also discard the cached narration.
+On Linux or macOS: `./build.sh` (or `pwsh ./build.ps1`). The film is written to `out/math_beauty_promo.mp4` and the cover to `cover.jpg`. To start again from nothing, run `./clean.ps1` (or `./clean.sh`) first; add `-All` (`--all`) to also discard the cached narration.
 
 ### Step by step
 

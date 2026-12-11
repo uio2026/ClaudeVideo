@@ -4,7 +4,7 @@ A small survey probe follows a manta ray into a part of the ocean where the star
 
 ## Watch
 
-The local exports are `out/The Other Sky.mp4` (1080p) and `out/The Other Sky - 4K.mp4` (2160p). Both play at 30 frames per second with stereo sound. The covers are `cover.png` and `cover-vertical.png`. The project generates these files locally.
+The local exports are `out/The Other Sky.mp4` (1080p) and `out/The Other Sky - 4K.mp4` (2160p). Both play at 30 frames per second with stereo sound. The covers are the JPEG files `cover.jpg` and `cover-vertical.jpg`. The project generates these files locally.
 
 ## Render
 

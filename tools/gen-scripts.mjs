@@ -14,7 +14,7 @@ const VIDEOS = {
     keepNote: 'build/art_src (downloads) and build/tts (narration, cached by text)',
     kept: 'The subtitles in out/, translation.md, web/timeline.js, web/art.js and CREDITS.md are kept: they are committed.',
     keptSh: '(the committed subtitles, translation.md and web/*.js are kept)',
-    covers: ['cover.png', 'cover-vertical.png'],
+    covers: ['cover.jpg', 'cover-vertical.jpg'],
     steps: [
       ['check', 'py', ['tools/check_script.py', 'tools/translation.py'], 'the letter matches its source text, every glyph is in the fonts -> translation.md'],
       ['fetch', 'py', 'tools/fetch_art.py', 'pictures from Wikimedia Commons, licences checked -> build/art, web/art.js, CREDITS.md'],
@@ -23,7 +23,7 @@ const VIDEOS = {
       ['mix', 'py', 'tools/mix.py', 'voice + score -> build/mix.wav, build/preview_mix.m4a'],
       ['render', 'node', 'tools/render.mjs video --workers $W', 'every frame through headless Chrome -> build/video.mp4'],
       ['mux', 'py', 'tools/mix.py --mux', 'picture + sound -> out/ren_an_letter.mp4'],
-      ['cover', 'node', 'tools/render.mjs cover', 'the two covers -> cover.png (1920x1080), cover-vertical.png (1080x1920)'],
+      ['cover', 'node', 'tools/render.mjs cover', 'the two covers -> cover.jpg (1920x1080), cover-vertical.jpg (1080x1920)'],
     ],
   },
   'norse-video': {
@@ -36,7 +36,7 @@ const VIDEOS = {
       ['mix', 'py', 'tools/mix.py', 'voice + score -> build/mix.wav, build/preview_mix.m4a'],
       ['render', 'node', 'tools/render.mjs video --workers $W', 'every frame through headless Chrome -> build/video.mp4'],
       ['mux', 'py', 'tools/mix.py --mux', 'picture + sound -> out/twilight_of_the_gods.mp4'],
-      ['cover', 'node', 'tools/render.mjs cover', 'one frame + the title from web/cover.html -> out/cover.png, out/cover.jpg'],
+      ['cover', 'node', 'tools/render.mjs cover', 'one frame + the title from web/cover.html -> cover.jpg (1920x1080)'],
     ],
   },
   'attention-video': {
@@ -50,7 +50,7 @@ const VIDEOS = {
       ['mix', 'py', 'tools/mix.py', 'voice + score -> build/mix.wav, build/preview_mix.m4a'],
       ['render', 'node', 'tools/render.mjs video --workers $W', 'every frame through headless Chrome -> build/video.mp4'],
       ['mux', 'py', 'tools/mix.py --mux', 'picture + sound -> out/attention_is_all_you_need.mp4'],
-      ['cover', 'node', 'tools/render.mjs cover', 'one frame + the title from web/cover.html -> out/cover.png, out/cover.jpg'],
+      ['cover', 'node', 'tools/render.mjs cover', 'one frame + the title from web/cover.html -> cover.jpg (1920x1080)'],
     ],
   },
   'adeline-video': {
@@ -61,13 +61,13 @@ const VIDEOS = {
       ['analyze', 'py', ['tools/analyze.py', 'tools/check_timeline.py'], 'beats, phrases and a slot per painting from the recording, checked; the levelled audio -> web/timeline.js, build/audio.wav, build/preview_mix.m4a'],
       ['render', 'node', 'tools/render.mjs video --workers $W', 'every frame through headless Chrome -> build/video.mp4'],
       ['mux', 'py', 'tools/mux.py', 'picture + the recording -> out/ballade_pour_adeline.mp4'],
-      ['cover', 'node', 'tools/render.mjs cover', 'one frame + the title from web/cover.html -> out/cover.png, out/cover.jpg'],
+      ['cover', 'node', 'tools/render.mjs cover', 'one frame + the title from web/cover.html -> cover.jpg (1920x1080)'],
     ],
   },
   'galois-video': {
     title: 'Why There Is No Quintic Formula', what: 'checked mathematics, narration, score, mix, picture, final film', film: 'why_no_quintic_formula.mp4', workers: 6, keep: ['tts'],
     keepNote: 'build/tts (narration, cached by text)',
-    covers: ['cover.png', 'cover-vertical.png', 'out/cover.jpg'],
+    covers: ['cover.jpg', 'cover-vertical.jpg'],
     steps: [
       ['verify', 'py', 'tools/verify.py', 'every computed claim the film shows, checked (stops the build on a failure)'],
       ['tts', 'py', 'tools/tts.py', 'narration, timeline, subtitles -> build/narration.wav, web/timeline.js, out/*.srt'],
@@ -75,7 +75,7 @@ const VIDEOS = {
       ['mix', 'py', 'tools/mix.py', 'voice + score -> build/mix.wav, build/preview_mix.m4a'],
       ['render', 'node', 'tools/render.mjs video --workers $W', 'every frame through headless Chrome -> build/video.mp4'],
       ['mux', 'py', 'tools/mix.py --mux', 'picture + sound -> out/why_no_quintic_formula.mp4'],
-      ['cover', 'node', 'tools/render.mjs cover', 'one frame + the titles from web/cover.html -> cover.png (1920x1080), cover-vertical.png (1080x1920), out/cover.jpg'],
+      ['cover', 'node', 'tools/render.mjs cover', 'one frame + the titles from web/cover.html -> cover.jpg (1920x1080), cover-vertical.jpg (1080x1920)'],
     ],
   },
   'puzzle-video': {
@@ -88,7 +88,7 @@ const VIDEOS = {
       ['mix', 'py', 'tools/mix.py', 'voice + score -> build/mix.wav, build/preview_mix.m4a'],
       ['render', 'node', 'tools/render.mjs video --workers $W', 'every frame through headless Chrome -> build/video.mp4'],
       ['mux', 'py', 'tools/mix.py --mux', 'picture + sound -> out/rubiks_cube_solving_tutorial.mp4'],
-      ['cover', 'node', 'tools/render.mjs cover', 'one frame + the title from web/cover.html -> out/cover.png, out/cover.jpg'],
+      ['cover', 'node', 'tools/render.mjs cover', 'one frame + the title from web/cover.html -> cover.jpg (1920x1080)'],
     ],
   },
   'civilization-video': {
@@ -101,7 +101,7 @@ const VIDEOS = {
       ['mix', 'py', 'tools/mix.py', 'voice + score -> build/mix.wav, build/preview_mix.m4a'],
       ['render', 'node', 'tools/render.mjs video --workers $W', 'every frame through headless Chrome -> build/video.mp4'],
       ['mux', 'py', 'tools/mix.py --mux', 'picture + sound -> out/the_long_fire.mp4'],
-      ['cover', 'node', 'tools/render.mjs cover', 'one frame + the title from web/cover.html -> out/cover.png, out/cover.jpg'],
+      ['cover', 'node', 'tools/render.mjs cover', 'one frame + the title from web/cover.html -> cover.jpg (1920x1080)'],
     ],
   },
   'algebra-video': {
@@ -113,7 +113,7 @@ const VIDEOS = {
       ['music', 'py', 'tools/music.py', 'the score, synced to the timeline -> build/music.wav'],
       ['render', 'node', 'tools/render.mjs video --workers $W', 'every frame through headless Chrome -> build/video.mp4'],
       ['mux', 'py', 'tools/mix.py --mux', 'voice + score, then picture + sound -> out/the_beauty_of_abstract_algebra.mp4'],
-      ['cover', 'node', 'tools/render.mjs cover', 'one frame + the title from web/cover.html -> out/cover.png, out/cover.jpg'],
+      ['cover', 'node', 'tools/render.mjs cover', 'one frame + the title from web/cover.html -> cover.jpg (1920x1080)'],
     ],
   },
   'art-video': {
@@ -126,7 +126,7 @@ const VIDEOS = {
       ['mix', 'py', 'tools/mix.py', 'voice + score -> build/mix.wav, build/preview_mix.m4a'],
       ['render', 'node', 'tools/render.mjs video --workers $W', 'every frame through headless Chrome -> build/video.mp4'],
       ['mux', 'py', 'tools/mix.py --mux', 'picture + sound -> out/forty_thousand_years_of_looking.mp4'],
-      ['cover', 'node', 'tools/render.mjs cover', 'one frame + the title from web/cover.html -> out/cover.png, out/cover.jpg'],
+      ['cover', 'node', 'tools/render.mjs cover', 'one frame + the title from web/cover.html -> cover.jpg (1920x1080)'],
     ],
   },
   'math-video': {
@@ -137,7 +137,7 @@ const VIDEOS = {
       ['music', 'py', 'tools/music.py', 'the score -> build/music.wav'],
       ['render', 'node', 'tools/render.mjs video --workers $W', 'every frame through headless Chrome -> build/video.mp4'],
       ['mux', 'py', 'tools/mix.py --mux', 'voice + score, then picture + sound -> out/math_beauty_promo.mp4'],
-      ['cover', 'node', 'tools/render.mjs cover', 'one frame + the title from web/cover.html -> out/cover.png, out/cover.jpg'],
+      ['cover', 'node', 'tools/render.mjs cover', 'one frame + the title from web/cover.html -> cover.jpg (1920x1080)'],
     ],
   },
   'stardust-video': {
@@ -148,7 +148,7 @@ const VIDEOS = {
       ['music', 'py', 'tools/music.py', 'the score, synced to the timeline -> build/music.wav'],
       ['render', 'node', 'tools/render.mjs video --workers $W', 'every frame through headless Chrome -> build/video.mp4'],
       ['mux', 'py', 'tools/mix.py --mux', 'voice + score, then picture + sound -> out/from_stardust_to_thought.mp4'],
-      ['cover', 'node', 'tools/render.mjs cover', 'one frame + the title from web/cover.html -> out/cover.png, out/cover.jpg'],
+      ['cover', 'node', 'tools/render.mjs cover', 'one frame + the title from web/cover.html -> cover.jpg (1920x1080)'],
     ],
   },
 };
@@ -288,7 +288,7 @@ if ($All) {
   Get-ChildItem build | Where-Object { $_.Name -notin @(${c.keep.map(k => `'${k}'`).join(', ')}) } | ForEach-Object { Remove-Path $_.FullName }
 }
 Remove-Path out/${c.film}
-${(c.covers || ['out/cover.png', 'out/cover.jpg']).map(f => `Remove-Path ${f}`).join('\n')}
+${(c.covers || ['cover.jpg']).map(f => `Remove-Path ${f}`).join('\n')}
 Write-Host 'clean.'
 `;
 }
@@ -308,7 +308,7 @@ elif [ -d build ]; then
     case "$p" in ${c.keep.map(k => `build/${k}`).join('|')}) ;; *) rm -rf "$p" && echo "removed $p" ;; esac
   done
 fi
-rm -f out/${c.film} ${(c.covers || ['out/cover.png', 'out/cover.jpg']).join(' ')}
+rm -f out/${c.film} ${(c.covers || ['cover.jpg']).join(' ')}
 echo "clean."
 `;
 }

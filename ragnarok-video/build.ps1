@@ -33,7 +33,7 @@ try {
 
   $steps = [ordered]@{
     sound    = { & $py sound.py }                     # score and effects -> build/audio.wav
-    cover    = { & $py cover.py }                     # cover.png and cover-vertical.png
+    cover    = { & $py cover.py }                     # cover.jpg and cover-vertical.jpg
     render   = { & $py film.py render @uhd @only }    # every shot -> build/seg4k/ and build/seg/
     assemble = { & $py film.py assemble @uhd }        # shots joined, with sound -> out/
   }

@@ -1,7 +1,15 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
+import { spawnSync } from 'node:child_process';
 import puppeteer from 'puppeteer-core';
+
+// Writes a lossless screenshot as a JPG at full colour resolution (4:4:4), as the repository's cover rule asks.
+function saveJpg(png, file) {
+  const r = spawnSync('ffmpeg', ['-y', '-v', 'error', '-f', 'png_pipe', '-i', '-', '-frames:v', '1', '-update', '1', '-pix_fmt', 'yuvj444p', '-q:v', '2', file],
+    { input: png, stdio: ['pipe', 'inherit', 'inherit'] });
+  if (r.status !== 0) throw new Error(`ffmpeg could not write ${file}`);
+}
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const candidates = [
@@ -15,8 +23,8 @@ const browser = await puppeteer.launch({ executablePath: CHROME, headless: 'new'
 const page = await browser.newPage();
 await page.setViewport({ width: 1920, height: 1080, deviceScaleFactor: 1 });
 await page.goto(pathToFileURL(path.join(ROOT, 'web', 'cover.html')).href, { waitUntil: 'load' });
-await page.screenshot({ path: path.join(ROOT, 'cover.png') });
+saveJpg(Buffer.from(await page.screenshot({ type: 'png' })), path.join(ROOT, 'cover.jpg'));
 await page.setViewport({ width: 1080, height: 1920, deviceScaleFactor: 1 });
-await page.screenshot({ path: path.join(ROOT, 'cover-vertical.png') });
+saveJpg(Buffer.from(await page.screenshot({ type: 'png' })), path.join(ROOT, 'cover-vertical.jpg'));
 await browser.close();
-console.log('cover images -> cover.png, cover-vertical.png');
+console.log('cover images -> cover.jpg, cover-vertical.jpg');

@@ -21,8 +21,7 @@ try {
     Get-ChildItem build | Where-Object { $_.Name -notin @('tts') } | ForEach-Object { Remove-Path $_.FullName }
   }
   Remove-Path out/why_no_quintic_formula.mp4
-  Remove-Path cover.png
-  Remove-Path cover-vertical.png
-  Remove-Path out/cover.jpg
+  Remove-Path cover.jpg
+  Remove-Path cover-vertical.jpg
   Write-Host 'clean.'
 } finally { Pop-Location }
