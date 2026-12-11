@@ -38,10 +38,12 @@ Some material in the films belongs to others and keeps its own license:
   license and source page, is listed in [art-video/CREDITS.md](art-video/CREDITS.md) and
   [civilization-video/CREDITS.md](civilization-video/CREDITS.md), and credited on screen while it is shown.
   Reusing one of those items means following its own license.
-* **Fonts** are used under their own licenses: Cormorant Garamond, Inter and Cinzel under the SIL Open Font
-  License (via Fontsource), and the Chinese system fonts under their vendors' terms.
-* **The narration voice** is Microsoft's neural voice *Ava*, generated through edge-tts. Microsoft's terms for
-  that service apply to the voice itself.
+* **Fonts** are used under their own licenses: Cormorant Garamond, Inter, Cinzel, Noto Serif SC, LXGW WenKai,
+  LXGW WenKai GB and Zhi Mang Xing under the SIL Open Font License (via npm), and the Chinese system fonts under
+  their vendors' terms.
+* **The narration voices** are Microsoft's neural voices (*Ava* by default; *Andrew*, and *Yunjian* for the Chinese
+  films, where a film's README says so), generated through edge-tts. Microsoft's terms for that service apply to
+  the voices themselves.
 * **The music of *Ballade pour Adeline*** (`adeline-video`): the composition by Paul de Senneville (1976) and
   any recording of it are not covered by this license and are not in this repository. Whoever builds the film
   supplies the recording, and is responsible for having the right to use it and to publish the film.

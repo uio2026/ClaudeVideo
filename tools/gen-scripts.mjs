@@ -9,6 +9,23 @@ const repo = process.argv[2];
 const PY_PS = "$py = if ($env:OS -eq 'Windows_NT' -or -not (Get-Command python3 -ErrorAction SilentlyContinue)) { 'python' } else { 'python3' }";
 
 const VIDEOS = {
+  'li-sao-video': {
+    title: 'Li Sao', what: 'checked text and script, pictures, narration, score, mix, picture, final film, covers', film: 'li_sao.mp4', workers: 8, keep: ['tts', 'art_src', 'src'],
+    keepNote: 'build/art_src (downloads), build/src (the source text) and build/tts (narration, cached by text)',
+    kept: 'The subtitles in out/, script.md, web/timeline.js, web/art.js and CREDITS.md are kept: they are committed.',
+    keptSh: '(the committed subtitles, script.md and web/*.js are kept)',
+    covers: ['cover.jpg', 'cover-vertical.jpg'],
+    steps: [
+      ['check', 'py', ['tools/verify_text.py', 'tools/check_script.py', 'tools/script_md.py'], 'the poem matches the Chuci buzhu text, every glyph is in the fonts -> script.md'],
+      ['fetch', 'py', 'tools/fetch_art.py', 'pictures from Wikimedia Commons, licences checked -> build/art, web/art.js, CREDITS.md'],
+      ['tts', 'py', 'tools/tts.py', 'narration, the time of every character, subtitles -> build/narration.wav, web/timeline.js, out/*.srt'],
+      ['music', 'py', 'tools/music.py', 'the score, following the timeline -> build/music.wav'],
+      ['mix', 'py', 'tools/mix.py', 'voice + score -> build/mix.wav, build/preview_mix.m4a'],
+      ['render', 'node', 'tools/render.mjs video --workers $W', 'every frame through headless Chrome -> build/video.mp4'],
+      ['mux', 'py', 'tools/mix.py --mux', 'picture + sound -> out/li_sao.mp4'],
+      ['cover', 'node', 'tools/render.mjs cover', 'the two covers -> cover.jpg (1920x1080), cover-vertical.jpg (1080x1920)'],
+    ],
+  },
   'ren-an-video': {
     title: 'Letter to Ren An (Bao Ren An Shu)', what: 'checked script, pictures, narration, score, mix, picture, final film, covers', film: 'ren_an_letter.mp4', workers: 6, keep: ['tts', 'art_src'],
     keepNote: 'build/art_src (downloads) and build/tts (narration, cached by text)',

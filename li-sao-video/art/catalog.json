@@ -1,0 +1,84 @@
+{
+ "note": "Pictures from Wikimedia Commons. tools/fetch_art.py downloads them, checks the licence (public domain, CC0, CC BY or CC BY-SA) and writes CREDITS.md. crop is [x0, y0, x1, y1] as fractions of the original.",
+ "works": [
+  {
+   "id": "quyuan",
+   "file": "Qu Yuan Chen Hongshou.jpg",
+   "label": "陈洪绶 《屈子行吟图》",
+   "where": "明 · 1616年 《九歌图》刻本"
+  },
+  {
+   "id": "zhangwo",
+   "file": "'The Nine Songs', detail of ink on paper handscroll by Zhang Wo, 1361, Cleveland Museum of Art.jpg",
+   "label": "张渥 《九歌图》（局部）",
+   "where": "元 · 克利夫兰艺术博物馆藏",
+   "full": true
+  },
+  {
+   "id": "yulong",
+   "file": "Figure Driving a Dragon - Google Art Project.jpg",
+   "label": "人物御龙帛画",
+   "where": "战国 · 长沙子弹库楚墓出土 · 湖南博物院藏"
+  },
+  {
+   "id": "longfeng",
+   "file": "Figure with Dragon and Phoenix - Google Art Project.jpg",
+   "label": "人物龙凤帛画",
+   "where": "战国 · 长沙陈家大山楚墓出土 · 湖南博物院藏"
+  },
+  {
+   "id": "tbanner",
+   "file": "T-shaped Painting on Silk - Google Art Project.jpg",
+   "label": "马王堆一号墓 T形帛画（天上部分）",
+   "where": "西汉 · 湖南博物院藏"
+  },
+  {
+   "id": "cranes",
+   "file": "Clevelandart 1938.9.jpg",
+   "label": "彩绘漆木鹤鼓架（虎座鸟架鼓式）",
+   "where": "战国 · 楚 · 传长沙出土 · 克利夫兰艺术博物馆藏"
+  },
+  {
+   "id": "buju",
+   "file": "Li sao illustré 2 1.png",
+   "label": "萧云从 《离骚图》 · 三闾大夫卜居",
+   "where": "清 · 1645年 刻本",
+   "crop": [
+    0.58,
+    0.25,
+    0.93,
+    0.925
+   ]
+  },
+  {
+   "id": "yi",
+   "file": "Li sao illustré 4 21.png",
+   "label": "萧云从 《离骚图》 · 羿射河伯",
+   "where": "清 · 1645年 刻本",
+   "crop": [
+    0.585,
+    0.255,
+    0.925,
+    0.97
+   ]
+  },
+  {
+   "id": "xiang",
+   "file": "Portrait of the Goddess and the Lady of the Xiang, Wen Zhengming.jpg",
+   "label": "文徵明 《湘君湘夫人图》",
+   "where": "明 · 1517年 · 北京故宫博物院藏",
+   "crop": [
+    0.0,
+    0.5,
+    1.0,
+    0.85
+   ]
+  },
+  {
+   "id": "luoshen",
+   "file": "名绘集珍册 1 南宋 佚名 摹晋顾恺之洛神图.jpg",
+   "label": "《洛神图》（摹顾恺之）",
+   "where": "南宋 · 《名绘集珍册》"
+  }
+ ]
+}

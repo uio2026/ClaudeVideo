@@ -4,8 +4,8 @@ Uio directs these films. The film table credits the coding tool and model that w
 
 There is no video editor and no timeline to drag clips around in. Uio chooses the subject and directs; the AI tool writes the script, the animation, the narration pipeline, the subtitles, the music and the build scripts. Running the build turns that code into a finished 1080p film. Most of the films have:
 
-* a **neural narrator**, through [edge-tts](https://github.com/rany2/edge-tts): a female voice (Microsoft *Ava*) by default, and male voices, at Uio's request, for the *Attention Is All You Need* film (Microsoft *Andrew*) and the Chinese *Letter to Ren An* (Microsoft *Yunjian*)
-* **bilingual subtitles** in English and Chinese, burned into the picture and also saved as `.srt` files (the *Letter to Ren An* is in Chinese only)
+* a **neural narrator**, through [edge-tts](https://github.com/rany2/edge-tts): a female voice (Microsoft *Ava*) by default, and male voices, at Uio's request, for the *Attention Is All You Need* film (Microsoft *Andrew*) and the Chinese *Letter to Ren An* and *Li Sao* (Microsoft *Yunjian*)
+* **bilingual subtitles** in English and Chinese, burned into the picture and also saved as `.srt` files (the *Letter to Ren An* and *Li Sao* are in Chinese only)
 * an **original score**, synthesized sample by sample in Python, with no samples or recordings
 
 *Ballade pour Adeline* is a music video and is the exception: it has no narration and no subtitles (the piano recording carries it, with short bilingual captions), and no original score. Every film has a **cover image** drawn from a frame of the film.
@@ -31,6 +31,11 @@ There is no video editor and no timeline to drag clips around in. Uio chooses th
 | 15 | **On Borrowed Wings** | a migrating bird's flight from wetland to orbit | 0:48 | [`borrowed-wings-video`](borrowed-wings-video/) | Codex | `gpt-6.2-astra` | Finished |
 | 16 | **Wolf-Age** · 狼的时代 | an animated Ragnarök without narration, from the gods' golden game to the world rising again | 3:38 | [`ragnarok-video`](ragnarok-video/) | Claude Code | Claude Opus 5.5 | Finished |
 | 17 | **Letter to Ren An** · 报任安书 | Sima Qian's letter, in Chinese: its story, then the full classical text read aloud and written onto a handscroll, with a modern translation | 21:05 | [`ren-an-video`](ren-an-video/) | Claude Code | Claude Opus 5.5 | Finished |
+| 18 | **Li Sao** · 离骚 | Qu Yuan's poem, in Chinese: Chu, the poet and the poem's imagery, then the whole poem read aloud in Chu lacquer and silk-painting scenes, with a modern rendering | 23:13 | [`li-sao-video`](li-sao-video/) | Claude Code | Claude Opus 5.5 | Finished |
+
+### Li Sao · 离骚
+
+A film entirely in Chinese about Qu Yuan's *Li Sao*, the longest lyric poem of ancient China. A Mandarin narrator tells of Chu and its shamans, lacquer and silk paintings, of Qu Yuan's service to Emperor Huai, the slander, the trap at Wuguan, his exile and the Miluo river, and of the poem's language of fragrant plants and fair ones. Then the whole poem is read, every couplet written on screen in vertical columns as it is spoken, with a modern Chinese rendering beneath. The pictures are drawn in code in the colours and motifs of Chu art (cloud scrolls, the 28 lunar mansions, the chariot frieze, the Fusang tree), from the poet's garden of orchids to his journey through the sky with dragons and phoenixes, the gate of heaven that stays shut, and the glance back at his old home; ten public-domain works, among them the two Chu silk paintings, appear alongside. The narration is a male voice, at Uio's request. See [`li-sao-video`](li-sao-video/).
 
 ### Letter to Ren An · 报任安书
 
@@ -180,7 +185,7 @@ Each film's `build` and `clean` scripts are generated, not written by hand: add 
 
 ## Credits
 
-The mathematics, algebra, stardust, puzzle and quintic films are generated entirely by code. The art, civilization, Norse, Adeline and Ren An films also use artworks, photographs and data from public sources such as Wikimedia Commons, credited on screen and in [`art-video/CREDITS.md`](art-video/CREDITS.md), [`civilization-video/CREDITS.md`](civilization-video/CREDITS.md), [`norse-video/CREDITS.md`](norse-video/CREDITS.md), [`adeline-video/CREDITS.md`](adeline-video/CREDITS.md) and [`ren-an-video/CREDITS.md`](ren-an-video/CREDITS.md). The Attention film shows figures and tables from the paper it explains (Vaswani et al., 2017), credited on screen and reproduced with Google's permission for scholarly use; the paper itself is not in this repository. The music of the Adeline film, *Ballade pour Adeline* by Paul de Senneville (1976), is under copyright and is not in this repository; the builder supplies a recording of it.
+The mathematics, algebra, stardust, puzzle and quintic films are generated entirely by code. The art, civilization, Norse, Adeline, Ren An and Li Sao films also use artworks, photographs and data from public sources such as Wikimedia Commons, credited on screen and in [`art-video/CREDITS.md`](art-video/CREDITS.md), [`civilization-video/CREDITS.md`](civilization-video/CREDITS.md), [`norse-video/CREDITS.md`](norse-video/CREDITS.md), [`adeline-video/CREDITS.md`](adeline-video/CREDITS.md), [`ren-an-video/CREDITS.md`](ren-an-video/CREDITS.md) and [`li-sao-video/CREDITS.md`](li-sao-video/CREDITS.md). The Attention film shows figures and tables from the paper it explains (Vaswani et al., 2017), credited on screen and reproduced with Google's permission for scholarly use; the paper itself is not in this repository. The music of the Adeline film, *Ballade pour Adeline* by Paul de Senneville (1976), is under copyright and is not in this repository; the builder supplies a recording of it.
 
 ## License
 

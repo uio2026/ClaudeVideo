@@ -1,0 +1,19 @@
+{
+  "name": "li-sao",
+  "version": "1.0.0",
+  "private": true,
+  "description": "离骚: Qu Yuan's Li Sao, an introduction and a full reading in Mandarin, painted in the colours of Chu lacquer and silk",
+  "license": "MIT",
+  "scripts": {
+    "snap": "node tools/render.mjs snap",
+    "render": "node tools/render.mjs video"
+  },
+  "dependencies": {
+    "@fontsource/ma-shan-zheng": "^5.2.0",
+    "@fontsource/noto-serif-sc": "^5.2.0",
+    "@fontsource/zhi-mang-xing": "^5.2.0",
+    "lxgw-wenkai-webfont": "^1.7.0",
+    "puppeteer-core": "^26.0.0",
+    "lxgw-wenkai-gb-web": "^1.530.0"
+  }
+}
