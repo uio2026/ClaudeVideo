@@ -35,5 +35,5 @@ Every picture in the film comes from Wikimedia Commons and is either in the publ
 * The letter follows the 《文选》 (卷四十一) text as given in Chinese Wikisource, [報任少卿書](https://zh.wikisource.org/wiki/報任少卿書) (public domain), converted to simplified characters (see `text/README.md`).
 * The modern Chinese translation, the background narration and the English translation in `translation.md` were written for this film.
 * Fonts: [LXGW WenKai 霞鹜文楷](https://github.com/lxgw/LxgwWenKai) and [Noto Serif SC](https://fonts.google.com/noto/specimen/Noto+Serif+SC), both under the SIL Open Font License 1.1.
-* Narration: Microsoft neural voice `zh-CN-YunyangNeural`, through [edge-tts](https://github.com/rany2/edge-tts).
+* Narration: Microsoft neural voice `zh-CN-YunjianNeural`, through [edge-tts](https://github.com/rany2/edge-tts).
 * Music: synthesized in Python for this film (`tools/music.py`).

@@ -3,7 +3,7 @@
     python tools/mix.py          -> build/mix.wav, build/preview_mix.m4a (for the live preview page)
     python tools/mix.py --mux    -> also out/ren_an_letter.mp4 (needs build/video.mp4)
 
-The score is set 14 LU below the voice,
+The score is set 9.5 LU below the voice (audible throughout, settling under speech),
 gently shaped (less boom, a little air), then the mix is normalised in two passes to
 -16 LUFS integrated and -1.5 dBTP.
 """
@@ -13,7 +13,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 B = lambda *p: os.path.join(ROOT, 'build', *p)
 O = lambda *p: os.path.join(ROOT, 'out', *p)
 TARGET = dict(I=-16.0, TP=-1.5, LRA=11.0)
-MUSIC_UNDER_VOICE = 14.0
+MUSIC_UNDER_VOICE = 9.5
 FPS = 30
 
 with open(B('timeline.json'), encoding='utf-8') as f:
@@ -76,6 +76,6 @@ if '--mux' in sys.argv:
          '-map', '0:v:0', '-map', '1:a:0', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '256k', '-ar', '48000',
          '-shortest', '-movflags', '+faststart',
          '-metadata', 'title=报任安书 · Letter to Ren An',
-         '-metadata', 'comment=Narration: neural TTS (zh-CN-YunyangNeural). Music synthesized in code; pictures from Wikimedia Commons.',
+         '-metadata', 'comment=Narration: neural TTS (zh-CN-YunjianNeural). Music synthesized in code; pictures from Wikimedia Commons.',
          '-metadata:s:a:0', 'language=chi', out])
     print('->', out)

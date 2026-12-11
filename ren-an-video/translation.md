@@ -71,9 +71,16 @@ Text of the letter: 《文选》卷四十一 (as in Chinese Wikisource, 報任�
 |---|---|
 | 任安，字少卿，荥阳人。他出身贫寒，做过大将军卫青的门客，后来官至益州刺史、北军使者护军。 | Ren An, styled Shaoqing, came from Xingyang. Born poor, he had been a retainer of the great general Wei Qing, and rose to be Inspector of Yi province and then supervisor of the Northern Army. |
 | 他曾经写信给司马迁，劝他凭着在皇帝身边的地位，“推贤进士”，为朝廷举荐人才。司马迁一直没有回信。 | He had once written to Sima Qian, urging him to use his place at the emperor's side to "recommend the worthy and bring able men forward". Sima Qian never answered. |
-| 公元前91年，长安发生了“巫蛊之祸”。太子刘据被迫起兵，派人把符节交给任安，命他调动北军。 | In 91 BC the witchcraft affair broke out in Chang'an. Crown Prince Liu Ju, driven to revolt, sent Ren An a tally of authority and ordered him to bring out the Northern Army. |
+| 公元前91年，汉武帝已年过六旬，多病而多疑，总怀疑有人用巫术诅咒自己。 | In 91 BC Emperor Wu was past sixty, often ill and deeply suspicious, convinced that someone was cursing him with sorcery. |
+| “巫蛊”，就是用桐木刻成人偶，埋入地下，再请巫师作法，诅咒仇人。在汉代，这是要灭族的大罪。 | 'Wugu' meant carving a figure from paulownia wood, burying it, and having a sorcerer curse an enemy through it. Under the Han it was a crime punished by wiping out the family. |
+| 这一年，丞相公孙贺父子，还有武帝的两个女儿，阳石公主和诸邑公主，都因巫蛊之罪而死。 | That year the chancellor Gongsun He and his son, and two of the emperor's own daughters, the princesses of Yangshi and Zhuyi, all died on charges of witchcraft. |
+| 宠臣江充与太子刘据素有嫌隙。他奉命追查巫蛊，四处掘地寻找木偶，用烧红的铁器逼供，前后牵连而死的有数万人。 | The favourite Jiang Chong had long been at odds with Crown Prince Liu Ju. Charged with hunting out witchcraft, he dug up the ground everywhere looking for figures, and forced confessions with red-hot irons; tens of thousands died. |
+| 最后，江充宣称在太子宫中挖出了木偶。武帝远在甘泉宫养病，太子无从辩白，只得斩杀江充，起兵自保。 | At last Jiang Chong announced that he had dug up figures in the Crown Prince's palace. The emperor was away, sick, at the Ganquan palace, and the prince had no way to clear himself; he had Jiang Chong killed and raised troops to save himself. |
+| 他派人把符节交给任安，命他调动北军。 | He sent Ren An a tally of authority and ordered him to bring out the Northern Army. |
 | 任安接受了符节，却关上营门，按兵不动。 | Ren An accepted the tally, then shut the gates of his camp and did not move. |
-| 太子兵败自杀。武帝认为任安坐观成败、怀有二心，判了他死罪。 | The prince was defeated and killed himself. The emperor decided that Ren An had sat back to see who would win, with a divided heart, and sentenced him to death. |
+| 长安城中混战五日，死者数万。太子兵败出逃，在湖县自缢身亡，皇后卫子夫也被迫自尽。 | Five days of fighting filled Chang'an, and tens of thousands died. The prince was defeated, fled, and hanged himself at Hu county; Empress Wei Zifu was driven to take her own life. |
+| 事后，武帝认为任安坐观成败、怀有二心，判了他死罪。 | Afterwards the emperor decided that Ren An had sat back to see who would win, with a divided heart, and sentenced him to death. |
+| 直到第二年，武帝才醒悟太子蒙冤，下令诛灭江充全族，又修建“思子宫”，但一切已无法挽回。 | Only the next year did the emperor see that his son had been wronged. He had Jiang Chong's whole clan put to death and built a 'Palace of Longing for My Son', but nothing could be undone. |
 | 汉朝的死刑，在冬天执行。多数学者认为，就在这一年冬天，司马迁终于提笔，给狱中的任安回信。 | Han executions were carried out in winter. Most scholars believe that in the winter of that year Sima Qian at last took up his brush and answered Ren An in prison. |
 | 也有学者认为，这封信写于更早的公元前93年。 | Some scholars date the letter earlier, to 93 BC. |
 

@@ -4,7 +4,7 @@ Uio directs these films. The film table credits the coding tool and model that w
 
 There is no video editor and no timeline to drag clips around in. Uio chooses the subject and directs; the AI tool writes the script, the animation, the narration pipeline, the subtitles, the music and the build scripts. Running the build turns that code into a finished 1080p film. Most of the films have:
 
-* a **neural narrator**, through [edge-tts](https://github.com/rany2/edge-tts): a female voice (Microsoft *Ava*) by default, and male voices, at Uio's request, for the *Attention Is All You Need* film (Microsoft *Andrew*) and the Chinese *Letter to Ren An* (Microsoft *Yunyang*)
+* a **neural narrator**, through [edge-tts](https://github.com/rany2/edge-tts): a female voice (Microsoft *Ava*) by default, and male voices, at Uio's request, for the *Attention Is All You Need* film (Microsoft *Andrew*) and the Chinese *Letter to Ren An* (Microsoft *Yunjian*)
 * **bilingual subtitles** in English and Chinese, burned into the picture and also saved as `.srt` files (the *Letter to Ren An* is in Chinese only)
 * an **original score**, synthesized sample by sample in Python, with no samples or recordings
 
@@ -30,7 +30,7 @@ There is no video editor and no timeline to drag clips around in. Uio chooses th
 | 14 | **The Other Sky** | a wordless animated short following a probe and a manta ray | 2:28 | [`the-other-sky`](the-other-sky/) | Codex | `gpt-6.2-astra` | Finished |
 | 15 | **On Borrowed Wings** | a migrating bird's flight from wetland to orbit | 0:48 | [`borrowed-wings-video`](borrowed-wings-video/) | Codex | `gpt-6.2-astra` | Finished |
 | 16 | **Wolf-Age** · 狼的时代 | an animated Ragnarök without narration, from the gods' golden game to the world rising again | 3:38 | [`ragnarok-video`](ragnarok-video/) | Claude Code | Claude Opus 5.5 | Finished |
-| 17 | **Letter to Ren An** · 报任安书 | Sima Qian's letter, in Chinese: its story, then the full classical text read aloud and written onto a handscroll, with a modern translation | 18:48 | [`ren-an-video`](ren-an-video/) | Claude Code | Claude Opus 5.5 | Finished |
+| 17 | **Letter to Ren An** · 报任安书 | Sima Qian's letter, in Chinese: its story, then the full classical text read aloud and written onto a handscroll, with a modern translation | 21:05 | [`ren-an-video`](ren-an-video/) | Claude Code | Claude Opus 5.5 | Finished |
 
 ### Letter to Ren An · 报任安书
 

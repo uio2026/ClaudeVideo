@@ -320,8 +320,9 @@ function drawStory(sc, t) {
 // ------------------------------------------------------------------ the scroll
 // Positions on the scroll are measured in pixels from its right-hand start, growing to the left (u).
 // On screen, x = ANCHOR - (u - cam): the column being written sits at x = ANCHOR.
-const ANCHOR = 760, TOP = 104, CELL = 49, FONT = 44, ROWS = 12, PITCH = 76;
-const PAPER_Y0 = 64, PAPER_Y1 = 708, PANEL_H = 452, PANEL_Y = 118;
+const DY = 78;   // the scroll sits a little below centre, with the translation under it
+const ANCHOR = 760, TOP = 104 + DY, CELL = 49, FONT = 44, ROWS = 12, PITCH = 76;
+const PAPER_Y0 = 64 + DY, PAPER_Y1 = 708 + DY, PANEL_H = 452, PANEL_Y = 118 + DY;
 const PUNCT = '，。、；：！？「」';
 const SCROLL = { items: [], events: [], end: 0 };
 function layoutScroll() {
@@ -486,15 +487,15 @@ function drawLetter(t, alpha = 1) {
       const x0 = X(it.u1), x1 = X(it.u0);
       if (x1 < 0 || x0 > W) continue;
       const cx = (x0 + x1) / 2;
-      [...'报任安书'].forEach((ch, i) => vtext(ch, cx + 70, 120 + i * 132, 120, 132, C.ink, KAI, 0.92));
-      vtext('太史公牛马走司马迁', cx - 70, 160, 34, 42, C.brown, KAI, 0.9);
-      seal(cx - 96, 560, 52, 52, '司马', 0.9, 22);
+      [...'报任安书'].forEach((ch, i) => vtext(ch, cx + 70, 120 + DY + i * 132, 120, 132, C.ink, KAI, 0.92));
+      vtext('太史公牛马走司马迁', cx - 70, 160 + DY, 34, 42, C.brown, KAI, 0.9);
+      seal(cx - 96, 560 + DY, 52, 52, '司马', 0.9, 22);
     }
   }
   // the writer's seal, stamped when the letter ends
   if (t > SCROLL.sealT - 0.1) {
     const x = X(SCROLL.sealU), k = smooth(SCROLL.sealT - 0.1, SCROLL.sealT + 0.25, t);
-    ctx.save(); ctx.translate(x, 520); ctx.scale(1.25 - 0.25 * k, 1.25 - 0.25 * k);
+    ctx.save(); ctx.translate(x, 520 + DY); ctx.scale(1.25 - 0.25 * k, 1.25 - 0.25 * k);
     seal(-48, -48, 96, 96, '司马迁印', k * 0.95, 38);
     ctx.restore();
   }
@@ -514,20 +515,22 @@ function drawLetter(t, alpha = 1) {
       const a = smooth(sc2.start + 0.2, sc2.start + 0.9, t) * (1 - smooth(sc2.lines[0].start - 0.5, sc2.lines[0].start - 0.1, t));
       ctx.save(); ctx.globalAlpha = a; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
       ctx.font = `48px ${KAI}`; ctx.fillStyle = C.gold;
-      ctx.fillText(`第${sc2.chapter.num}部分 · ${sc2.chapter.title}`, W / 2, 880);
+      ctx.fillText(`第${sc2.chapter.num}部分 · ${sc2.chapter.title}`, W / 2, 880 + DY * 0.55);
       ctx.restore();
     }
   }
   if (ln && ln.tr) {
     const all = LETTER.flatMap(s => s.lines), idx = all.indexOf(ln), next = all[idx + 1];
-    const tOut = next ? next.start - 0.3 : ln.end + 2.5;
+    let tOut = next ? next.start - 0.3 : ln.end + 2.5;
+    const nsc = next && LETTER.find(s2 => s2.lines.includes(next));
+    if (nsc && nsc.chapter && nsc.lines[0] === next) tOut = Math.min(tOut, nsc.start + 0.15);   // clear the way for a chapter heading
     const a = smooth(ln.start - 0.3, ln.start + 0.15, t) * (1 - smooth(tOut - 0.25, tOut, t));
     if (a > 0) {
       ctx.save(); ctx.globalAlpha = a * alpha; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
       let size = 36; ctx.font = `500 ${size}px ${SERIF}`;
       let lines = wrap(ln.tr, 1480);
       if (lines.length > 4) { size = 32; ctx.font = `500 ${size}px ${SERIF}`; lines = wrap(ln.tr, 1560); }
-      const lh = size * 1.6, y0 = 892 - (lines.length - 1) * lh / 2;
+      const lh = size * 1.6, y0 = 892 + DY * 0.55 - (lines.length - 1) * lh / 2;
       lines.forEach((l, i) => shadowText(l, W / 2, y0 + i * lh, C.white, 8));
       ctx.restore();
     }

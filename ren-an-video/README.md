@@ -2,12 +2,12 @@
 
 *司马迁的一封回信 · 背景与全文诵读*
 
-An 18-minute film, entirely in Chinese, about the most famous letter in Chinese literature. In 99 BC the historian Sima Qian (司马迁) spoke up at court for the defeated general Li Ling, was sentenced to death for "deceiving the emperor", and, unable to pay a ransom, chose castration over death so that he could finish his history, the *Shiji* (《史记》). Years later his friend Ren An (任安), condemned to death after the witchcraft affair of 91 BC, was waiting in prison for the winter executions. Sima Qian finally answered a letter Ren An had once sent him. The answer explains why he chose to live: 人固有一死，死或重于泰山，或轻于鸿毛.
+A 21-minute film, entirely in Chinese, about the most famous letter in Chinese literature. In 99 BC the historian Sima Qian (司马迁) spoke up at court for the defeated general Li Ling, was sentenced to death for "deceiving the emperor", and, unable to pay a ransom, chose castration over death so that he could finish his history, the *Shiji* (《史记》). Years later his friend Ren An (任安), condemned to death after the witchcraft affair of 91 BC, was waiting in prison for the winter executions. Sima Qian finally answered a letter Ren An had once sent him. The answer explains why he chose to live: 人固有一死，死或重于泰山，或轻于鸿毛.
 
 The film has two parts:
 
-1. **The story** (about 5 minutes), told by a Mandarin narrator over real Han-dynasty stone-relief rubbings, Han bamboo slips, portraits from the Palace Museum's albums of sages, and paintings by Fan Kuan, Wang Ximeng, Ma Yuan, Chen Hongshou and Chen Juzhong: Sima Qian and his father's dying charge, the Li Ling affair, the castration, the *Shiji*, Ren An and the witchcraft affair, and why the letter was written.
-2. **The letter, read in full** (about 13 minutes), in classical Chinese, following the 《文选》 text. The letter is written onto one long handscroll as it is read: every character appears in ink at the moment the narrator speaks it, the punctuation is marked in vermilion as an editor's brush would, and the scroll unrolls from right to left. Paintings and rubbings are mounted on the scroll where the letter speaks of them (Li Ling's battle, Mount Tai, the sages who wrote in adversity, the famous mountain where the book would be stored). A modern Chinese translation of each sentence, written for this film, is shown under the scroll. When the letter ends, Sima Qian's seal is stamped at its foot.
+1. **The story** (about 6 minutes), told by a Mandarin narrator over real Han-dynasty stone-relief rubbings, Han bamboo slips, portraits from the Palace Museum's albums of sages, and paintings by Fan Kuan, Wang Ximeng, Ma Yuan, Chen Hongshou and Chen Juzhong: Sima Qian and his father's dying charge, the Li Ling affair, the castration, the *Shiji*, Ren An and the witchcraft affair, and why the letter was written.
+2. **The letter, read in full** (about 14 minutes), in classical Chinese, following the 《文选》 text. The letter is written onto one long handscroll as it is read: every character appears in ink at the moment the narrator speaks it, the punctuation is marked in vermilion as an editor's brush would, and the scroll unrolls from right to left. Paintings and rubbings are mounted on the scroll where the letter speaks of them (Li Ling's battle, Mount Tai, the sages who wrote in adversity, the famous mountain where the book would be stored). A modern Chinese translation of each sentence, written for this film, is shown under the scroll. When the letter ends, Sima Qian's seal is stamped at its foot.
 
 A short epilogue tells what became of the book, and the film closes with 「本视频由 Uio 与 Claude 制作。感谢观看！」.
 
@@ -15,15 +15,15 @@ Everything in the film is made by the code in this folder, except the pictures, 
 
 * **Pictures**: 25 public-domain or freely licensed works (`art/catalog.json`). `tools/fetch_art.py` downloads them, checks each licence (public domain, CC0, CC BY or CC BY-SA, with an author to credit) and writes [`CREDITS.md`](CREDITS.md). Each picture's label and credit is shown while it is on screen, and the CC-licensed ones are named again on the end card.
 * **Picture**: a web page (Canvas 2D) draws any moment of the film from the timeline: the camera moves over the paintings, the chapter cards with their seals, the typographic cards, and the handscroll with its paper, silk borders, rods and roll of unopened paper. The scroll's camera and the roll are critically damped springs following the writing.
-* **Narration**: a neural male Mandarin voice, Microsoft *Yunyang* (`zh-CN-YunyangNeural`, through [edge-tts](https://github.com/rany2/edge-tts)), chosen at Uio's request. The story is read at a natural pace and the letter more slowly. Classical Chinese has many characters whose reading depends on the meaning (少卿 *shào*, 单于 *chán yú*, 士为知己者用 *wèi*, 参乘 *shèng*, 备行伍 *háng*, 佴 *èr* …). `script.json` gives each of these a spoken form (`readings`) of the same length, so the voice says the right sound and every shown character keeps its own timing.
+* **Narration**: a neural male Mandarin voice, Microsoft *Yunjian* (`zh-CN-YunjianNeural`, through [edge-tts](https://github.com/rany2/edge-tts)), a deeper, more dramatic storytelling voice, chosen at Uio's request (it replaced the flatter news voice *Yunyang* of the first cut). The story is read at a natural pace and the letter more slowly. Classical Chinese has many characters whose reading depends on the meaning (少卿 *shào*, 单于 *chán yú*, 士为知己者用 *wèi*, 参乘 *shèng*, 备行伍 *háng*, 佴 *èr* …). `script.json` gives each of these a spoken form (`readings`) of the same length, so the voice says the right sound and every shown character keeps its own timing.
 * **Subtitles and timing**: the voice reports when each word is spoken; `tools/tts.py` turns that into the time of every character. The story's subtitles are short phrases timed to the speech; in the letter, the characters on the scroll are themselves the subtitles. Both are also written as `.srt` files.
-* **Music**: a quiet score synthesized in Python: a breathing drone on D, a plucked string in the manner of a guqin playing sparse phrases in the D *shang* mode between spoken lines, and a bronze bell for chapters, the title and the seal. Under the reading it falls almost silent.
+* **Music**: a sustained score synthesized in Python (`tools/music.py`): a bowed-string ensemble pad moving through slow D-minor chord progressions, one per scene, darker with low drum pulses under the Li Ling chapter; a *xiao*-like bamboo flute sings a short phrase over each chapter card and the opening; a bronze bell marks the title, the word cards and the seal. It plays throughout, about 9.5 LU under the voice, swelling between scenes and settling a little lower under the reading of the letter. There are no plucked notes between lines or paragraphs.
 
 ## Output
 
 | File | What it is |
 |---|---|
-| `out/ren_an_letter.mp4` | 1920×1080, 30 fps, H.264 (BT.709), AAC 256 kbps stereo, −16 LUFS / −1.5 dBTP, 18:48 |
+| `out/ren_an_letter.mp4` | 1920×1080, 30 fps, H.264 (BT.709), AAC 256 kbps stereo, −16 LUFS / −1.5 dBTP, 21:05 |
 | `cover.png`, `cover-vertical.png` | Covers: 1920×1080 and 1080×1920 |
 | `out/subtitles_zh.srt` | What is spoken: the narration, and the letter in classical Chinese |
 | `out/subtitles_zh_translation.srt` | The same, with the modern translation under each sentence of the letter |
@@ -34,22 +34,22 @@ Everything in the film is made by the code in this folder, except the pictures, 
 | Time | Part | |
 |---|---|---|
 | 0:00 | 开篇 | 「人固有一死，死或重于泰山，或轻于鸿毛。」 The writer and the reader of the letter. Title |
-| 0:29 | 一 · 太史公 | Sima Qian's birth at Longmen, his father the Grand Historian, his travels at twenty, his father's dying words, Emperor Wu |
-| 1:28 | 二 · 李陵之祸 | 99 BC: Li Ling's five thousand foot soldiers against the Xiongnu, his surrender, Sima Qian's defence of him, the charge of 诬上, the choice |
-| 2:54 | 三 · 隐忍 | Palace Secretary; the *Shiji*: 130 chapters, 526,500 characters |
-| 3:25 | 四 · 任安 | Ren An, the witchcraft affair of 91 BC, the closed gates of the Northern Army, the death sentence; when the letter was written |
-| 4:27 | 五 · 一封回信 | What the letter sets out to explain, and how it survived (《汉书》, 《文选》) |
-| 4:57 | 全文 · 一 迟复之由 | Why he has not answered (paragraph 1) |
-| 6:18 | 二 刑余之人 | The five virtues; no disgrace greater than castration (2) |
-| 7:17 | 三 尚何言哉 | Twenty years at court, and nothing to show (3) |
-| 8:21 | 四 李陵之事 | The Li Ling affair in his own words (4–5) |
-| 11:46 | 五 重于泰山 | Some deaths weigh more than Mount Tai; the ten degrees of disgrace; great men in chains (6) |
-| 14:24 | 六 隐忍苟活 | Why he did not take his own life (7) |
-| 15:13 | 七 发愤著书 | King Wen, Confucius, Qu Yuan, Zuo Qiu, Sun Bin, Lü Buwei, Han Fei (8) |
-| 16:06 | 八 藏之名山 | The *Shiji*: 究天人之际，通古今之变，成一家之言 (9) |
-| 16:58 | 九 是非乃定 | 死日然后是非乃定 (10); the seal |
-| 17:59 | 尾声 | What became of Ren An, Sima Qian and the book; Lu Xun's verdict |
-| 18:34 | 结尾 | Closing line and credits |
+| 0:32 | 一 · 太史公 | Sima Qian's birth at Longmen, his father the Grand Historian, his travels at twenty, his father's dying words, Emperor Wu |
+| 1:34 | 二 · 李陵之祸 | 99 BC: Li Ling's five thousand foot soldiers against the Xiongnu, his surrender, Sima Qian's defence of him, the charge of 诬上, the choice |
+| 3:04 | 三 · 隐忍 | Palace Secretary; the *Shiji*: 130 chapters, 526,500 characters |
+| 3:36 | 四 · 任安 | Ren An; the witchcraft affair of 91 BC in detail (what *wugu* sorcery was, the deaths of the chancellor and two princesses, Jiang Chong's hunt, the crown prince's rising, five days of fighting, the prince's and the empress's deaths, the emperor's late remorse); the closed gates of the Northern Army, the death sentence; when the letter was written |
+| 5:48 | 五 · 一封回信 | What the letter sets out to explain, and how it survived (《汉书》, 《文选》) |
+| 6:20 | 全文 · 一 迟复之由 | Why he has not answered (paragraph 1) |
+| 7:47 | 二 刑余之人 | The five virtues; no disgrace greater than castration (2) |
+| 8:51 | 三 尚何言哉 | Twenty years at court, and nothing to show (3) |
+| 9:58 | 四 李陵之事 | The Li Ling affair in his own words (4–5) |
+| 13:34 | 五 重于泰山 | Some deaths weigh more than Mount Tai; the ten degrees of disgrace; great men in chains (6) |
+| 16:24 | 六 隐忍苟活 | Why he did not take his own life (7) |
+| 17:15 | 七 发愤著书 | King Wen, Confucius, Qu Yuan, Zuo Qiu, Sun Bin, Lü Buwei, Han Fei (8) |
+| 18:11 | 八 藏之名山 | The *Shiji*: 究天人之际，通古今之变，成一家之言 (9) |
+| 19:07 | 九 是非乃定 | 死日然后是非乃定 (10); the seal |
+| 20:12 | 尾声 | What became of Ren An, Sima Qian and the book; Lu Xun's verdict |
+| 20:50 | 结尾 | Closing line and credits |
 
 ## Notes on the sources
 
