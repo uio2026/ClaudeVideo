@@ -60,3 +60,4 @@ Keep each video true to its goal and language when rebuilding or editing it.
 | 20 | `are-you-awake-video` | Are You Awake? | A small traveller asks a snowy valley a question in three flashes of light | None | None | Finished |
 | 21 | `evolution-video` | The Hand in the Flipper · 鲸鳍里的手 | Trace the history of life from microbial mats to modern biodiversity through fossils, DNA and shared anatomy | English, female voice | English-Chinese | Finished |
 | 22 | `meridian-video` | Meridian | An original solo piano performance with changing landscapes and an orbit around Earth | None | None | Finished |
+| 23 | `euphoria-video` | Euphoria | A solo waltz opens a concert hall to the sky with light from every note | None | None | Finished |

@@ -30,6 +30,11 @@ Each film has its own production approach. Many educational films pair a female 
 | 20 | **Are You Awake?** | a winter fable about the discovery of company | 1:00 | [`are-you-awake-video`](are-you-awake-video/) | Codex | `GPT-6` | Finished |
 | 21 | **The Hand in the Flipper** · 鲸鳍里的手 | a history of biological evolution | 15:29 | [`evolution-video`](evolution-video/) | Codex | `GPT-6` | Finished |
 | 22 | **Meridian** | a solo piano performance across a changing Earth | 2:33 | [`meridian-video`](meridian-video/) | Codex | `GPT-6` | Finished |
+| 23 | **Euphoria** | an original piano waltz in a palace above the clouds | 2:20 | [`euphoria-video`](euphoria-video/) | Codex | `gpt-6.3-astra` | Finished |
+
+### Euphoria
+
+A waltz begins in an empty opera house. Each piano key lights up in colour, and a flock of butterflies carries the melody into the sky. See [the score and production notes](euphoria-video/).
 
 ### Meridian
 
