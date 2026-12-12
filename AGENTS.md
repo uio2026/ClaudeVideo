@@ -1,51 +1,37 @@
-# Rules for AI coding agents in this repository
+# Film production rules
 
-These rules apply to every AI coding tool used here (Claude Code, Codex and others).
+These rules apply to all coding agents working in this repository. Follow the user's current brief and preserve security, licensing, verification and Git requirements.
 
-## Creative freedom and artistic direction
-Prioritize storytelling, visual quality, originality and emotional impact. Choose the style, technology and narrative structure that best serve each film. Experiment with new approaches and avoid repeating templates across projects.
+## Creative direction
 
-Treat creative conventions as defaults. A film may be wordless, hold a still composition for dramatic effect or use typography designed for its world. Follow the user's explicit brief and keep the security, licensing, quality checks and Git rules below.
+Choose the tools, narrative structure and visual language that best serve each film. Prioritize storytelling, originality, natural movement, sound and emotional impact. Reuse earlier techniques when they fit. Combine footage, original imagery, animation, simulation, code or editing tools freely. Use image generation when it improves a scene.
 
-## Open source
-This is a public, open-source repository on GitHub: everything committed can be seen and reused by anyone.
-- Code (`tools/`, `web/`, build scripts) is under the MIT License (`LICENSE`); films and their content (covers, scripts, subtitles, music) are under CC BY-NC 4.0 (`LICENSE-CONTENT.md`).
-- Never commit secrets, API keys, tokens, passwords or personal information (emails, local paths, account details).
-- Commit only our own shareable work or third-party material whose licence allows redistribution. Credit third-party assets in the video's `CREDITS.md` and record their sources and licences.
-- Keep binary media, covers and build output out of Git. Preserve unique assets separately and document how to obtain or supply them, including expected filenames and locations. Share assets only where their licences permit it.
-- Prefer free, publicly available tools. Commercial tools and services are also options when appropriate. Document any paid dependencies, access requirements and available alternatives in the video's README.
+## Public repository
 
-## When creating a video
-- Create a new folder in this repository, named `<topic>-video`.
-- Deliver at least 1080p. Inspect rendered frames for clipping and visual defects, and check narration and caption timing when present.
-- Combine original generated images, footage, illustration, 3D animation, code and editing tools as the film requires. Use image generation where it improves a scene.
-- Generate two covers in the video folder as JPG files, which take far less space than PNG: horizontal `cover.jpg` (1920×1080) and vertical `cover-vertical.jpg` (1080×1920). Save them at high quality without chroma subsampling (4:4:4), for example Pillow `quality=92, subsampling=0` or ffmpeg `-pix_fmt yuvj444p -q:v 2`, and check titles and coloured text for compression artifacts.
-- Provide clean and build scripts for Windows (`.ps1`) and macOS/Linux (`.sh`) where supported. Automate repeatable steps and keep separately stored source assets safe during cleanup.
-- Introduce the film in its README. List prerequisites, supported platforms, external assets and manual production steps. Include a one-command build where possible and step-by-step instructions for recreating the final export.
-- Add a short summary of the video to the README.md at the repository root (not the video folder).
-- Add a row for the video, with the next sequence number, to the "Videos in this repository" table below and to the film table in the root README.md.
-- Use the table's Status column to track each video: set it to `Not started` while the video is planned, `In progress` once creation begins, and `Finished` after the video is built and its rendered frames have been checked.
+- Everything committed may become public. Keep credentials, tokens, passwords and personal information such as emails, local paths and account details out of Git.
+- Code follows [MIT](LICENSE). Films, covers, scripts, subtitles and music follow [CC BY-NC 4.0](LICENSE-CONTENT.md). Preserve third-party terms.
+- Commit only shareable original work and material licensed for redistribution. Record third-party sources and licences in the film's `CREDITS.md`. Use public-domain or appropriately licensed Creative Commons images for downloaded illustrations in explainers.
+- Keep media binaries, covers and build output outside Git. Preserve unique assets separately and document how to obtain them, including names and locations. Share them only as permitted.
+- Prefer freely available tools. Document any paid dependencies, access requirements and alternatives in the film README. Obtain authorization before incurring costs.
 
-## Documentaries, tutorials and explainers
-- Default to text-to-speech narration and subtitles when they help viewers follow the explanation. Choose sound effects, ambience and silence to suit the story.
-- Use public-domain or appropriately licensed Creative Commons images for downloaded illustrations. Record credits in the video's `CREDITS.md`.
-- End in a way that suits the film. An optional spoken and subtitled closing in the video's language is "This video was created by Uio and <tool>. Thanks for watching!" Replace `<tool>` with the name of the AI tool used to make the video.
+## Delivering a film
 
-## Subtitle defaults
-Adapt the typography, placement and transitions to the film's visual style. Always keep captions readable, synchronized and clear of essential picture details.
+- Use a new `<topic>-video` folder. Default to 1920×1080. Choose 4K or higher when requested or when the visual benefit justifies the production cost. Adapt dimensions and framing to the intended format.
+- Deliver high-quality 4:4:4 JPEGs named `cover.jpg` (1920×1080) and `cover-vertical.jpg` (1080×1920). For cover encoding and inspection, see [export and cover guidance](docs/production/export-and-covers.md).
+- Verify the final export for visual defects, motion, sound, synchronization and technical correctness as applicable. Use direct video or audio review where appropriate. Inspect individual frames or use technical probes when precise checks help.
+- Provide reproducible build and cleanup scripts for Windows (`.ps1`) and macOS/Linux (`.sh`) where supported. Protect original assets during cleanup. In the film README introduce the film, list prerequisites and supported platforms, and explain how to reproduce the export, including manual steps and a one-command build where practical.
+- Add a short summary to the root README and use the same next sequence number in both film tables. Keep statuses aligned. Use `Not started` for planned work, `In progress` during production and `Finished` after building and checking the rendered film.
 
-- Use compact, centered lower-third subtitles: English on the first line in warm white, Chinese below in soft gold, with medium-weight type and clear line spacing.
-- Keep captions directly over the picture with a subtle dark text shadow for contrast. Avoid a large opaque panel, thick border, separator line, or decorative bar behind every caption.
-- Time short, complete caption phrases to the speech. For bilingual projects using the shared `script.json` format, match ` | ` boundaries in `en` and `zh`. Supply custom `say` wording as a list of the same number of phrases without separators.
-- Keep each language to one line where possible. Split long sentences at natural phrase boundaries instead of leaving a paragraph on screen while the narration continues. Use a restrained fade when a caption appears or clears.
-- At 1080p, keep captions centered within about 1640 px, around 34 px for English and 31 px for Chinese, with at least 40 px below the Chinese line. Reduce the size slightly for longer phrases while keeping both languages readable.
-- Check short and long caption frames for wrapping, clipping, contrast, CJK font support, and overlap with essential picture details.
+## Language, narration and credits
 
-## Language
-- For educational videos, default to English narration with a female voice and bilingual Chinese-English subtitles. For other films, choose whether to use speech or captions according to the creative brief.
-- When I specify a language, use it for any narration, subtitles, on-screen text, covers and closing lines. For narrated educational films, default to a native-sounding female voice.
-- For a language I may not read: also write a `translation.md` in the video folder with the script in English and Chinese side by side, so I can check what is said.
-- Use fonts that display the chosen language correctly; check rendered frames for missing characters.
+- Use the requested language for narration, captions, on-screen text, covers and closing lines. For languages the user may not read, include a side-by-side English and Chinese script in `translation.md`.
+- For educational films default to natural female English narration and bilingual English-Chinese subtitles. Use text-to-speech and subtitles when they aid understanding. For other films choose speech, sound effects, music and silence to suit the brief.
+- When producing or changing captions, follow the [subtitle guidance](docs/production/subtitles.md). Keep them readable, synchronized and clear of essential details. Verify font coverage for all displayed languages.
+- Choose a closing that suits the film. The optional spoken or visual credit is "This video was created by Uio and <tool>. Thanks for watching!" Substitute the tool name and translate when appropriate. Subtitle it when spoken in a captioned film.
+
+## Git
+
+Work on the user's personal branch. Commit completed changes locally and leave staging clean. Push only when explicitly requested. For an authorized push, merge into main locally, then run `git push origin main`. Keep other branches local.
 
 ## Videos in this repository
 Keep each video true to its goal and language when rebuilding or editing it.
@@ -74,6 +60,3 @@ Keep each video true to its goal and language when rebuilding or editing it.
 | 20 | `are-you-awake-video` | Are You Awake? | A small traveller asks a snowy valley a question in three flashes of light | None | None | Finished |
 | 21 | `evolution-video` | The Hand in the Flipper · 鲸鳍里的手 | Trace the history of life from microbial mats to modern biodiversity through fossils, DNA and shared anatomy | English, female voice | English-Chinese | Finished |
 | 22 | `meridian-video` | Meridian | An original solo piano performance with changing landscapes and an orbit around Earth | None | None | Finished |
-
-## Git
-- Work on my personal branch. Commit each completed change and leave the staging area clean. Push only when I ask: merge into main locally, then `git push origin main`. Never push other branches.

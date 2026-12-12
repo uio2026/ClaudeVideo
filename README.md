@@ -2,13 +2,7 @@
 
 Uio directs these films. The film table credits the coding tool and model that wrote each production's code.
 
-There is no video editor and no timeline to drag clips around in. Uio chooses the subject and directs; the AI tool writes the script, the animation, the narration pipeline, the subtitles, the music and the build scripts. Running the build turns that code into a finished 1080p film. Most of the films have:
-
-* a **neural narrator**, through [edge-tts](https://github.com/rany2/edge-tts): a female voice (Microsoft *Ava*) by default, and male voices, at Uio's request, for the *Attention Is All You Need* film (Microsoft *Andrew*) and the Chinese *Letter to Ren An* and *Li Sao* (Microsoft *Yunjian*)
-* **bilingual subtitles** in English and Chinese, burned into the picture and also saved as `.srt` files (the *Letter to Ren An* and *Li Sao* are in Chinese only)
-* an **original score**, synthesized sample by sample in Python, with no samples or recordings
-
-*Ballade pour Adeline* is a music video and is the exception: it has no narration and no subtitles (the piano recording carries it, with short bilingual captions), and no original score. Every film has a **cover image** drawn from a frame of the film.
+Each film has its own production approach. Many educational films pair a female English voice with English and Chinese captions. Others use a different language or tell their story through motion and music alone. The soundtracks range from original synthesized scores to the sampled piano in *Meridian* and a supplied recording in *Ballade pour Adeline*.
 
 ## The films
 
@@ -123,7 +117,7 @@ A music video with no narration and no subtitles. A piano recording of *Ballade 
 
 ## How a film is made
 
-Every film uses the same pipeline. The Adeline music video differs in one step: its timeline comes from the beats and phrases of its piano recording, found by `tools/analyze.py`, instead of from a narration.
+The film determines the timeline. In *Ballade pour Adeline*, the beats and phrases of a piano recording guide the cuts. In [*Meridian*](meridian-video/), a performance score drives both the sound and a 3D keyboard. Several educational films use the following narration-driven workflow.
 
 ```
 script.json ──tts──► narration + word timings ──► timeline ──► music, fitted to the timeline
@@ -141,39 +135,22 @@ script.json ──tts──► narration + word timings ──► timeline ─�
 5. **Mix and mux.** `tools/mix.py` mixes voice and music to a steady −16 LUFS and joins them with the picture.
 6. **Cover.** `node tools/render.mjs cover` draws one chosen frame with the title from `web/cover.html` on top, saved as a JPEG cover in the film's folder.
 
-Because everything is code, a film can be changed and rebuilt: fix a sentence in `script.json`, rebuild, and the narration, subtitles, timing and music all follow.
+In this workflow, rebuilding after an edit to `script.json` updates the narration, timing, captions and music together.
 
 ## Building a film
 
-### Requirements
+Start with the individual film README for dependencies, assets, supported platforms and build commands. A typical browser-rendered production uses Python 3.10+, Node.js 18+, Chrome or Chromium, FFmpeg and the project's fonts. Narration and asset downloads may need internet access. Some GPU-rendered films use Python and OpenGL directly.
 
-* **Python 3.10+** with `edge-tts`, `numpy` and `scipy` (some films need a few more packages; see each film's README)
-* **Node.js 18+**
-* **Google Chrome** or Chromium
-* **ffmpeg** on the `PATH`
-* The **Noto Sans SC** and **Noto Serif SC** fonts for the Chinese text
-* An internet connection for the narration voice, and for the films that download pictures
+For the npm workspaces listed in [package.json](package.json), run `npm install` from the repository root. Other films document their own dependencies.
 
-The JavaScript packages (Puppeteer, KaTeX and the fonts) are installed once, into the `node_modules` folder in this directory, and shared by every film:
-
-```powershell
-npm install
-```
-
-### In one step
-
-Each film builds itself with one command, run in its folder:
+For example, to build *From Stardust to Thought* on Windows, run
 
 ```powershell
 cd stardust-video
 ./build.ps1
 ```
 
-On Linux or macOS, use `./build.sh` (or `pwsh ./build.ps1`). The film is written to `out/`, and its JPEG covers to the film's folder. `./clean.ps1` (or `./clean.sh`) removes the last build's output so the next one starts fresh.
-
-### Step by step
-
-`./build.ps1 -Step <name>` runs one step, and `./build.ps1 -From <name>` runs a step and everything after it (`./build.sh <name>` and `./build.sh --from <name>`). Each film's README lists its steps and the commands behind them.
+Where supported, use `./build.sh` on macOS or Linux. Generated scripts also support `-Step <name>` and `-From <name>` in PowerShell or `<name>` and `--from <name>` in the shell. Check the film's documentation for available steps, output paths and what the cleanup script removes.
 
 ## Layout
 
@@ -181,13 +158,13 @@ On Linux or macOS, use `./build.sh` (or `pwsh ./build.ps1`). The film is written
 ai-video/
 ├── AGENTS.md            the rules every AI coding tool follows when it makes a film
 ├── CLAUDE.md            points Claude Code to AGENTS.md
-├── package.json         npm workspaces: one shared node_modules for every film
+├── package.json         npm workspaces: shared dependencies for npm workspaces
 ├── <name>-video/
 │   ├── README.md        what the film is, its chapters, and how to build it
-│   ├── script.json      narration and subtitles, scene by scene
-│   ├── web/             the page that draws the picture (and cover.html for the cover)
-│   ├── tools/           narration, music, mixing and rendering scripts
-│   ├── build.ps1/.sh    build the film in one step, or step by step
+│   ├── script.json      narration and subtitles where applicable
+│   ├── web/             browser renderer where used
+│   ├── tools/           production scripts where used
+│   ├── build.ps1/.sh    build entry points where supported
 │   ├── clean.ps1/.sh    remove the last build's output
 │   ├── cover*.jpg       the covers once built (not in git)
 │   ├── build/           intermediate files (not in git)
@@ -195,13 +172,13 @@ ai-video/
 └── node_modules/        shared JavaScript packages (not in git)
 ```
 
-Rendered films, covers and other media are not stored in git. They are rebuilt from the code.
+This example shows the browser-based layout. Each production documents its own source files and any separately stored assets. Rendered films, covers and other media stay outside Git.
 
 ## Making the next film
 
-Ask Claude for a film about a subject. [`CLAUDE.md`](CLAUDE.md) lists what a film gets. Every film has a git-managed project, a cover, build and clean scripts for Windows, macOS and Linux, a README, the closing lines, and a short summary added to the list above. A film that needs explaining also gets bilingual subtitles, a female narrator (unless Uio asks for another voice, as for the Attention film) and original music; a music video like Adeline is instead cut to a recording the builder supplies.
+Uio supplies the creative brief. The selected production agent chooses the tools and delivers the finished work, covers, credits and reproducible source according to [AGENTS.md](AGENTS.md). The usual delivery size is 1080p. The brief and visual requirements guide other formats.
 
-Each film's `build` and `clean` scripts are generated, not written by hand: add the film's entry (its steps, output file and what `clean` keeps) to [`tools/gen-scripts.mjs`](tools/gen-scripts.mjs), then run `node tools/gen-scripts.mjs . <name>-video` from this folder.
+For compatible productions, [the shared script generator](tools/gen-scripts.mjs) can create build and cleanup scripts from a film's entry. Run `node tools/gen-scripts.mjs . <name>-video` for that entry. Other productions can supply their own scripts.
 
 ## Credits
 
