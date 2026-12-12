@@ -31,6 +31,11 @@ Each film has its own production approach. Many educational films pair a female 
 | 21 | **The Hand in the Flipper** · 鲸鳍里的手 | a history of biological evolution | 15:29 | [`evolution-video`](evolution-video/) | Codex | `GPT-6` | Finished |
 | 22 | **Meridian** | a solo piano performance across a changing Earth | 2:33 | [`meridian-video`](meridian-video/) | Codex | `GPT-6` | Finished |
 | 23 | **Euphoria** | an original piano waltz in a palace above the clouds | 2:20 | [`euphoria-video`](euphoria-video/) | Codex | `gpt-6.3-astra` | Finished |
+| 24 | **Daybreak** | a courier races to relight an orbital sun | 2:00 | [`daybreak-video`](daybreak-video/) | Codex | `gpt-6.3-astra` | Finished |
+
+### Daybreak
+
+After a century of night, a courier has one chance to wake an artificial sun. A science-fiction short made with Blender and an original score. See [the production notes](daybreak-video/).
 
 ### Euphoria
 
