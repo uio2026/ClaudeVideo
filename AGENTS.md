@@ -73,6 +73,7 @@ Keep each video true to its goal and language when rebuilding or editing it.
 | 19 | `ielts-video` | IELTS, Explained · 雅思考试全解析 | Help people planning to take the IELTS understand the test (versions, the four skills, test day, how scores and rounding work) and prepare for it with a practical plan | English, female voice | English-Chinese | Finished |
 | 20 | `are-you-awake-video` | Are You Awake? | A small traveller asks a snowy valley a question in three flashes of light | None | None | Finished |
 | 21 | `evolution-video` | The Hand in the Flipper · 鲸鳍里的手 | Trace the history of life from microbial mats to modern biodiversity through fossils, DNA and shared anatomy | English, female voice | English-Chinese | Finished |
+| 22 | `meridian-video` | Meridian | An original solo piano performance with changing landscapes and an orbit around Earth | None | None | Finished |
 
 ## Git
 - Work on my personal branch. Commit each completed change and leave the staging area clean. Push only when I ask: merge into main locally, then `git push origin main`. Never push other branches.

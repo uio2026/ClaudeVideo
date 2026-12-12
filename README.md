@@ -35,6 +35,11 @@ There is no video editor and no timeline to drag clips around in. Uio chooses th
 | 19 | **IELTS, Explained** · 雅思考试全解析 | a guide for test takers: the four skills, how scores work and how to prepare | 8:32 | [`ielts-video`](ielts-video/) | Claude Code | Claude Opus 5.5 | Finished |
 | 20 | **Are You Awake?** | a winter fable about the discovery of company | 1:00 | [`are-you-awake-video`](are-you-awake-video/) | Codex | `GPT-6` | Finished |
 | 21 | **The Hand in the Flipper** · 鲸鳍里的手 | a history of biological evolution | 15:29 | [`evolution-video`](evolution-video/) | Codex | `GPT-6` | Finished |
+| 22 | **Meridian** | a solo piano performance across a changing Earth | 2:33 | [`meridian-video`](meridian-video/) | Codex | `GPT-6` | Finished |
+
+### Meridian
+
+An original solo for piano follows a day around the world. The same performance drives the sampled grand and the movement of the keys. See [`meridian-video`](meridian-video/).
 
 ### The Hand in the Flipper · 鲸鳍里的手
 

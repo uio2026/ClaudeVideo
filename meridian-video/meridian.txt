@@ -1,0 +1,79 @@
+# One line per 6/8 bar. Melody durations in eighth notes. A comma joins simultaneous pitches.
+# Tempo is dotted quarters per minute, followed by the melody dynamic, harmony and melody.
+[01   The listening earth]
+44 52 dm  -:1 A4:2 D5:1.5 E5:0.5 F5
+48 55 bb  E5:2 D5 C5:1.5 A4:0.5 F4
+49 54 fA  A4,C5:3 - A4 C5
+43 49 cs  G4,Bb4:2 A4 G4:2 -
+49 56 gm  G4:0.5 A4:0.5 Bb4:2 D5:2 A4
+51 60 dmF F4,A4:2 E4 F4 A4 C5
+46 56 e7b Bb4,D5:2 G4 E4 G4 D5
+38 48 a7  A4,C#5:3 -:2 E5
+[02   Arctic glass]
+53 62 dm  F5:1.5 E5:0.5 D5 A4:1.5 D5:0.5 E5
+55 65 bb  A4,F5:2 G5 A5:2 C6
+56 67 f   C5,G5:1.5 F5:0.5 E5 C5:2 A4
+53 59 cE  G4,C5:2 D5 E5:1.5 D5:0.5 C5
+56 64 gm  Bb4,D5:2 G5 F5:1.5 D5:0.5 Bb4
+58 67 bb  D5:0.5 F5:0.5 A5:2 C6:1.5 A5:0.5 F5
+52 61 cs  D5,G5:3 C5,E5:2 D5
+43 57 f   A4,C5:4 -:2
+[03   Sun under sand]
+52 60 d   F#4,A4:1.5 D5:0.5 E5 F#5:2 E5
+56 68 eb  G4,Bb4:2 Eb5 D5:1.5 Bb4:0.5 G4
+54 64 dF  D4,F#4:2 A4 C5:0.5 D5:0.5 A4 F#4
+51 58 gm  G4,Bb4:3 D5:2 G5
+55 65 eb  Eb5,Bb5:2 A5 G5:2 F5
+57 73 gm  D5,G5:1.5 F5:0.5 D5 Bb4:1.5 D5:0.5 G5
+49 69 a7  C#5,E5:1.5 D5:0.5 C#5 Bb4 A4 G4
+39 54 a7  E4,A4:3 -:2 A4
+[04   First flowers]
+59 63 d   A4,D5:1.5 E5:0.5 F#5 E5 D5 A4
+61 65 bm  B4,D5:2 F#5 B5:1.5 A5:0.5 F#5
+62 67 g   D5,G5:1.5 A5:0.5 B5 D6:2 B5
+57 62 dF  A4,A5:2 F#5 E5:0.5 F#5:0.5 A5 F#5
+63 66 em  G4,E5:1.5 F#5:0.5 G5 B5:1.5 A5:0.5 G5
+65 72 g   G5,B5:2 D6 E6:1.5 D6:0.5 B5
+60 66 as  E5,A5:1.5 G5:0.5 F#5 C#5,E5:2 A4
+48 54 d   F#4,A4,D5:3 - A5:0.5 G5:0.5 F#5
+[05   A sea in motion]
+68 72 dm  A4,D5,F5:2 E5 D5:1.5 E5:0.5 F5
+71 75 cc  C5,E5:1.5 D5:0.5 C5 G4:0.5 C5:0.5 E5 G5
+73 78 bb  D5,F5,A5:2 G5 D5,F5:2 D5
+74 75 a7  A4,C#5,E5:1.5 D5:0.5 C#5 E5 A5 C#6
+76 80 gm  D5,Bb5:2 A5 G5:0.5 A5:0.5 Bb5 D6
+77 84 bb  F5,C6:1.5 A5:0.5 F5 D5:0.5 F5:0.5 A5 D6
+76 85 e7b G5,Bb5:2 G5 E5:0.5 G5:0.5 Bb5 E6
+68 86 a7  E5,C#6:2 A5 E5,A5:1.5 -:0.5 E5
+[06   Fireline]
+78 88 dm  D5,F5,D6:2 A5 D5,D6:1.5 E6:0.5 F6
+81 87 bb  E5,E6:2 D6 C5,C6 A5 F5
+82 90 fA  C5,F5,C6:1.5 D6:0.5 C6 F5,A5:2 G5
+79 84 cc  E5,G5:1.5 F5:0.5 E5 G4,G5:1.5 A5:0.5 Bb5
+82 91 gm  G5,Bb5,D6:2 C6 D5,Bb5:1.5 A5:0.5 G5
+83 94 bb  F5,A5,D6:2 F6 G6:0.5 F6:0.5 D6 A5
+78 95 a7  E5,A5,C#6:2 E6 A5,A6:1.5 G6:0.5 E6
+61 88 dm  D5,F5,A5,D6:3 - A5 F5
+[07   Windows]
+69 68 bb  D5:0.5 F5:0.5 A5:1.5 F5:0.5 C6 A5 F5
+71 67 f   C5:0.5 F5:0.5 G5:1.5 F5:0.5 A5 G5 E5
+73 70 gm  Bb4:0.5 D5:0.5 G5:1.5 D5:0.5 A5 G5 D5
+72 66 cc  C5:0.5 E5:0.5 G5:1.5 C5:0.5 E5 D5 C5
+73 75 bb  D5:0.5 F5:0.5 A5:1.5 F5:0.5 D6 C6 A5
+75 78 bm  D5:0.5 F#5:0.5 B5:1.5 F#5:0.5 D6 B5 A5
+67 72 g   D5,G5:1.5 A5:0.5 B5 G5,D6:1.5 B5:0.5 G5
+49 60 as  E5,A5:2 G5 E5:2 -
+[08   All the hours at once]
+57 72 d   A4:1.5 D5:0.5 E5 A4,F#5:2 E5
+59 75 g   G4,D5:2 B4 A4:0.5 B4:0.5 D5 G5
+60 77 dF  F#5,A5:2 D6 E6:1.5 D6:0.5 A5
+55 68 em  E5,G5,B5:3 G5:1.5 E5:0.5 B4
+58 69 bm  F#4,D5:1.5 E5:0.5 F#5 D5,A5:2 F#5
+54 64 g   B4,E5:2 D5 B4:1.5 A4:0.5 G4
+49 60 as  A4,D5:2 E5 A4,C#5:2 E5
+41 54 d   F#4,A4,D5:4 -:2
+[09   Afterimage]
+45 49 gm  G4,Bb4:2 D5 A4:2 G4
+40 47 dF  F#4,A4:3 -:2 A4
+36 43 as  D5:1.5 E5:0.5 F#5 E5:2 C#5
+29 41 d   A4,D5,F#5:4 -:2
