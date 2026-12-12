@@ -33,6 +33,11 @@ There is no video editor and no timeline to drag clips around in. Uio chooses th
 | 17 | **Letter to Ren An** · 报任安书 | Sima Qian's letter, in Chinese: its story, then the full classical text read aloud and written onto a handscroll, with a modern translation | 21:05 | [`ren-an-video`](ren-an-video/) | Claude Code | Claude Opus 5.5 | Finished |
 | 18 | **Li Sao** · 离骚 | Qu Yuan's poem, in Chinese: Chu, the poet and the poem's imagery, then the whole poem read aloud in Chu lacquer and silk-painting scenes, with a modern rendering | 23:13 | [`li-sao-video`](li-sao-video/) | Claude Code | Claude Opus 5.5 | Finished |
 | 19 | **IELTS, Explained** · 雅思考试全解析 | a guide for test takers: the four skills, how scores work and how to prepare | 8:32 | [`ielts-video`](ielts-video/) | Claude Code | Claude Opus 5.5 | Finished |
+| 20 | **Are You Awake?** | a winter fable about the discovery of company | 1:00 | [`are-you-awake-video`](are-you-awake-video/) | Codex | `GPT-6` | Finished |
+
+### Are You Awake?
+
+A tiny traveller in a red scarf calls into a snowy valley with three flashes of a lantern. Listen for those three notes in the mountains’ reply. A wordless animated short with an original stereo score. See [`are-you-awake-video`](are-you-awake-video/).
 
 ### IELTS, Explained · 雅思考试全解析
 
