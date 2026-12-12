@@ -72,6 +72,7 @@ Keep each video true to its goal and language when rebuilding or editing it.
 | 18 | `li-sao-video` | Li Sao · 离骚 | Introduce Qu Yuan's *Li Sao*, entirely in Chinese: Chu, the poet's life, the poem's story and imagery (香草美人, the journey to heaven, 彭咸), then the complete poem read aloud, written in columns over painted Chu lacquer and silk scenes, with a modern Chinese rendering on screen | Mandarin, male voice (by request) | Chinese only: the poem written in vertical columns as it is read, modern rendering below | Finished |
 | 19 | `ielts-video` | IELTS, Explained · 雅思考试全解析 | Help people planning to take the IELTS understand the test (versions, the four skills, test day, how scores and rounding work) and prepare for it with a practical plan | English, female voice | English-Chinese | Finished |
 | 20 | `are-you-awake-video` | Are You Awake? | A small traveller asks a snowy valley a question in three flashes of light | None | None | Finished |
+| 21 | `evolution-video` | The Hand in the Flipper · 鲸鳍里的手 | Trace the history of life from microbial mats to modern biodiversity through fossils, DNA and shared anatomy | English, female voice | English-Chinese | Finished |
 
 ## Git
 - Work on my personal branch. Commit each completed change and leave the staging area clean. Push only when I ask: merge into main locally, then `git push origin main`. Never push other branches.

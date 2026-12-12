@@ -1,0 +1,132 @@
+[
+  {
+    "id": "0.0",
+    "author": "Juan Cruzado Cortés",
+    "title": "Humpback_whale_breaching_off_Cabo_San_Lucas.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Humpback_whale_breaching_off_Cabo_San_Lucas.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Humpback_whale_breaching_off_Cabo_San_Lucas.jpg",
+    "path": "assets/0.0.jpg",
+    "size": [
+      1846,
+      1292
+    ],
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "2.2",
+    "author": "Benoit Potin",
+    "title": "Paleoproterozoic_stromatolites_oncoids_Franceville.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Paleoproterozoic_stromatolites_oncoids_Franceville.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Paleoproterozoic_stromatolites_oncoids_Franceville.jpg",
+    "path": "assets/2.2.jpg",
+    "size": [
+      2481,
+      1866
+    ],
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "5.4",
+    "author": "Scott Fay",
+    "title": "Ammonia_tepida.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Ammonia_tepida.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Ammonia_tepida.jpg",
+    "path": "assets/5.4.jpg",
+    "size": [
+      459,
+      309
+    ],
+    "license": "CC BY 2.5"
+  },
+  {
+    "id": "7.0",
+    "author": "Ryan Schwark",
+    "title": "Ediacaran_ecosystem_diorama_NMNH.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Ediacaran_ecosystem_diorama_NMNH.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/24/Ediacaran_ecosystem_diorama_NMNH.jpg",
+    "path": "assets/7.0.jpg",
+    "size": [
+      2537,
+      1250
+    ],
+    "license": "CC0"
+  },
+  {
+    "id": "8.1",
+    "author": "Verisimilus at English Wikipedia",
+    "title": "Marrella_(fossil).png",
+    "page": "https://commons.wikimedia.org/wiki/File:Marrella_%28fossil%29.png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Marrella_%28fossil%29.png",
+    "path": "assets/8.1.png",
+    "size": [
+      516,
+      401
+    ],
+    "license": "CC BY 2.5"
+  },
+  {
+    "id": "11.5",
+    "author": "photographed by Richard G. Clegg, tweaked by dave souza",
+    "title": "Tiktaalik_limb2.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Tiktaalik_limb2.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Tiktaalik_limb2.jpg",
+    "path": "assets/11.5.jpg",
+    "size": [
+      450,
+      399
+    ],
+    "license": "CC BY-SA 3.0"
+  },
+  {
+    "id": "13.2",
+    "author": "Gerhard Boeggemann",
+    "title": "Europasaurus_holgeri_Scene_2.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Europasaurus_holgeri_Scene_2.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Europasaurus_holgeri_Scene_2.jpg",
+    "path": "assets/13.2.jpg",
+    "size": [
+      2576,
+      1932
+    ],
+    "license": "CC BY-SA 2.5"
+  },
+  {
+    "id": "33.0",
+    "author": "C. Robiller / naturlichter.de ( Hyla meridionalis )",
+    "title": "Kleiber_Flug.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Kleiber_Flug.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Kleiber_Flug.jpg",
+    "path": "assets/33.0.jpg",
+    "size": [
+      640,
+      640
+    ],
+    "license": "CC BY-SA 3.0"
+  },
+  {
+    "id": "16.3",
+    "author": "Oleg Bor",
+    "title": "Apple_blossom._Eastern_Siberia.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Apple_blossom._Eastern_Siberia.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Apple_blossom._Eastern_Siberia.jpg",
+    "path": "assets/16.3.jpg",
+    "size": [
+      768,
+      1024
+    ],
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "20.0",
+    "author": "John Gould (14.Sep.1804 - 3.Feb.1881)",
+    "title": "Darwin's_finches_by_Gould.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Darwin%27s_finches_by_Gould.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Darwin%27s_finches_by_Gould.jpg",
+    "path": "assets/20.0.jpg",
+    "size": [
+      1748,
+      1319
+    ],
+    "license": "Public domain"
+  }
+]

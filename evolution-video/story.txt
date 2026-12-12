@@ -1,0 +1,167 @@
+# A family resemblance
+@0.0|TODAY|The Hand in the Flipper|A history of biological evolution
+Imagine a humpback whale turning beneath a wave.|Now bend your wrist, and spread your fingers.~想象一头座头鲸在浪下转身。|现在，弯弯手腕，张开手指。
+Hidden inside that flipper is a surprisingly familiar set of bones.~鲸鳍里藏着一组让人意想不到的熟悉骨骼。
+@limbs|COMPARATIVE ANATOMY|A shared pattern|Human arm and whale flipper
+One bone in the upper arm.|Two in the forearm.|A cluster of wrist bones, then fingers.~上臂有一块骨头，|前臂有两块，|再往下是一组腕骨和指骨。
+Some whales even have extra bones along individual fingers.|How did a swimmer inherit a hand?~有些鲸的单根手指甚至多出几节指骨。|生活在水里的鲸，怎么会继承一只手？
+@tree|COMMON DESCENT|Reading the branches|Selected living lineages
+The answer takes us through almost the entire history of life.|Picture a tree, with each living species at the tip of a twig.~答案要从几乎整部生命史说起。|想象一棵树，每个现存物种都在一个枝梢上。
+Trace two twigs back to their meeting point.|There lived a population ancestral to both.~沿着两根枝条往回走，直到它们相交。|那里曾生活着两者共同的祖先种群。
+A whale and a human meet much sooner than either meets a fern.~鲸和人的枝条先汇合，再往回才与蕨类相遇。
+# Reading deep time
+@strata|GEOLOGICAL TIME|Two clocks in the rock|Illustrative dates in millions of years
+How do we put dates on those branches?|In undisturbed layers of sediment, younger beds overlie older ones.~怎样给这些分支标上年代？|在未经扰动的沉积层里，新地层覆盖着老地层。
+Suppose a fossil lies between two beds of volcanic ash.|Minerals in the ash contain radioactive elements that decay at known rates.~假设一块化石夹在两层火山灰之间。|火山灰的矿物中含有按已知速率衰变的放射性元素。
+If the lower ash is a hundred million years old, and the upper ash is ninety,|the fossil falls somewhere in between.~如果下层火山灰有一亿年历史，上层有九千万年，|化石的年代就介于两者之间。
+@genes|MOLECULAR EVIDENCE|A record in DNA|Illustrative sequences
+Living things carry another record.|As populations separate, changes accumulate in their DNA.~生物体内还保存着另一份记录。|种群分开后，各自的 DNA 会逐渐积累变化。
+Researchers compare many genes to infer relationships.|Fossils help calibrate how quickly those differences accumulated.~研究者对比许多基因，推断亲缘关系。|化石能帮助校准这些差异积累的速度。
+Rates vary, and fossils are scarce.|So a date on a family tree often comes with a range of uncertainty.~变化速率并不恒定，化石也很稀少。|因此，演化树上的年代往往有一定误差范围。
+@clock|4.54 BILLION YEARS AGO|Earth takes shape|One day represents all of Earth’s history
+Earth formed about four and a half billion years ago.|Shrink that entire span to one day.~地球形成于大约四十五亿年前。|把这段漫长的历史压缩成一天。
+By six in the morning, life was already here.|But the great burst of animal diversity in the Cambrian|would wait until after nine at night.~早上六点以前，生命就已经出现。|但寒武纪动物多样性的大幅增长，|要到晚上九点以后才会开始。
+# A planet of microbes
+@a0|AT LEAST 3.5 BILLION YEARS AGO|The earliest traces|Ancient shoreline
+We still don't know exactly how life began.|By about three and a half billion years ago,|microbes were leaving evidence in rock.~我们至今仍不清楚生命究竟如何起源。|但在大约三十五亿年前，|微生物已经在岩石中留下了痕迹。
+Some lived together in thin mats in shallow water.|A sticky surface could trap grains of sediment.~有些微生物在浅水中聚成薄薄的菌席。|黏性的表面可以捕获沉积颗粒。
+@2.2|MICROBIAL MATS|A landscape in layers|Layered microbial structures
+Fresh growth spread across the grains.|Repeated over and over, this built layered structures called stromatolites.~新的微生物在颗粒上继续生长。|如此反复，逐渐形成了层层叠叠的叠层石。
+Nonliving processes can also make layers.|Scientists check their shape, chemistry and geological setting together.~非生命过程也能形成层状结构。|科学家会结合形态、化学成分和地质环境来判断。
+@cells|INHERITANCE|What survives a generation?|A simplified population
+Once organisms reproduced with heritable differences, evolution was possible.|A change in copied genetic material could pass to descendants.~一旦生物能够繁殖并传递差异，演化就有了可能。|遗传物质复制时发生的变化，可能传给后代。
+If one variant left more offspring in a particular environment,|its share of the population could increase over generations.~如果某种变异让个体在特定环境下留下更多后代，|它在种群中的比例就可能逐代升高。
+That is natural selection.|The population changes, even though no individual plans the change.~这就是自然选择。|个体无须事先规划，整个种群也会发生改变。
+@oxygen|ABOUT 2.4 BILLION YEARS AGO|The oxygen revolution|The Great Oxidation Event
+One innovation changed the very air.|Cyanobacteria used sunlight to split water during photosynthesis,|releasing oxygen as a byproduct.~一项演化创新改变了大气。|蓝细菌在光合作用中利用阳光分解水，|同时释放氧气。
+For a long time, much of that oxygen reacted with materials like dissolved iron.|Then oxygen began accumulating in the atmosphere.~很长一段时间里，许多氧气都与溶解的铁等物质发生反应。|后来，氧气开始在大气中积累。
+Oxygen could damage cells adapted to life without it.|Other organisms used it to extract more energy from food.~氧气会伤害适应无氧环境的细胞。|另一些生物则借助氧气从食物中获取更多能量。
+# Cells within cells
+@5.4|BY ABOUT 1.6 BILLION YEARS AGO|A new kind of cell|A living single-celled eukaryote
+Imagine looking through a microscope at this living creature.|Its entire body is one cell, yet inside are specialized compartments.~想象透过显微镜观察这个小生命。|它的身体只有一个细胞，内部却有分工明确的结构。
+It belongs to the eukaryotes, the group that includes us.|One hallmark is a nucleus that encloses most of the cell's DNA.~它属于真核生物，我们也是其中一员。|真核细胞的一个特征是大部分 DNA 包裹在细胞核中。
+@symbiosis|ENDOSYMBIOSIS|An ancient partnership|The origin of mitochondria
+Early in the history of this group, a bacterium took up residence inside another cell.|The details of that first encounter remain uncertain.~在这类生物演化的早期，一个细菌住进了另一个细胞。|这次相遇的具体过程至今仍不清楚。
+Over generations, the partners became inseparable.|Descendants of the bacterium became mitochondria,|which supply much of the usable energy in our cells.~经过许多代，双方变得密不可分。|细菌的后代成了线粒体，|为我们的细胞提供大量可用能量。
+@plastid|A SECOND PARTNERSHIP|Where green comes from|The origin of chloroplasts
+Later, in the lineage that gave rise to plants and many algae,|a cyanobacterium became the ancestor of chloroplasts.~后来，在通向植物和许多藻类的谱系中，|一个蓝细菌成了叶绿体的祖先。
+Both chloroplasts and mitochondria retain DNA of their own.|Comparing those genes with bacterial genes reveals their ancestry.~叶绿体和线粒体都保留了自己的 DNA。|将这些基因与细菌基因比较，就能看出它们的身世。
+Every green leaf carries the legacy of that union.~每一片绿叶都延续着那次结合的历史。
+@colony|MULTICELLULAR LIFE|From neighbours to a body|Different cells, different jobs
+Cells also found ways to stay together after division.|A group could grow larger than a single predator could swallow.~细胞分裂后，还能以各种方式保持相连。|一群细胞可能大到让捕食者无法一口吞下。
+Some cells could specialize in movement, others in reproduction.|Multicellular bodies arose independently in animals, plants, fungi and other groups.~有些细胞专门负责运动，另一些负责繁殖。|动物、植物、真菌等类群分别独立演化出了多细胞结构。
+# The first animal worlds
+@7.0|ABOUT 575–539 MILLION YEARS AGO|The Ediacaran seafloor|Museum diorama
+Long before fish patrolled the seas, these strange forms lived on the bottom.|Some resembled quilted cushions. Others branched like fronds.~早在鱼类游弋海洋之前，海底就生活着这些奇特的生物。|有的像绗缝的软垫，有的像分枝的羽叶。
+Several probably belonged to early animal lineages.|Where many of their neighbours fit on the tree remains a puzzle.~其中一些很可能属于早期动物谱系。|许多与它们共存的生物，在演化树上的位置仍是个谜。
+@a1|FROM ABOUT 539 MILLION YEARS AGO|The Cambrian explosion|A Cambrian sea
+Over tens of millions of years, the oceans changed dramatically.|Animals burrowed deeper, swam through open water and hunted one another.~在数千万年间，海洋发生了巨大变化。|动物钻入更深的泥沙，在开阔水域游动，彼此捕食。
+Hard parts could protect a body and support muscles.|They also gave that body a better chance of becoming a fossil.~坚硬的结构既能保护身体，又能支撑肌肉。|也让身体更有机会成为化石。
+@8.1|THE BURGESS SHALE|Soft bodies in stone|Marrella · a Cambrian arthropod
+A remarkable exception comes from the Burgess Shale in Canada.|Fine sediment preserved delicate structures that usually decay.~加拿大的伯吉斯页岩是一个非凡的例外。|细密的沉积物保存了通常会腐烂的精细结构。
+In this tiny arthropod, you can follow the sweep of long head spines.|Such finds reveal entire communities missing from ordinary shell beds.~在这只小型节肢动物身上，你能看见头部长刺伸展的轮廓。|这类发现揭示了普通贝壳化石层中缺失的生物群落。
+# The move onto land
+@spores|ABOUT 470 MILLION YEARS AGO|A foothold on land|Spores, stems and roots
+On land, the challenge was water.|A plant surrounded by air can lose moisture from almost every surface.~在陆地上，植物首先要面对水的问题。|暴露在空气中的植物，几乎全身都会流失水分。
+By about four hundred and seventy million years ago,|tiny fossil spores record early land plants, relatives of green algae.~大约四亿七千万年前，|微小的孢子化石记录了早期陆生植物，它们是绿藻的亲戚。
+Waxy coverings slowed water loss.|In some lineages, tubes evolved to carry water up through the plant.~蜡质表层减缓了水分流失。|一些谱系演化出管道，把水输送到植株上方。
+@a2|THE DEVONIAN PERIOD|The first forests|A riverside woodland
+By the late Devonian, forests were changing the land itself.|Roots helped break down rock and held soil in place.~到了泥盆纪晚期，森林开始改变大地本身。|根系促进岩石风化，也能固定土壤。
+Dead wood fed decomposers.|In the shade below the canopy, entire new habitats had appeared.~枯木为分解者提供了食物。|在树冠的阴影下，全新的生境出现了。
+Arthropods had already ventured ashore.|Our own branch was still swimming.~节肢动物早已登上陆地。|而我们所属的分支还在水中游动。
+@a4|ABOUT 375 MILLION YEARS AGO|A fish with a neck|Tiktaalik in shallow water
+Consider a fish called Tiktaalik.|It had scales and fin rays, a flat head, and eyes facing upward.~来看看一种叫提塔利克鱼的动物。|它有鳞片和鳍条，头部扁平，眼睛朝上。
+Unlike most fish, it could move its head independently of its shoulders.|But look especially at the fins behind the head.~与大多数鱼不同，它的头部可以独立于肩部活动。|但最值得注意的是头部后方的鳍。
+@11.5|TRANSITIONAL ANATOMY|A wrist inside a fin|Tiktaalik · forefin bones
+Inside was a sturdy upper arm bone, two forearm bones,|and joints that could bend like a wrist.~鳍内有一块粗壮的上臂骨、两块前臂骨，|还有可以像手腕一样弯曲的关节。
+That arrangement could help support its weight in shallow water.|An important part of our limb was already useful to a fish.~这样的结构有助于它在浅水中支撑身体。|我们肢体的重要部分，在鱼的身上就已经有了用途。
+@digits|LATE DEVONIAN|Eight fingers|Acanthostega · schematic forelimb
+Another fossil, Acanthostega, had eight digits on each front limb.|Its limbs were paddle shaped, and it spent much of its life in water.~另一种化石动物棘螈，每只前肢上有八根指头。|它的四肢呈桨状，一生中许多时间都在水中度过。
+So fingers appeared before our ancestors became accomplished walkers.|Five was only one of several early arrangements.~因此，在我们的祖先擅长行走以前，手指就已经出现。|五指只是早期多种排列方式中的一种。
+@egg|THE CARBONIFEROUS PERIOD|A private pond|The amniotic egg
+Reproduction still tied many vertebrates to water.|Then a branch of four-limbed animals evolved a new set of membranes.~许多脊椎动物繁殖时仍离不开水。|后来，四足动物的一个分支演化出了一套新的胚膜。
+One of them, the amnion, surrounds the embryo with fluid.|In a shelled egg, other membranes help exchange gases and store waste.~其中的羊膜让胚胎浸在液体中。|在有壳的卵中，其他胚膜帮助交换气体、储存废物。
+Mammals inherited the amnion too.|You began life inside one.~哺乳动物也继承了羊膜。|你生命的开端，就在羊膜之中。
+# Catastrophe and opportunity
+@extinction|THE LAST 539 MILLION YEARS|Five great losses|Major mass extinctions
+Evolution has a powerful element of chance.|At least five times in the recent geological record,|huge numbers of species disappeared in a relatively short interval.~偶然性深刻影响着演化。|在较近的地质记录中，至少发生过五次这样的事件，|大量物种在相对短暂的时间内消失。
+At the end of the Permian, even trilobites vanished.|They had survived for more than a quarter of a billion years.~二叠纪末，就连三叶虫也消失了。|此前，它们已经生存了超过两亿五千万年。
+@a3|ABOUT 252 MILLION YEARS AGO|The end of the Permian|Volcanism in Siberia
+In what is now Siberia, enormous eruptions flooded the landscape with lava.|Greenhouse gases warmed the planet.~在今天的西伯利亚，巨大的火山喷发让熔岩淹没大地。|温室气体使全球变暖。
+Warmer seawater holds less oxygen,|just as many animals need more oxygen to sustain a faster metabolism.~温暖的海水能溶解的氧气更少，|而许多动物的新陈代谢加快，反而需要更多氧气。
+For marine animals caught between the two, habitable space shrank.~在两面夹击之下，海洋动物可栖息的空间不断缩小。
+@13.2|THE MESOZOIC ERA|A world of dinosaurs|Jurassic landscape
+Recovery took millions of years.|Among the groups that rose to prominence were dinosaurs.~生态恢复用了数百万年。|恐龙是后来兴盛起来的类群之一。
+Some became immense plant eaters with necks long enough to reach the treetops.|Other branches stayed small, quick and lightly built.~有些成了巨型植食动物，长长的脖子足以够到树梢。|另一些分支则保持着小巧、敏捷、轻盈的体形。
+@a5|ABOUT 200 MILLION YEARS AGO|Beneath their feet|An early mammal
+Mammals were there too.|Their early relatives evolved different kinds of teeth for cutting and grinding.~哺乳动物那时也已经出现。|它们的早期亲属演化出不同种类的牙齿，用于切割和研磨。
+Two bones that had helped form a jaw joint in distant ancestors|became part of the chain that carries sound through our middle ear.~远祖用来构成颌关节的两块骨骼，|后来成了我们中耳传递声音的听骨链的一部分。
+Even the act of listening depends on repurposed anatomy.~就连听觉也借用了曾经另有用途的身体结构。
+@33.0|THE DINOSAURS THAT FLY|Feathers before flight|A living theropod
+Feathers also had a history before flight.|Fossils show feathers on dinosaurs that could never have flown.~羽毛的历史同样早于飞行。|化石显示，一些根本无法飞行的恐龙也长着羽毛。
+Insulation and display are two likely early uses.|By about a hundred and fifty million years ago,|Archaeopteryx combined feathered wings with teeth and a long bony tail.~保温和展示可能是羽毛早期的两种用途。|大约一亿五千万年前，|始祖鸟既有覆羽的翅膀，也有牙齿和一条长长的骨质尾巴。
+The bird you see here belongs to the surviving branch of dinosaurs.~眼前这只鸟，就属于幸存至今的恐龙分支。
+@16.3|THE CRETACEOUS PERIOD|The rise of flowers|Apple blossom today
+Flowering plants spread widely during the Cretaceous.|A flower can recruit an animal to carry pollen between plants.~开花植物在白垩纪广泛繁盛。|花朵能够吸引动物，帮助植株之间传递花粉。
+Imagine a bee reaching deep for nectar.|A dusting of pollen sticks to its back and rides to the next flower.~想象蜜蜂探入花朵深处吸取花蜜。|细小的花粉黏在它背上，随它来到下一朵花。
+@pollen|COEVOLUTION|Two species, one encounter|Reciprocal selection
+A flower's shape can favour insects that reach the nectar more easily.|Those same insects can favour flowers that put pollen in just the right spot.~花朵的形状能让更容易吸到花蜜的昆虫占优势。|这些昆虫又能让花粉位置恰到好处的花朵占优势。
+When each population drives evolutionary change in the other,|we call it coevolution.~当两个种群相互推动对方演化时，|我们称之为协同演化。
+@a6|66 MILLION YEARS AGO|A sudden darkness|The Chicxulub impact
+Then an asteroid struck near what is now Mexico's Yucatan Peninsula.|Debris thrown high into the atmosphere blocked sunlight.~随后，一颗小行星撞击了今天墨西哥尤卡坦半岛附近的地区。|被抛入高空的物质遮蔽了阳光。
+Photosynthesis faltered. Food webs collapsed.|All nonavian dinosaurs disappeared, along with many birds and mammals.~光合作用受阻，食物网崩溃。|所有非鸟恐龙以及许多鸟类和哺乳动物都消失了。
+@radiation|THE CENOZOIC ERA|Open possibilities|Selected mammal lineages
+For survivors, the world had fewer competitors.|Over millions of years, mammals diversified into a remarkable range of forms.~对幸存者而言，世界上的竞争者减少了。|在数百万年间，哺乳动物演化出丰富多样的形态。
+Some took to the air as bats.|Some grew into elephants.|One branch of hoofed mammals went back into the water.~有些化身蝙蝠，飞上天空。|有些成为大象。|有蹄哺乳动物的一个分支则重新回到水中。
+# The return to water
+@a8|ABOUT 50 MILLION YEARS AGO|Whales on foot|An early whale near a river
+In South Asia, early whales such as Pakicetus still walked on four legs.|How could anyone recognize a whale in an animal like this?~在南亚，巴基鲸等早期鲸类仍靠四条腿行走。|面对这样的动物，怎么才能看出它是鲸呢？
+Part of the answer lies in a distinctive thickening of a bone around the ear.|It links these fossils to the whale family.~答案之一就在耳部周围一块骨骼独特的增厚结构里。|它揭示了这些化石与鲸类家族的联系。
+@kin|TWO LINES OF EVIDENCE|An ankle and a genome|Selected hoofed mammals
+An ankle bone with a pulley at each end links early whales to even-toed hoofed mammals.|DNA adds a surprising detail.~早期鲸类的一块踝骨两端都有滑车结构，表明它们与偶蹄类有亲缘关系。|DNA 又揭示了一个意外的细节。
+The closest living relatives of whales are hippos.|Both inherited traits from a shared ancestor.|Neither living group gave rise to the other.~鲸最近的现存亲属是河马。|它们都从共同祖先那里继承了特征。|如今的两者都不是对方的祖先。
+@a9|LATE EOCENE|A life at sea|A fully aquatic early whale
+Later whales such as Dorudon spent their entire lives at sea.|Their tiny hind limbs could no longer support them on land.~后来，矛齿鲸等鲸类终生生活在海里。|它们细小的后肢已无法在陆地上支撑身体。
+The tail provided thrust.|The forelimbs helped steer.|Inside those flippers, the bones of the hand remained.~尾巴提供推力。|前肢帮助转向。|在鳍肢内部，手的骨骼保留了下来。
+@limbs|HOMOLOGY|The hand in the flipper|Shared ancestry, different uses
+Here is the answer to our opening question.|Whales inherited limbs from ancestors that walked,|who inherited their basic pattern from ancestors that swam.~现在可以回答开头的问题了。|鲸从行走的祖先那里继承了四肢，|而四肢的基本结构又来自更早的水生祖先。
+Natural selection works with what is already there.|The resulting resemblance is called homology.~自然选择作用于已有的结构。|这种源于共同祖先的对应关系叫作同源。
+# Our own small branch
+@apes|6–8 MILLION YEARS AGO|Cousins on the tree|Selected ape lineages
+Where do we fit into this picture?|Our lineage and the one leading to chimpanzees and bonobos|shared an ancestor roughly six to eight million years ago.~我们在这幅图景中处于什么位置？|我们的谱系与通向黑猩猩和倭黑猩猩的谱系，|在大约六百万至八百万年前有一位共同祖先。
+Both branches have been evolving ever since.|A modern chimpanzee is our cousin, with a history all its own.~从那以后，两条分支都在持续演化。|今天的黑猩猩是我们的近亲，也有自己独特的历史。
+@a11|ABOUT 300,000 YEARS AGO|One human among many|Early Homo sapiens in Africa
+Our species, Homo sapiens, emerged in Africa about three hundred thousand years ago.|For part of our history, several kinds of humans lived on Earth together.~我们的物种智人大约三十万年前在非洲出现。|在我们的一部分历史中，多种人类曾同时生活在地球上。
+When some of our ancestors met Neanderthals, they had children together.|Fragments of Neanderthal DNA still survive in many people today.~我们的一些祖先与尼安德特人相遇，共同生育了后代。|今天，许多人的体内仍保留着尼安德特人的 DNA 片段。
+@clock|THE FINAL SIX SECONDS|A sense of scale|One day represents all of Earth’s history
+Remember the day that began when Earth formed?|On that clock, our entire species arrives less than six seconds before midnight.~还记得从地球形成开始的那一天吗？|在这座钟上，我们这个物种出现时，距离午夜已不足六秒。
+And only in the last fraction of a second|did we begin to understand how those branches formed.~而直到最后一秒的极小一部分时间里，|我们才开始理解这些分支是如何形成的。
+# How evolution happens
+@20.0|1858–1859|A mechanism for change|Island finches · historical illustration
+In eighteen fifty-eight, the ideas of Charles Darwin and Alfred Russel Wallace|were presented together in London.~一八五八年，查尔斯·达尔文和阿尔弗雷德·拉塞尔·华莱士的观点|在伦敦被一同宣读。
+Working independently, both had arrived at natural selection.|The next year, Darwin published On the Origin of Species.~两人各自独立提出了自然选择的思想。|第二年，达尔文出版了《物种起源》。
+But could anyone actually watch selection happen?~但是，人们能亲眼看到自然选择发生吗？
+@a10|DAPHNE MAJOR  ·  1977|A drought in the Galápagos|The medium ground finch
+On a small island in the Galapagos, Peter and Rosemary Grant and their team|measured the beaks of individual finches year after year.~在加拉帕戈斯群岛的一座小岛上，彼得和罗斯玛丽·格兰特夫妇及其团队|年复一年地测量每只地雀的喙。
+Then came a severe drought.|Small, soft seeds grew scarce.|Many of the remaining seeds were large and hard.~随后，一场严重的干旱来临。|小而软的种子越来越少。|剩下的许多种子又大又硬。
+@beaks|FIELD EVIDENCE|Who survived?|Beak depth in medium ground finches
+Among medium ground finches, birds with deeper beaks were more likely to survive.|They could crack tough seeds that other birds struggled to open.~在中地雀中，喙较厚的个体更有可能存活。|它们能啄开其他鸟很难啄开的坚硬种子。
+The drought didn't deepen each bird's beak.|It changed which birds lived to breed.|And beak depth was partly inherited.~干旱并没有让每只鸟的喙都变厚。|它改变的是哪些鸟能活到繁殖的时候。|而喙的厚度在一定程度上能够遗传。
+Change the available food, and the advantage can change too.~当可获得的食物改变时，原有的优势也可能随之改变。
+@genes|THE 20TH CENTURY|Inheritance meets selection|The modern synthesis
+In the twentieth century, researchers united Mendel's principles of inheritance|with natural selection and the mathematics of populations.~二十世纪，研究者把孟德尔的遗传规律|与自然选择和种群数学结合起来。
+Mutations introduce new versions of genes.|Sexual reproduction reshuffles existing variants.|Selection is only one force that changes their frequencies.~突变产生新的基因版本。|有性生殖重新组合已有的变异。|自然选择只是改变它们频率的力量之一。
+@drift|GENETIC DRIFT|The luck of the draw|A model of random sampling
+Imagine an island settled by just four beetles, drawn at random from a larger population.|By chance, most might carry a rare colour variant.~想象有四只甲虫从一个大种群中随机来到岛上。|纯属偶然，其中大多数可能携带一种罕见的体色变异。
+That colour could be common on the island from the start,|even if it offered no advantage.|This chance effect is a form of genetic drift.~即便这种体色毫无优势，|它也可能从一开始就在岛上很常见。|这种偶然效应是遗传漂变的一种形式。
+@split|SPECIATION|When one becomes two|Separation and gene flow
+New arrivals can bring gene variants with them.|This movement of genes between populations is called gene flow.~后来者可能带来新的基因变异。|这种基因在种群之间的流动叫作基因流。
+If populations remain isolated, differences can build up.|Eventually, even if they meet again,|they may no longer produce fertile offspring together.~如果种群长期隔离，差异就会积累。|最终，即使它们再次相遇，|也可能无法共同繁育出有生育能力的后代。
+That is one way a new branch can form.~这就是演化树长出新分支的一种方式。
+# Still branching
+@tree|THE PRESENT DAY|Every tip is alive|Selected living lineages
+Look again at our tree.|The fern, the bird, the whale and the human all reach the present.|Each has an equally long history since their last shared ancestor.~再看看这棵树。|蕨类、鸟、鲸和人都延续到了今天。|从它们最后的共同祖先算起，每条谱系都走过了同样漫长的时间。
+There is no final rung to climb.|There are only populations meeting changing conditions, generation after generation.~演化没有一个必须登上的最高台阶。|只有一代又一代的种群，不断面对变化的环境。
+@a7|THE LIVING RECORD|An ocean in your hand|Humpback whale and calf
+Spread your fingers one more time.|The pattern beneath your skin once helped a fish brace itself in shallow water.~再一次张开手指。|皮肤下的这种结构，曾帮助鱼在浅水中撑起身体。
+Today, another version of it guides a whale through the sea.|And this one lets you turn a page, or take another hand.~今天，它的另一种形态引导鲸穿行于海中。|而你的这一种，可以翻过书页，也可以牵起另一只手。

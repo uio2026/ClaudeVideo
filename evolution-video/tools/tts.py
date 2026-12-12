@@ -1,0 +1,218 @@
+"""Generate narration with a neural female voice (edge-tts), with word timings.
+
+Outputs:
+  build/tts/line_XX.mp3 + .json  (cached by text hash)
+  build/timeline.json
+  build/narration.wav            (48 kHz mono, placed on the master timeline)
+  out/subtitles_en.srt, out/subtitles_zh.srt
+"""
+
+import asyncio
+import hashlib
+import json
+import os
+import re
+import subprocess
+import wave
+
+import edge_tts.communicate as C
+import numpy as np
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+BUILD = os.path.join(ROOT, "build")
+TTS_DIR = os.path.join(BUILD, "tts")
+OUT = os.path.join(ROOT, "out")
+SR = 48000
+for d in (BUILD, TTS_DIR, OUT):
+    os.makedirs(d, exist_ok=True)
+
+HQ = C
+
+
+async def synth(text, voice, rate, mp3_path, json_path):
+    for attempt in range(5):
+        try:
+            comm = HQ.Communicate(text, voice, rate=rate, boundary="WordBoundary")
+            audio, words = bytearray(), []
+            async for ch in comm.stream():
+                if ch["type"] == "audio":
+                    audio += ch["data"]
+                elif ch["type"] == "WordBoundary":
+                    words.append({"w": ch["text"], "t": ch["offset"] / 1e7, "d": ch["duration"] / 1e7})
+            if not audio or not words:
+                raise RuntimeError("empty result")
+            open(mp3_path, "wb").write(bytes(audio))
+            json.dump(words, open(json_path, "w", encoding="utf-8"), ensure_ascii=False)
+            return
+        except Exception as e:  # transient service errors
+            print("  retry", attempt + 1, type(e).__name__, str(e)[:80])
+            await asyncio.sleep(2 + attempt * 2)
+    raise SystemExit("TTS failed for: " + text)
+
+
+def decode(mp3_path):
+    raw = subprocess.run(
+        ["ffmpeg", "-v", "error", "-i", mp3_path, "-ac", "1", "-ar", str(SR), "-f", "f32le", "-"],
+        capture_output=True,
+        check=True,
+    ).stdout
+    return np.frombuffer(raw, dtype=np.float32).copy()
+
+
+def srt_time(t):
+    ms = int(round(t * 1000))
+    h, ms = divmod(ms, 3600000)
+    m, ms = divmod(ms, 60000)
+    s, ms = divmod(ms, 1000)
+    return f"{h:02d}:{m:02d}:{s:02d},{ms:03d}"
+
+
+norm = lambda w: re.sub(r"[^a-z0-9]", "", w.lower())
+split = lambda s: [p.strip() for p in s.split("|")]
+
+
+def chunk_word_index(parts, words):
+    """Find each subtitle chunk's first spoken word in edge-tts timings."""
+    idx, expected, prev = [0], 0, 0
+    spoken = [norm(w["w"]) for w in words]
+    for k in range(1, len(parts)):
+        expected += sum(bool(norm(token)) for token in parts[k - 1].split())
+        first = next((norm(token) for token in parts[k].split() if norm(token)), "")
+        candidates = [
+            j
+            for j, value in enumerate(spoken)
+            if j > prev
+            and value
+            and (value == first or value.startswith(first) or first.startswith(value))
+        ]
+        j = (
+            min(candidates, key=lambda j: abs(j - expected))
+            if candidates
+            else min(max(prev + 1, expected), len(words) - 1)
+        )
+        idx.append(j)
+        prev = j
+    return idx
+
+
+async def main():
+    from read_story import read
+
+    script = read()
+    voice, rate, gap = script["voice"], script["rate"], script["gap"]
+
+    # 1. synthesize every line (cached)
+    idx = 0
+    jobs = []
+    for sc in script["scenes"]:
+        for ln in sc["lines"]:
+            ln["_say_parts"] = split(ln.get("say", ln["en"]))
+            say = " ".join(ln["_say_parts"])
+            key = hashlib.sha1(f"{voice}|{rate}|{say}".encode()).hexdigest()[:10]
+            ln["_mp3"] = os.path.join(TTS_DIR, f"line_{idx:02d}_{key}.mp3")
+            ln["_json"] = ln["_mp3"][:-4] + ".json"
+            if not os.path.exists(ln["_json"]):
+                jobs.append((say, ln["_mp3"], ln["_json"]))
+            idx += 1
+    print(f"{idx} lines, {len(jobs)} to synthesize")
+    sem = asyncio.Semaphore(3)
+
+    async def run(job):
+        async with sem:
+            await synth(job[0], voice, rate, job[1], job[2])
+            print("  ok", os.path.basename(job[1]))
+
+    await asyncio.gather(*(run(j) for j in jobs))
+
+    # 2. lay out the master timeline
+    t = 0.0
+    clips = []
+    timeline = {"fps": 24, "scenes": []}
+    line_no = 0
+    for sc in script["scenes"]:
+        scene = {"id": sc["id"], "start": round(t, 3), "lines": []}
+        if "chapter" in sc:
+            scene["chapter"] = sc["chapter"]
+        t += sc["pre"]
+        for i, ln in enumerate(sc["lines"]):
+            words = json.load(open(ln["_json"], encoding="utf-8"))
+            audio = decode(ln["_mp3"])
+            first = words[0]["t"]
+            last = words[-1]["t"] + words[-1]["d"]
+            clip_start = t - first
+            clips.append((clip_start, audio))
+            en_parts, zh_parts = split(ln["en"]), split(ln["zh"])
+            if not (len(en_parts) == len(zh_parts) == len(ln["_say_parts"])):
+                raise ValueError(
+                    f"subtitle chunk mismatch at line {line_no}: English, Chinese and spoken parts must match"
+                )
+            starts = [words[j]["t"] for j in chunk_word_index(ln["_say_parts"], words)]
+            end = clip_start + last
+            chunks = []
+            for k in range(len(en_parts)):
+                cue_start = t - 0.12 if k == 0 else clip_start + starts[k] - 0.10
+                cue_end = clip_start + starts[k + 1] - 0.10 if k + 1 < len(en_parts) else end + 0.32
+                chunks.append(
+                    {
+                        "en": en_parts[k],
+                        "zh": zh_parts[k],
+                        "s": round(cue_start, 3),
+                        "e": round(cue_end, 3),
+                    }
+                )
+            entry = {
+                "n": line_no,
+                "en": " ".join(en_parts),
+                "zh": "".join(zh_parts),
+                "start": round(t, 3),
+                "end": round(end, 3),
+                "words": [{"w": w["w"], "t": round(clip_start + w["t"], 3)} for w in words],
+                "chunks": chunks,
+            }
+            if "tag" in ln:
+                entry["tag"] = ln["tag"]
+            if "shot" in ln:
+                entry["shot"] = ln["shot"]
+            scene["lines"].append(entry)
+            line_no += 1
+            t = entry["end"] + (ln.get("gap", gap) if i < len(sc["lines"]) - 1 else 0)
+        t += sc["post"]
+        scene["end"] = round(t, 3)
+        timeline["scenes"].append(scene)
+    timeline["duration"] = round(t, 3)
+    print(f"total duration {t:.2f}s")
+
+    json.dump(
+        timeline,
+        open(os.path.join(BUILD, "timeline.json"), "w", encoding="utf-8"),
+        ensure_ascii=False,
+        indent=1,
+    )
+
+    # 3. narration track
+    total = int((t + 1.0) * SR)
+    track = np.zeros(total, dtype=np.float32)
+    for start, audio in clips:
+        s = int(round(start * SR))
+        if s < 0:
+            audio, s = audio[-s:], 0
+        track[s : s + len(audio)] += audio[: total - s]
+    pcm = (np.clip(track, -1, 1) * 32767).astype(np.int16)
+    with wave.open(os.path.join(BUILD, "narration.wav"), "wb") as w:
+        w.setnchannels(1)
+        w.setsampwidth(2)
+        w.setframerate(SR)
+        w.writeframes(pcm.tobytes())
+
+    # 4. subtitles
+    cues = [c for scene in timeline["scenes"] for line in scene["lines"] for c in line["chunks"]]
+    for lang in ("en", "zh", "bilingual"):
+        rows = []
+        for k, cue in enumerate(cues, 1):
+            caption = cue[lang] if lang != "bilingual" else cue["en"] + "\n" + cue["zh"]
+            rows.append(f"{k}\n{srt_time(cue['s'])} --> {srt_time(cue['e'])}\n{caption}\n")
+        open(os.path.join(OUT, f"subtitles_{lang}.srt"), "w", encoding="utf-8").write("\n".join(rows))
+    print("done")
+
+
+asyncio.run(main())

@@ -34,6 +34,11 @@ There is no video editor and no timeline to drag clips around in. Uio chooses th
 | 18 | **Li Sao** · 离骚 | Qu Yuan's poem, in Chinese: Chu, the poet and the poem's imagery, then the whole poem read aloud in Chu lacquer and silk-painting scenes, with a modern rendering | 23:13 | [`li-sao-video`](li-sao-video/) | Claude Code | Claude Opus 5.5 | Finished |
 | 19 | **IELTS, Explained** · 雅思考试全解析 | a guide for test takers: the four skills, how scores work and how to prepare | 8:32 | [`ielts-video`](ielts-video/) | Claude Code | Claude Opus 5.5 | Finished |
 | 20 | **Are You Awake?** | a winter fable about the discovery of company | 1:00 | [`are-you-awake-video`](are-you-awake-video/) | Codex | `GPT-6` | Finished |
+| 21 | **The Hand in the Flipper** · 鲸鳍里的手 | a history of biological evolution | 15:29 | [`evolution-video`](evolution-video/) | Codex | `GPT-6` | Finished |
+
+### The Hand in the Flipper · 鲸鳍里的手
+
+Why does a whale have finger bones? This illustrated history of evolution follows the evidence from ancient microbial mats to the return of mammals to the sea. Fossils, living species and animated diagrams tell the story in English with bilingual English and Chinese subtitles. See [`evolution-video`](evolution-video/).
 
 ### Are You Awake?
 
