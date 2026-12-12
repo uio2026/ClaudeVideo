@@ -41,3 +41,6 @@ papers/
 
 # audio provided for music videos: kept locally, never committed
 music/
+
+# Local tests and their outputs
+/test/
